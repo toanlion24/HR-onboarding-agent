@@ -1,0 +1,4 @@
+policy,employee_group,value,notes
+Annual leave,Full-time,12 days per year,Unused leave follows HR carry-over rules
+Sick leave,Full-time,Requires medical certificate,Notify direct manager and HR before 09:30
+Remote work,Office staff,Manager approval required,HR records approved remote days

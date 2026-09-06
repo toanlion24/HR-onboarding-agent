@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HR Vector RAG Assistant</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">HR</span>
+          <div>
+            <h1>HR Vector RAG</h1>
+            <p>Onboarding & policy lookup</p>
+          </div>
+        </div>
+
+        <section class="panel">
+          <div class="panel-title">Knowledge Base</div>
+          <dl class="stats">
+            <div><dt>Documents</dt><dd id="docCount">-</dd></div>
+            <div><dt>Chunks</dt><dd id="chunkCount">-</dd></div>
+            <div><dt>Retrieval</dt><dd id="retrievalMode">-</dd></div>
+            <div><dt>Vector DB</dt><dd id="vectorStore">-</dd></div>
+            <div><dt>Model</dt><dd id="modelName">-</dd></div>
+          </dl>
+          <button id="ingestBtn" class="button secondary" type="button">Re-index documents</button>
+        </section>
+
+        <section class="panel">
+          <div class="panel-title">Upload Policy</div>
+          <input id="fileInput" class="file-input" type="file" accept=".md,.markdown,.txt,.pdf,.csv,.xlsx,.xls" />
+          <button id="uploadBtn" class="button secondary" type="button">Upload & index</button>
+          <p class="hint">Use .md, .txt, .pdf, .csv, .xlsx, or .xls files for HR policies and internal rules.</p>
+        </section>
+      </aside>
+
+      <section class="chat">
+        <header class="chat-header">
+          <div>
+            <h2>HR Vector RAG Assistant</h2>
+            <p>Ask about onboarding steps, leave policy, security rules, benefits, or internal HR procedures.</p>
+          </div>
+          <span id="status" class="status">Checking...</span>
+        </header>
+
+        <div id="messages" class="messages"></div>
+
+        <form id="chatForm" class="composer">
+          <input
+            id="messageInput"
+            type="text"
+            autocomplete="off"
+            placeholder="Ví dụ: Nhân viên mới ngày đầu cần làm những gì?"
+          />
+          <button class="button primary" type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

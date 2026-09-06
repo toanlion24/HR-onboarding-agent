@@ -1,0 +1,30 @@
+{
+  "hr_onboarding_sample.md": {
+    "department": "HR",
+    "effective_from": "2026-08-01",
+    "version": "1.0",
+    "approved_by": "HR Manager",
+    "status": "approved"
+  },
+  "hr_leave_policy_sample.csv": {
+    "department": "HR",
+    "effective_from": "2026-08-01",
+    "version": "1.0",
+    "approved_by": "HR Manager",
+    "status": "approved"
+  },
+  "hr_remote_policy_sample.pdf": {
+    "department": "HR",
+    "effective_from": "2026-08-01",
+    "version": "1.0",
+    "approved_by": "HR Manager",
+    "status": "approved"
+  },
+  "hr_training_matrix_sample.xlsx": {
+    "department": "HR",
+    "effective_from": "2026-08-01",
+    "version": "1.0",
+    "approved_by": "HR Manager",
+    "status": "approved"
+  }
+}
