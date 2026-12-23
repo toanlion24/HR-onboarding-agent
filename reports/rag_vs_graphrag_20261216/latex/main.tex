@@ -1,0 +1,573 @@
+% Báo cáo khoa học: So sánh RAG thuần và GraphRAG
+% Biên dịch: latexmk -xelatex main.tex   (cần XeLaTeX, polyglossia, TeX Gyre Termes)
+% Mọi số liệu lấy từ data/rag_comparison (lượt chạy 15/12/2026) và đã được
+% kiểm tra lại bằng _build/build_report.py.
+\documentclass[a4paper,12pt]{article}
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{vietnamese}
+\setotherlanguage{english}
+\setmainfont{TeX Gyre Termes}
+\setsansfont{TeX Gyre Heros}
+\setmonofont{TeX Gyre Cursor}
+
+\usepackage[top=2.5cm,bottom=2.5cm,left=3cm,right=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\setstretch{1.2}
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.7}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+\captionsetup[table]{position=top}
+\setlist{itemsep=2pt,topsep=2pt}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection.}{0.5em}{}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\footnotesize So sánh RAG thuần và GraphRAG cho trợ lý hội nhập nhân sự}
+\fancyfoot[C]{\footnotesize Trang \thepage\ / \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\hypersetup{
+  pdftitle={So sánh RAG thuần và GraphRAG trong truy xuất bằng chứng cho trợ lý hội nhập nhân sự},
+  pdfauthor={Nguyễn Đức Mạnh; Mai Thanh Toàn},
+  pdfkeywords={RAG; GraphRAG; BFS; truy xuất bằng chứng; embedding đa ngữ}
+}
+
+\newcommand{\art}[1]{[A#1]}
+
+\begin{document}
+
+% ================================================================ BÌA
+\begin{titlepage}
+\centering
+\vspace*{2cm}
+{\itshape\bfseries BÁO CÁO KHOA HỌC\par}
+\vspace{1.2cm}
+{\Large\bfseries SO SÁNH RAG THUẦN VÀ GRAPHRAG TRONG TRUY XUẤT BẰNG CHỨNG CHO TRỢ LÝ HỘI NHẬP NHÂN SỰ SONG NGỮ ANH -- VIỆT\par}
+\vspace{0.8cm}
+{\itshape\begin{english}Comparing plain RAG and GraphRAG for evidence retrieval in a bilingual English--Vietnamese HR onboarding assistant\end{english}\par}
+\vspace{3cm}
+{\bfseries Người thực hiện:\par}
+Nguyễn Đức Mạnh\par
+Mai Thanh Toàn\par
+\vspace{0.8cm}
+{\bfseries Giảng viên hướng dẫn:\par}
+TS.\ Nguyễn Đình Quý\par
+\vfill
+{\small Dữ liệu thực nghiệm: 15/12/2026 \textperiodcentered{} Bản đầu: 16/12/2026 \textperiodcentered{} Bản hoàn thiện: 23/12/2026\par}
+\end{titlepage}
+
+% ================================================================ TÓM TẮT
+\section*{Tóm tắt}
+\addcontentsline{toc}{section}{Tóm tắt}
+Các trợ lý hỏi đáp chính sách nhân sự cần trích dẫn đúng đoạn văn bản gốc, vì một câu trả lời thiếu điều kiện hoặc
+ngoại lệ có thể dẫn nhân viên mới đến quyết định sai. Báo cáo này so sánh hai kiến trúc truy xuất trong cùng một hệ
+thống HR Onboarding Agent: RAG thuần, truy xuất trực tiếp các đoạn văn bằng embedding, và GraphRAG, tìm entity/fact
+trên đồ thị tri thức Neo4j rồi mở rộng bằng duyệt theo chiều rộng (BFS). Cả hai nhánh dùng chung 173 tài liệu chính
+sách tiếng Anh, cùng model embedding đa ngữ multilingual-e5-base và cùng trần context 16.000 ký tự. Trên 98 câu có
+đáp án của bộ 113 câu hỏi song ngữ, RAG thuần đưa đủ bằng chứng gold vào context ở 92 câu (93,88\%), GraphRAG có BFS
+ở 87 câu (88,78\%) và GraphRAG tắt BFS ở 81 câu (82,65\%). Chênh lệch giữa RAG thuần và GraphRAG + BFS không có ý
+nghĩa thống kê theo kiểm định McNemar chính xác ($p = 0{,}267$); GraphRAG có Source MRR cao hơn (0,9388 so với
+0,8624). BFS đóng góp chủ yếu ở câu hỏi tiếng Việt (+7 câu). Trên 24 câu hỏi mới soạn, cả hai nhánh giảm mạnh, nhất
+là với câu cần hai nguồn. Phân tích nguyên nhân cho thấy chênh lệch gắn với ngưỡng cosine chưa hiệu chỉnh đồng đều
+và việc nhiều fact chỉ bao phủ ít đoạn nguồn, hơn là một ưu thế kiến trúc tổng quát.
+
+\textbf{Từ khóa:} RAG; GraphRAG; đồ thị tri thức; BFS; truy xuất bằng chứng; embedding đa ngữ; trợ lý nhân sự.
+
+\begin{english}
+\section*{Abstract}
+HR policy assistants must ground answers in the exact source passages. We compare two retrieval architectures inside
+one HR onboarding assistant: plain dense-passage RAG and a GraphRAG pipeline that retrieves entities and facts from a
+Neo4j knowledge graph and expands them by breadth-first search (BFS). Both share a corpus of 173 English policy
+documents, the multilingual-e5-base encoder and a 16,000-character context ceiling. On 98 answerable questions from a
+113-question English/Vietnamese benchmark, exact gold-evidence recall is 93.88\% for plain RAG, 88.78\% for GraphRAG
+with BFS and 82.65\% without BFS. The RAG--GraphRAG difference is not statistically significant (exact McNemar
+$p = 0.267$), while GraphRAG ranks gold sources higher (MRR 0.939 vs.\ 0.862). BFS mainly helps Vietnamese questions.
+On 24 newly written questions both systems degrade, especially on two-source questions. The gap is traced to unequal
+threshold calibration and to fact-level selection covering few distinct passages rather than to an inherent
+architectural advantage.
+
+\textbf{Keywords:} retrieval-augmented generation; GraphRAG; knowledge graph; BFS; evidence retrieval; multilingual
+embeddings.
+\end{english}
+
+\clearpage
+\tableofcontents
+\clearpage
+
+% ================================================================ 1
+\section{Giới thiệu}
+\subsection{Bối cảnh và động lực}
+Nhân viên mới thường phải đọc nhiều tài liệu chính sách rời rạc: nghỉ phép, phúc lợi, thiết bị, chi phí, quy trình
+thử việc. Mô hình ngôn ngữ lớn (LLM) có thể trả lời tự nhiên nhưng dễ ``bịa'' khi không có tài liệu nội bộ. Kỹ thuật
+sinh văn bản tăng cường truy xuất (Retrieval-Augmented Generation, RAG) khắc phục điều này bằng cách đưa các đoạn tài
+liệu liên quan vào prompt~\cite{lewis2020rag,gao2023survey}. Trong miền nhân sự, chất lượng câu trả lời phụ thuộc
+trước hết vào việc context có chứa đúng đoạn quy định, gồm cả điều kiện và ngoại lệ, hay không.
+
+GraphRAG bổ sung đồ thị tri thức: tài liệu được tách thành entity, fact và quan hệ để có thể đi theo liên kết giữa các
+khái niệm~\cite{edge2024graphrag,pan2024unifying,peng2024graphragsurvey}. Kỳ vọng phổ biến là đồ thị giúp câu hỏi cần
+ghép nhiều nguồn. Tuy nhiên việc xây và duy trì đồ thị tốn chi phí, và lợi ích thực tế so với một baseline RAG được
+hiệu chỉnh tốt cần được đo trên dữ liệu của chính hệ thống. Dự án HR Onboarding Agent ban đầu dùng GraphRAG; nghiên
+cứu này bổ sung một nhánh RAG thuần độc lập để đối chứng.
+
+\subsection{Câu hỏi nghiên cứu}
+\begin{description}[leftmargin=1.2cm,style=sameline]
+  \item[RQ1.] Với cùng corpus, model embedding và trần context, RAG thuần và GraphRAG khác nhau thế nào về khả năng
+  đưa đủ bằng chứng gold vào context và về thứ hạng của nguồn đúng?
+  \item[RQ2.] Bước mở rộng đồ thị BFS đóng góp bao nhiêu vào GraphRAG, và có đánh đổi gì?
+  \item[RQ3.] Kết quả có giữ được trên câu hỏi mới, câu hỏi tiếng Việt và câu cần hai nguồn không; nguyên nhân nào
+  giải thích chênh lệch?
+\end{description}
+
+\subsection{Đóng góp}
+\begin{itemize}
+  \item Một baseline RAG thuần độc lập với Neo4j, có index bất biến, checksum và kiểm tra tính nhất quán với corpus
+  của nhánh graph, cho phép so sánh cùng điều kiện.
+  \item Một quy trình benchmark có warm-up, đảo thứ tự chạy theo seed, lưu fingerprint cấu hình/dữ liệu và kiểm tra
+  dữ liệu không đổi sau chạy; 339/339 và 48/48 record hợp lệ.
+  \item Thực nghiệm cắt bỏ (ablation) BFS, phân tích theo ngôn ngữ, kiểm định McNemar theo cặp câu và khoảng tin cậy
+  Wilson cho mọi tỷ lệ chính.
+  \item Phân tích nguyên nhân ở mức từng câu và danh sách giới hạn cần kiểm soát trong các thí nghiệm tiếp theo.
+\end{itemize}
+
+\subsection{Cấu trúc báo cáo}
+Mục~\ref{sec:related} trình bày cơ sở lý thuyết và nghiên cứu liên quan. Mục~\ref{sec:method} mô tả kiến trúc, chỉ số
+và phương pháp thống kê. Mục~\ref{sec:setup} nêu thiết lập thực nghiệm. Mục~\ref{sec:results} trình bày kết quả,
+Mục~\ref{sec:discussion} thảo luận nguyên nhân, Mục~\ref{sec:threats} nêu các mối đe dọa tính hợp lệ và
+Mục~\ref{sec:conclusion} kết luận. Phụ lục liệt kê artifact để đối chiếu.
+
+% ================================================================ 2
+\section{Cơ sở lý thuyết và nghiên cứu liên quan}\label{sec:related}
+\subsection{Sinh văn bản tăng cường truy xuất}
+Lewis và cộng sự~\cite{lewis2020rag} đề xuất RAG: một bộ truy xuất dày đặc chọn các đoạn văn từ kho tài liệu, sau đó
+bộ sinh điều kiện hóa câu trả lời trên các đoạn này. Khảo sát của Gao và cộng sự~\cite{gao2023survey} phân loại các
+biến thể thành RAG cơ bản, RAG nâng cao (tiền/hậu xử lý truy vấn, xếp hạng lại) và RAG mô-đun. Nhánh RAG thuần trong
+nghiên cứu này thuộc nhóm cơ bản: chia đoạn, mã hóa vector, tìm theo cosine và đóng gói context có citation.
+
+\subsection{Truy xuất dày đặc và embedding đa ngữ}
+Dense Passage Retrieval~\cite{karpukhin2020dpr} cho thấy biểu diễn vector học từ dữ liệu có thể vượt BM25 trong hỏi
+đáp miền mở. Họ model E5~\cite{wang2022e5} được huấn luyện tương phản trên dữ liệu cặp quy mô lớn; phiên bản đa
+ngữ~\cite{wang2024me5} cho phép truy vấn tiếng Việt khớp với tài liệu tiếng Anh trong cùng không gian vector. Đây là
+điều kiện quan trọng vì corpus của dự án là tiếng Anh trong khi một nửa câu hỏi là tiếng Việt. Ngưỡng cosine không
+phải xác suất đúng và phụ thuộc vào loại văn bản được mã hóa (đoạn dài hay fact ngắn), nên cần hiệu chỉnh riêng cho
+từng biểu diễn.
+
+\subsection{GraphRAG và đồ thị tri thức}
+Pan và cộng sự~\cite{pan2024unifying} tổng hợp các hướng kết hợp LLM với đồ thị tri thức. Edge và cộng
+sự~\cite{edge2024graphrag} đề xuất GraphRAG dùng LLM trích entity/quan hệ, gom cộng đồng và tóm tắt để trả lời câu
+hỏi mang tính tổng quát trên toàn corpus. HippoRAG~\cite{gutierrez2024hipporag} dùng đồ thị và Personalized PageRank
+để hỗ trợ truy xuất nhiều bước; LightRAG~\cite{guo2024lightrag} kết hợp truy xuất mức thấp (entity) và mức cao (chủ
+đề). Khảo sát của Peng và cộng sự~\cite{peng2024graphragsurvey} phân chia GraphRAG thành các giai đoạn lập chỉ mục đồ
+thị, truy xuất có hướng dẫn bởi đồ thị và sinh có tăng cường đồ thị. GraphRAG của dự án thuộc nhóm truy xuất cục bộ:
+chọn entity/fact hạt giống bằng embedding rồi mở rộng bằng BFS có giới hạn độ sâu và ngân sách.
+
+\subsection{Đánh giá hệ thống RAG}
+Đánh giá RAG thường tách thành chất lượng truy xuất và chất lượng sinh. RAGAS~\cite{es2024ragas} đề xuất các chỉ số
+như faithfulness và context recall dựa trên LLM làm giám khảo. Mean Reciprocal Rank (MRR)~\cite{voorhees1999trec8} là
+chỉ số kinh điển cho thứ hạng của kết quả đúng đầu tiên. Bộ HotpotQA~\cite{yang2018hotpotqa} phổ biến khái niệm câu
+hỏi nhiều bước cần ghép bằng chứng từ hai tài liệu; bộ câu hỏi hai nguồn trong nghiên cứu này theo tinh thần đó nhưng
+ở miền chính sách nhân sự. Nghiên cứu dùng chỉ số dựa trên đoạn gold được gán sẵn thay vì LLM giám khảo để kết quả có
+thể kiểm tra lại một cách xác định.
+
+\subsection{Khoảng trống}
+Phần lớn đánh giá GraphRAG công bố dùng benchmark tiếng Anh miền mở hoặc câu hỏi tổng quát trên corpus lớn. Còn ít
+bằng chứng cho bài toán hỏi đáp chính sách doanh nghiệp quy mô nhỏ, song ngữ, nơi một baseline RAG đơn giản có thể
+đã đủ. Nghiên cứu này cung cấp một phép so sánh có kiểm soát cho trường hợp đó.
+
+% ================================================================ 3
+\section{Phương pháp}\label{sec:method}
+\subsection{Kiến trúc tổng thể}
+Hình~\ref{fig:pipeline} mô tả hai nhánh truy xuất. Cả hai nhận cùng câu hỏi, dùng cùng model embedding và trả về
+context dạng đoạn văn nguồn kèm citation, nhờ đó bộ sinh câu trả lời và cách chấm điểm là như nhau. Chế độ ``Graph tắt
+BFS'' giữ toàn bộ nhánh graph nhưng bỏ bước mở rộng đồ thị, dùng để đo riêng đóng góp của BFS.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\linewidth]{figures/pipeline.pdf}
+  \caption{Hai nhánh truy xuất được so sánh trong nghiên cứu.}
+  \label{fig:pipeline}
+\end{figure}
+
+\begin{table}[!htbp]
+  \centering\small
+  \caption{So sánh thành phần của hai kiến trúc.}
+  \label{tab:arch}
+  \begin{tabularx}{\linewidth}{@{}p{2.6cm}LL@{}}
+    \toprule
+    Thành phần & RAG thuần & GraphRAG \\
+    \midrule
+    Đầu vào & Tài liệu gốc đã duyệt & Cùng tập tài liệu gốc đã duyệt \\
+    Biểu diễn & Chunk và vector embedding & Entity, fact, chunk và quan hệ trong Neo4j \\
+    Truy xuất & Cosine search trên chunk & Embedding tìm seed, BFS, xác thực bằng chứng, xếp hạng \\
+    Đơn vị top-$k$ & 8 chunk & 8 fact \\
+    Context & Đoạn văn nguồn có citation & Đoạn nguồn liên kết với fact đã chọn \\
+    Lưu trữ & Index NumPy và metadata riêng & Neo4j và semantic index \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection{Nhánh RAG thuần}
+Tài liệu được nạp bằng loader chung của dự án rồi chia cửa sổ tối đa 1.200 ký tự, chồng lấn 160 ký tự; đoạn vượt giới
+hạn token của encoder được chia tiếp theo tokenizer để không mất phần cuối. Index gồm 1.602 đoạn, vector 768 chiều.
+Khi truy vấn, hệ thống lấy tối đa 8 đoạn có cosine $\geq 0{,}78$ và đóng gói đến 16.000 ký tự. Ngưỡng 0,78 được chọn
+trên 30 câu development bằng quy tắc: ưu tiên recall gold, sau đó giảm context cho câu ngoài phạm vi, cuối cùng chọn
+ngưỡng cao hơn. Mỗi lượt truy xuất kiểm tra hash tài liệu, trạng thái duyệt và model/revision; index cũ hoặc lệch bị
+từ chối~\art{6}.
+
+\subsection{Nhánh GraphRAG}
+Câu hỏi được mã hóa và so khớp với semantic index của entity/fact (tối đa 20 ứng viên, ngưỡng 0,80, biên mơ hồ 0,03)
+để chọn tối đa 8 entity hạt giống. BFS mở rộng tối đa 2 bước nghiệp vụ, frontier tối đa 12 entity, tối đa 20 ứng
+viên mỗi entity và 120 ứng viên tổng, tối đa 4 lần gọi adjacency. Điểm ứng viên bị phạt 5\% cho mỗi bước sâu thêm.
+Fact ứng viên được xác thực với bằng chứng nguyên văn, xếp hạng và giữ 8 fact; context là các đoạn nguồn chứa các
+fact này. Benchmark gọi trực tiếp retrieval coordinator, không dùng planner chia yêu cầu và các bước sửa câu trả lời
+của bản production~\art{1},~\art{6}.
+
+\subsection{Chỉ số đánh giá}
+Mỗi câu supported $q$ có tập trích đoạn gold $G(q)$, mỗi trích đoạn gắn với một tài liệu nguồn; gọi $C(q)$ là context
+thực tế và $Q_s$ là tập câu supported.
+\begin{itemize}
+  \item \textbf{Exact evidence recall}
+  \begin{equation}
+    \mathrm{Recall} = \frac{1}{|Q_s|}\sum_{q\in Q_s}\mathbb{1}\bigl[\forall g\in G(q):\ g\subseteq C(q)\bigr],
+  \end{equation}
+  trong đó $g\subseteq C(q)$ nghĩa là trích đoạn $g$ xuất hiện trong context, đúng tài liệu nguồn. Câu hai nguồn chỉ
+  đạt khi có đủ bằng chứng của cả hai.
+  \item \textbf{Source hit:} tỷ lệ câu mà context chứa đủ các tài liệu gold (không yêu cầu đúng đoạn).
+  \item \textbf{Source MRR}~\cite{voorhees1999trec8}:
+  $\mathrm{MRR} = \frac{1}{|Q_s|}\sum_{q\in Q_s} \frac{1}{\mathrm{rank}_q}$, với $\mathrm{rank}_q$ là vị trí đầu
+  tiên của nguồn gold trong context ($1/\mathrm{rank}_q = 0$ nếu không có).
+  \item \textbf{Unsupported context rate:} tỷ lệ câu ngoài phạm vi vẫn nhận context; chỉ đo truy xuất, không đồng
+  nghĩa với trả lời sai.
+  \item \textbf{Độ trễ:} p50/p95 thời gian truy xuất (ms), không gồm thời gian sinh câu trả lời.
+\end{itemize}
+
+\subsection{Phân tích thống kê}
+Khoảng tin cậy (KTC) 95\% của tỷ lệ $\hat p = x/n$ được tính bằng phương pháp Wilson~\cite{wilson1927}:
+\begin{equation}
+  \frac{\hat p + \frac{z^2}{2n} \pm z\sqrt{\frac{\hat p(1-\hat p)}{n} + \frac{z^2}{4n^2}}}{1 + \frac{z^2}{n}},
+  \qquad z = 1{,}96,
+\end{equation}
+phù hợp với mẫu nhỏ và tỷ lệ gần 0 hoặc 1. Vì hai hệ thống trả lời cùng một tập câu, so sánh dùng kiểm định McNemar
+chính xác~\cite{mcnemar1947} trên các cặp bất đồng: $b$ là số câu chỉ hệ thống A đạt, $c$ là số câu chỉ hệ thống B
+đạt, và
+\begin{equation}
+  p = \min\Bigl(1,\ 2\sum_{i=0}^{\min(b,c)}\binom{b+c}{i}\,2^{-(b+c)}\Bigr).
+\end{equation}
+Ba phép so sánh trên bộ lịch sử được đối chiếu thêm với hiệu chỉnh Bonferroni ($\alpha = 0{,}05/3 \approx 0{,}017$).
+Cặp câu EN/VI cùng chủ đề có tương quan nên giá trị $p$ cần được hiểu là chỉ báo, không phải bằng chứng tổng quát.
+
+% ================================================================ 4
+\section{Thiết lập thực nghiệm}\label{sec:setup}
+\begin{table}[!htbp]
+  \centering\small
+  \caption{Cấu hình thực nghiệm.}
+  \label{tab:config}
+  \begin{tabularx}{\linewidth}{@{}p{3.2cm}L@{}}
+    \toprule
+    Thông số & Cấu hình \\
+    \midrule
+    Corpus & 173 tài liệu chính sách tiếng Anh đã duyệt (hướng dẫn, mô tả vai trò, phúc lợi, công ty); hash nội dung
+             được đối chiếu giữa hai nhánh \\
+    Embedding & \texttt{intfloat/multilingual-e5-base}, cùng revision ở cả hai nhánh \\
+    Ngưỡng cosine & RAG: 0,78 (chọn trên development); Graph: 0,80 (cấu hình hiện có) \\
+    Số kết quả & RAG: 8 chunk; Graph: 8 fact \\
+    Trần context & 16.000 ký tự (trần chung, không phải lượng token bằng nhau) \\
+    BFS & Độ sâu $\leq 2$; seed $\leq 8$; frontier $\leq 12$; ứng viên $\leq 120$; phạt độ sâu 0,05 \\
+    Sinh câu trả lời & \texttt{gemini-3.5-flash-lite}, cùng prompt, nhiệt độ 0,2, tối đa 1.024 token, tắt fallback \\
+    Seed thứ tự chạy & 42 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection{Tập câu hỏi}
+Bộ lịch sử gồm 113 câu (51 tiếng Anh, 62 tiếng Việt): 98 câu supported và 15 câu unsupported. Trong đó 30 câu
+development (26 supported) được dùng để chọn ngưỡng RAG; 83 câu còn lại (72 supported, 11 unsupported) được báo cáo
+riêng. Các câu này đã tồn tại trong quá trình phát triển hệ thống nên không phải tập kiểm định độc
+lập~\art{1},~\art{2}.
+
+Bộ mới gồm 24 câu: 12 tiếng Anh và 12 tiếng Việt; 8 câu một nguồn, 8 câu hai nguồn và 8 câu ngoài phạm vi. Bộ này được
+soạn trước khi xem kết quả benchmark và không dùng để chỉnh tham số, nhưng do người triển khai soạn nên cần người
+review độc lập xác nhận~\art{3},~\art{4}.
+
+\subsection{Quy trình chạy}
+Runner warm-up model và truy vấn graph, đảo thứ tự các chế độ theo seed, đóng băng fixture, cấu hình và hash mã nguồn,
+kiểm tra graph và vector index cùng tập tài liệu đã duyệt và kiểm tra dữ liệu không đổi sau chạy. Lượt chính thức trên
+bộ lịch sử có 339 record (113 câu $\times$ 3 chế độ), không lỗi. Lượt 24 câu có sinh câu trả lời có 48 record (24 câu
+$\times$ 2 nhánh); do lượt đầu gặp lỗi quota 429, lượt chính thức chạy lại với khoảng nghỉ tối thiểu 6 giây giữa các
+lần gọi LLM~\art{1},~\art{3}.
+
+% ================================================================ 5
+\section{Kết quả}\label{sec:results}
+\subsection{Bộ câu hỏi lịch sử (RQ1, RQ2)}
+\begin{table}[!htbp]
+  \centering\small
+  \caption{Kết quả truy xuất trên 98 câu supported của bộ lịch sử. KTC 95\% là khoảng Wilson của recall (\%).
+  Nguồn: \art{1}.}
+  \label{tab:history}
+  \begin{tabular}{@{}lccccc@{}}
+    \toprule
+    Chế độ & Gold hit & Recall & KTC 95\% & Source hit & MRR \\
+    \midrule
+    RAG thuần      & 92/98 & \textbf{93,88\%} & [87,3; 97,2] & \textbf{96,94\%} & 0,8624 \\
+    GraphRAG + BFS & 87/98 & 88,78\% & [81,0; 93,6] & 95,92\% & \textbf{0,9388} \\
+    Graph tắt BFS  & 81/98 & 82,65\% & [74,0; 88,9] & 87,76\% & 0,8605 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+RAG thuần đưa đủ đoạn gold vào context nhiều nhất, trong khi GraphRAG + BFS xếp nguồn gold lên đầu tốt hơn (MRR 0,9388
+so với 0,8624). Khoảng tin cậy của RAG thuần và GraphRAG + BFS chồng lấn đáng kể. Hình~\ref{fig:lang} tách kết quả
+theo ngôn ngữ: với câu tiếng Anh, cả ba chế độ đều đạt trên 95\%; khác biệt tập trung ở câu tiếng Việt, nơi graph tắt
+BFS chỉ đạt 70,4\%.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.92\linewidth]{figures/recall_by_language.pdf}
+  \caption{Exact evidence recall theo ngôn ngữ câu hỏi; thanh lỗi là KTC Wilson 95\%. Trục tung bắt đầu từ 50\%.
+  Tiếng Anh: 44/44, 42/44, 43/44; tiếng Việt: 48/54, 45/54, 38/54 (lần lượt RAG thuần, GraphRAG + BFS, Graph tắt
+  BFS).}
+  \label{fig:lang}
+\end{figure}
+
+\subsection{So sánh theo cặp câu}
+\begin{table}[!htbp]
+  \centering\small
+  \caption{Kiểm định McNemar chính xác trên 98 câu supported.}
+  \label{tab:mcnemar}
+  \begin{tabular}{@{}lccccc@{}}
+    \toprule
+    Cặp A vs B & Cả hai đạt & Chỉ A & Chỉ B & Cả hai trượt & $p$ \\
+    \midrule
+    RAG thuần vs GraphRAG + BFS     & 83 & 9  & 4 & 2 & 0,267 \\
+    GraphRAG + BFS vs Graph tắt BFS & 78 & 9  & 3 & 8 & 0,146 \\
+    RAG thuần vs Graph tắt BFS      & 79 & 13 & 2 & 4 & \textbf{0,007} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+RAG thuần thắng GraphRAG + BFS ở 9 câu và thua ở 4 câu ($p = 0{,}267$); với cỡ mẫu này, chưa đủ bằng chứng để khẳng
+định một nhánh tốt hơn. BFS giúp 9 câu từ thiếu thành đủ gold nhưng làm 3 câu từ đủ thành thiếu ($p = 0{,}146$). Chỉ
+chênh lệch giữa RAG thuần và graph tắt BFS là có ý nghĩa thống kê ($p = 0{,}007$, vẫn dưới ngưỡng Bonferroni 0,017).
+Điều này gợi ý BFS là thành phần giúp GraphRAG thu hẹp khoảng cách với RAG thuần.
+
+\subsection{Tách các câu dùng chọn ngưỡng}
+\begin{table}[!htbp]
+  \centering\small
+  \caption{Kết quả trên 72 câu supported ngoài tập development. Nguồn: \art{2}.}
+  \label{tab:heldout}
+  \begin{tabular}{@{}lccc@{}}
+    \toprule
+    Chế độ & Gold hit & Recall & KTC 95\% \\
+    \midrule
+    RAG thuần      & 68/72 & 94,44\% & [86,6; 97,8] \\
+    GraphRAG + BFS & 62/72 & 86,11\% & [76,3; 92,3] \\
+    Graph tắt BFS  & 61/72 & 84,72\% & [74,7; 91,2] \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Thứ tự giữa các chế độ không đổi khi loại 30 câu development (Bảng~\ref{tab:heldout}), nên lợi thế của RAG thuần
+không chỉ đến từ các câu đã dùng để chọn ngưỡng. Tuy vậy, đây vẫn là dữ liệu lịch sử của dự án.
+
+\subsection{Thời gian và câu ngoài phạm vi}
+Độ trễ truy xuất p50/p95 là 270,57/496,14\,ms cho RAG thuần, 349,61/603,73\,ms cho GraphRAG + BFS và
+238,74/414,26\,ms khi tắt BFS. Số đo là local và có benchmark khác chạy đồng thời nên chỉ dùng để so sánh tương đối.
+Trong 15 câu ngoài phạm vi, RAG thuần đưa context vào 11 câu, GraphRAG + BFS 10 câu và graph tắt BFS 8 câu; các số
+này chưa cho biết câu trả lời cuối có từ chối đúng hay không~\art{1}.
+
+\subsection{Bộ 24 câu mới (RQ3)}
+\begin{table}[!htbp]
+  \centering\small
+  \caption{Kết quả truy xuất trên 16 câu supported của bộ mới. Nguồn: \art{3}.}
+  \label{tab:new24}
+  \begin{tabular}{@{}lccccc@{}}
+    \toprule
+    Chế độ & Gold hit & Recall & KTC 95\% & Một nguồn & Hai nguồn \\
+    \midrule
+    RAG thuần      & 9/16 & 56,25\% & [33,2; 76,9] & 7/8 & 2/8 \\
+    GraphRAG + BFS & 3/16 & 18,75\% & [6,6; 43,0]  & 3/8 & 0/8 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Cả hai nhánh giảm mạnh so với bộ lịch sử, đặc biệt ở câu hai nguồn. Trên bộ này RAG thuần thắng 6 câu và không thua
+câu nào (McNemar $p = 0{,}031$); tuy nhiên chỉ có 16 câu và các cặp EN/VI có tương quan, nên kết quả cần được kiểm
+chứng trên tập lớn hơn. Khoảng tin cậy rộng (Bảng~\ref{tab:new24}) phản ánh rõ hạn chế cỡ mẫu.
+
+\begin{table}[!htbp]
+  \centering\small
+  \caption{Lượng gọi model và token trong lượt 24 câu. Nguồn: \art{3}.}
+  \label{tab:tokens}
+  \begin{tabular}{@{}lccc@{}}
+    \toprule
+    Chế độ & Lần gọi LLM & Input token & Output token \\
+    \midrule
+    RAG thuần      & 21 & 56.110 & 1.437 \\
+    GraphRAG + BFS & 20 & 31.981 & 1.840 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Câu không có context được từ chối mà không gọi model. RAG thuần dùng nhiều input token hơn vì đưa nhiều đoạn hơn vào
+context. Đã tạo 48 phiếu chấm mù (ẩn tên hệ thống) cùng file mapping riêng, nhưng chưa có điểm độ đúng câu trả lời
+từ người chấm độc lập; vì vậy báo cáo không kết luận về chất lượng câu trả lời cuối.
+
+\subsection{Chi phí xây dựng index và kiểm thử}
+Lượt tạo index RAG đầu tiên mất 562,12 giây trên CPU (gồm khởi động nguội) và không cần gọi LLM để trích entity/fact.
+Mỗi build chiếm khoảng 4,92\,MB vector và 2,13\,MB nội dung/metadata. Chi phí xây graph chưa được đo lại trong cùng
+điều kiện nên chưa so sánh được chi phí ingest. Bộ kiểm thử gồm 376 Python test (324 đạt, 52 bỏ qua theo cấu hình) và
+3 frontend test đạt; API RAG trả câu trả lời có citation với đủ 173 tài liệu và 1.602 đoạn tại thời điểm kiểm tra
+ngày 15/12/2026~\art{5},~\art{7}.
+
+% ================================================================ 6
+\section{Thảo luận}\label{sec:discussion}
+\subsection{Ngưỡng truy xuất ảnh hưởng lớn}
+\begin{table}[!htbp]
+  \centering\small
+  \caption{Độ nhạy của kết quả theo ngưỡng cosine của RAG. Nguồn: \art{1},~\art{8}.}
+  \label{tab:threshold}
+  \begin{tabular}{@{}lcc@{}}
+    \toprule
+    Ngưỡng cosine RAG / Graph & RAG thuần & GraphRAG + BFS \\
+    \midrule
+    0,80 / 0,80 & 81/98 (82,65\%) & 87/98 (88,78\%) \\
+    0,78 / 0,80 & 92/98 (93,88\%) & 87/98 (88,78\%) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Khi hai nhánh cùng ngưỡng 0,80, GraphRAG dẫn trước; hạ ngưỡng RAG xuống 0,78 đảo ngược thứ tự
+(Bảng~\ref{tab:threshold}). Toàn bộ 11 câu RAG cải thiện nhờ hạ ngưỡng đều là tiếng Việt, phù hợp với việc truy vấn
+khác ngôn ngữ với tài liệu thường có cosine thấp hơn. Nhánh graph chưa được hiệu chỉnh lại theo cùng quy trình và ngân
+sách, và cùng một giá trị cosine không tương đương giữa chunk dài và fact ngắn. Do đó một phần lợi thế của RAG thuần
+đến từ cấu hình chứ chưa phải từ kiến trúc~\art{5}.
+
+\subsection{Nhiều fact có thể chỉ bao phủ ít đoạn}
+Trên 98 câu supported, RAG thuần đưa trung bình 7,04 đoạn (6.086 ký tự) vào context, trong khi graph chọn 7,58 fact
+nhưng chỉ bao phủ 2,16 đoạn (1.876 ký tự). Cùng ``top-$k$ = 8'' nhưng đơn vị đếm khác nhau, nên trần context bằng nhau
+không tạo ra lượng bằng chứng bằng nhau. Trong 9 câu chỉ RAG đạt, graph tìm đúng tài liệu nhưng thiếu đúng đoạn ở 7
+câu, không có context ở 1 câu và chọn tài liệu khác ở 1 câu. Ví dụ, với câu hỏi về mất laptop công ty, RAG lấy được
+đoạn về laptop của công ty trong khi graph chọn đoạn về laptop của khách hàng. Hạn chế nằm ở độ bao phủ và bước chọn
+đoạn cuối, không phải ở việc tìm tài liệu~\art{5}.
+
+\subsection{BFS và câu hỏi tiếng Việt}
+BFS tăng ròng 6 câu (từ 81 lên 87). Tách theo ngôn ngữ, BFS thêm 7 câu đạt ở tiếng Việt (70,4\% $\rightarrow$ 83,3\%)
+nhưng giảm 1 câu ở tiếng Anh. Cách giải thích hợp lý là khi seed khớp yếu do khác ngôn ngữ, việc đi theo quan hệ trong
+đồ thị giúp tiếp cận entity đúng; khi seed đã tốt, ứng viên mới có thể đẩy fact đúng ra khỏi top-8. GraphRAG vẫn thắng
+RAG thuần ở 4 câu (hưu trí, chương trình xe đạp Cycle to Work khi nghỉ việc, quay lại sau thai sản), cho thấy quan hệ
+đồ thị có giá trị ở một số câu cần liên kết khái niệm.
+
+\subsection{Hàm ý cho hệ thống}
+Với corpus khoảng 170 tài liệu và câu hỏi chủ yếu tra cứu một nguồn, một baseline RAG được hiệu chỉnh đạt mức bao phủ
+bằng chứng ngang hoặc cao hơn GraphRAG, với chi phí xây dựng thấp hơn. GraphRAG có thứ hạng nguồn tốt hơn và lợi thế ở
+câu tiếng Việt khi có BFS. Hướng hợp lý là giữ cả hai nhánh, cải thiện bước chọn đoạn của graph (ưu tiên các đoạn khác
+nhau) và cân nhắc kết hợp (hybrid) thay vì chọn một kiến trúc duy nhất.
+
+% ================================================================ 7
+\section{Các mối đe dọa tính hợp lệ}\label{sec:threats}
+\begin{itemize}
+  \item \textbf{Phạm vi pipeline.} Benchmark bỏ planner và các bước sửa câu trả lời của production; context graph được
+  chuyển về đoạn nguồn, nên lợi ích của triple/path trong prompt chưa được đánh giá.
+  \item \textbf{Hiệu chỉnh không cân bằng.} Chỉ nhánh RAG được hiệu chỉnh ngưỡng trên development trong lượt so sánh.
+  \item \textbf{Đơn vị context.} 8 chunk khác 8 fact; số đoạn và token thực tế không bằng nhau.
+  \item \textbf{Chỉ số gold cố định.} Một đoạn tương đương ở tài liệu khác có thể đủ để trả lời đúng nhưng vẫn bị tính
+  thiếu; exact evidence recall chưa phản ánh đầy đủ hỗ trợ ngữ nghĩa.
+  \item \textbf{Dữ liệu.} Bộ lịch sử đã tham gia phát triển; bộ mới nhỏ (16 câu supported) và do người triển khai
+  soạn; cặp EN/VI có tương quan, làm giảm cỡ mẫu hiệu dụng của kiểm định.
+  \item \textbf{Chất lượng câu trả lời.} Chưa có chấm mù độc lập cho 48 câu trả lời.
+  \item \textbf{Hiệu năng.} Độ trễ đo local khi có tải đồng thời.
+  \item \textbf{Khả năng tổng quát.} Corpus là sổ tay của một công ty, tiếng Anh; kết quả chưa chắc đúng với corpus khác
+  hoặc tài liệu gốc tiếng Việt.
+\end{itemize}
+
+% ================================================================ 8
+\section{Kết luận và hướng phát triển}\label{sec:conclusion}
+\textbf{RQ1:} Trong cấu hình hiện tại, RAG thuần đạt exact evidence recall cao hơn GraphRAG + BFS (93,88\% so với
+88,78\%), nhưng chênh lệch không có ý nghĩa thống kê; GraphRAG xếp nguồn gold lên đầu tốt hơn. \textbf{RQ2:} BFS là
+thành phần quan trọng của GraphRAG, tăng ròng 6 câu, chủ yếu ở câu tiếng Việt, đổi lại khoảng 110\,ms ở p50.
+\textbf{RQ3:} Cả hai nhánh giảm mạnh trên câu hỏi mới và câu hai nguồn; nguyên nhân chính là ngưỡng chưa hiệu chỉnh
+đồng đều và cách chọn context theo fact. Kết quả chưa đủ để khẳng định ưu thế tổng quát của kiến trúc nào, nhưng chỉ
+ra rõ các điểm cần sửa. Các bước tiếp theo theo thứ tự ưu tiên:
+\begin{enumerate}
+  \item Hiệu chỉnh cả hai nhánh trên cùng tập development với cùng ngân sách, sau đó khóa cấu hình trước khi mở tập
+  kiểm định mới.
+  \item Cho nhánh graph chọn các đoạn khác nhau trước khi dùng hết quota fact; kiểm tra tác động của giới hạn số tài
+  liệu và biên mơ hồ.
+  \item Ghi lại mức bao phủ gold sau từng tầng (seed, hydration, BFS, xếp hạng, đóng gói context) để xác định tầng làm
+  mất bằng chứng.
+  \item Thử kết hợp RAG và GraphRAG (hợp nhất ứng viên rồi xếp hạng lại).
+  \item Đánh giá pipeline production đầy đủ và chấm mù 48 câu trả lời theo độ đúng, điều kiện và ngoại lệ, citation và từ
+  chối đúng; mở rộng bộ câu hỏi mới do người ngoài dự án soạn.
+\end{enumerate}
+
+% ================================================================ TÀI LIỆU THAM KHẢO
+\renewcommand{\refname}{Tài liệu tham khảo}
+\addcontentsline{toc}{section}{Tài liệu tham khảo}
+\bibliographystyle{unsrt}
+{\small\bibliography{references}}
+
+% ================================================================ PHỤ LỤC
+\appendix
+\renewcommand{\thesection}{\Alph{section}}
+\section{Artifact thực nghiệm}
+Báo cáo dùng artifact nội bộ của dự án, không chạy lại thí nghiệm. Đường dẫn tính từ thư mục gốc
+\texttt{hr-onboarding-agent}. Khi nộp báo cáo riêng, nên gửi kèm các artifact này để có thể đối chiếu.
+
+\begin{description}[style=nextline,leftmargin=0.6cm,font=\normalfont\bfseries]\small
+  \item[{[A1]} Bộ lịch sử đã hiệu chỉnh] \path{data/rag_comparison/retrieval_113_calibrated_20261215/} ---
+  summary.json, records.jsonl, config.json, cases.json, status.json; 339/339 record hợp lệ.
+  \item[{[A2]} Kết quả bỏ development] Cùng thư mục [A1] ---
+  \path{summary_historical_83_excluding_development.json}; 83 câu, 72 supported.
+  \item[{[A3]} Lượt 24 câu có sinh câu trả lời] \path{data/rag_comparison/new_24_answers_paced_20261215/} ---
+  summary.json, records.jsonl, config.json, \path{blind_review.json}, \path{review_mapping.json}, status.json; 48/48 record.
+  \item[{[A4]} Câu hỏi và bằng chứng mới] \path{tests/fixtures/rag_comparison_holdout_20261215.json} --- 24 câu
+  kèm ngôn ngữ, loại câu hỏi, đáp án mong đợi và gold evidence.
+  \item[{[A5]} Phân tích đối chiếu] \path{docs/} --- rag-comparison-results-20261215.md;
+  rag-comparison-cause-analysis-20261215.md.
+  \item[{[A6]} Mã nguồn phương pháp] \path{scripts/} và \path{app/rag/} --- \path{compare_rag_graphrag.py};
+  \path{calibrate_vector_retrieval.py}; \path{graph_retrieval.py}; \path{semantic_linking.py}; \path{vector_index.py}; \path{vector_retrieval.py};
+  \path{rag_service.py}.
+  \item[{[A7]} Index và log xây dựng] \path{data/vector_indexes/} và \path{data/} --- manifest build hiện hành;
+  \path{rag_index_build.json}; \path{rag_index_build_final.json}; \path{rag_regression_verified.log}.
+  \item[{[A8]} Lượt RAG ở ngưỡng 0,80] \path{data/rag_comparison/retrieval_113_20261215/} --- config.json,
+  records.jsonl; dùng phân tích độ nhạy theo ngưỡng.
+  \item[{[A9]} Mã dựng báo cáo] \path{reports/rag_vs_graphrag_20261216/_build/} --- \path{make_figures.py},
+  \path{build_report.py}; tính lại mọi tỷ lệ, KTC và kiểm định từ records.jsonl.
+\end{description}
+
+\section{Thông tin nhận diện thực nghiệm}
+\begin{itemize}\small
+  \item Embedding revision: \texttt{d128750597153bb5987e10b1c3493a34e5a4502a}.
+  \item Graph revision: 17.
+  \item Graph generation: \texttt{0444f6d3edca4be4bc65704191c023bb}.
+  \item Vector build đối chiếu: \texttt{7f8d6cb844304c6bbd579a5420f703e9}.
+  \item Mẫu số 98, 72 và 16 là số câu supported của từng bảng. Việc model từ chối khi không có context không được tự
+  động tính là câu trả lời đúng.
+\end{itemize}
+
+\end{document}

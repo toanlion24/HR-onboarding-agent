@@ -59,7 +59,7 @@ def fig_recall():
     ax.spines[['top', 'right']].set_visible(False)
     ax.legend(loc='upper center', bbox_to_anchor=(0.5, 1.16), fontsize=8, frameon=False, ncol=3)
     fig.tight_layout()
-    fig.savefig(FIG / 'recall_by_language.png')
+    fig.savefig(FIG / 'recall_by_language.png'); fig.savefig(FIG / 'recall_by_language.pdf')
     plt.close(fig)
 
 
@@ -89,7 +89,7 @@ def fig_pipeline():
     ax.text(3.4, 5.55, 'Nhánh RAG thuần (không dùng Neo4j)', fontsize=8, ha='left', style='italic')
     ax.text(2.3, .1, 'Nhánh GraphRAG (Neo4j); "Graph tắt BFS" bỏ khối BFS', fontsize=8, ha='left', style='italic')
     fig.tight_layout()
-    fig.savefig(FIG / 'pipeline.png')
+    fig.savefig(FIG / 'pipeline.png'); fig.savefig(FIG / 'pipeline.pdf')
     plt.close(fig)
 
 
