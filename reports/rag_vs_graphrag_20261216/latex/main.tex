@@ -25,6 +25,7 @@
 \usepackage{setspace}
 \usepackage{titlesec}
 \usepackage{xcolor}
+\usepackage{tikz}
 \usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
 
@@ -48,7 +49,8 @@
 
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[R]{\footnotesize So sánh RAG thuần và GraphRAG cho trợ lý hội nhập nhân sự}
+\fancyhead[L]{\footnotesize Trường Đại học Xây dựng Hà Nội -- Khoa Khoa học máy tính}
+\fancyhead[R]{\footnotesize So sánh RAG thuần và GraphRAG}
 \fancyfoot[C]{\footnotesize Trang \thepage\ / \pageref{LastPage}}
 \renewcommand{\headrulewidth}{0.4pt}
 
@@ -64,22 +66,41 @@
 
 % ================================================================ BÌA
 \begin{titlepage}
+% Khung đôi quanh trang bìa
+\begin{tikzpicture}[remember picture,overlay]
+  \draw[line width=2.2pt] ([xshift=1.6cm,yshift=-1.4cm]current page.north west)
+        rectangle ([xshift=-1.4cm,yshift=1.4cm]current page.south east);
+  \draw[line width=0.6pt] ([xshift=1.75cm,yshift=-1.55cm]current page.north west)
+        rectangle ([xshift=-1.55cm,yshift=1.55cm]current page.south east);
+\end{tikzpicture}\par
 \centering
-\vspace*{2cm}
-{\itshape\bfseries BÁO CÁO KHOA HỌC\par}
+\vspace*{0.2cm}
+{\large BỘ GIÁO DỤC VÀ ĐÀO TẠO\par}
+{\large\bfseries TRƯỜNG ĐẠI HỌC XÂY DỰNG HÀ NỘI\par}
+{\large\bfseries KHOA KHOA HỌC MÁY TÍNH\par}
+\vspace{2pt}
+{\rule{5cm}{0.6pt}\par}
 \vspace{1.2cm}
+% Logo: đặt file figures/logo_huce.png (hoặc .jpg/.pdf) vào dự án.
+\IfFileExists{figures/logo_huce.png}{\includegraphics[width=3.6cm]{figures/logo_huce.png}}{%
+\IfFileExists{figures/logo_huce.jpg}{\includegraphics[width=3.6cm]{figures/logo_huce.jpg}}{%
+\IfFileExists{figures/logo_huce.pdf}{\includegraphics[width=3.6cm]{figures/logo_huce.pdf}}{%
+\fbox{\parbox[c][3.4cm][c]{3.4cm}{\centering\small LOGO\\ TRƯỜNG ĐẠI HỌC\\ XÂY DỰNG HÀ NỘI\\[4pt]\scriptsize(figures/logo\_huce.png)}}}}}\par
+\vspace{1.4cm}
+{\large\bfseries BÁO CÁO KHOA HỌC\par}
+\vspace{0.8cm}
 {\Large\bfseries SO SÁNH RAG THUẦN VÀ GRAPHRAG TRONG TRUY XUẤT BẰNG CHỨNG CHO TRỢ LÝ HỘI NHẬP NHÂN SỰ SONG NGỮ ANH -- VIỆT\par}
-\vspace{0.8cm}
+\vspace{0.5cm}
 {\itshape\begin{english}Comparing plain RAG and GraphRAG for evidence retrieval in a bilingual English--Vietnamese HR onboarding assistant\end{english}\par}
-\vspace{3cm}
-{\bfseries Người thực hiện:\par}
-Nguyễn Đức Mạnh\par
-Mai Thanh Toàn\par
-\vspace{0.8cm}
-{\bfseries Giảng viên hướng dẫn:\par}
-TS.\ Nguyễn Đình Quý\par
+\vspace{1.6cm}
+\begin{tabular}{@{}l@{\hspace{1em}}l@{}}
+  \textbf{Giảng viên hướng dẫn:} & TS.\ Nguyễn Đình Quý \\[6pt]
+  \textbf{Người thực hiện:}      & Nguyễn Đức Mạnh \\
+                                 & Mai Thanh Toàn \\
+\end{tabular}
 \vfill
-{\small Dữ liệu thực nghiệm: 15/12/2026 \textperiodcentered{} Bản đầu: 16/12/2026 \textperiodcentered{} Bản hoàn thiện: 23/12/2026\par}
+{\bfseries Hà Nội, tháng 12 năm 2026\par}
+\vspace*{0.3cm}
 \end{titlepage}
 
 % ================================================================ TÓM TẮT
