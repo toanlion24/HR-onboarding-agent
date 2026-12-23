@@ -160,7 +160,7 @@ foot.add_run('Trang '); field(foot, 'PAGE'); foot.add_run(' / '); field(foot, 'N
 upd = OxmlElement('w:updateFields'); upd.set(qn('w:val'), 'true'); doc.settings.element.append(upd)
 doc.core_properties.title = 'So sánh RAG thuần và GraphRAG trong truy xuất bằng chứng cho trợ lý hội nhập nhân sự'
 doc.core_properties.subject = 'Báo cáo khoa học — đánh giá truy xuất bằng chứng'
-doc.core_properties.author = 'Dự án HR Onboarding Agent'
+doc.core_properties.author = 'Nguyễn Đức Mạnh; Mai Thanh Toàn'
 doc.core_properties.keywords = 'RAG; GraphRAG; BFS; truy xuất bằng chứng; embedding đa ngữ; HR onboarding'
 
 
@@ -254,10 +254,13 @@ p('Comparing plain RAG and GraphRAG for evidence retrieval in a bilingual Englis
   'Subtitle').runs[0].italic = True
 for _ in range(4):
     p('')
-for label in ['Người thực hiện: ......................................................',
-              'Giảng viên hướng dẫn: ..........................................',
-              'Đơn vị: ..............................................................']:
+for label, names in [('Người thực hiện:', ['Nguyễn Đức Mạnh', 'Mai Thanh Toàn']),
+                     ('Giảng viên hướng dẫn:', ['TS. Nguyễn Đình Quý'])]:
     x = p(label); x.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    x.runs[0].bold = True; x.paragraph_format.space_after = Pt(2)
+    for name in names:
+        x = p(name); x.alignment = WD_ALIGN_PARAGRAPH.CENTER; x.paragraph_format.space_after = Pt(2)
+    p('')
 for _ in range(4):
     p('')
 x = p('Dữ liệu thực nghiệm: 15/12/2026 · Bản đầu: 16/12/2026 · Bản hoàn thiện: 23/12/2026')
