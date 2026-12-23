@@ -1,0 +1,4 @@
+*.sh text eol=lf
+*.ps1 text eol=crlf
+# approval_sha256 in data/documents/metadata.json was computed on CRLF files
+data/documents/**/*.md text eol=crlf

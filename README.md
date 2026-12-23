@@ -37,6 +37,18 @@ Kiểm tra retrieval với bộ nguồn tiếng Anh trong `graph_retrieval_gold.
 
 ## Chạy
 
+**Cách nhanh nhất (một lệnh):** mở Docker Desktop, rồi chạy trong thư mục repo:
+
+- Windows (PowerShell): `powershell -ExecutionPolicy Bypass -File setup.ps1`
+- macOS / Linux: `./setup.sh`
+
+Script tạo `.env` (hỏi `GEMINI_API_KEY`), khởi động Neo4j, build image, dựng đồ thị
+lần đầu, dựng chỉ mục RAG thuần, rồi mở http://localhost:8060. Chạy lại an toàn: bước
+nào đã xong sẽ được bỏ qua. Lần đầu cần khoảng 8 GB RAM, 10 GB ổ trống và có thể mất
+một đến vài giờ vì phải gọi Gemini cho từng đoạn tài liệu.
+
+Làm thủ công:
+
 1. Cấu hình `.env` theo `.env.example` với kết nối LLM và Neo4j.
 2. Chạy `docker compose up -d --build` nếu graph primary đã được khởi tạo.
 3. Mở http://localhost:8060. Neo4j Browser: http://localhost:7475.
