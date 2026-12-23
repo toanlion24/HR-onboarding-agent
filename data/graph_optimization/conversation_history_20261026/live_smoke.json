@@ -1,0 +1,86 @@
+{
+  "health": {
+    "status": "healthy",
+    "retrieval_strategy": "graph",
+    "graph_store": "neo4j",
+    "neo4j_role": "primary",
+    "graph_scope": "hr-onboarding-agent",
+    "graph_revision": 17,
+    "model": "gemini-3.5-flash-lite",
+    "fallback_model": "openai/gpt-oss-120b",
+    "search_engine": "graph-neo4j-ranked-v4"
+  },
+  "cache_headers_verified": true,
+  "versioned_javascript": true,
+  "turns": [
+    {
+      "question": "chào bạn",
+      "response": {
+        "answer": "Chào bạn! Mình có thể hỗ trợ gì cho bạn hôm nay nào?",
+        "sources": [],
+        "retrieval": {
+          "strategy": "conversation",
+          "intent": "small_talk",
+          "used_context": false,
+          "graph_facts": [],
+          "best_score": 0,
+          "answer_mode": "conversational",
+          "execution_ms": 1240.16,
+          "request_id": "1662e6a3c690495aac3623216ff44371",
+          "attempts": 1,
+          "llm_ms": 1236.96,
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "fallback_used": false,
+          "provider_errors": []
+        }
+      }
+    },
+    {
+      "question": "Bạn có thể giúp mình làm những gì",
+      "response": {
+        "answer": "Mình có thể giúp bạn tra cứu các thông tin về chính sách HR, quy trình onboarding, thủ tục nghỉ phép, phúc lợi và các quy trình nội bộ của công ty dựa trên tài liệu sẵn có nhé. \n\nLưu ý là mình chỉ hỗ trợ tra cứu và giải đáp thông tin thôi, chứ không tự phê duyệt hay thay đổi hồ sơ được nha. Bạn đang cần tìm hiểu vấn đề gì, cứ thoải mái chia sẻ với mình nhé!",
+        "sources": [],
+        "retrieval": {
+          "strategy": "conversation",
+          "intent": "capabilities",
+          "used_context": false,
+          "graph_facts": [],
+          "best_score": 0,
+          "answer_mode": "conversational",
+          "execution_ms": 1247.62,
+          "request_id": "dabd2b284145487ca1b195071d666069",
+          "attempts": 1,
+          "llm_ms": 1246.28,
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "fallback_used": false,
+          "provider_errors": []
+        }
+      }
+    },
+    {
+      "question": "ơ",
+      "response": {
+        "answer": "Ơ kìa, mình vừa mới giới thiệu các tính năng xong mà. Bạn có đang thắc mắc hay muốn tìm hiểu vấn đề gì cụ thể không, cứ nói cho mình biết nhé!",
+        "sources": [],
+        "retrieval": {
+          "strategy": "conversation",
+          "intent": "small_talk",
+          "used_context": false,
+          "graph_facts": [],
+          "best_score": 0,
+          "answer_mode": "conversational",
+          "execution_ms": 1275.61,
+          "request_id": "07681819b7dd4a45a96e2e077ec45a13",
+          "attempts": 1,
+          "llm_ms": 1275.15,
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "fallback_used": false,
+          "provider_errors": []
+        }
+      }
+    }
+  ]
+}

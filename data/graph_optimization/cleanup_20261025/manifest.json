@@ -1,0 +1,507 @@
+{
+  "archive": "data/backups/retired_20261025_064952",
+  "graph_fingerprint_before": "a23046417c74a5a35bf067dcb70ef7d9c3ae74691c88e784930784018aec5e10",
+  "graph_unchanged": true,
+  "all_183_active_source_files_unchanged": true,
+  "records": [
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/ablate_graph_layers.py",
+      "bytes": 3524,
+      "sha256": "838aad2c2c7f7b8e13e9bff477b6a6ab65798f90573db4c1204dbea9eec3fca0"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/audit_graph_quality.py",
+      "bytes": 11244,
+      "sha256": "84b07d98fc12687ec915de05f6c6af0d4bc7904aa6613bcf118fcbd07d5669f1"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/audit_localized_vi.py",
+      "bytes": 2801,
+      "sha256": "b352d3f97225fec0bdddb5e9c0a88a9674008ccc8142d063953efbd2f98251a2"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/build_graph_suite_vi.py",
+      "bytes": 32820,
+      "sha256": "3ec9e2f41892c2b8645c858038bec53ebd2463222e88f50ed85cb0d9b73b93a2"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/check_chat_guidance_vi.py",
+      "bytes": 1487,
+      "sha256": "a24af8e0a8eb0dd1caa99bbd50e39eeda904138f130aa4875d387850770c1b62"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/check_graph_new_queries_vi.py",
+      "bytes": 5556,
+      "sha256": "c955d80bfd4089d23e2fe2e0d0714c479a1f2c5d5342124ed728043f0f26e28b"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/collect_answer_review_50.py",
+      "bytes": 6773,
+      "sha256": "f50ac6ad3763b81e9bbcc436fd5f0c303bedb413f9c906846a125b6fea1736c4"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/collect_graph_suite_vi_answers.py",
+      "bytes": 4104,
+      "sha256": "99991e00a2f2188ae2e49b982f2a9b58d06d0c0c6e05ed57730ad36f47a5aeb0"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/diagnose_graph_suite_vi.py",
+      "bytes": 1803,
+      "sha256": "1efe45b5fa6a626113c384d58f1a3f6a102ba3eb94bbbde17ebcafb14e28d1bd"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/finalize_answer_review_50.py",
+      "bytes": 2627,
+      "sha256": "1062b82399f8e6c2632b98871cfed94b58e4d40b97e7dd43a5157839b4c3e7be"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/inspect_answer_review_50.py",
+      "bytes": 1478,
+      "sha256": "84c4797735d855e500bab1429c6ad958f23b095801d12fddd647fd7aae9d6614"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/localize_documents_vi.py",
+      "bytes": 10041,
+      "sha256": "92be3307a2d71c6334ee888f10c4f6b0637ca95e4648253255ac8a35e8816879"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/migrate_sqlite_to_neo4j.py",
+      "bytes": 4863,
+      "sha256": "fb92b763dc42a78128472015295f25a75cc1b309aa71ad1aea0b46a51ef5b4f8"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/preview_localized_vi.py",
+      "bytes": 1237,
+      "sha256": "acf623c1d6413bcf85e892b152f1d2e9a589328feba29618a67f55043403f5a6"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/publish_localized_vi.py",
+      "bytes": 16103,
+      "sha256": "9d62712f0937b5afe97f0588c720dcb38ce89d03c0e6f1f2a63e0917a74462db"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/probe_answer_review_50.py",
+      "bytes": 1337,
+      "sha256": "b13f5b0324cb8713c9794a1f7072d453f2c41a9c3b81a1edb62176f1ff30bc8a"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/repair_graph_ontology.py",
+      "bytes": 15257,
+      "sha256": "0e736d7ad9774176a5f6edd9aff516870b12fee6e91c902086ae39db51b0961d"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/report_answer_review_50.py",
+      "bytes": 18705,
+      "sha256": "d0d9f87ba28da6a4eddd833a6b0e43a782ef431056f068ce56a0a14009358410"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/report_codex_review.py",
+      "bytes": 9424,
+      "sha256": "c295da4b06c7cd81d3493862f1ae65d13a46b8b80c1316360f7e09aa8cf4ff53"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/report_graph_optimization_vi.py",
+      "bytes": 10252,
+      "sha256": "316305fe513e456986a412d069c23f6ea58e37630a43439d599ad705e96f16b6"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/report_graph_quality.py",
+      "bytes": 21088,
+      "sha256": "14401d26c76a28f291d423256b49b584000ff2e891625b3ba6bac4777278820d"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/report_graph_suite_vi.py",
+      "bytes": 11982,
+      "sha256": "c9cc0a1f5d0c7a4c32feb783ee71e2159067a7454017468873ceb310c6c6f8ca"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/review_project_probe.py",
+      "bytes": 3933,
+      "sha256": "c7e7c9202fde3fffa6298518d588c7a7281686b546512e7b355774dc2f757d50"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/smoke_localized_vi.py",
+      "bytes": 1771,
+      "sha256": "8b49551b5a3eee8313c5265c9b3814a4a10458bf4ab4f7be4637b5ea29f086b5"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/verify_graph_remediation.py",
+      "bytes": 5661,
+      "sha256": "5561827141c49c490d0c76a169ba57bcb127927236335735e9e08714a0a06fe1"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/vi_policy_facts.py",
+      "bytes": 6970,
+      "sha256": "2de38f14548cbedd40fa16ef595aa457857664edb929c59effd7c0f81cdf43db"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "tests/test_graph_quality_audit.py",
+      "bytes": 1405,
+      "sha256": "dc3729a60902a5552071fdee153fcf7842d4f3c8676233b2ca6606b1374f67c5"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "tests/test_graph_suite_vi.py",
+      "bytes": 2281,
+      "sha256": "e623d8f5cb840be1e3e61d78f2fca86ff1893c820c4e9353f68a4f904488a931"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "tests/test_localization.py",
+      "bytes": 2070,
+      "sha256": "414420b03cc06f8b4c377e5b6bab431d06ad2dbc698c0295b94eb208f9f11d4e"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "tests/test_ontology_repairs.py",
+      "bytes": 5008,
+      "sha256": "d3904b64a3bdff8e9448e61c4f221af2fb40f7ee17c9d159c03591edba5a1806"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "app/rag/hr_rules.py",
+      "bytes": 20391,
+      "sha256": "b529fabb48add6327e93be0b2d423628e0eb6ce454cf332b960d008d4e78a3ca"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "app/rag/hr_rule_evidence.json",
+      "bytes": 23490,
+      "sha256": "dac1a98c732d49ed0259e8aa0cd96a7b96b90720783bb27a96f911a3a9002e2a"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "docs/vietnam-localization-review.md",
+      "bytes": 13071,
+      "sha256": "6976fed1f237d62fa251c197529d4f6e75766cfa4217f4b009a9b145e551497b"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "tests/fixtures/graph_new_queries_vi.json",
+      "bytes": 15242,
+      "sha256": "256431651dd1016c0238d393eee4a3b46a07198fadb81c7c75dd49690b5a6208"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "tests/fixtures/graph_retrieval_vi.json",
+      "bytes": 9151,
+      "sha256": "a9ea0c784a386b39a7b13ec42bd685d8e592d2f1f5babd03af5598f3cde1e202"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "tests/fixtures/graph_suite_vi_200.json",
+      "bytes": 219816,
+      "sha256": "dcd761a6ace5a742d0f9e61636ac1869a2157120a2a6ebf78097fb9549193306"
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/localization_assembly.log",
+      "bytes": 2536
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/localization_qa.log",
+      "bytes": 8130
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/localization_tests_after.log",
+      "bytes": 10112
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/localization_tests_before.log",
+      "bytes": 10464
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/localization_translation.log",
+      "bytes": 11694
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/localization_translation_bounded.log",
+      "bytes": 26812
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/localization_translation_final.log",
+      "bytes": 59738
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/localization_translation_gemini.log",
+      "bytes": 11900
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/localization_translation_parallel.log",
+      "bytes": 36348
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/localization_translation_resume.log",
+      "bytes": 40734
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/graph_optimization/answer_review_50_final_collection.log",
+      "bytes": 11678
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/graph_optimization/answer_review_50_model_update.log",
+      "bytes": 978
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/graph_optimization/answer_review_50_provider_chain_collection.log",
+      "bytes": 872
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/graph_optimization/graph_remediation_tests.log",
+      "bytes": 201426
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/graph_optimization/graph_remediation_tests_host.log",
+      "bytes": 21708
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/graph_optimization/project_review_20261024_r2_tests.log",
+      "bytes": 20368
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/graph_optimization/provider_chain_deploy.log",
+      "bytes": 5472
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/graph_optimization/provider_chain_tests.log",
+      "bytes": 20368
+    },
+    {
+      "action": "delete_temporary_log",
+      "path": "data/graph_optimization/vi200_optimization_tests.log",
+      "bytes": 10110
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/answers.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/answers.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/answer_review_50",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/answer_review_50"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/answer_review_50_final",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/answer_review_50_final"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/answer_review_50_provider_chain",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/answer_review_50_provider_chain"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/answer_review_50_timeout20",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/answer_review_50_timeout20"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/chat_navigation_smoke.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/chat_navigation_smoke.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/cleanup_manifest.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/cleanup_manifest.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/codex_review.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/codex_review.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/codex_review.md",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/codex_review.md"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/codex_review_notes.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/codex_review_notes.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/concurrency_neo4j_primary.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/concurrency_neo4j_primary.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/graph_quality_20261024",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/graph_quality_20261024"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/graph_remediation_20261025",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/graph_remediation_20261025"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/groq_review.md",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/groq_review.md"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/groq_smoke.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/groq_smoke.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/holiday_query_fix",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/holiday_query_fix"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/neo4j_primary_chat_smoke.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/neo4j_primary_chat_smoke.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/neo4j_primary_cutover.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/neo4j_primary_cutover.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/neo4j_primary_evaluation.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/neo4j_primary_evaluation.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/neo4j_primary_evaluation.md",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/neo4j_primary_evaluation.md"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/neo4j_primary_migration.md",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/neo4j_primary_migration.md"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/project_review.md",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/project_review.md"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/project_review_20261024.md",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/project_review_20261024.md"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/project_review_probe.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/project_review_probe.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/provider_chain.md",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/provider_chain.md"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/provider_chain_smoke.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/provider_chain_smoke.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/provider_chain_smoke_final.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/provider_chain_smoke_final.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/vi200",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/vi200"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/vi200_optimized",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/vi200_optimized"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/vietnam_live_smoke.json",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/vietnam_live_smoke.json"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/graph_optimization/vietnam_localization.md",
+      "destination": "data/backups/retired_20261025_064952/data/graph_optimization/vietnam_localization.md"
+    },
+    {
+      "action": "archive_history",
+      "path": "data/neo4j_migration.json",
+      "destination": "data/backups/retired_20261025_064952/data/neo4j_migration.json"
+    },
+    {
+      "action": "delete_bytecode_cache",
+      "path": "app/rag/__pycache__"
+    },
+    {
+      "action": "delete_bytecode_cache",
+      "path": "app/__pycache__"
+    },
+    {
+      "action": "delete_bytecode_cache",
+      "path": "scripts/__pycache__"
+    },
+    {
+      "action": "delete_bytecode_cache",
+      "path": "tests/__pycache__"
+    },
+    {
+      "action": "delete_retired_code",
+      "path": "scripts/evaluate_graph_suite_vi.py",
+      "bytes": 6743,
+      "sha256": "6c394f6cb131b70ad262ed49421de5a918520721ef1522ea0b22bad9d6dd1871"
+    }
+  ],
+  "counts": {
+    "archive_history": 32,
+    "delete_bytecode_cache": 4,
+    "delete_retired_code": 37,
+    "delete_temporary_log": 19
+  }
+}

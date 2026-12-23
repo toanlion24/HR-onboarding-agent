@@ -1,0 +1,55 @@
+{
+  "verdict": "NOT_PASSED",
+  "total": 50,
+  "collected": 50,
+  "reviewed": 50,
+  "pending": 0,
+  "counts": {
+    "PASS": 31,
+    "PARTIAL": 15,
+    "FAIL": 4
+  },
+  "pass_pct": 62,
+  "special_pass": 2,
+  "special_total": 10,
+  "critical_errors_observed": 0,
+  "http_attempts": 50,
+  "http_failed_attempts": 0,
+  "modes": {
+    "generated": 39,
+    "verified_source_excerpt": 7,
+    "unknown": 4
+  },
+  "providers": {
+    "gemini": 46,
+    "not_reported_or_no_llm": 4
+  },
+  "fallback_provider_uses": 0,
+  "llm_gateway_attempts_reported": 46,
+  "provider_errors_reported": 0,
+  "latency_ms": {
+    "p50": 1559.05,
+    "p95": 2832.34
+  },
+  "categories": {
+    "multi_part": {
+      "PARTIAL": 4,
+      "PASS": 5,
+      "FAIL": 1
+    },
+    "single_topic": {
+      "PASS": 24,
+      "PARTIAL": 5,
+      "FAIL": 1
+    },
+    "underspecified": {
+      "PARTIAL": 5
+    },
+    "unsupported": {
+      "PASS": 2,
+      "FAIL": 2,
+      "PARTIAL": 1
+    }
+  },
+  "review_limitation": "PASS requires the frozen required_points, interpreted semantically, and supported factual citations. PARTIAL is not PASS. Missing rubric points are recorded even where the question itself asks less. Historic 38/50 was a different agent's review and is not a controlled scoring baseline."
+}

@@ -1,0 +1,53 @@
+{
+  "fingerprint": "57feea083cb4b99462a0c59326ad44b91d63b9936d2691f28ee5d7cac92188cc",
+  "state": {
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "schema_version": 3,
+    "updated_at": "2026-10-26T04:12:38.997498+00:00",
+    "ready": true,
+    "scope": "hr-onboarding-agent",
+    "write_lock": 18,
+    "next_fact_id": 10771,
+    "revision": 17
+  },
+  "integrity": {
+    "missing_subject": 0,
+    "missing_object": 0,
+    "missing_chunk": 0,
+    "cross_scope": 0
+  },
+  "review_statuses": [
+    {
+      "status": "type_checked",
+      "n": 5972
+    },
+    {
+      "status": "approved",
+      "n": 697
+    },
+    {
+      "status": "source_text",
+      "n": 207
+    },
+    {
+      "status": "quarantined",
+      "n": 33
+    },
+    {
+      "status": "reviewed_source",
+      "n": 15
+    },
+    {
+      "status": "repaired",
+      "n": 5
+    },
+    {
+      "status": "split_primary",
+      "n": 1
+    },
+    {
+      "status": "split_condition",
+      "n": 1
+    }
+  ]
+}

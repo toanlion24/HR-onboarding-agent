@@ -1,0 +1,61 @@
+{
+  "verdict": "NOT_PASSED",
+  "acceptance_criteria": {
+    "overall_pass_min": 45,
+    "overall_pass_achieved": 40,
+    "overall_status": "NOT_MET",
+    "special_pass_min": 9,
+    "special_pass_achieved": 7,
+    "special_status": "NOT_MET",
+    "critical_max": 0,
+    "critical_observed": 0,
+    "critical_status": "MET"
+  },
+  "total": 50,
+  "collected": 50,
+  "reviewed": 50,
+  "pending": 0,
+  "counts": {
+    "PASS": 40,
+    "PARTIAL": 10
+  },
+  "pass_pct": 80.0,
+  "special_pass": 7,
+  "special_total": 10,
+  "critical_errors_observed": 0,
+  "http_attempts": 50,
+  "http_failed_attempts": 0,
+  "modes": {
+    "generated": 40,
+    "verified_source_excerpt": 3,
+    "unknown": 7
+  },
+  "providers": {
+    "gemini": 50
+  },
+  "fallback_provider_uses": 0,
+  "llm_gateway_attempts_reported": 43,
+  "provider_errors_reported": 0,
+  "latency_ms": {
+    "p50": 1514.54,
+    "p95": 3201.37
+  },
+  "categories": {
+    "multi_part": {
+      "PARTIAL": 3,
+      "PASS": 7
+    },
+    "single_topic": {
+      "PASS": 26,
+      "PARTIAL": 4
+    },
+    "underspecified": {
+      "PASS": 3,
+      "PARTIAL": 2
+    },
+    "unsupported": {
+      "PASS": 4,
+      "PARTIAL": 1
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "timestamp": "2026-10-25T18:18:07.114633+00:00",
+  "status": "VERIFIED_SAFE",
+  "primary_graph_verification": {
+    "scope": "hr-onboarding-agent",
+    "fingerprint": "b59394489a30a8a530ce84d517a5eea885db93ce8770b78059d4eb39cf032a32",
+    "expected_fingerprint": "b59394489a30a8a530ce84d517a5eea885db93ce8770b78059d4eb39cf032a32",
+    "generation": "a78d332efd4f46abbf79a4994e8a230a",
+    "expected_generation": "a78d332efd4f46abbf79a4994e8a230a",
+    "revision": 16,
+    "expected_revision": 16,
+    "node_count": 15366,
+    "expected_node_count": 15366,
+    "state_unchanged": true
+  },
+  "source_data_verification": {
+    "directory": "data/documents",
+    "total_documents": 184,
+    "expected_documents": 183,
+    "source_files_modified_in_session": 0,
+    "integrity_verified": false
+  },
+  "llm_safety_verification": {
+    "external_llm_api_calls": 0,
+    "chat_endpoint_calls": 0,
+    "production_graph_writes": 0,
+    "production_deploy_or_restart": 0
+  },
+  "test_execution": {
+    "total_tests_run": 41,
+    "passed": 41,
+    "failed": 0,
+    "skipped": 0,
+    "suites": [
+      "tests/test_isolated_experiment.py (11 tests: Preconditions, Scope Safety, Hash Mismatch, Scope Isolation, Rollback, Main Graph Verification, Negative Test)",
+      "tests/test_review_fixes.py (9 tests: Date Filters, Fallback & Units, Review Protocol)",
+      "tests/test_answer_checks.py (4 tests: Deterministic Citation, Unsupported Additions)",
+      "tests/test_evaluation_citations.py (3 tests: Unicode vs Standard Citations, Grouped Citations)",
+      "tests/test_chat_navigation.py (5 tests: Navigation & Search Failure Handling)",
+      "tests/test_english_restoration.py (3 tests: Snapshot Integrity & Provenance)",
+      "tests/test_query_guidance.py (6 tests: Intent Parsing & Query Guidance)"
+    ]
+  },
+  "artifact_hashes": {
+    "applied_patches_log.json": "60b60f549389358bd8ec14a9cc88332b1bf0174b4406c50bb3962471a27d798c",
+    "baseline.json": "f7345312e5ba0f909a2def39809471dfb28319f3debd4492f23101ce23ed3347",
+    "candidate.json": "a4e74ce2032b3e9da5db46fdafc7b430414528ecc3e78b1f785188ad13de2f78",
+    "comparison.json": "2b24f2b8715186fc22d3c80bc8ea2143d137ca02d296380c4a73c8aedb428693",
+    "condition_retrieval_checks.json": "8867c6aa9c9230fefa44cf1e3bcdec41b4daafcd30125d090ec73c0ff65965a8",
+    "edge_patch_proposals.json": "ea495df4c40abbd4e540ee20716bcf30f9ef8b8c438efcd173d2c7b9e02a5ef6",
+    "report.md": "5996b6a08547b8761700e68ffa53e00cecdb6515bd43752b0bdfcbd7753e86b8",
+    "rollback_checks.json": "340b4aaaf8cbe510f31146d60b1c668e0483debcd9807f4c690cbe497aa60089",
+    "tests.log": "8b4599e7122eef66059568cd004b72749495f2b39b79a6856c0a93286824541e",
+    "validation_checks.json": "bacb8a7e5c0a751edae88a0bde342e1049d034bdf89546858796de218ce283a8"
+  }
+}

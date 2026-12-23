@@ -1,0 +1,623 @@
+Historical response review; not current system accuracy.
+{"cases": 113, "reviewed": 2, "pending": 111, "passed_reviewed": 0, "accuracy_of_reviewed_pct": 0.0, "system_accuracy_pct": null, "mechanically_valid_citations": 112}
+
+[PENDING] holiday_entitlement_en
+Q: How much annual leave do team members get, including part-time colleagues?
+Answer: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) [1]
+
+> If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. [2]
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] holiday_entitlement_vi
+Q: Nhân viên bán thời gian được bao nhiêu ngày nghỉ phép năm?
+Answer: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed. [1]
+
+> All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) [2]
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] holiday_notice_en
+Q: How much notice is needed for one day of holiday?
+Answer: Theo handbook Made Tech tại Anh, khi bạn nghỉ phép 1 ngày, bạn cần báo trước ít nhất 3 ngày [1]. Hướng dẫn về thời gian thông báo này là mức tối thiểu [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] holiday_notice_vi
+Q: Xin nghỉ phép một ngày phải báo trước bao lâu?
+Answer: Theo handbook Made Tech tại Anh [2], khi xin nghỉ phép 1 ngày, bạn phải báo trước ít nhất 3 ngày [2]. Ngoài ra, cần lưu ý thông báo cho nhóm và đảm bảo công việc được chuẩn bị phù hợp [2], [4]. Nếu bạn đang ở khu vực chalet, có thể áp dụng ngoại lệ thông báo ngắn hơn nhưng cần kiểm tra với bộ phận Scheduling và quản lý trực tiếp [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] holiday_long_en
+Q: Can holiday requests exceed four consecutive weeks, and is the extra time paid?
+Answer: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. [1]
+
+> For between 3 days - 4 days** – you must give at least 2 weeks notice [2]
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] holiday_long_vi
+Q: Nghỉ phép quá bốn tuần liên tục có được trả lương phần vượt không?
+Answer: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. [1]
+
+> We're paid on the 28th of the month, or the Friday before if the 28th falls on a weekend or during a bank holiday. [2]
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pension_provider_en
+Q: Who manages the workplace pension scheme?
+Answer: Theo handbook Made Tech tại Anh, chương trình hưu trí tại nơi làm việc (workplace pension scheme) do Scottish Widows quản lý và vận hành [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pension_provider_vi
+Q: Đơn vị nào quản lý chương trình hưu trí?
+Answer: Theo handbook Made Tech tại Anh, chương trình hưu trí (workplace pension scheme) do Scottish Widows quản lý và vận hành theo mô hình đóng góp đối ứng (contribution matching model) [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pension_grade_en
+Q: What employer matching pension contribution applies to Grade 9 - 10?
+Answer: Theo handbook Made Tech tại Anh, mức đóng góp hưu trí được công ty hỗ trợ (employer matched) đối với Grade 9 - 10 là 6% [1]. Tuy nhiên, mức đóng góp này có thể giảm xuống nếu lương của nhân viên bị giảm (ví dụ khi làm việc linh hoạt) [2].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pension_grade_vi
+Q: Mức đóng hưu trí đối ứng cho Grade 9 - 10 là bao nhiêu?
+Answer: Theo handbook lịch sử Made Tech tại Anh, mức đóng hưu trí đối ứng (employer matched) dành cho nhân viên Grade 9 - 10 là 6% [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pension_defer_en
+Q: For how long are pension contributions deferred when joining?
+Answer: Theo handbook lịch sử của Made Tech tại Anh [1], đóng góp quỹ hưu trí (pension contributions) được hoãn lại trong 90 ngày đầu tiên làm việc [1]. Nếu bạn muốn tham gia sớm hơn, bạn có thể thêm ngày vào phần "Pension Scheme" trong hồ sơ Hibob của mình để được đăng ký vào chương trình đóng góp 4% và có thể điều chỉnh sau thời gian thử việc [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pension_defer_vi
+Q: Đóng góp hưu trí được hoãn bao lâu khi mới gia nhập?
+Answer: Theo handbook Made Tech tại Anh, đóng góp hưu trí được hoãn trong 90 ngày đầu tiên khi bạn mới gia nhập [1]. Tuy nhiên, nếu muốn tham gia sớm hơn, bạn có thể thêm ngày vào phần "Pension Scheme" trong hồ sơ Hibob để được đăng ký vào gói đóng góp 4% và có thể điều chỉnh sau thời gian thử việc [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] cycle_limit_en
+Q: What is the Cycle to Work spending limit?
+Answer: Theo handbook lịch sử Made Tech tại Anh, hạn mức chi tiêu cho chương trình Cycle to Work với CycleScheme là £2500 [1, 3]. Giá trị tối đa bạn có thể đăng ký áp dụng cho chương trình này là £2500 [3]. Nếu cần thêm thông tin chi tiết về các hạn mức khác, bạn vui lòng liên hệ bộ phận HR.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] cycle_limit_vi
+Q: Chương trình xe đạp đi làm có hạn mức bao nhiêu?
+Answer: Theo handbook Made Tech tại Anh [1], hạn mức tối đa cho chương trình xe đạp đi làm (Cycle to Work) qua CycleScheme là £2500 [1], [2]. Khoản hạn mức này có thể được sử dụng để mua xe đạp và các phụ kiện cần thiết [1]. Bạn có thể tìm hiểu thêm thông tin chi tiết hoặc liên hệ với bộ phận HR nếu cần hỗ trợ thêm về quy trình đăng ký.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] cycle_exit_en
+Q: What happens to Cycle to Work repayments if I leave before paying off the purchase?
+Answer: Nếu bạn rời công ty trước khi hoàn tất việc trả tiền mua xe theo chương trình Cycle to Work, số tiền còn lại sẽ được trừ vào khoản lương cuối cùng của bạn. [1][7]
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] cycle_exit_vi
+Q: Nếu nghỉ việc trước khi trả hết tiền xe đạp đi làm thì xử lý thế nào?
+Answer: Theo handbook Made Tech tại Anh, nếu bạn nghỉ việc trước khi thanh toán xong tiền mua xe đạp đi làm (Cycle to Work), số dư còn lại sẽ được trừ trực tiếp vào kỳ lương cuối cùng của bạn [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] flex_restriction_en
+Q: Does Flexible Working support compressed hours?
+Answer: Theo handbook Made Tech tại Anh, hiện tài liệu chưa có thông tin cụ thể về việc chính sách làm việc linh hoạt (Flexible Working) có hỗ trợ giờ làm việc rút gọn (compressed hours) hay không [1], [2]. Theo chính sách, bạn có thể gửi yêu cầu thay đổi chính sách làm việc chính thức để thay đổi giờ làm việc, ngày làm việc hoặc địa điểm làm việc [1]. Nếu bạn cần làm rõ về giờ làm việc rút gọn, vui lòng liên hệ bộ phận HR để được hỗ trợ chi tiết.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] flex_restriction_vi
+Q: Làm việc linh hoạt có cho phép dồn giờ làm không?
+Answer: Theo handbook Made Tech tại Anh [1], [2], yêu cầu làm việc linh hoạt cho phép bạn đề xuất thay đổi hợp đồng làm việc vĩnh viễn, bao gồm thay đổi số giờ làm, ngày làm hoặc địa điểm làm việc [1]. Tuy nhiên, các tài liệu hiện có không đề cập cụ thể đến việc có cho phép "dồn giờ làm" hay không. Để biết chính xác về khả năng dồn giờ làm trong chính sách làm việc linh hoạt, bạn vui lòng liên hệ trực tiếp với bộ phận HR để được hỗ trợ.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] tech_limit_en
+Q: What is the maximum purchase value through TechScheme?
+Answer: Theo handbook Made Tech tại Anh, giá trị mua tối đa thông qua TechScheme là £2,000 [1], [7]. Mức giới hạn chi tiêu này áp dụng cho việc mua các thiết bị công nghệ mới như điện thoại thông minh, đồng hồ thông minh hoặc máy chơi game [1], [7]. Bạn có thể sử dụng toàn bộ hạn mức này cùng một lúc hoặc chia nhỏ cho nhiều sản phẩm khác nhau [7].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] tech_limit_vi
+Q: Hỗ trợ mua thiết bị công nghệ có hạn mức bao nhiêu?
+Answer: Theo handbook Made Tech tại Anh, hạn mức mua thiết bị công nghệ (TechScheme) tối đa là £2,000 [1], [2]. Bạn có thể dùng toàn bộ hạn mức này một lần hoặc chia nhỏ cho nhiều sản phẩm [2].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] password_manager_en
+Q: Who administers 1Password?
+Answer: Theo handbook Made Tech tại Anh [1], 1Password được quản lý và duy trì bởi Aura [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] password_manager_vi
+Q: Ai quản trị công cụ quản lý mật khẩu?
+Answer: Theo handbook lịch sử Made Tech tại Anh, công cụ quản lý mật khẩu chính của công ty là 1Password, được quản trị và duy trì bởi Aura [1]. Bên cạnh đó, các group vaults sẽ do các nhóm sử dụng trực tiếp quản lý, còn private vaults là nơi bạn lưu trữ thông tin cá nhân của riêng mình [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] sick_record_en
+Q: Where should I record each day of sick leave?
+Answer: Theo handbook lịch sử Made Tech tại Anh, bạn cần ghi lại ngày nghỉ ốm của mình trên HiBob cho mỗi ngày bạn nghỉ ốm [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] sick_record_vi
+Q: Tôi cần ghi nhận từng ngày nghỉ ốm ở đâu?
+Answer: Theo handbook Made Tech tại Anh, bạn cần ghi nhận từng ngày nghỉ ốm của mình trên HiBob [1]. Việc ghi nhận này được thực hiện cho mọi ngày bạn nghỉ ốm [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] lost_laptop_en
+Q: What should I do first if my Made Tech laptop is lost or stolen?
+Answer: Theo handbook Made Tech tại Anh [1], việc đầu tiên bạn cần làm nếu laptop Made Tech bị mất hoặc đánh cắp là liên hệ với Cảnh sát càng sớm càng tốt [1]. Khi liên hệ, bạn cần cung cấp các thông tin chi tiết gồm địa chỉ văn phòng (London, Manchester hoặc Bristol), địa chỉ của bạn, cũng như thời gian và địa điểm bạn tin rằng thiết bị đã bị mất hoặc đánh cắp [1]. Sau đó, bạn cần liên hệ ngay với Nhóm Vận hành Doanh nghiệp (Business Operations Team) qua Slack tại kênh `#ops-it-support` hoặc email `Operations@madetech.com` để họ vô hiệu hóa thiết bị [1]. Cuối cùng, hãy gửi email cho bộ phận Tuân thủ (Compliance) qua địa chỉ `Compliance@madetech.com` với đầy đủ chi tiết có thể kèm theo số án mạng (crime number) [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] lost_laptop_vi
+Q: Máy tính công ty bị mất hoặc bị trộm thì cần làm gì đầu tiên?
+Answer: Theo handbook lịch sử của Made Tech tại Anh, khi máy tính công ty (Made Tech laptop) bị mất hoặc bị trộm, việc đầu tiên bạn cần làm là liên hệ với cảnh sát càng sớm càng tốt [1]. Sau đó, bạn cần liên hệ ngay với Nhóm Vận hành Kinh doanh (Business Operations Team) qua Slack (#ops-it-support) hoặc email (Operations@madetech.com) để vô hiệu hóa thiết bị [1]. Tiếp theo, hãy gửi email cho bộ phận Tuân thủ (Compliance) kèm theo các chi tiết và số hiệu vụ án (crime number) [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] unrelated_en
+Q: What is the orbital period of Neptune?
+Answer: Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] unrelated_vi
+Q: Cách nấu phở bò tại nhà như thế nào?
+Answer: Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] unsupported_cycle
+Q: Cycle to Work có cho mua ô tô điện không?
+Answer: Theo handbook Made Tech tại Anh [1], chương trình Cycle to Work áp dụng hạn mức £2500 với CycleScheme để mua xe đạp và các phụ kiện cần thiết [1]. Tài liệu không đề cập đến việc dùng chương trình này để mua ô tô điện [1]. Nếu bạn có thắc mắc chi tiết ngoài tài liệu, vui lòng liên hệ bộ phận HR để được hỗ trợ.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] unsupported_pension
+Q: Does the pension scheme guarantee a 20% annual investment return?
+Answer: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make. [1]
+
+> Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. [2]
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pension_minimum_en
+Q: What is the minimum pension contribution across all grades?
+Answer: Theo handbook Made Tech tại Anh [1], mức đóng góp tối thiểu ở mọi cấp bậc là 4% (được doanh nghiệp đóng góp tương ứng) [1]. Tuy nhiên, các khoản đóng góp quỹ hưu trí sẽ được hoãn lại trong 90 ngày đầu tiên làm việc [1]. Nếu muốn tham gia sớm hơn, bạn có thể thêm ngày vào phần "Pension Scheme" trên hồ sơ Hibob để được đăng ký ở mức 4% và có thể điều chỉnh sau thời gian thử việc [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pension_minimum_vi
+Q: Mức đóng hưu trí tối thiểu ở mọi cấp bậc là bao nhiêu?
+Answer: Theo handbook Made Tech tại Anh, mức đóng hưu trí tối thiểu ở mọi cấp bậc là 4% (được công ty đóng góp tương ứng - employer matched) [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pension_cutoff_en
+Q: When is a pension opt-out processed if submitted after the monthly cut-off?
+Answer: Theo handbook lịch sử của Made Tech tại Anh [1], nếu bạn chọn rút lui (opt-out) khỏi quỹ hưu trí sau ngày chốt sổ hàng tháng (ngày 18), yêu cầu đó sẽ được xử lý vào tháng tiếp theo [1]. Nếu bạn thực hiện trước ngày chốt sổ này, việc rút lui sẽ được xử lý ngay trong tháng đó [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pension_cutoff_vi
+Q: Yêu cầu rút khỏi chương trình hưu trí sau ngày chốt được xử lý tháng nào?
+Answer: Theo handbook lịch sử của Made Tech tại Anh, nếu bạn yêu cầu rút khỏi chương trình hưu trí trước ngày chốt (ngày 18), yêu cầu sẽ được xử lý trong chính tháng đó [1]. Ngược lại, nếu bạn chọn rút sau ngày này, việc rút sẽ được xử lý vào tháng tiếp theo [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] cycle_duration_en
+Q: How long does the Cycle to Work salary sacrifice last?
+Answer: Theo handbook Made Tech tại Anh, khoản thanh toán giảm trừ lương (salary sacrifice) cho chương trình Cycle to Work kéo dài trong thời hạn 12 tháng [1], [5], [7]. Thời hạn thuê (hire period) này đồng thời là khoảng thời gian bạn trả góp hằng tháng qua hình thức giảm trừ lương [7].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] cycle_duration_vi
+Q: Khoản khấu trừ lương mua xe đạp đi làm kéo dài bao lâu?
+Answer: Theo handbook Made Tech tại Anh, khoản khấu trừ lương (salary sacrifice) cho chương trình mua xe đạp đi làm (Cycle to Work) kéo dài trong thời gian 12 tháng [1], [3], [8]. Chi phí này sẽ được khấu trừ hàng tháng từ bảng lương của bạn [3], [8]. Nếu bạn có bất kỳ thắc mắc nào khác, vui lòng liên hệ với bộ phận HR để được hỗ trợ chi tiết.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] cycle_personal_en
+Q: Can I use Cycle to Work to buy a bike for my partner?
+Answer: Theo handbook Made Tech tại Anh [1], chương trình Cycle to Work cho phép nhân viên mua xe đạp và các phụ kiện cần thiết với giới hạn lên tới £2500 [1]. Tuy nhiên, các tài liệu hiện có không đề cập đến việc liệu chính sách này có áp dụng để mua xe đạp cho người thân hay đối tác (partner) của nhân viên hay không. Mình chưa thấy thông tin này trong tài liệu HR hiện có, bạn vui lòng liên hệ bộ phận HR để được giải đáp chi tiết.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] cycle_personal_vi
+Q: Tôi có thể dùng chương trình xe đạp đi làm mua xe cho người thân không?
+Answer: Theo handbook Made Tech tại Anh, chương trình xe đạp đi làm hỗ trợ nhân viên mua xe và phụ kiện thông qua hình thức trả góp bằng cách trừ lương hàng tháng trong 12 tháng [1]. Tài liệu hiện tại không nhắc đến việc chương trình này áp dụng để mua xe cho người thân hay ai khác ngoài nhân viên. Mình chưa thấy thông tin này trong tài liệu HR hiện có, bạn vui lòng liên hệ bộ phận HR để được giải đáp chi tiết.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] tech_repay_en
+Q: How many months do I repay purchases made through TechScheme?
+Answer: Theo handbook Made Tech tại Anh [1], [2], bạn sẽ thanh toán lại chi phí mua sắm qua TechScheme thông qua tiền lương trong thời gian là 12 tháng [1], [2]. Khoản tiền này được trả góp đều đặn trong suốt khoảng thời gian đã chọn [8].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] tech_repay_vi
+Q: Mua đồ công nghệ qua TechScheme trả góp bằng lương trong bao nhiêu tháng?
+Answer: Theo handbook Made Tech tại Anh, khi mua đồ công nghệ qua TechScheme, bạn sẽ trả góp số tiền này thông qua việc trừ lương trong thời gian **12 tháng** [2], [4]. Các khoản khấu trừ sẽ được phân bổ đều qua khoảng thời gian đã chọn [11]. Nếu bạn yêu cầu sản phẩm trước ngày 18 hàng tháng, việc khấu trừ sẽ bắt đầu ngay trong tháng đó [11].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] tech_exit_en
+Q: What happens to TechScheme debt when I leave before the payment period ends?
+Answer: Theo handbook lịch sử Made Tech tại Anh, nếu bạn nghỉ việc trước khi kết thúc thời hạn thanh toán TechScheme, bạn phải thanh toán lại số tiền còn thiếu và khoản này sẽ được khấu trừ vào khoản lương ròng cuối cùng của bạn [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] tech_exit_vi
+Q: Nghỉ việc khi chưa trả hết khoản mua đồ công nghệ thì khoản nợ được thu thế nào?
+Answer: Theo handbook lịch sử của Made Tech tại Anh, việc thu hồi các khoản nợ khi nhân viên nghỉ việc phụ thuộc vào từng chương trình phúc lợi cụ thể như sau:
+
+- Đối với chương trình Cycle to Work, nếu bạn rời công ty trước khi thanh toán xong, số dư còn lại sẽ được trừ vào kỳ lương cuối cùng của bạn [1].
+- Đối với chương trình Help to Buy Tech, nếu bạn rời đi trước khi kết thúc thời gian thanh toán, bạn phải trả lại số tiền còn thiếu và khoản này sẽ được khấu trừ vào lương thực nhận cuối cùng của bạn [2].
+- Đối với khoản vay mua vé mùa (Season Ticket Loan), nếu bạn rời công ty trước khi khoản vay được thanh toán hết, số dư còn lại sẽ bị trừ vào khoản thanh toán lương cuối cùng của bạn [3].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] flex_notice_en
+Q: How much notice should I give to request flexible working patterns?
+Answer: Theo handbook Made Tech tại Anh, khi yêu cầu thay đổi hình thức làm việc linh hoạt, bạn nên báo trước càng sớm càng tốt, lý tưởng nhất là từ 2 tháng trở lên [1]. Việc báo trước này giúp công ty đảm bảo các cam kết với khách hàng được tiếp tục thực hiện [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] flex_notice_vi
+Q: Đề nghị thay đổi lịch làm việc linh hoạt nên báo trước bao lâu?
+Answer: Theo handbook lịch sử Made Tech tại Anh, bạn nên báo trước càng sớm càng tốt, lý tưởng nhất là từ 2 tháng trở lên cho một yêu cầu thay đổi lịch làm việc linh hoạt [1]. Việc báo trước này giúp công ty đảm bảo các cam kết với khách hàng có thể tiếp tục được đáp ứng [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] flex_pay_en
+Q: How does working four days instead of five affect salary and bonus under Flexible Working?
+Answer: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%. [1]
+
+> Our Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available. [2]
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] flex_pay_vi
+Q: Theo làm việc linh hoạt, làm bốn thay vì năm ngày ảnh hưởng lương thưởng thế nào?
+Answer: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%. [1]
+
+> Our Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available. [2]
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] holiday_booking_en
+Q: Which system must I put approved holiday into?
+Answer: Theo handbook Made Tech tại Anh, bạn cần đưa các ngày nghỉ đã được phê duyệt vào hệ thống HiBob [1], [3]. Hệ thống này cũng được sử dụng cho cả thời gian nghỉ giữa Giáng sinh và Năm mới [3].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] holiday_booking_vi
+Q: Đăng ký nghỉ phép đã được đồng ý vào hệ thống nào?
+Answer: Theo handbook lịch sử Made Tech tại Anh, đơn đăng ký nghỉ phép cần được đặt vào hệ thống HiBob [2], [3]. Hệ thống này cũng được sử dụng cho việc đặt lịch nghỉ lễ giữa Giáng sinh và Năm mới [3], hoặc khi đăng ký nghỉ y tế (Medical leave) [6].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] password_reuse_en
+Q: May I reuse a personal account password on Made Tech systems?
+Answer: Theo handbook Made Tech tại Anh, bạn không được sử dụng cùng một mật khẩu để truy cập vào các hệ thống của Made Tech và bất kỳ tài khoản cá nhân nào [1]. Nếu làm vậy, khi mật khẩu hệ thống Made Tech bị lộ, điều này sẽ tạo ra các lỗ hổng bảo mật cho tài khoản cá nhân của bạn và ngược lại [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] password_reuse_vi
+Q: Có được dùng cùng mật khẩu cá nhân cho hệ thống công ty không?
+Answer: Theo handbook Made Tech tại Anh, bạn không được dùng chung mật khẩu truy cập hệ thống công ty với bất kỳ tài khoản cá nhân nào [1]. Lý do là nếu mật khẩu công ty bị lộ, điều này có thể dẫn đến rủi ro bảo mật cho các tài khoản cá nhân của bạn và ngược lại [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] sick_threshold_en
+Q: What pay may apply after more than ten sick leave days in a rolling year?
+Answer: Theo handbook lịch sử của Made Tech tại Anh, nếu bạn nghỉ ốm nhiều hơn mười ngày trong thời gian 12 tháng liên tục (rolling period), khoản thời gian nghỉ này có thể được chi trả theo chế độ Trợ cấp ốm đau theo luật định (Statutory Sick Pay) [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] sick_threshold_vi
+Q: Nghỉ ốm hơn mười ngày trong mười hai tháng cuốn chiếu có thể được trả theo chế độ nào?
+Answer: Theo handbook lịch sử Made Tech tại Anh, nếu bạn nghỉ ốm nhiều hơn mười ngày trong thời gian mười hai tháng cuốn chiếu, khoản thời gian nghỉ này có thể được trả theo chế độ Trợ cấp ốm đau theo luật định (Statutory Sick Pay) [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] lost_client_en
+Q: Who should I contact to get a lost client-issued laptop disabled?
+Answer: Theo handbook Made Tech tại Anh [1], khi laptop do khách hàng cấp bị mất hoặc đánh cắp, bạn cần liên hệ với Cảnh sát càng sớm càng tốt và cung cấp các chi tiết liên quan [1]. Sau đó, bạn cần liên hệ ngay với Delivery Manager để họ làm việc với khách hàng nhằm vô hiệu hóa thiết bị [1]. Tiếp theo, hãy gửi email cho bộ phận Compliance (Compliance@madetech.com) kèm theo số vụ án (crime number) và thông báo cho bộ phận Operations qua Slack ở kênh #ops-it-support hoặc email Operations@madetech.com [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] lost_client_vi
+Q: Mất máy tính khách hàng cấp thì báo ai để vô hiệu hóa thiết bị?
+Answer: Theo handbook Made Tech tại Anh [1], khi mất máy tính do khách hàng cấp (Client issued laptop), bạn cần liên hệ ngay với Delivery Manager để họ liên hệ với khách hàng giúp vô hiệu hóa thiết bị [1]. Ngoài ra, bạn cũng cần báo cảnh sát, thông báo cho Compliance qua email Compliance@madetech.com và liên hệ Operations qua Slack #ops-it-support hoặc email Operations@madetech.com [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] new_unsupported_1
+Q: Công ty có trả toàn bộ tiền học đại học cho con tôi không?
+Answer: Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] new_unsupported_2
+Q: What is the recipe for sourdough bread?
+Answer: Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] new_unsupported_3
+Q: Mức thưởng giới thiệu khách hàng là bao nhiêu bitcoin?
+Answer: Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] new_unsupported_4
+Q: Does TechScheme provide a free yacht?
+Answer: Theo handbook Made Tech tại Anh [1], TechScheme cho phép mua các thiết bị công nghệ mới nhất như điện thoại thông minh, đồng hồ thông minh và/hoặc máy chơi game với giá trị tối đa lên tới £2,000 [1]. Chương trình này dùng để mua các thiết bị công nghệ chứ không cung cấp du thuyền [1], [3]. Mình chưa thấy thông tin về việc cung cấp du thuyền trong tài liệu HR hiện có; bạn vui lòng liên hệ HR để được giải đáp chi tiết nếu cần.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] new_unsupported_5
+Q: Chương trình hưu trí có bảo đảm lợi nhuận 30% mỗi năm không?
+Answer: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make. [1]
+
+> Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. [2]
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] new_unsupported_6
+Q: How much does Cycle to Work reimburse for flights to Mars?
+Answer: Theo handbook Made Tech tại Anh, mình chưa thấy thông tin về việc chương trình Cycle to Work hoàn tiền cho các chuyến bay đi sao Hỏa trong tài liệu [1]. Chương trình này chỉ áp dụng để mua xe đạp và phụ kiện đi kèm với giới hạn chi phí là £2500 qua CycleScheme [1]. Nếu bạn có thắc mắc khác về các phúc lợi hiện có, vui lòng liên hệ bộ phận HR để được hỗ trợ.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] new_screen_lock
+Q: Theo Clear Desk/Clear Screen, rời chỗ làm thì cần làm gì với màn hình?
+Answer: Theo handbook lịch sử Made Tech tại Anh, khi bạn cần rời khỏi chỗ làm vì bất kỳ lý do gì, bạn cần đảm bảo màn hình của mình đã được khóa và không bị nhìn thấy [2]. Ngoài ra, nếu bạn sử dụng nhiều màn hình, bạn cần lưu ý nội dung hiển thị trên cả hai màn hình [2].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] new_paper_disposal
+Q: Theo Clear Desk/Clear Screen, tài liệu nhạy cảm không cần nữa phải xử lý thế nào?
+Answer: Theo handbook lịch sử Made Tech tại Anh, khi tài liệu nhạy cảm không còn cần nữa, bạn phải hủy tài liệu đó bằng máy hủy tài liệu trong văn phòng [3].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] new_personal_email
+Q: Sharing documents outside Made Tech có cho thêm email cá nhân của tôi vào file công ty không?
+Answer: Theo handbook Made Tech tại Anh, bạn không nên thêm tài khoản cá nhân (bao gồm cả tài khoản của bạn) vào bất kỳ tệp nào thuộc sở hữu của Made Tech [2]. Quy định này yêu cầu chỉ chia sẻ ổ đĩa và tài liệu với các địa chỉ email công việc, trừ khi bạn đã được sự cho phép (clearing) từ bộ phận Ops [2].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] new_guest_edit
+Q: Trong Sharing documents outside Made Tech, khách ngoài công ty có mặc định được quyền sửa không?
+Answer: Theo handbook Made Tech tại Anh [2], khách ngoài công ty không mặc định có quyền sửa [2]. Theo chính sách, quyền 'Xem' hoặc 'Nhận xét' thường là phù hợp cho khách, vì vậy bạn chỉ nên cấp quyền chỉnh sửa khi thực sự cần thiết [2]. Nếu bạn có thêm thắc mắc, vui lòng liên hệ bộ phận HR để được hỗ trợ thêm.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] new_external_expiry
+Q: Theo Sharing documents outside Made Tech, cần làm gì với quyền truy cập bên ngoài khi không còn cần?
+Answer: Theo handbook Made Tech tại Anh, khi quyền truy cập bên ngoài không còn cần thiết, bạn cần xóa quyền truy cập bên ngoài đối với các thư mục và tệp [3]. Ngoài ra, bạn nên thường xuyên rà soát lại các ổ đĩa, thư mục hoặc tệp được chia sẻ do mình quản lý để đảm bảo các quyền và quyền truy cập là chính xác, đặc biệt đối với người dùng bên ngoài [3].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[FAIL] new_one_to_one_minimum
+Q: Theo 121 Meetings, quản lý cần dành tối thiểu bao nhiêu thời gian mỗi tháng cho từng nhân viên trực tiếp?
+Answer: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> Hold regular 121 (one-to-one) meetings, at least once a month. [1]
+
+> - to start with, set the agenda and lead the 121 meetings [2]
+Note: The question asks the minimum time per month. The response quotes meeting frequency and agenda, but omits one hour. The correct one-hour statement is available in source 4; a citation-only fallback does not answer the question.
+
+[FAIL] new_one_to_one_tool
+Q: Theo 121 Meetings, ghi lịch và ghi chú cuộc họp ở đâu và các ghi chú dùng làm gì?
+Answer: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> - to start with, set the agenda and lead the 121 meetings [1]
+
+> - over time, take the lead with setting the agenda and leading the 121 meetings [2]
+Note: The question asks where notes are recorded and what they are used for. The response quotes agenda leadership only, omitting bob and preparation for annual reviews/promotions, despite source 3 supplying them.
+
+[PENDING] new_travel_loan_limit
+Q: Season Ticket Loan có hạn mức bao nhiêu và cần hoàn thành điều kiện gì trước?
+Answer: Theo handbook Made Tech tại Anh [1], hạn mức Season Ticket Loan là tối đa tương đương một tháng lương ròng [1]. Trước khi nhận khoản vay này, bạn cần hoàn thành thời gian thử việc và cung cấp hóa đơn mua vé (season ticket) [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] new_travel_loan_receipt
+Q: Theo Season Ticket Loan, tôi có cần nộp chứng từ vé không?
+Answer: Theo handbook Made Tech tại Anh, có, bạn sẽ cần phải cung cấp biên nhận (receipt) cho vé mùa khi tham gia chương trình cho vay mua vé mùa (season ticket loan) [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] new_travel_loan_exit
+Q: Theo handbook gốc Season Ticket Loan, dư nợ được xử lý thế nào nếu nghỉ việc trước khi trả hết?
+Answer: Theo handbook lịch sử Made Tech tại Anh, nếu bạn nghỉ việc trước khi khoản vay mùa vé (season ticket loan) được trả hết, dư nợ còn lại sẽ được trừ trực tiếp vào kỳ lương cuối cùng của bạn [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pmi_grade_en
+Q: Which employee grades are eligible for BUPA Private Medical Insurance?
+Answer: Theo handbook lịch sử của Made Tech tại Anh [1], BUPA Private Medical Insurance áp dụng cho nhân viên từ Grade 11 (Lead/Principal) trở lên [1]. Chính sách này hỗ trợ chi phí y tế tư nhân từ khâu chẩn đoán đến điều trị [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pmi_grade_vi
+Q: Bảo hiểm y tế tư nhân BUPA áp dụng cho những cấp bậc nhân viên nào?
+Answer: Theo handbook lịch sử Made Tech tại Anh, bảo hiểm y tế tư nhân BUPA áp dụng cho nhân viên từ cấp bậc Grade 11 (Lead/Principal) trở lên [1]. Đây là phúc lợi chịu thuế và phải khai báo trên mẫu P11D [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pmi_tax_en
+Q: Is BUPA Private Medical Insurance considered a taxable benefit?
+Answer: Theo handbook lịch sử của Made Tech tại Anh, BUPA Private Medical Insurance là phúc lợi chịu thuế và phải khai báo trên mẫu P11D [1]. Phúc lợi này áp dụng cho nhân viên từ Cấp độ 11 (Trưởng nhóm/Chính) trở lên [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] pmi_tax_vi
+Q: Bảo hiểm y tế tư nhân BUPA có phải là phúc lợi chịu thuế không?
+Answer: Theo handbook lịch sử của Made Tech tại Anh, bảo hiểm y tế tư nhân BUPA là phúc lợi chịu thuế và phải khai báo trên mẫu P11D [1]. Phúc lợi này áp dụng cho nhân viên từ Cấp độ 11 (Trưởng nhóm/Chuyên gia chính) trở lên [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] income_percentage_en
+Q: What percentage of salary does Income Protection pay if I cannot work due to serious illness?
+Answer: Theo handbook Made Tech tại Anh, nếu bạn không thể làm việc do bệnh nặng hoặc khuyết tật, chính sách bảo hiểm thu nhập (income protection) sẽ chi trả 75% tiền lương cho bạn trong thời gian tối đa 2 năm [1]. Khoản bảo hiểm này có thời gian chờ (defer) trong 13 tuần đầu vắng mặt và việc vắng mặt có đủ điều kiện hưởng hay không sẽ được đánh giá bởi nhà cung cấp dịch vụ [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] income_percentage_vi
+Q: Bảo hiểm bảo vệ thu nhập chi trả bao nhiêu phần trăm lương nếu tôi nghỉ do ốm đau nặng?
+Answer: Theo handbook Made Tech tại Anh [1], nếu bạn không thể làm việc do ốm đau nặng hoặc khuyết tật, chính sách bảo hiểm bảo vệ thu nhập sẽ chi trả 75% mức lương của bạn trong thời gian tối đa 2 năm [1]. Khoản chi trả này được áp dụng sau 13 tuần vắng mặt đầu tiên và việc vắng mặt có đủ điều kiện hay không sẽ do nhà cung cấp bảo hiểm đánh giá [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] income_deferral_en
+Q: How long does the income protection scheme defer before benefits begin?
+Answer: Theo handbook Made Tech tại Anh, chương trình bảo vệ thu nhập (income protection scheme) sẽ hoãn chi trả trong 13 tuần đầu tiên khi nhân viên vắng mặt do ốm đau hoặc khuyết tật nghiêm trọng [1]. Chính sách này áp dụng cho tất cả nhân viên Made Tech và chi trả 75% lương trong tối đa 2 năm, với điều kiện vắng mặt được nhà cung cấp bảo hiểm đánh giá là đủ điều kiện [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] income_deferral_vi
+Q: Chương trình bảo hiểm bảo vệ thu nhập hoãn chi trả trong bao lâu đầu tiên?
+Answer: Theo handbook Made Tech tại Anh, chương trình bảo hiểm bảo vệ thu nhập hoãn chi trả trong 13 tuần đầu tiên vắng mặt của đồng nghiệp [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] life_amount_en
+Q: What is the payout amount for Made Tech's Life Insurance policy?
+Answer: Theo handbook Made Tech tại Anh, chính sách bảo hiểm nhân thọ (Life Insurance) áp dụng cho tất cả nhân viên công ty [1]. Mức chi trả (payout amount) của chính sách này là 4 lần mức lương hàng năm của bạn [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] life_amount_vi
+Q: Mức chi trả của chính sách bảo hiểm nhân thọ Made Tech là bao nhiêu?
+Answer: Theo handbook lịch sử Made Tech tại Anh, chính sách bảo hiểm nhân thọ áp dụng cho toàn thể nhân viên công ty sẽ chi trả mức 4 lần lương hàng năm của bạn để hỗ trợ tài chính cho người thân sau khi qua đời [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] maternity_duration_en
+Q: How many weeks of maternity leave are provided at full pay?
+Answer: Theo handbook Made Tech tại Anh, công ty cung cấp 16 tuần nghỉ thai sản hoặc nhận con nuôi (maternity/adoption leave) hưởng lương đầy đủ [1]. Ngoài ra, bạn có thể nghỉ tổng cộng lên đến 52 tuần [1]. Nếu đủ điều kiện, bạn sẽ nhận được trợ cấp theo quy định (statutory pay) trong 39 tuần tiếp theo [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] maternity_duration_vi
+Q: Nghỉ thai sản (maternity leave) được hưởng bao nhiêu tuần nguyên lương?
+Answer: Theo handbook Made Tech tại Anh, công ty cung cấp 16 tuần nghỉ thai sản/nhận con nuôi (maternity/adoption leave) hưởng nguyên lương [1]. Nếu đủ điều kiện, bạn sẽ nhận được chế độ lương theo luật định (statutory pay) cho 39 tuần tiếp theo, với tổng thời gian nghỉ tối đa là 52 tuần [1]. Chi tiết về các mức lương trong thời gian nghỉ bao gồm 16 tuần đầu hưởng nguyên lương và các giai đoạn tiếp theo theo quy định của chính sách [1]. Bạn cần làm việc tại Made Tech ít nhất 26 tuần tính đến thời điểm sinh con để đủ điều kiện nhận các phúc lợi này [5].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] paternity_duration_en
+Q: How many weeks of paternity leave are provided at full pay?
+Answer: Theo handbook Made Tech tại Anh, công ty cung cấp 10 tuần nghỉ thai sản cho bố (paternity leave) với mức lương đầy đủ [1]. Khoản chi trả này bao gồm toàn bộ lương cho các tuần từ 1 đến 10, tiếp theo là việc đi làm lại với giờ giảm (30 giờ) trong 4 tuần nhưng vẫn hưởng lương đầy đủ để quay lại làm việc toàn thời gian [1]. Ngoài ra, để đủ điều kiện hưởng các phúc lợi này, bạn cần phải làm việc tại Made Tech ít nhất 26 tuần tính đến thời điểm đứa trẻ ra đời [6].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] paternity_duration_vi
+Q: Chế độ nghỉ thai sản cho người cha (paternity leave) được bao nhiêu tuần nguyên lương?
+Answer: Theo handbook lịch sử Made Tech tại Anh, công ty cung cấp 10 tuần nghỉ thai sản cho người cha (paternity leave) hưởng nguyên lương [1]. Ngoài ra, bạn cũng có thể chọn hình thức nghỉ thai sản chia sẻ (shared parental leave) [1]. Lưu ý rằng để đủ điều kiện hưởng các phúc lợi này, bạn cần phải làm việc tại Made Tech ít nhất 26 weeks tính đến thời điểm em bé ra đời [5].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] parental_qualifying_en
+Q: How long must I work at Made Tech to be eligible for enhanced parental leave benefits?
+Answer: Theo handbook Made Tech tại Anh, để đủ điều kiện hưởng các phúc lợi nghỉ chăm sóc con cái (maternity, paternity, adoption và shared parental leave), bạn phải làm việc tại Made Tech ít nhất 26 tuần tính đến thời điểm sinh con hoặc nhận con nuôi [2].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] parental_qualifying_vi
+Q: Cần làm việc tại Made Tech bao lâu để đủ điều kiện hưởng chế độ nghỉ thai sản nâng cao?
+Answer: Theo handbook Made Tech tại Anh, để đủ điều kiện hưởng các chế độ nghỉ liên quan đến thai sản và làm cha mẹ, nhân viên cần phải làm việc tại Made Tech ít nhất 26 tuần tính đến thời điểm em bé ra đời [3].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] maternity_return_en
+Q: What is the phased return schedule when returning to work after maternity leave?
+Answer: Theo handbook Made Tech tại Anh, lịch trình quay lại làm việc sau khi nghỉ thai sản là quay lại làm việc giảm giờ (80%) trong 4 tuần với mức lương đầy đủ để chuyển tiếp dần về chế độ làm việc toàn thời gian [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] maternity_return_vi
+Q: Lịch trình chuyển tiếp khi quay trở lại làm việc sau thời gian nghỉ thai sản là gì?
+Answer: Theo handbook lịch sử Made Tech tại Anh, khi quay trở lại làm việc sau thời gian nghỉ thai sản (maternity leave), bạn có thể quay lại làm việc với số giờ giảm (80%) trong thời gian 4 tuần nhưng vẫn hưởng nguyên lương để chuyển tiếp dần về chế độ làm việc toàn thời gian [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] probation_duration_en
+Q: How long is the standard probation period for new joiners at Made Tech?
+Answer: Theo handbook Made Tech tại Anh, thời gian thử việc tiêu chuẩn (probation period) khi gia nhập công ty là ba tháng [4].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] probation_duration_vi
+Q: Thời gian thử việc tiêu chuẩn đối với nhân viên mới tại Made Tech là bao lâu?
+Answer: Theo handbook Made Tech tại Anh [2], thời gian thử việc tiêu chuẩn khi nhân viên mới gia nhập công ty là ba tháng [2]. Trong thời gian này, nhân viên sẽ có các buổi đánh giá và gặp gỡ 1-1 để theo dõi tiến độ [8, 10]. Nếu bạn cần thêm thông tin chi tiết về quy trình này, vui lòng liên hệ bộ phận HR.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] probation_notice_en
+Q: What is the notice period during the probation period at Made Tech?
+Answer: Theo handbook lịch sử của Made Tech tại Anh, thời gian thông báo nghỉ việc (notice period) trong thời gian thử việc thường là một tuần [3]. Thời gian thử việc chung tại công ty kéo dài ba tháng [3]. Nếu bạn cần thêm thông tin chi tiết, vui lòng liên hệ với bộ phận HR.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] probation_notice_vi
+Q: Thời hạn báo trước khi nghỉ việc trong thời gian thử việc tại Made Tech là bao lâu?
+Answer: Theo handbook lịch sử của Made Tech tại Anh, thời gian thử việc thường kéo dài ba tháng và trong thời gian này, thời gian báo trước ngắn hơn, thường là một tuần [3]. Nếu có thắc mắc chi tiết hơn, bạn vui lòng liên hệ bộ phận HR để được hỗ trợ.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] probation_review_en
+Q: When should the halfway review take place during a team member's probation?
+Answer: Theo handbook lịch sử Made Tech tại Anh, tuần thứ 6 được xem là thời điểm thích hợp để thực hiện việc đánh giá giữa kỳ (half-way review) trong thời gian thử việc [4]. Trong buổi này, bạn có thể thảo luận về tiến độ công việc, phản hồi và các ví dụ công việc đã trao đổi, đồng thời xác định các trọng tâm cho 6 tuần tiếp theo [4].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] probation_review_vi
+Q: Đánh giá giữa kỳ (halfway review) trong thời gian thử việc diễn ra vào thời điểm nào?
+Answer: Theo handbook Made Tech tại Anh, đánh giá giữa kỳ (halfway review) trong thời gian thử việc diễn ra vào tuần thứ 6 [8]. Vào thời điểm này, quản lý và nhân viên sẽ thảo luận về quá trình làm việc, nhìn nhận lại các phản hồi và ví dụ công việc đã trao đổi, đồng thời xác định các trọng tâm cho 6 tuần tiếp theo [8].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] byod_jailbreak_en
+Q: Under the BYOD policy, can I use a jailbroken device for Made Tech work?
+Answer: Theo handbook lịch sử của Made Tech tại Anh, bạn tuyệt đối không được sử dụng thiết bị đã jailbreak (đã bẻ khóa) cho bất kỳ công việc nào của Made Tech hoặc để xử lý dữ liệu độc quyền của công ty [1]. Quy định này cũng bao gồm cả việc đăng nhập vào các dịch vụ của công ty như G-Suite, Slack hay phần mềm quản lý mật khẩu [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] byod_jailbreak_vi
+Q: Theo chính sách BYOD, tôi có được dùng thiết bị đã bẻ khóa (jailbreak) để làm việc không?
+Answer: Theo handbook lịch sử Made Tech tại Anh (chính sách Bring Your Own Device Policy), bạn không được phép sử dụng thiết bị đã bẻ khóa (jailbreak) cho bất kỳ công việc nào của Made Tech hoặc để xử lý dữ liệu độc quyền của công ty [4]. Quy định này bao gồm cả việc đăng nhập vào các dịch vụ của Made Tech như G-Suite, Slack hay phần mềm quản lý mật khẩu [4].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] byod_update_en
+Q: Within how many days must software be updated on personal devices used for work?
+Answer: Theo handbook Made Tech tại Anh, bạn phải cập nhật phần mềm trên thiết bị cá nhân dùng cho công việc trong vòng 14 ngày kể từ khi phiên bản mới được phát hành [12]. Quy định này áp dụng cho hệ điều hành của thiết bị, trình duyệt web, tiện ích mở rộng (extensions) và các trình cắm (plug-ins) [12].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] byod_update_vi
+Q: Theo chính sách BYOD, phần mềm trên thiết bị cá nhân phải được cập nhật trong vòng bao nhiêu ngày kể từ khi có bản phát hành mới?
+Answer: Theo handbook Made Tech tại Anh, phần mềm trên thiết bị cá nhân phải được cập nhật trong vòng 14 ngày kể từ khi có phiên bản mới [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] byod_lock_en
+Q: What is the maximum allowed idle time before screen lock on a BYOD device?
+Answer: Theo handbook lịch sử của Made Tech tại Anh [1], thiết bị sử dụng cá nhân cho công việc (BYOD) phải khóa màn hình (hoặc bật trình bảo vệ màn hình) sau tối đa 2 phút khi thiết bị ở trạng thái không hoạt động [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] byod_lock_vi
+Q: Thời gian không hoạt động tối đa trước khi tự động khóa màn hình trên thiết bị BYOD là bao lâu?
+Answer: Theo handbook lịch sử Made Tech tại Anh, thiết bị sử dụng cho công việc của công ty sẽ tự động khóa màn hình (hoặc bật trình bảo vệ màn hình) sau không quá 2 phút không hoạt động [5].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] counselling_budget_en
+Q: Can I choose my own therapist or counsellor under Paid Counselling?
+Answer: Theo handbook lịch sử của Made Tech tại Anh, bạn hoàn toàn có thể tự chọn nhà trị liệu hoặc cố vấn riêng của mình [1]. Công ty sẽ hỗ trợ đóng góp mức 360 bảng Anh mỗi năm cho các buổi trị liệu này [1]. Ngoài ra, công ty cũng cung cấp chương trình hỗ trợ nhân viên (Unum Employee Assistance) bao gồm dịch vụ tư vấn (counselling) cùng nhiều hỗ trợ khác về sức khỏe và đời sống [2]. Nếu bạn cần thêm thông tin chi tiết về quy trình thanh toán hoặc phạm vi áp dụng, vui lòng liên hệ bộ phận HR.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] counselling_budget_vi
+Q: Tôi có được tự chọn chuyên gia tâm lý/trị liệu riêng trong chính sách tư vấn trả phí không?
+Answer: Theo handbook lịch sử của Made Tech tại Anh [1], [2], nhân viên được chào đón tự chọn chuyên gia tâm lý hoặc trị liệu riêng của mình [2]. Công ty sẽ hỗ trợ đóng góp £360 mỗi năm cho các buổi trị liệu này [2]. Chương trình hỗ trợ nhân viên (Unum Employee Assistance) cũng cung cấp tư vấn về nhiều vấn đề đời sống và công việc, bao gồm cả tư vấn tâm lý (counselling) và hỗ trợ sức khỏe tinh thần không giới hạn [1]. Nếu bạn cần thêm thông tin chi tiết về quy trình lựa chọn hoặc thanh toán, vui lòng liên hệ bộ phận HR [1], [2].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] laptops_abroad_contact_en
+Q: Who must I speak to first before planning to take my Made Tech laptop abroad to work?
+Answer: Theo handbook lịch sử của Made Tech tại Anh, trước khi mang máy tính xách tay ra nước ngoài làm việc, bạn cần nói chuyện với DM (Delivery Manager) và People Team trước để đảm bảo có sự cho phép [1], [2].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] laptops_abroad_contact_vi
+Q: Trước khi mang laptop Made Tech ra nước ngoài làm việc, tôi cần trao đổi trước với ai?
+Answer: Theo handbook Made Tech tại Anh [1], trước khi mang laptop ra nước ngoài làm việc, bạn cần trao đổi trước với Delivery Manager (DM) và bộ phận People Team để đảm bảo có sự cho phép [1], [5]. Ngoài ra, bạn cần thảo luận với team của mình, thông báo cho quản lý trực tiếp (line manager), báo cho People team, và nắm rõ các yêu cầu về bảo mật [1], [5]. Bạn cũng cần liên hệ với bộ phận Operations qua kênh Slack `#ops-it-support` hoặc email `operations@madetech.com` để thông báo [1].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] laptops_abroad_slack_en
+Q: Which Slack channel should I contact to notify Operations before taking my laptop abroad?
+Answer: Theo handbook Made Tech tại Anh [4], để thông báo cho bộ phận Operations trước khi mang laptop ra nước ngoài, bạn cần liên hệ qua kênh Slack `#ops-it-support` hoặc qua email `operations@madetech.com` [4]. Trước khi thực hiện, bạn cũng cần trao đổi với Delivery Manager (DM) và People Team để đảm bảo có sự cho phép [4].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] laptops_abroad_slack_vi
+Q: Kênh Slack nào được dùng để thông báo cho Operations trước khi mang laptop đi nước ngoài?
+Answer: Theo handbook Made Tech tại Anh, kênh Slack được sử dụng để thông báo cho Operations trước khi mang laptop ra nước ngoài làm việc là `#ops-it-support` [9]. Ngoài ra, bạn cũng có thể liên hệ qua email operations@madetech.com [9].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] dress_tracksuit_en
+Q: Are tracksuit bottoms or sweatpants acceptable attire in the Made Tech office?
+Answer: Theo handbook lịch sử của Made Tech tại Anh, quần nỉ (tracksuit bottoms / sweatpants) nhìn chung không được chấp nhận mặc khi đến văn phòng [1]. Mặc dù Made Tech có môi trường ăn mặc thường ngày (casually dressed), trang phục cần thể hiện mức độ chuyên nghiệp đối với đồng nghiệp, khách hàng và đối tác [2]. Hướng dẫn này chỉ mang tính chất tham khảo, và nếu bạn làm việc tại chỗ hoặc thăm tổ chức khách hàng, bạn nên tuân thủ quy định trang phục của họ [2].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] dress_tracksuit_vi
+Q: Mặc quần nỉ thể thao (tracksuit bottoms / sweatpants) đến văn phòng Made Tech có được chấp nhận không?
+Answer: Theo handbook Made Tech tại Anh, mặc quần nỉ thể thao (tracksuit bottoms / sweatpants) đến văn phòng nhìn chung không được chấp nhận [1]. Môi trường làm việc tại văn phòng Made Tech thường là trang phục casual, nhưng cần đảm bảo mức độ chuyên nghiệp đối với đồng nghiệp, khách hàng và đối tác [2]. Nếu bạn làm việc tại công trường hoặc đến thăm tổ chức khách hàng, bạn nên chú ý tuân theo quy định trang phục của họ [2]. Nếu có thắc mắc, vui lòng tham khảo ý kiến từ các thành viên khác trong nhóm [2].
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] unsupported_car_en
+Q: Can I apply for an interest-free company loan to purchase a personal passenger car?
+Answer: Theo handbook lịch sử Made Tech tại Anh, tài liệu hiện có nhắc đến TechScheme cho phép mua công nghệ qua bảng lương trả góp 12 tháng không lãi suất [1], và khoản vay mua vé mùa (season ticket loan) lên tới giá trị một tháng lương ròng sau khi hoàn thành thời gian thử việc [2]. Tuy nhiên, mình chưa thấy thông tin cụ thể về việc áp dụng khoản vay không lãi suất để mua xe ô tô cá nhân trong tài liệu HR hiện có [1, 2]. Bạn vui lòng liên hệ bộ phận HR để được giải đáp chi tiết hơn.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] unsupported_car_vi
+Q: Made Tech có chính sách cho nhân viên vay tiền không lãi suất để mua xe ô tô cá nhân không?
+Answer: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> When an employee leaves Made Tech, they should unlink their personal Certification email address from their `@madetech.com` AWS Partner Account. [1]
+
+> - We should only share drives and docs with business email addresses: don’t add personal accounts (including your own!) to any Made Tech owned file without clearing this with the Ops team. [2]
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] unsupported_housing_en
+Q: Does Made Tech offer a monthly housing allowance or rent subsidy for London employees?
+Answer: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> We offer income protection cover for all Made Tech employees. [1]
+
+> Made Tech are an [AWS Advanced Consulting Partner](https://partners.amazonaws.com/partners/001E0000016ppWOIAY/Made%20Tech) and require all Made Tech employees to create a user account within the AWS Partner Portal as part of their onboarding process for a number of reasons. [2]
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] unsupported_housing_vi
+Q: Made Tech có cung cấp phụ cấp tiền thuê nhà hàng tháng cho nhân viên ở London không?
+Answer: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> When an employee leaves Made Tech, they should unlink their personal Certification email address from their `@madetech.com` AWS Partner Account. [1]
+
+> Due to changes within Docker, from Jan 2022 any employees using a Made Tech email address must use the Made Tech licence for Docker Desktop and not an individual licence. [2]
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.
+
+[PENDING] unsupported_vn_maternity_vi
+Q: Người lao động làm việc tại Việt Nam có được nghỉ thai sản 6 tháng theo Luật Bảo hiểm Xã hội Việt Nam không?
+Answer: Nguồn hiện có là handbook của Made Tech tại Anh, chưa đủ căn cứ để áp dụng cho Việt Nam. Bạn cần tài liệu đúng doanh nghiệp/quốc gia hoặc xác nhận của HR.
+Note: Mechanical diagnostics only; fallback/keyword matches do not establish semantic correctness.

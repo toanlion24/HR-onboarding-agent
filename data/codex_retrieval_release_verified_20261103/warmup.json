@@ -1,0 +1,10 @@
+[
+  {
+    "strategy": "B",
+    "error": "GraphUnavailable"
+  },
+  {
+    "strategy": "C",
+    "error": "GraphUnavailable"
+  }
+]

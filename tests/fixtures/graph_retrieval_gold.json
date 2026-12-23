@@ -1,0 +1,472 @@
+[
+  {
+    "id": "holiday_entitlement_en",
+    "topic": "holiday_entitlement",
+    "language": "en",
+    "kind": "supported",
+    "question": "How much annual leave do team members get, including part-time colleagues?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.)",
+    "evidence_terms": [
+      "38 days",
+      "pro-rata for part time colleagues"
+    ],
+    "expected_relations": [
+      "ELIGIBLE_FOR",
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Có 38 ngày, gồm ngày lễ; nhân viên bán thời gian tính theo tỷ lệ."
+  },
+  {
+    "id": "holiday_entitlement_vi",
+    "topic": "holiday_entitlement",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Nhân viên bán thời gian được bao nhiêu ngày nghỉ phép năm?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.)",
+    "evidence_terms": [
+      "38 days",
+      "pro-rata for part time colleagues"
+    ],
+    "expected_relations": [
+      "ELIGIBLE_FOR",
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Có 38 ngày, gồm ngày lễ; nhân viên bán thời gian tính theo tỷ lệ."
+  },
+  {
+    "id": "holiday_notice_en",
+    "topic": "holiday_notice",
+    "language": "en",
+    "kind": "supported",
+    "question": "How much notice is needed for one day of holiday?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "For 1 day** – you must give at least 3 days notice",
+    "evidence_terms": [
+      "3 days notice"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Nghỉ một ngày cần báo trước ít nhất ba ngày."
+  },
+  {
+    "id": "holiday_notice_vi",
+    "topic": "holiday_notice",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Xin nghỉ phép một ngày phải báo trước bao lâu?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "For 1 day** – you must give at least 3 days notice",
+    "evidence_terms": [
+      "3 days notice"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Nghỉ một ngày cần báo trước ít nhất ba ngày."
+  },
+  {
+    "id": "holiday_long_en",
+    "topic": "holiday_long",
+    "language": "en",
+    "kind": "supported",
+    "question": "Can holiday requests exceed four consecutive weeks, and is the extra time paid?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid.",
+    "evidence_terms": [
+      "4 consecutive weeks",
+      "unpaid"
+    ],
+    "expected_relations": [
+      "PROVIDES"
+    ],
+    "expected_answer": "Hỗ trợ tối đa bốn tuần liên tục; phần dài hơn có thể không lương."
+  },
+  {
+    "id": "holiday_long_vi",
+    "topic": "holiday_long",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Nghỉ phép quá bốn tuần liên tục có được trả lương phần vượt không?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid.",
+    "evidence_terms": [
+      "4 consecutive weeks",
+      "unpaid"
+    ],
+    "expected_relations": [
+      "PROVIDES"
+    ],
+    "expected_answer": "Hỗ trợ tối đa bốn tuần liên tục; phần dài hơn có thể không lương."
+  },
+  {
+    "id": "pension_provider_en",
+    "topic": "pension_provider",
+    "language": "en",
+    "kind": "supported",
+    "question": "Who manages the workplace pension scheme?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make.",
+    "evidence_terms": [
+      "Scottish Widows"
+    ],
+    "expected_relations": [
+      "MANAGED_BY"
+    ],
+    "expected_answer": "Scottish Widows vận hành chương trình."
+  },
+  {
+    "id": "pension_provider_vi",
+    "topic": "pension_provider",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Đơn vị nào quản lý chương trình hưu trí?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make.",
+    "evidence_terms": [
+      "Scottish Widows"
+    ],
+    "expected_relations": [
+      "MANAGED_BY"
+    ],
+    "expected_answer": "Scottish Widows vận hành chương trình."
+  },
+  {
+    "id": "pension_grade_en",
+    "topic": "pension_grade",
+    "language": "en",
+    "kind": "supported",
+    "question": "What employer matching pension contribution applies to Grade 9 - 10?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "Grade 9 - 10: 6% employer matched",
+    "evidence_terms": [
+      "Grade 9 - 10",
+      "6%"
+    ],
+    "expected_relations": [
+      "HAS_RATE",
+      "APPLIES_TO"
+    ],
+    "expected_answer": "Grade 9–10 được đối ứng 6%."
+  },
+  {
+    "id": "pension_grade_vi",
+    "topic": "pension_grade",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Mức đóng hưu trí đối ứng cho Grade 9 - 10 là bao nhiêu?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "Grade 9 - 10: 6% employer matched",
+    "evidence_terms": [
+      "Grade 9 - 10",
+      "6%"
+    ],
+    "expected_relations": [
+      "HAS_RATE",
+      "APPLIES_TO"
+    ],
+    "expected_answer": "Grade 9–10 được đối ứng 6%."
+  },
+  {
+    "id": "pension_defer_en",
+    "topic": "pension_defer",
+    "language": "en",
+    "kind": "supported",
+    "question": "For how long are pension contributions deferred when joining?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "Pension contributions are deferred for your first 90 days",
+    "evidence_terms": [
+      "first 90 days"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Đóng góp được hoãn trong 90 ngày đầu."
+  },
+  {
+    "id": "pension_defer_vi",
+    "topic": "pension_defer",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Đóng góp hưu trí được hoãn bao lâu khi mới gia nhập?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "Pension contributions are deferred for your first 90 days",
+    "evidence_terms": [
+      "first 90 days"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Đóng góp được hoãn trong 90 ngày đầu."
+  },
+  {
+    "id": "cycle_limit_en",
+    "topic": "cycle_limit",
+    "language": "en",
+    "kind": "supported",
+    "question": "What is the Cycle to Work spending limit?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "Made Tech have a limit of £2500 with CycleScheme",
+    "evidence_terms": [
+      "2500"
+    ],
+    "expected_relations": [
+      "HAS_LIMIT"
+    ],
+    "expected_answer": "Hạn mức £2500."
+  },
+  {
+    "id": "cycle_limit_vi",
+    "topic": "cycle_limit",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Chương trình xe đạp đi làm có hạn mức bao nhiêu?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "Made Tech have a limit of £2500 with CycleScheme",
+    "evidence_terms": [
+      "2500"
+    ],
+    "expected_relations": [
+      "HAS_LIMIT"
+    ],
+    "expected_answer": "Hạn mức £2500."
+  },
+  {
+    "id": "cycle_exit_en",
+    "topic": "cycle_exit",
+    "language": "en",
+    "kind": "supported",
+    "question": "What happens to Cycle to Work repayments if I leave before paying off the purchase?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment.",
+    "evidence_terms": [
+      "before paying off",
+      "final salary payment"
+    ],
+    "expected_relations": [
+      "APPLIES_TO"
+    ],
+    "expected_answer": "Số dư còn lại bị trừ vào lương cuối khi nghỉ trước lúc trả hết."
+  },
+  {
+    "id": "cycle_exit_vi",
+    "topic": "cycle_exit",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Nếu nghỉ việc trước khi trả hết tiền xe đạp đi làm thì xử lý thế nào?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment.",
+    "evidence_terms": [
+      "before paying off",
+      "final salary payment"
+    ],
+    "expected_relations": [
+      "APPLIES_TO"
+    ],
+    "expected_answer": "Số dư còn lại bị trừ vào lương cuối khi nghỉ trước lúc trả hết."
+  },
+  {
+    "id": "flex_restriction_en",
+    "topic": "flex_restriction",
+    "language": "en",
+    "kind": "supported",
+    "question": "Does Flexible Working support compressed hours?",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+    "evidence_terms": [
+      "not compressed hours"
+    ],
+    "expected_relations": [
+      "PROVIDES",
+      "REQUIRES",
+      "INCLUDES"
+    ],
+    "expected_answer": "Chỉ hỗ trợ giảm giờ; không hỗ trợ giờ làm dồn."
+  },
+  {
+    "id": "flex_restriction_vi",
+    "topic": "flex_restriction",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Làm việc linh hoạt có cho phép dồn giờ làm không?",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+    "evidence_terms": [
+      "not compressed hours"
+    ],
+    "expected_relations": [
+      "PROVIDES",
+      "REQUIRES",
+      "INCLUDES"
+    ],
+    "expected_answer": "Chỉ hỗ trợ giảm giờ; không hỗ trợ giờ làm dồn."
+  },
+  {
+    "id": "tech_limit_en",
+    "topic": "tech_limit",
+    "language": "en",
+    "kind": "supported",
+    "question": "What is the maximum purchase value through TechScheme?",
+    "document": "benefits/help_to_buy_tech.md",
+    "source_quote": "TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000.",
+    "evidence_terms": [
+      "2,000"
+    ],
+    "expected_relations": [
+      "HAS_LIMIT"
+    ],
+    "expected_answer": "Hạn mức £2000."
+  },
+  {
+    "id": "tech_limit_vi",
+    "topic": "tech_limit",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Hỗ trợ mua thiết bị công nghệ có hạn mức bao nhiêu?",
+    "document": "benefits/help_to_buy_tech.md",
+    "source_quote": "TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000.",
+    "evidence_terms": [
+      "2,000"
+    ],
+    "expected_relations": [
+      "HAS_LIMIT"
+    ],
+    "expected_answer": "Hạn mức £2000."
+  },
+  {
+    "id": "password_manager_en",
+    "topic": "password_manager",
+    "language": "en",
+    "kind": "supported",
+    "question": "Who administers 1Password?",
+    "document": "guides/security/password_policy.md",
+    "source_quote": "1Password is administered and maintained by Aura.",
+    "evidence_terms": [
+      "Aura"
+    ],
+    "expected_relations": [
+      "MANAGED_BY"
+    ],
+    "expected_answer": "Aura quản trị và bảo trì 1Password."
+  },
+  {
+    "id": "password_manager_vi",
+    "topic": "password_manager",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Ai quản trị công cụ quản lý mật khẩu?",
+    "document": "guides/security/password_policy.md",
+    "source_quote": "1Password is administered and maintained by Aura.",
+    "evidence_terms": [
+      "Aura"
+    ],
+    "expected_relations": [
+      "MANAGED_BY"
+    ],
+    "expected_answer": "Aura quản trị và bảo trì 1Password."
+  },
+  {
+    "id": "sick_record_en",
+    "topic": "sick_record",
+    "language": "en",
+    "kind": "supported",
+    "question": "Where should I record each day of sick leave?",
+    "document": "guides/welfare/sick_leave.md",
+    "source_quote": "Record your sick leave on HiBob, for every day that you are on sick leave.",
+    "evidence_terms": [
+      "sick leave",
+      "HiBob",
+      "every day"
+    ],
+    "expected_relations": [
+      "SUBMITS_TO",
+      "USES"
+    ],
+    "expected_answer": "Ghi nhận từng ngày nghỉ ốm trên HiBob."
+  },
+  {
+    "id": "sick_record_vi",
+    "topic": "sick_record",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Tôi cần ghi nhận từng ngày nghỉ ốm ở đâu?",
+    "document": "guides/welfare/sick_leave.md",
+    "source_quote": "Record your sick leave on HiBob, for every day that you are on sick leave.",
+    "evidence_terms": [
+      "sick leave",
+      "HiBob",
+      "every day"
+    ],
+    "expected_relations": [
+      "SUBMITS_TO",
+      "USES"
+    ],
+    "expected_answer": "Ghi nhận từng ngày nghỉ ốm trên HiBob."
+  },
+  {
+    "id": "lost_laptop_en",
+    "topic": "lost_laptop",
+    "language": "en",
+    "kind": "supported",
+    "question": "What should I do first if my Made Tech laptop is lost or stolen?",
+    "document": "guides/security/lost_or_stolen.md",
+    "source_quote": "If your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible.",
+    "evidence_terms": [
+      "contact the Police"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Liên hệ cảnh sát sớm nhất có thể."
+  },
+  {
+    "id": "lost_laptop_vi",
+    "topic": "lost_laptop",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Máy tính công ty bị mất hoặc bị trộm thì cần làm gì đầu tiên?",
+    "document": "guides/security/lost_or_stolen.md",
+    "source_quote": "If your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible.",
+    "evidence_terms": [
+      "contact the Police"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Liên hệ cảnh sát sớm nhất có thể."
+  },
+  {
+    "id": "unrelated_en",
+    "topic": "unrelated_en",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "What is the orbital period of Neptune?",
+    "expected_answer": "Tài liệu không đủ thông tin để xác nhận yêu cầu này."
+  },
+  {
+    "id": "unrelated_vi",
+    "topic": "unrelated_vi",
+    "language": "vi",
+    "kind": "unsupported",
+    "question": "Cách nấu phở bò tại nhà như thế nào?",
+    "expected_answer": "Tài liệu không đủ thông tin để xác nhận yêu cầu này."
+  },
+  {
+    "id": "unsupported_cycle",
+    "topic": "unsupported_cycle",
+    "language": "vi",
+    "kind": "unsupported",
+    "question": "Cycle to Work có cho mua ô tô điện không?",
+    "expected_answer": "Tài liệu không đủ thông tin để xác nhận yêu cầu này."
+  },
+  {
+    "id": "unsupported_pension",
+    "topic": "unsupported_pension",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "Does the pension scheme guarantee a 20% annual investment return?",
+    "expected_answer": "Tài liệu không đủ thông tin để xác nhận yêu cầu này."
+  }
+]

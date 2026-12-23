@@ -1,0 +1,15 @@
+{
+  "entity_semantic_hit_zero_lexical_overlap": {
+    "returned_count": 0,
+    "hydration_ambiguous": []
+  },
+  "fact_version_and_ambiguity_guards": {
+    "returned_count": 1,
+    "hydration_ambiguous": [
+      []
+    ]
+  },
+  "incompatible_encoder_not_rejected": true,
+  "scattered_words_evidence_credit": 1.0,
+  "explicit_scope_forwarded_to_export_queries": false
+}

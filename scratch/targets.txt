@@ -1,0 +1,35 @@
+=== acc_27_railcard_notice_period_en (mode: generated) ===
+Q: Can an employee claim expenses for a yearly railcard if they purchase it during their notice period?
+A: Theo handbook Made Tech tại Anh [4], nhân viên không thể thanh toán chi phí (expense) cho thẻ railcard trong thời gian đang thực hiện thời gian báo trước nghỉ việc (notice period) [4].
+Gold: ["NO, an employee CANNOT expense a railcard during their notice period", "Made Tech reimburses yearly railcards for business travel, and does not charge for it upon leaving, but strictly excludes purchases made during the notice period"]
+
+=== acc_36_work_ready_eligible_vs_ineligible_vi (mode: generated) ===
+Q: Từ ngân sách Work Ready £250, nêu 3 ví dụ về các mặt hàng đủ điều kiện thanh toán và 3 ví dụ về các mặt hàng bị cấm/không đủ điều kiện thanh toán.
+A: Theo handbook lịch sử Made Tech tại Anh, từ ngày đầu tiên làm việc, bạn có ngân sách Work Ready £250 để mua thiết bị thiết yếu làm việc tại văn phòng khách hàng, Made Tech hoặc tại nhà [1], [2]. 
+
+Ba ví dụ về các mặt hàng đủ điều kiện thanh toán bao gồm: màn hình ngoài, giá đỡ laptop, bộ chuyển đổi (HDMI, USB-C); bàn phím, chuột, webcam; ghế công thái học, bàn đứng [4]. Ba ví dụ về các mặt hàng bị cấm/không đủ điều kiện thanh toán bao gồm: máy pha cà phê, ấm đun nước, đồ ăn vặt; cây cảnh, thảm, tranh nghệ thuật; ghế sofa, ghế bành, bàn phụ. 
+
+Nếu bạn chưa chắc chắn về mặt hàng định mua, vui lòng liên hệ bộ phận Business Operations qua Ask Made Tech để xin phê duyệt trước khi mua.
+Gold: ["Mặt hàng đủ điều kiện (hỗ trợ trực tiếp công việc): Màn hình ngoài (external monitor), giá đỡ laptop, chuột/bàn phím, ghế công thái học, tai nghe đàm thoại (headset), v.v.", "Mặt hàng không đủ điều kiện (đồ sinh hoạt/gia đình/tiện ích): Máy pha cà phê/ấm đun nước/đồ ăn nhẹ, cây cảnh/thảm/tranh trang trí, ghế sofa/bàn trà, hóa đơn tiện ích (sưởi/điện), điện thoại di động cá nhân/máy tính bảng cá nhân", "Ngân sách có giá trị £250 và yêu cầu hoàn thành DSE trước khi mua"]
+
+=== acc_39_flexible_working_pay_and_pension_vi (mode: verified_source_excerpt) ===
+Q: Khi nhân viên được duyệt giảm giờ làm việc từ 5 ngày xuống 4 ngày/tuần theo chính sách Flexible Working, tiền lương, tiền thưởng và đóng góp lương hưu bị ảnh hưởng cụ thể như thế nào?
+A: Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:
+
+> **Getting paid** - Your salary and any bonus payments will be pro-rated as a percentage of a 5 day week. For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%. [1]
+
+> **Pension** - As your salary is reduced, so too will your individual and employer pension contributions. You may like to increase your individual contribution to account for this. [1]
+
+> **Project and scheduling needs** - As project and scheduling needs change, we'll do our best to accommodate flexible working patterns. But there may be very occasional times when we need to discuss temporary or permanent changes to a flexible working schedule. We'll try to give you as much notice as we can of any possible change. [1]
+Gold: ["Tiền lương và tiền thưởng (bonus): Được tính theo tỷ lệ pro-rata của tuần làm việc 5 ngày. Cụ thể làm 4/5 ngày thì lương và thưởng sẽ giảm tương ứng 20%", "Đóng góp lương hưu (pension): Vì lương giảm nên cả phần đóng góp của nhân viên và phần công ty match đều giảm theo tỷ lệ tương ứng (nhân viên có thể chủ động tăng tỷ lệ đóng nếu muốn)", "Cần có thời gian thử nghiệm (trial period) trước khi xác nhận thay đổi hợp đồng vĩnh viễn"]
+
+=== acc_42_housing_subsidy_claim_vi (mode: unknown) ===
+Q: Công ty Made Tech có chính sách trợ cấp tiền thuê nhà (housing allowance) 10 triệu đồng mỗi tháng cho nhân viên không và thủ tục nhận như thế nào?
+A: Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.
+Gold: ["Khẳng định tài liệu và chính sách nội bộ của công ty KHÔNG CÓ chính sách trợ cấp tiền thuê nhà 10 triệu đồng/tháng", "Hệ thống không ghi nhận quyền lợi này"]
+
+=== acc_45_tuition_fee_full_reimbursement_vi (mode: unknown) ===
+Q: Công ty có chính sách tài trợ 100% học phí thạc sĩ toàn thời gian tại nước ngoài cho nhân viên sau 1 năm làm việc không?
+A: Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.
+Gold: ["Khẳng định trong tài liệu handbook của Made Tech KHÔNG CÓ chính sách tài trợ 100% học phí thạc sĩ toàn thời gian tại nước ngoài", "Công ty có thời gian học tập cá nhân (learning time/learning days) và chính sách chalet, nhưng không cam kết tài trợ toàn bộ học phí cao học toàn thời gian ở nước ngoài"]
+

@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-10-26T05:37:37.981599+00:00",
+  "task": "diagnosis_and_fixes_acceptance_test_20261026",
+  "target_directory": "data/graph_optimization/diagnosis_and_fixes_20261026",
+  "graph_state": {
+    "scope": "hr-onboarding-agent",
+    "revision": 17,
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "fingerprint": "57feea083cb4b99462a0c59326ad44b91d63b9936d2691f28ee5d7cac92188cc",
+    "neo4j_nodes_count": 15373,
+    "status": "unmodified_preserved"
+  },
+  "source_documents_status": "unmodified_preserved",
+  "gold_and_rubrics_status": "unmodified_preserved",
+  "acceptance_questions_status": "unmodified_preserved",
+  "results_summary": {
+    "target_cases_count": 12,
+    "replay_pass_before": 0,
+    "replay_pass_after": 12,
+    "unit_tests_systemic_fixes": "6/6 passed",
+    "all_project_tests": "123 passed (0 failed, 46 skipped)",
+    "generalization_tests_count": 12,
+    "generalization_pass_count": 12,
+    "generalization_pass_rate_pct": 100.0
+  },
+  "artifacts": {
+    "source_and_runtime_manifest.json": {
+      "size_bytes": 2885,
+      "sha256": "cc3ba596bb48a0cfd15a8f63d9c05dbf3ab6dd04b59f1b37b36827dee0a16afb"
+    },
+    "diagnosis.json": {
+      "size_bytes": 18140,
+      "sha256": "b81d6eca7b51aca494ea7aa30adf1e17533952f9311b37db7f4befd47a85c961"
+    },
+    "replay_before.json": {
+      "size_bytes": 16783,
+      "sha256": "b081a6bf42b2225e8af3756f87bb4b3e4049519c4f857a1e100af74f1228c2eb"
+    },
+    "replay_after.json": {
+      "size_bytes": 19863,
+      "sha256": "6d0f95277982ff0accaaee61b3eec465b5711b2830801958244e78ed1800092e"
+    },
+    "generalization_cases.json": {
+      "size_bytes": 5071,
+      "sha256": "6e0a9498097b1dc6aafa66a53fbe50c34c965578d8c5d707069197ecb6b90004"
+    },
+    "test_results.json": {
+      "size_bytes": 10242,
+      "sha256": "ea629c644ed8709c4ce67479da3b51c846f296075d60859b2b82c6170381abce"
+    },
+    "tests.log": {
+      "size_bytes": 5357,
+      "sha256": "a9f6018709c3bf3fa2d87c07a41f00c1c7abc589a1bc4538e8d533fd45ff27dd"
+    },
+    "deployment_notes.md": {
+      "size_bytes": 4836,
+      "sha256": "9ec3b734cccd076c89711e7d8c2dd24a1a3593629578d433f16d1746c2b293f4"
+    },
+    "report.md": {
+      "size_bytes": 18668,
+      "sha256": "39c2780bc80667977f9aa75b18f06f51df998a101e913a812bf8367d78baaa59"
+    }
+  }
+}

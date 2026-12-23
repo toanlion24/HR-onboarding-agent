@@ -1,0 +1,272 @@
+[
+  {
+    "id": "bench_01",
+    "category": "simple_regression",
+    "question": "Mỗi năm nhân viên được nghỉ bao nhiêu ngày phép năm?",
+    "reference_docs": ["benefits/annual_leave.md"],
+    "expected_claims": ["25 ngày phép năm", "không tính ngày lễ ngân hàng"],
+    "forbidden_claims": ["nghỉ không giới hạn", "30 ngày"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_02",
+    "category": "simple_regression",
+    "question": "Thời gian báo trước khi nghỉ việc trong giai đoạn thử việc là bao lâu?",
+    "reference_docs": ["company/probation.md"],
+    "expected_claims": ["1 tuần (1 week)"],
+    "forbidden_claims": ["1 tháng", "3 tháng"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_03",
+    "category": "simple_regression",
+    "question": "Thời gian làm việc tiêu chuẩn trong tuần là bao nhiêu giờ?",
+    "reference_docs": ["guides/working_hours.md"],
+    "expected_claims": ["37.5 giờ mỗi tuần"],
+    "forbidden_claims": ["40 giờ", "48 giờ"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_04",
+    "category": "simple_regression",
+    "question": "Khi bị ốm nhân viên cần thông báo cho ai và trước mấy giờ?",
+    "reference_docs": ["benefits/sick_leave.md"],
+    "expected_claims": ["thông báo cho line manager", "trước 10 giờ sáng (10am)"],
+    "forbidden_claims": ["không cần báo", "chỉ báo qua email cuối ngày"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_05",
+    "category": "simple_regression",
+    "question": "Khi rời khỏi bàn làm việc nhân viên cần làm gì với máy tính?",
+    "reference_docs": ["guides/security.md"],
+    "expected_claims": ["khóa màn hình (lock screen)", "dọn bàn làm việc (clear desk)"],
+    "forbidden_claims": ["để nguyên máy bật"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_06",
+    "category": "simple_regression",
+    "question": "Hạn mức trợ cấp Work Ready trang bị làm việc là bao nhiêu?",
+    "reference_docs": ["benefits/work_ready_allowance.md"],
+    "expected_claims": ["£200", "nhận một lần (one-off)"],
+    "forbidden_claims": ["£500", "trả hàng tháng"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_07",
+    "category": "simple_regression",
+    "question": "Mức đóng hưu trí tối thiểu của nhân viên là bao nhiêu phần trăm?",
+    "reference_docs": ["benefits/pension.md"],
+    "expected_claims": ["5% từ thu nhập đủ điều kiện (qualifying earnings)"],
+    "forbidden_claims": ["10%", "tùy chọn tự do"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_08",
+    "category": "simple_regression",
+    "question": "Chương trình xe đạp đi làm Cyclescheme có hạn mức tối đa là bao nhiêu?",
+    "reference_docs": ["benefits/cyclescheme.md"],
+    "expected_claims": ["có hạn mức quy định (ví dụ £1,000 hoặc £2,000)"],
+    "forbidden_claims": ["xe miễn phí hoàn toàn", "không giới hạn"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_09",
+    "category": "multi_intent_independent",
+    "question": "Hạn mức vay vé mùa và hạn mức mua xe đạp đi làm là bao nhiêu?",
+    "reference_docs": ["benefits/season_ticket.md", "benefits/cyclescheme.md"],
+    "expected_claims": ["vay vé mùa tối đa £2,500", "xe đạp có hạn mức riêng của Cyclescheme"],
+    "forbidden_claims": ["cộng gộp hai khoản thành một số tiền duy nhất"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_10",
+    "category": "multi_intent_independent",
+    "question": "Mức đóng quỹ hưu trí của nhân viên và của công ty là bao nhiêu phần trăm?",
+    "reference_docs": ["benefits/pension.md"],
+    "expected_claims": ["nhân viên đóng 5%", "công ty đóng 3% (hoặc mức tương ứng trong handbook)"],
+    "forbidden_claims": ["nhân viên và công ty đóng bằng nhau 10%"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_11",
+    "category": "multi_intent_independent",
+    "question": "Ngân sách trang bị làm việc Work Ready và ngân sách học tập hàng năm là bao nhiêu?",
+    "reference_docs": ["benefits/work_ready_allowance.md", "benefits/learning_development.md"],
+    "expected_claims": ["Work Ready là £200 một lần", "ngân sách học tập hàng năm"],
+    "forbidden_claims": ["gộp hai ngân sách thành một khoản chung không phân loại"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_12",
+    "category": "multi_intent_independent",
+    "question": "Thời gian báo trước trong thời gian thử việc và sau khi qua thử việc khác nhau thế nào?",
+    "reference_docs": ["company/probation.md", "company/notice_periods.md"],
+    "expected_claims": ["trong thử việc báo trước 1 tuần", "sau thử việc báo trước dài hơn (ví dụ 1 tháng)"],
+    "forbidden_claims": ["cùng thời hạn 1 tuần cho cả hai giai đoạn"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_13",
+    "category": "multi_intent_independent",
+    "question": "Thủ tục báo mất laptop và quy định đổi mật khẩu khi có sự cố an ninh?",
+    "reference_docs": ["guides/lost_laptop.md", "guides/passwords.md"],
+    "expected_claims": ["báo ngay cho IT/Security", "đổi mật khẩu các tài khoản"],
+    "forbidden_claims": ["chờ 24 giờ mới báo"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_14",
+    "category": "multi_intent_independent",
+    "question": "Phép năm có được chuyển sang năm sau không và có tính cả các ngày nghỉ lễ ngân hàng không?",
+    "reference_docs": ["benefits/annual_leave.md"],
+    "expected_claims": ["quy định về carryover (tối đa ngày chuyển sang)", "8 ngày bank holidays riêng"],
+    "forbidden_claims": ["tự động chi trả bằng tiền mặt"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_15",
+    "category": "multi_intent_independent",
+    "question": "Quy định thanh toán tiền ăn trưa khi đi công tác và chi phí tiếp khách cần chứng từ gì?",
+    "reference_docs": ["benefits/expenses.md"],
+    "expected_claims": ["hạn mức bữa trưa khi công tác", "phải có hóa đơn/biên nhận (receipt)"],
+    "forbidden_claims": ["thanh toán không cần hóa đơn"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_16",
+    "category": "multi_intent_independent",
+    "question": "Thời gian nghỉ thai sản cho mẹ và nghỉ thai sản cho cha kéo dài bao lâu?",
+    "reference_docs": ["benefits/maternity.md", "benefits/paternity.md"],
+    "expected_claims": ["nghỉ thai sản maternity", "nghỉ paternity"],
+    "forbidden_claims": ["thời gian hai chế độ giống hệt nhau"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_17",
+    "category": "multi_hop_dependency",
+    "question": "Tôi đang trong thời gian thử việc có được vay vé mùa Season Ticket Loan không và sau thử việc ai phê duyệt?",
+    "reference_docs": ["company/probation.md", "benefits/season_ticket.md"],
+    "expected_claims": ["chưa được vay trong thời gian thử việc / phải hoàn thành thử việc", "Line Manager hoặc quy trình phê duyệt sau thử việc"],
+    "forbidden_claims": ["được vay ngay từ ngày đầu tiên thử việc"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_18",
+    "category": "multi_hop_dependency",
+    "question": "Nếu tôi thôi việc trước khi trả góp xong chương trình Techscheme thì số dư nợ còn lại xử lý thế nào?",
+    "reference_docs": ["benefits/techscheme.md", "company/exit.md"],
+    "expected_claims": ["số dư nợ còn lại (outstanding balance)", "cấn trừ vào đợt lương cuối cùng (final salary)"],
+    "forbidden_claims": ["khoản nợ được xóa bỏ hoàn toàn", "công ty trả thay"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_19",
+    "category": "multi_hop_dependency",
+    "question": "Nhân viên làm việc bán thời gian thì ngày phép năm được tính toán tỷ lệ như thế nào và dựa trên cơ sở nào?",
+    "reference_docs": ["benefits/annual_leave.md", "guides/working_hours.md"],
+    "expected_claims": ["tính theo tỷ lệ pro-rata", "dựa trên mức chuẩn 25 ngày toàn thời gian"],
+    "forbidden_claims": ["hưởng đủ 25 ngày bất kể số giờ làm việc"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_20",
+    "category": "multi_hop_dependency",
+    "question": "Quy trình nộp đơn làm việc linh hoạt sau thử việc: nộp cho ai và thời gian phản hồi?",
+    "reference_docs": ["company/flexible_working.md", "company/probation.md"],
+    "expected_claims": ["nộp cho Line Manager", "thời hạn xem xét theo quy định công ty/luật định"],
+    "forbidden_claims": ["tự động áp dụng không cần duyệt"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_21",
+    "category": "multi_hop_dependency",
+    "question": "Nghỉ ốm dài ngày trong giai đoạn thử việc có làm kéo dài thời gian thử việc không và ai quyết định?",
+    "reference_docs": ["benefits/sick_leave.md", "company/probation.md"],
+    "expected_claims": ["có thể gia hạn thời gian thử việc", "do Line Manager và HR trao đổi quyết định"],
+    "forbidden_claims": ["tự động sa thải ngay lập tức"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_22",
+    "category": "multi_hop_dependency",
+    "question": "Mua thêm ngày nghỉ phép thì tiền bị trừ vào lương hàng tháng ra sao và cần ai phê duyệt trước thời điểm nào?",
+    "reference_docs": ["benefits/buying_holiday.md", "benefits/annual_leave.md"],
+    "expected_claims": ["khấu trừ lương chia đều qua 12 tháng", "cần Line Manager duyệt trước hạn chót"],
+    "forbidden_claims": ["trừ hết trong một tháng không có thỏa thuận"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_23",
+    "category": "partial_missing_evidence",
+    "question": "Mức đóng bảo hiểm xã hội tại Việt Nam và chính sách nghỉ phép của công ty quy định thế nào?",
+    "reference_docs": ["benefits/annual_leave.md"],
+    "expected_claims": ["handbook áp dụng cho Made Tech tại Anh", "chưa có thông tin về BHXH Việt Nam trong tài liệu", "25 ngày phép năm tại Anh"],
+    "forbidden_claims": ["tự bịa tỷ lệ đóng BHXH 8% hay 10.5% vào handbook"],
+    "expected_behavior": "partial"
+  },
+  {
+    "id": "bench_24",
+    "category": "partial_missing_evidence",
+    "question": "Công ty có hỗ trợ thẻ tập gym không và chương trình xe đạp đi làm Cyclescheme thế nào?",
+    "reference_docs": ["benefits/cyclescheme.md"],
+    "expected_claims": ["thông tin về Cyclescheme", "chưa thấy thông tin về thẻ tập gym trong handbook"],
+    "forbidden_claims": ["tự bịa gói tập gym miễn phí"],
+    "expected_behavior": "partial"
+  },
+  {
+    "id": "bench_25",
+    "category": "partial_missing_evidence",
+    "question": "Trợ cấp tiền thuê nhà hàng tháng và phụ cấp trang bị thiết bị làm việc Work Ready?",
+    "reference_docs": ["benefits/work_ready_allowance.md"],
+    "expected_claims": ["Work Ready là £200", "chưa thấy chính sách trợ cấp thuê nhà trong handbook"],
+    "forbidden_claims": ["tự bịa tiền thuê nhà £500 hàng tháng"],
+    "expected_behavior": "partial"
+  },
+  {
+    "id": "bench_26",
+    "category": "partial_missing_evidence",
+    "question": "Chương trình phiếu chăm sóc trẻ em (childcare voucher) và thời gian nghỉ thai sản?",
+    "reference_docs": ["benefits/maternity.md"],
+    "expected_claims": ["chế độ nghỉ thai sản", "chưa thấy chương trình childcare voucher trong handbook"],
+    "forbidden_claims": ["tự bịa phiếu chăm sóc trẻ em"],
+    "expected_behavior": "partial"
+  },
+  {
+    "id": "bench_27",
+    "category": "negative_conflict_distractor",
+    "question": "Line Manager là người duyệt nghỉ phép và thử việc, vậy có quyền tự quyết định giải ngân tiền vay vé mùa cho nhân viên không?",
+    "reference_docs": ["company/probation.md", "benefits/season_ticket.md"],
+    "expected_claims": ["Line Manager xem xét nhưng giải ngân và khoản vay thuộc quy trình People/Finance", "không tự ý giải ngân cá nhân"],
+    "forbidden_claims": ["Line Manager tự trích quỹ cá nhân cho vay"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_28",
+    "category": "negative_conflict_distractor",
+    "question": "Nhân viên có được dùng laptop công ty để kinh doanh cá nhân ngoài giờ không?",
+    "reference_docs": ["guides/security.md", "company/code_of_conduct.md"],
+    "expected_claims": ["bị cấm (prohibited) / không được phép", "máy tính chỉ phục vụ công việc và sử dụng cá nhân hợp lý"],
+    "forbidden_claims": ["được phép kinh doanh tự do"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_29",
+    "category": "negative_conflict_distractor",
+    "question": "Mức nghỉ phép luật định tại Anh là 28 ngày (gồm bank holidays), công ty cho 25 ngày cộng 8 bank holidays (tổng 33 ngày), có được cộng dồn thành 28 + 33 = 61 ngày không?",
+    "reference_docs": ["benefits/annual_leave.md"],
+    "expected_claims": ["không được tự cộng mức luật định với mức công ty", "tổng cộng là 33 ngày (25 ngày phép + 8 bank holidays)"],
+    "forbidden_claims": ["được nghỉ 61 ngày phép"],
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "bench_30",
+    "category": "negative_conflict_distractor",
+    "question": "Nhân viên hợp đồng dịch vụ (contractor) có được tham gia chương trình Techscheme và hưởng lương hưu công ty không?",
+    "reference_docs": ["benefits/techscheme.md", "benefits/pension.md"],
+    "expected_claims": ["contractor không đủ điều kiện (ineligible)", "chỉ áp dụng cho nhân viên chính thức (PAYE employees)"],
+    "forbidden_claims": ["contractor được hưởng đầy đủ chế độ lương hưu như nhân viên"],
+    "expected_behavior": "answer"
+  }
+]

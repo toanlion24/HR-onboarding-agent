@@ -1,0 +1,31 @@
+{
+  "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+  "sources": [],
+  "retrieval": {
+    "strategy": "graph",
+    "best_score": 0.0,
+    "used_context": false,
+    "graph_facts": [],
+    "execution_ms": 1236.68,
+    "answer_trace": {
+      "context": {
+        "included_citation_ids": [],
+        "budget_omitted_citation_ids": [],
+        "irrelevant_citation_ids": [],
+        "context_chars": 0,
+        "max_chars": 20000,
+        "chunks": 0,
+        "neighbours": {
+          "added": [],
+          "neighbour_limit": 6
+        }
+      },
+      "fallback_reason": "no_relevant_context",
+      "model_called": false
+    },
+    "dialogue_resolution": {
+      "status": "invalid_resolution",
+      "error_type": "ValueError"
+    }
+  }
+}

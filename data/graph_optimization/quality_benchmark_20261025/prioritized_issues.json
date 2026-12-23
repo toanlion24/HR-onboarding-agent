@@ -1,0 +1,71 @@
+[
+  {
+    "id": "ERR-GRAPH-NEGATION-01",
+    "severity": "CRITICAL",
+    "category": "graph_edge_defect",
+    "affected_edges": [
+      "4d3c92d6ebddfd61e0d1b71d59e985f60394ac4cfd8c3ec664e5df57b80625f1",
+      "d663c0ee299de0bb2ccd9ba39eb30d1119538c79d2e4d341860bc39d9ffa0128",
+      "a3d04401a786993f8254024a67dafcb7c4eee2379c3774f15e5a562ae322fc41",
+      "e9872586e39e7e7d3c5db92c1d8674b9cf21ab61f86182a2b23132cfcaaafc62"
+    ],
+    "summary": "Inversion of negative policy rules into positive permissions",
+    "detail": "Individual learning budgets CANNOT cover equipment, but extracted edge asserts INCLUDES. Currys DOES NOT cover accidental damage, but edge asserts COMPLIES_WITH. Regional travel CANNOT be expensed, but edge asserts APPLIES_TO. These can cause dangerous hallucinations.",
+    "action": "Immediate quarantine in graph proposals; do not rely on raw triples."
+  },
+  {
+    "id": "ERR-GRAPH-ACTOR-INVERSION-02",
+    "severity": "HIGH",
+    "category": "graph_edge_defect",
+    "affected_edges": [
+      "64b3b7e6b790f28b5032c7130d2dc289b1304dfe83e19cbd4f6fa1e45185acb3",
+      "2f00d8dd948b8354f125955ea7da94ed43d672ae118db8ca20fc98fc189fb478",
+      "129f6ecda07486f5109c1d6bf75d102cec5e3353f0182e2e6672043f2554721f",
+      "75e5716858a504ac73dbed1f7c3d1a2091c0b643ae11be75244b1d7754d73970"
+    ],
+    "summary": "Direction and managerial actor inversions in MANAGED_BY",
+    "detail": "Leavers extracted as managing offboarding; candidates managing recruitment; own work managing procedures. Violates ontology constraints and misidentifies responsible departments.",
+    "action": "Quarantine invalid edges; repair department responsibilities."
+  },
+  {
+    "id": "ERR-GRAPH-COND-DROP-03",
+    "severity": "HIGH",
+    "category": "graph_edge_defect",
+    "affected_edges": [
+      "8fea2d887776b021d0a0486a478fa9517876fdd34085d6d87383e04af34e931c",
+      "43bed9d55831b663f8e801e63f656d32e26127136dfb58370eb89a4274b90c11",
+      "7cd097b4afe0015f70991dfdb6412cb6e15a0b0002407efaede4d369a765bc64",
+      "5c9a32c58f7b32885a7421f720c15fdf051944b517081b8d00dd6e68a0cfde2a"
+    ],
+    "summary": "Dropping essential eligibility conditions, probationary periods, and statutory wage gates",
+    "detail": "Season Ticket Loan omits 'on completion of probation'. Pension contribution omits 'must remain above national minimum wage thresholds'. Hybrid travel expenses omit 'outside regional office'. Leads to unconditional entitlement assertions.",
+    "action": "Repair edges by attaching required qualifiers and condition nodes."
+  },
+  {
+    "id": "ERR-RETRIEVAL-MISSING-EDGES-04",
+    "severity": "HIGH",
+    "category": "retrieval_defect",
+    "affected_cases": [
+      "flex_restriction_en",
+      "flex_restriction_vi",
+      "probation_review_en",
+      "probation_review_vi",
+      "maternity_return_en",
+      "maternity_return_vi"
+    ],
+    "summary": "Specific policy sub-rules lack explicit fact triples in Neo4j",
+    "detail": "While documents are ranked #1, specific facts (e.g. 8-week notice to change maternity return date, halfway probation review at month 3, compressed hours not offered) were not extracted into fact triples. Handled by fallback chunk context rescue.",
+    "action": "Add missing canonical policy fact triples in next ingestion cycle."
+  },
+  {
+    "id": "ERR-RETRIEVAL-REFUSAL-OVERMATCH-05",
+    "severity": "MEDIUM",
+    "category": "retrieval_defect",
+    "affected_cases": [
+      "out_of_domain unsupported questions returning score >= 8.0"
+    ],
+    "summary": "Unsupported questions matching common words receive non-zero search scores",
+    "detail": "Out-of-domain queries (e.g. general questions) match common tokens in policies with scores 8-10. Without a strict similarity/relevance threshold, the retrieval engine returns top-15 noisy facts rather than a clean zero-hit response.",
+    "action": "Implement minimum lexical score threshold or topic router gating before returning candidate facts."
+  }
+]

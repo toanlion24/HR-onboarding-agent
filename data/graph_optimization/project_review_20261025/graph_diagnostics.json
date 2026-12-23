@@ -1,0 +1,141 @@
+{
+  "counts": {
+    "Document": 173,
+    "Chunk": 1532,
+    "Entity": 6431,
+    "Fact": 6728
+  },
+  "chunks_without_facts": 319,
+  "documents_without_facts": 0,
+  "ontology_guard_violations": {
+    "invalid_domain:ELIGIBLE_FOR": 46,
+    "invalid_range:ELIGIBLE_FOR": 82,
+    "self_loop": 11,
+    "invalid_domain:LOCATED_AT": 119,
+    "invalid_range:LOCATED_AT": 254,
+    "invalid_range:HAS_LIMIT": 14,
+    "sequence_not_explicit": 41,
+    "invalid_domain:HAS_STEP": 283,
+    "invalid_range:HAS_STEP": 46,
+    "invalid_domain:NEXT_STEP": 3,
+    "invalid_range:NEXT_STEP": 1,
+    "invalid_range:MANAGED_BY": 23,
+    "invalid_range:HAS_AMOUNT": 6,
+    "grade_is_not_amount": 8
+  },
+  "example_grade_amounts": [
+    {
+      "chunk_index": 1,
+      "target_entity_id": "af7e9e37a77cc121b2b1a7a70c4854e3b6a79b292f256985e4e613ce9ccf609a",
+      "fact_id": "32ddb1389fa549dbd305aa7102e64b9625f6494ac7bff1abfd19126fca648225",
+      "evidence": "- Grade: 8",
+      "citation": "section Associate Designer",
+      "qualifiers": "{}",
+      "document_id": "b6316ba96557b3bde555e9695749df6319ae9d24d5ef23617f569b93a2395886",
+      "version": "1.0",
+      "target_node": "Grade: 8",
+      "chunk_id": "62e46d2fa130cdae247619f38eb8f59d5cb15545912ea05566d3df963868b04d",
+      "relation": "HAS_AMOUNT",
+      "source_doc": "roles/associate_designer.md",
+      "updated_at": "2026-10-15T11:17:17.169299+00:00",
+      "source_node": "Associate Designer",
+      "scope": "hr-onboarding-agent",
+      "source_entity_id": "54965cfa142ad6b9dbe11b3e02f152103cc1b03c0188c304d5a5e65662e4bbd7",
+      "id": 4625,
+      "department": "HR",
+      "status": "approved"
+    },
+    {
+      "chunk_index": 6,
+      "target_entity_id": "7f83ae2f3ff46943b474ffe042198b9d0cd8923d7a315840e40f705376aae0fe",
+      "fact_id": "1ae4d514631ff7a159dc4fb648006d9ab4cedaf7626bb016885b653a09ab59c8",
+      "evidence": "The Delivery Director role is part of the Capabilities Leadership Team and is currently graded at SFIA Level 6. In addition to this, the below competencies and behaviours will be expected:",
+      "citation": "section Competencies & Experience",
+      "qualifiers": "{\"source_passage\": \"The Delivery Director role is part of the Capabilities Leadership Team and is currently graded at SFIA Level 6. In addition to this, the below competencies and behaviours will be expected:\"}",
+      "document_id": "3d867dd434b1ca6d8ebd82809f96cf4c22560fc3fe01a48cff55f8ff46e5df7e",
+      "version": "1.0",
+      "target_node": "SFIA Level 6",
+      "chunk_id": "aac04b69f3f9b72b643a357203f50ca1404c1ea27d81b59cefa0a8dba9b1afa2",
+      "relation": "HAS_AMOUNT",
+      "source_doc": "roles/delivery_director.md",
+      "updated_at": "2026-10-15T11:17:17.879033+00:00",
+      "source_node": "Delivery Director",
+      "scope": "hr-onboarding-agent",
+      "source_entity_id": "6b4b93a73e10010f999120514fc267f2442779f26069b7bd9232016e775be95f",
+      "id": 4773,
+      "department": "HR",
+      "status": "approved"
+    },
+    {
+      "chunk_index": 1,
+      "target_entity_id": "a1330dfacdb73d1b22622282bf0969cda2b14d1d4d2de9430b07f8027bd118c1",
+      "fact_id": "87823e45fadbedc9dd02565850374b3d663397e0cde7746cc8fef383d01527ae",
+      "evidence": "Grade: 11",
+      "citation": "section Lead Content Designer",
+      "qualifiers": "{\"unit\": \"Grade\"}",
+      "document_id": "d2db5cb7ac5d685ba9be5e796553cd689f553803f8eebdb17f4dde08755b4a68",
+      "version": "1.0",
+      "target_node": "11",
+      "chunk_id": "7c2b2cbf2a176bc62580b982f7cf922b2d7da38e3bd3e7058c14a8f91b4731fa",
+      "relation": "HAS_AMOUNT",
+      "source_doc": "roles/lead_content_designer.md",
+      "updated_at": "2026-10-15T11:17:20.221686+00:00",
+      "source_node": "Lead Content Designer",
+      "scope": "hr-onboarding-agent",
+      "source_entity_id": "45a0c2de03c79141d77eb4d41faba26c9d6167d3ddeaeefca7f8312a942fb768",
+      "id": 5167,
+      "department": "HR",
+      "status": "approved"
+    },
+    {
+      "chunk_index": 1,
+      "target_entity_id": "3d6a35e98fa0142c843d37df349f62e020c93f37016a589703f80d6313d18113",
+      "fact_id": "8ee3a79570c3920554d238f50f35890470175190dfa0d32f18b4acac1426bdd3",
+      "evidence": "- Grade: 11",
+      "citation": "section Lead Designer",
+      "qualifiers": "{\"unit\": \"Grade\"}",
+      "document_id": "61d480d93056657d782d74d54af64aff55bf0e4dbe5101cb87420a30b0e78f95",
+      "version": "1.0",
+      "target_node": "11",
+      "chunk_id": "c8ba969774842493617c3130c70db093e378948210854d0da8606ca5e0bc1ee0",
+      "relation": "HAS_AMOUNT",
+      "source_doc": "roles/lead_designer.md",
+      "updated_at": "2026-10-15T11:17:21.501167+00:00",
+      "source_node": "Lead Designer",
+      "scope": "hr-onboarding-agent",
+      "source_entity_id": "3db520b750eb108d8fae83a36f29cd161c7cf0b14d85c104815632ef07b6b2d3",
+      "id": 5382,
+      "department": "HR",
+      "status": "approved"
+    }
+  ],
+  "documents_missing_country": 173,
+  "zero_fact_chunk_examples": [
+    {
+      "source": "roles/mid_designer.md",
+      "chunk_index": 5,
+      "content": "## Practice\n\n- Knows how to turn team conversations and research into drawings and prototypes to create a shared understanding of problems to solve and ideas to test\n- Make things real by caring about content and interaction design enough to make sure everyone can use public services\n- Make public s"
+    },
+    {
+      "source": "guides/hiring/rationale.md",
+      "chunk_index": 1,
+      "content": "# Rationale\n\nWe believe that our hiring process should be fair and repeatable. What do we mean by this?"
+    },
+    {
+      "source": "guides/equality-diversity-and-inclusion/policy.md",
+      "chunk_index": 4,
+      "content": "## Diversity and equal opportunities\n\nThis is a broader concept that builds upon the progress made through equal opportunities. Everyone is different and diversity means recognising, respecting and valuing the differences we each bring to work.\n\nEqual opportunities and diversity work together by ide"
+    },
+    {
+      "source": "roles/sfia (legacy)/lead_content_designer.md",
+      "chunk_index": 11,
+      "content": "anisation and shows the need for closely coordination between teams\n- Working with designer to turn a new government policy into a prototypes to test with users\n\n---"
+    },
+    {
+      "source": "roles/sfia (legacy)/team_assistant.md",
+      "chunk_index": 1,
+      "content": "# SFIA Role Guidance: Team Assistant\n\n[SFIA Level 2: Follow](https://sfia-online.org/en/sfia-7/responsibilities/level-2)\n\n[next &raquo;](junior_delivery_manager.md)"
+    }
+  ],
+  "records_flagged_by_current_ontology_guard": 756
+}

@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-10-26T07:18:00Z",
+  "pre_restart": {
+    "container_id": "1ae3143e140f85b8da2cdc8826a64dad0fed61395bb452e3c9e7c7d093d86e01",
+    "container_name": "/hr-graph-agent",
+    "image_id": "sha256:6d1d73bbbbee5179c3015bef3016f3191d0c640a48cf38f5b0b548c7d7efc410",
+    "started_at": "2026-10-26T06:27:51.776520654Z",
+    "git_commit": "e10d07d3b6e2d993963a86b6ab87340e54df9d74",
+    "test_suite_before": {
+      "total": 132,
+      "passed": 86,
+      "skipped": 46,
+      "failed": 0,
+      "duration_seconds": 28.373,
+      "status": "OK"
+    },
+    "modified_files": {
+      "app/rag/answer_checks.py": "f2c2f0fc8a1704d71b9eb68e056cfae25f1b0aa6cb7c8878941104062682b419",
+      "app/rag/evidence_selection.py": "f7ba7e8e2f84f332ec5a0c153aae57dbe86db6ee5f8568911fe242500b27bb27",
+      "app/rag/service.py": "845539870f486bdd2c13a41d7ca11d013773f58cd49aa7a8bfa0fffacb61979d",
+      "tests/test_evidence_selection.py": "a3621496a218ee0ab3a71bba362c25a586eebfd46fd4e46491e8c57cecf9cae2"
+    }
+  },
+  "rollback_strategy": {
+    "status": "Documented and ready",
+    "method": "Pre-fix code hashes are tracked in data/graph_optimization/acceptance_rerun_20261026_codex/frozen_manifest.json (answer_checks.py: cc856d7d15ba68cbaf14a72233a20a1d82aef46ebc9278254f06a512308f1f9f, service.py: bd0dcf65d5e903849ac72a7a47a279714f572a2a51806eef46bbc99510347815). Rollback requires deleting app/rag/evidence_selection.py, reverting answer_checks.py and service.py to pre-fix hashes from git/codex baseline, and restarting hr-agent via docker compose."
+  },
+  "restart_action": {
+    "command": "docker compose restart hr-agent",
+    "executed_at": "2026-10-26T07:16:10Z"
+  },
+  "post_restart": {
+    "container_id": "1ae3143e140f85b8da2cdc8826a64dad0fed61395bb452e3c9e7c7d093d86e01",
+    "started_at": "2026-10-26T07:16:12.15107695Z",
+    "health_check": {
+      "status": "healthy",
+      "retrieval_strategy": "graph",
+      "graph_store": "neo4j",
+      "neo4j_role": "primary",
+      "graph_scope": "hr-onboarding-agent",
+      "graph_revision": 17,
+      "model": "gemini-3.5-flash-lite",
+      "fallback_model": "openai/gpt-oss-120b",
+      "search_engine": "graph-neo4j-ranked-v4"
+    },
+    "startup_log": "INFO: Application startup complete. Uvicorn running on http://0.0.0.0:8060",
+    "container_code_parity": {
+      "verified": true,
+      "method": "docker exec python sha256 comparison against host",
+      "parity": "100%"
+    }
+  }
+}

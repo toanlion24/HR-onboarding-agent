@@ -1,0 +1,152 @@
+[
+  {
+    "id": "comparison_20261215_bp_screening_en",
+    "topic": "bp_screening",
+    "language": "en",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "Before I join, which organisation sends the online screening form?",
+    "expected_answer": "CBS Screening gửi biểu mẫu trực tuyến; công ty hỗ trợ quá trình.",
+    "document": "guides/onboarding.md",
+    "source_quote": "We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.",
+    "evidence_terms": [
+      "CBS Screening"
+    ],
+    "gold_evidence": [
+      {
+        "document": "guides/onboarding.md",
+        "source_quote": "We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.",
+        "evidence_terms": [
+          "CBS Screening"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning",
+    "fixture": "tests\\fixtures\\rag_comparison_holdout_20261215.json"
+  },
+  {
+    "id": "comparison_20261215_bp_screening_vi",
+    "topic": "bp_screening",
+    "language": "vi",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "Trước khi gia nhập, đơn vị nào gửi biểu mẫu kiểm tra lý lịch trực tuyến?",
+    "expected_answer": "CBS Screening gửi biểu mẫu trực tuyến; công ty hỗ trợ quá trình.",
+    "document": "guides/onboarding.md",
+    "source_quote": "We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.",
+    "evidence_terms": [
+      "CBS Screening"
+    ],
+    "gold_evidence": [
+      {
+        "document": "guides/onboarding.md",
+        "source_quote": "We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.",
+        "evidence_terms": [
+          "CBS Screening"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning",
+    "fixture": "tests\\fixtures\\rag_comparison_holdout_20261215.json"
+  },
+  {
+    "id": "comparison_20261215_compressed_week_en",
+    "topic": "compressed_week",
+    "language": "en",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "Does flexible working let me compress the full working week into fewer days without reducing hours?",
+    "expected_answer": "Chỉ hỗ trợ giảm giờ, không hỗ trợ nén giờ hoặc annualised hours.",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+    "evidence_terms": [
+      "not compressed hours"
+    ],
+    "gold_evidence": [
+      {
+        "document": "benefits/flexible_working.md",
+        "source_quote": "We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+        "evidence_terms": [
+          "not compressed hours"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning",
+    "fixture": "tests\\fixtures\\rag_comparison_holdout_20261215.json"
+  },
+  {
+    "id": "comparison_20261215_compressed_week_vi",
+    "topic": "compressed_week",
+    "language": "vi",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "Chính sách flexible working có cho dồn đủ giờ của cả tuần vào ít ngày hơn không?",
+    "expected_answer": "Chỉ hỗ trợ giảm giờ, không hỗ trợ nén giờ hoặc annualised hours.",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+    "evidence_terms": [
+      "not compressed hours"
+    ],
+    "gold_evidence": [
+      {
+        "document": "benefits/flexible_working.md",
+        "source_quote": "We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+        "evidence_terms": [
+          "not compressed hours"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning",
+    "fixture": "tests\\fixtures\\rag_comparison_holdout_20261215.json"
+  },
+  {
+    "id": "comparison_20261215_password_biometrics_en",
+    "topic": "password_biometrics",
+    "language": "en",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "May I unlock 1Password using biometrics and use its Chrome extension?",
+    "expected_answer": "Cho phép sinh trắc học và tiện ích Google Chrome.",
+    "document": "guides/security/password_policy.md",
+    "source_quote": "Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+    "evidence_terms": [
+      "Biometrics"
+    ],
+    "gold_evidence": [
+      {
+        "document": "guides/security/password_policy.md",
+        "source_quote": "Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "evidence_terms": [
+          "Biometrics"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning",
+    "fixture": "tests\\fixtures\\rag_comparison_holdout_20261215.json"
+  },
+  {
+    "id": "comparison_20261215_password_biometrics_vi",
+    "topic": "password_biometrics",
+    "language": "vi",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "Tôi có thể mở 1Password bằng sinh trắc học và dùng tiện ích Chrome không?",
+    "expected_answer": "Cho phép sinh trắc học và tiện ích Google Chrome.",
+    "document": "guides/security/password_policy.md",
+    "source_quote": "Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+    "evidence_terms": [
+      "Biometrics"
+    ],
+    "gold_evidence": [
+      {
+        "document": "guides/security/password_policy.md",
+        "source_quote": "Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "evidence_terms": [
+          "Biometrics"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning",
+    "fixture": "tests\\fixtures\\rag_comparison_holdout_20261215.json"
+  }
+]

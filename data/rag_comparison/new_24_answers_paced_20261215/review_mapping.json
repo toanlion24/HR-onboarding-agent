@@ -1,0 +1,242 @@
+[
+  {
+    "review_id": "review-0001",
+    "case_id": "comparison_20261215_probation_midpoint_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0002",
+    "case_id": "comparison_20261215_probation_midpoint_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0003",
+    "case_id": "comparison_20261215_quarter_profit_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0004",
+    "case_id": "comparison_20261215_bp_screening_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0005",
+    "case_id": "comparison_20261215_personal_balance_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0006",
+    "case_id": "comparison_20261215_probation_midpoint_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0007",
+    "case_id": "comparison_20261215_abroad_account_security_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0008",
+    "case_id": "comparison_20261215_password_biometrics_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0009",
+    "case_id": "comparison_20261215_abroad_account_security_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0010",
+    "case_id": "comparison_20261215_client_laptop_abroad_loss_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0011",
+    "case_id": "comparison_20261215_client_laptop_abroad_loss_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0012",
+    "case_id": "comparison_20261215_password_biometrics_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0013",
+    "case_id": "comparison_20261215_assigned_manager_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0014",
+    "case_id": "comparison_20261215_compressed_week_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0015",
+    "case_id": "comparison_20261215_reduced_hours_benefits_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0016",
+    "case_id": "comparison_20261215_bp_screening_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0017",
+    "case_id": "comparison_20261215_client_laptop_abroad_loss_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0018",
+    "case_id": "comparison_20261215_quarter_profit_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0019",
+    "case_id": "comparison_20261215_personal_balance_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0020",
+    "case_id": "comparison_20261215_personal_balance_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0021",
+    "case_id": "comparison_20261215_bp_screening_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0022",
+    "case_id": "comparison_20261215_assigned_manager_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0023",
+    "case_id": "comparison_20261215_assigned_manager_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0024",
+    "case_id": "comparison_20261215_current_otp_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0025",
+    "case_id": "comparison_20261215_joining_and_feedback_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0026",
+    "case_id": "comparison_20261215_password_biometrics_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0027",
+    "case_id": "comparison_20261215_joining_and_feedback_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0028",
+    "case_id": "comparison_20261215_reduced_hours_benefits_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0029",
+    "case_id": "comparison_20261215_abroad_account_security_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0030",
+    "case_id": "comparison_20261215_quarter_profit_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0031",
+    "case_id": "comparison_20261215_quarter_profit_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0032",
+    "case_id": "comparison_20261215_current_otp_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0033",
+    "case_id": "comparison_20261215_current_otp_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0034",
+    "case_id": "comparison_20261215_compressed_week_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0035",
+    "case_id": "comparison_20261215_personal_balance_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0036",
+    "case_id": "comparison_20261215_client_laptop_abroad_loss_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0037",
+    "case_id": "comparison_20261215_bp_screening_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0038",
+    "case_id": "comparison_20261215_joining_and_feedback_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0039",
+    "case_id": "comparison_20261215_assigned_manager_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0040",
+    "case_id": "comparison_20261215_reduced_hours_benefits_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0041",
+    "case_id": "comparison_20261215_current_otp_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0042",
+    "case_id": "comparison_20261215_abroad_account_security_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0043",
+    "case_id": "comparison_20261215_compressed_week_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0044",
+    "case_id": "comparison_20261215_compressed_week_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0045",
+    "case_id": "comparison_20261215_reduced_hours_benefits_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0046",
+    "case_id": "comparison_20261215_probation_midpoint_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0047",
+    "case_id": "comparison_20261215_password_biometrics_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0048",
+    "case_id": "comparison_20261215_joining_and_feedback_en",
+    "mode": "graphrag"
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "unrelated_approval_accepted": true,
+  "mixed_policy_evidence_stops_as_covered": true,
+  "document_passage_used_as_bridge": true,
+  "configured_bfs_1500ms_effective_deadline_ms": 30000.0,
+  "direct_single_requirement_cases_bypassing_bfs_in_service": 33,
+  "candidate_cases": 60,
+  "candidate_depth_2_cases": 0,
+  "candidate_cases_consuming_4_adjacency_calls": 60,
+  "empty_gold_cases_automatically_scored_perfect": [
+    "trap_03",
+    "trap_08"
+  ],
+  "gold_answer_in_query_examples": [
+    {
+      "id": "dir_01",
+      "question": "Mỗi năm nhân viên có bao nhiêu ngày nghỉ phép năm?",
+      "frozen_plan": {
+        "plan_mode": "direct",
+        "requirements": [
+          {
+            "id": "r1",
+            "query": "taking holiday annual leave 38 days",
+            "depends_on": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "dir_03",
+      "question": "How much notice is required for taking 1 day of holiday?",
+      "frozen_plan": {
+        "plan_mode": "direct",
+        "requirements": [
+          {
+            "id": "r1",
+            "query": "holiday notice 1 day 3 days notice",
+            "depends_on": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "dir_04",
+      "question": "What is the budget for the Work Ready allowance?",
+      "frozen_plan": {
+        "plan_mode": "direct",
+        "requirements": [
+          {
+            "id": "r1",
+            "query": "Work Ready allowance £250 budget",
+            "depends_on": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "vi_09",
+      "question": "Thời gian khấu trừ lương cho gói TechScheme kéo dài trong bao nhiêu tháng?",
+      "frozen_plan": {
+        "plan_mode": "direct",
+        "requirements": [
+          {
+            "id": "r1",
+            "query": "TechScheme repay 12 months salary",
+            "depends_on": []
+          }
+        ]
+      }
+    }
+  ],
+  "snapshot_adapter_returns_facts_after_all_documents_made_draft_in_memory": {
+    "before_count": 1,
+    "after_count": 1
+  }
+}

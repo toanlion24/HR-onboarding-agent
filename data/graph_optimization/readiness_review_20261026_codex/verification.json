@@ -1,0 +1,58 @@
+{
+  "review_mode": "read_only_no_live_llm",
+  "tests": {
+    "total": 146,
+    "passed": 100,
+    "skipped": 46,
+    "failed": 0,
+    "ui_passed": 2
+  },
+  "retrieval": {
+    "supported": 98,
+    "doc_hit_at_15": 97,
+    "evidence_hit_at_15": 84,
+    "quote_in_context": 96,
+    "graph_unchanged": true
+  },
+  "readiness": "not_passed_against_pinned_acceptance_criteria",
+  "code_sha256": {
+    "app\\config.py": "9b10e658a52ced43c2f148dd8caf751adee956ee9cbae20cfe5d98d91eb9ee65",
+    "app\\main.py": "4726f324d042d511139f09405f3aa4d4d3b370f01bc221423363982e90802b55",
+    "app\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "app\\rag\\aliases.py": "263f4ff0a6b9217705b0b50fcbdbaa19c533804e6db4312a1b294d8706471b47",
+    "app\\rag\\answer_checks.py": "f2c2f0fc8a1704d71b9eb68e056cfae25f1b0aa6cb7c8878941104062682b419",
+    "app\\rag\\chat_routes.py": "4378de18b09633c5096320f71d453e31d0fa442f19db9079e608586e8b0983a3",
+    "app\\rag\\conversation.py": "42316795395fde2d6c393fdc634fd85ea73bd7245446be1a07c4e6a8194267c9",
+    "app\\rag\\evidence.py": "3a0848017a5fb7a319f1fbfda9505f4c202812ad7dfee419f4ac1832ac4d0d60",
+    "app\\rag\\evidence_selection.py": "f7ba7e8e2f84f332ec5a0c153aae57dbe86db6ee5f8568911fe242500b27bb27",
+    "app\\rag\\graph_schema.py": "ba6d7ae3cf902ad87910261f8ee67592cfd349ad21c9fb7fcee00d4207b07086",
+    "app\\rag\\graph_search.py": "2fd9fa15bb52d646ecd3972087b0df074798afa7a33022dc618f0d994bfa2c77",
+    "app\\rag\\ingestion.py": "2c9c7fc38edba83585b80a32d98a67bf6e34fe913c170c47a8fdaa2ad3cf9e1d",
+    "app\\rag\\jobs.py": "579776a920b61a606630904d63fd410e511425cb5d9cb59212b7274143e6508d",
+    "app\\rag\\llm_gateway.py": "42b809bd866881943f0d30ffd52e6df853defcbaa878f7f4ba4dffdfed31695d",
+    "app\\rag\\llm_options.py": "61836103d74a7c1515d09a1db4218d8590c0063b1af56a07efbc89e99337ce27",
+    "app\\rag\\loaders.py": "2724a30e2aab9150dd2160cb312af2d1b2163d54a0e2ab5dae60bc762f2b467a",
+    "app\\rag\\models.py": "62e468c40f216f4c2fb21a3daac96d78bd33b396375cfaa87b2f2f4a98b99cd6",
+    "app\\rag\\neo4j_store.py": "397ae1d535cf76921d8fae6790b00eeb3e705ba23d6e4bb9d94cbe2e9ae68433",
+    "app\\rag\\node_metadata.py": "a03c488d5579a056ad2b5bf51229cb82c1957e6984da17696996a6139f280e52",
+    "app\\rag\\ontology.py": "7d1061e1e7c081e4ce82ee377aba9e956e9a4b10b1878459458d7e736528f556",
+    "app\\rag\\passages.py": "0a0fe7352b342e133c041dba84e11a067a736c0f460386489c6606fef8b78bd6",
+    "app\\rag\\prompts.py": "924218c28c18faf114deae34ecb7ea56f82bebc5a357eae6d9b7c085a5c9d986",
+    "app\\rag\\query_guidance.py": "29c10a9fac852610b494c9606c753a8e240e55f5f8bafaec77be9fe32d624675",
+    "app\\rag\\retrievers.py": "7d8fbc98b6d424f5fc35311f0df6a0082a1b8f9a614c1078f5b1abdada3da98b",
+    "app\\rag\\service.py": "11ec5d67b8f660800b55ea7a16925f465482bed35fe982fcec2b886ac34b33e4",
+    "app\\rag\\topics.py": "b9b9680fe7f256be5b06b2393cf8b05d06d7e35f9667aea36c816d549c0ef559",
+    "app\\rag\\__init__.py": "1775bcd8872cc75e073d5e7913d97a1d21570f154fd87b89cc4ede99cd414760",
+    "app\\static\\app.js": "0632d50ed5268b253ef6259b5371e90af01954bfefe58398be77f1fd7fd304cd",
+    "app\\static\\index.html": "c6417a67d3ab1daf7759b8d31f847adf74f7ab5fc8022e59dbad07c644eeb15e"
+  },
+  "artifacts_sha256": {
+    "frontend_tests.log": "484f8aacadaf6fe94dae3d86df631887286d96e3b448af94093035572e02fced",
+    "graph_checks.json": "ef12dc8563c22a69b62f6be8a56ec577a93dfd99cc47fdffa57555e4aba6b1b2",
+    "probes.json": "c7bce6528874843dee4831773d6b7e478427ea0d3e9c907930826899bda0e985",
+    "probes.py": "8af36016ee0b91ea3c258fd001cfa5b35e53258f3dc5098507a275df4ca1c695",
+    "report.md": "644281295d01c9f720a914c6b293e9a6a54cd4d50d021d081427f0c6888c26d8",
+    "retrieval.json": "94ff9750be1e254aea5b6a4362764768076daee3126349702f33a08a2d13b01d",
+    "tests.log": "6bda83341c3f01d3e20d0c24a687fc547bbc3fa8b65ca9a5a65d6886e436e939"
+  }
+}

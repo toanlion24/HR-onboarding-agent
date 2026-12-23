@@ -1,0 +1,21 @@
+{
+  "applied": true,
+  "source_files": 183,
+  "documents": 173,
+  "chunks": 1532,
+  "entities": 6431,
+  "facts": 6728,
+  "historical_ontology_preserved": true,
+  "provenance_validation_passed": true,
+  "publication": {
+    "revision": 6,
+    "generation": "c80543aebdb044b6bb991af8334c996c"
+  },
+  "archive": "C:\\Users\\Admin\\OneDrive\\Documents\\AIE(KS)\\hr-onboarding-agent\\data\\backups\\before_english_restore_20261025_064108_154882",
+  "graph_snapshot": "C:\\Users\\Admin\\OneDrive\\Documents\\AIE(KS)\\hr-onboarding-agent\\data\\backups\\neo4j_20261022_110325_297486.json",
+  "source_directory": "C:\\Users\\Admin\\OneDrive\\Documents\\AIE(KS)\\hr-onboarding-agent\\data\\backups\\vietnam_localization_20261022\\documents",
+  "files_exact_match": true,
+  "graph_properties_exact_match": true,
+  "relationships": 21716,
+  "fingerprint": "a23046417c74a5a35bf067dcb70ef7d9c3ae74691c88e784930784018aec5e10"
+}

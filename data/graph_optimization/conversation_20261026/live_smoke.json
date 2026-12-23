@@ -1,0 +1,1786 @@
+{
+  "health": {
+    "status": "healthy",
+    "retrieval_strategy": "graph",
+    "graph_store": "neo4j",
+    "neo4j_role": "primary",
+    "graph_scope": "hr-onboarding-agent",
+    "graph_revision": 17,
+    "model": "gemini-3.5-flash-lite",
+    "fallback_model": "openai/gpt-oss-120b",
+    "search_engine": "graph-neo4j-ranked-v4"
+  },
+  "turns": [
+    {
+      "question": "chào bạn",
+      "response": {
+        "answer": "Chào bạn! Mình có thể hỗ trợ gì cho bạn hôm nay nào?",
+        "sources": [],
+        "retrieval": {
+          "strategy": "conversation",
+          "intent": "small_talk",
+          "used_context": false,
+          "graph_facts": [],
+          "best_score": 0,
+          "answer_mode": "conversational",
+          "execution_ms": 1772.77,
+          "request_id": "b7c2c92dd87949fbb42db13b617ee691",
+          "attempts": 1,
+          "llm_ms": 1771.46,
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "fallback_used": false,
+          "provider_errors": []
+        }
+      }
+    },
+    {
+      "question": "What is the Season Ticket Loan?",
+      "response": {
+        "answer": "Theo handbook lịch sử của Made Tech tại Anh, khoản vay mua vé mùa (season ticket loan) được cung cấp sau khi bạn hoàn thành thời gian thử việc [2]. Hạn mức khoản vay tối đa là tương đương một tháng lương ròng và không phải trả lãi suất [1, 3]. Khoản vay này yêu cầu bạn phải cung cấp biên nhận vé mùa và sẽ được tự động khấu trừ hàng tháng từ lương ròng qua hệ thống PAYE [4]. Nếu bạn nghỉ việc trước khi hoàn trả xong, số dư còn lại sẽ được trừ vào kỳ lương cuối cùng.",
+        "sources": [
+          {
+            "source": "benefits/season_ticket_loan.md",
+            "title": "(season ticket loan) --[HAS_LIMIT]--> (one month's net salary)",
+            "file_type": "graph",
+            "citation": "section Season Ticket Loan",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+            "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 11.4162,
+            "entities": {
+              "source": {
+                "id": "766da0fd4621542b41ee6fe033d46aa71a1249d839c7131d1c2187884b965816",
+                "name": "season ticket loan",
+                "metadata": {
+                  "normalized_name": "season ticket loan",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "d3baf8e7952cd66ca442b5c8cf022fe21160e8022febfaab9bb8bc175b2beb1c",
+                "name": "one month's net salary",
+                "metadata": {
+                  "normalized_name": "one month's net salary",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "we offer a season ticket loan up to the value of one month's net salary.",
+            "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+            "qualifiers": {
+              "limit_type": "up to"
+            }
+          },
+          {
+            "source": "benefits/season_ticket_loan.md",
+            "title": "(season ticket loan) --[APPLIES_TO]--> (Employee)",
+            "file_type": "graph",
+            "citation": "section Season Ticket Loan",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "split_primary",
+            "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+            "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 11.4162,
+            "entities": {
+              "source": {
+                "id": "766da0fd4621542b41ee6fe033d46aa71a1249d839c7131d1c2187884b965816",
+                "name": "season ticket loan",
+                "metadata": {
+                  "normalized_name": "season ticket loan",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "1c03529ff8a4701efbcc8728da6e54328f3f5298a76d14390f6f6238b1e93be9",
+                "name": "Employee",
+                "metadata": {
+                  "display_name_en": "Employee",
+                  "display_name_vi": "Nhân viên",
+                  "normalized_name": "employee",
+                  "schema_version": 1,
+                  "tags": [
+                    "people"
+                  ]
+                }
+              }
+            },
+            "evidence": "On completion of the probation period, we offer a season ticket loan",
+            "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+            "qualifiers": {
+              "condition": "On completion of the probation period"
+            }
+          },
+          {
+            "source": "benefits/season_ticket_loan.md",
+            "title": "(loan) --[HAS_RATE]--> (no interest)",
+            "file_type": "graph",
+            "citation": "section Season Ticket Loan",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+            "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 11.2962,
+            "entities": {
+              "source": {
+                "id": "07587ff9516ddf2590fba1a490eeacaa553a16fb13f565335d6c697597ae6214",
+                "name": "loan",
+                "metadata": {
+                  "normalized_name": "loan",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "5c227d4af46bc86bfa1e72aef7c61cc1edd8dee89240261a88ab1cc558e11852",
+                "name": "no interest",
+                "metadata": {
+                  "normalized_name": "no interest",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "no interest is payable.",
+            "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+            "qualifiers": {
+              "negation": "no"
+            }
+          },
+          {
+            "source": "benefits/season_ticket_loan.md",
+            "title": "(loan) --[HAS_DURATION]--> (every month)",
+            "file_type": "graph",
+            "citation": "section Season Ticket Loan",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+            "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 11.2962,
+            "entities": {
+              "source": {
+                "id": "07587ff9516ddf2590fba1a490eeacaa553a16fb13f565335d6c697597ae6214",
+                "name": "loan",
+                "metadata": {
+                  "normalized_name": "loan",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "0847a28a79f80936836c020339d6de34a4775472e48bfa16ff03e146f9360ada",
+                "name": "every month",
+                "metadata": {
+                  "normalized_name": "every month",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "The loan will be repaid automatically at PAYE from your net salary every month.",
+            "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+            "qualifiers": {}
+          }
+        ],
+        "retrieval": {
+          "strategy": "graph",
+          "best_score": 11.4162,
+          "used_context": true,
+          "graph_facts": [
+            {
+              "source_node": "season ticket loan",
+              "relation": "HAS_LIMIT",
+              "target_node": "one month's net salary",
+              "source_doc": "benefits/season_ticket_loan.md",
+              "fact": "(season ticket loan) --[HAS_LIMIT]--> (one month's net salary)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+              "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+              "chunk_index": 1,
+              "citation": "section Season Ticket Loan",
+              "evidence": "we offer a season ticket loan up to the value of one month's net salary.",
+              "qualifiers": {
+                "limit_type": "up to"
+              },
+              "score": 11.416198001634832,
+              "source_entity_id": "766da0fd4621542b41ee6fe033d46aa71a1249d839c7131d1c2187884b965816",
+              "target_entity_id": "d3baf8e7952cd66ca442b5c8cf022fe21160e8022febfaab9bb8bc175b2beb1c",
+              "source_metadata": {
+                "normalized_name": "season ticket loan",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "one month's net salary",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "season ticket loan",
+              "relation": "APPLIES_TO",
+              "target_node": "Employee",
+              "source_doc": "benefits/season_ticket_loan.md",
+              "fact": "(season ticket loan) --[APPLIES_TO]--> (Employee)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+              "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+              "chunk_index": 1,
+              "citation": "section Season Ticket Loan",
+              "evidence": "On completion of the probation period, we offer a season ticket loan",
+              "qualifiers": {
+                "condition": "On completion of the probation period"
+              },
+              "score": 11.416198001634832,
+              "source_entity_id": "766da0fd4621542b41ee6fe033d46aa71a1249d839c7131d1c2187884b965816",
+              "target_entity_id": "1c03529ff8a4701efbcc8728da6e54328f3f5298a76d14390f6f6238b1e93be9",
+              "source_metadata": {
+                "normalized_name": "season ticket loan",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "display_name_en": "Employee",
+                "display_name_vi": "Nhân viên",
+                "normalized_name": "employee",
+                "schema_version": 1,
+                "tags": [
+                  "people"
+                ]
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+              "evidence_kind": "semantic",
+              "review_status": "split_primary"
+            },
+            {
+              "source_node": "loan",
+              "relation": "HAS_RATE",
+              "target_node": "no interest",
+              "source_doc": "benefits/season_ticket_loan.md",
+              "fact": "(loan) --[HAS_RATE]--> (no interest)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+              "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+              "chunk_index": 1,
+              "citation": "section Season Ticket Loan",
+              "evidence": "no interest is payable.",
+              "qualifiers": {
+                "negation": "no"
+              },
+              "score": 11.296198001634831,
+              "source_entity_id": "07587ff9516ddf2590fba1a490eeacaa553a16fb13f565335d6c697597ae6214",
+              "target_entity_id": "5c227d4af46bc86bfa1e72aef7c61cc1edd8dee89240261a88ab1cc558e11852",
+              "source_metadata": {
+                "normalized_name": "loan",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "no interest",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "loan",
+              "relation": "HAS_DURATION",
+              "target_node": "every month",
+              "source_doc": "benefits/season_ticket_loan.md",
+              "fact": "(loan) --[HAS_DURATION]--> (every month)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+              "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+              "chunk_index": 1,
+              "citation": "section Season Ticket Loan",
+              "evidence": "The loan will be repaid automatically at PAYE from your net salary every month.",
+              "qualifiers": {},
+              "score": 11.296198001634831,
+              "source_entity_id": "07587ff9516ddf2590fba1a490eeacaa553a16fb13f565335d6c697597ae6214",
+              "target_entity_id": "0847a28a79f80936836c020339d6de34a4775472e48bfa16ff03e146f9360ada",
+              "source_metadata": {
+                "normalized_name": "loan",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "every month",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            }
+          ],
+          "execution_ms": 2286.58,
+          "graph_ms": 73.98,
+          "answer_mode": "generated",
+          "contextualized_query": "What is the Season Ticket Loan?",
+          "answer_checks": [],
+          "answer_trace": {
+            "model_called": true,
+            "model_answer_before_checks": "Theo handbook lịch sử của Made Tech tại Anh, khoản vay mua vé mùa (season ticket loan) được cung cấp sau khi bạn hoàn thành thời gian thử việc [2]. Hạn mức khoản vay tối đa là tương đương một tháng lương ròng và không phải trả lãi suất [1, 3]. Khoản vay này yêu cầu bạn phải cung cấp biên nhận vé mùa và sẽ được tự động khấu trừ hàng tháng từ lương ròng qua hệ thống PAYE [4]. Nếu bạn nghỉ việc trước khi hoàn trả xong, số dư còn lại sẽ được trừ vào kỳ lương cuối cùng.",
+            "gate_reasons": [],
+            "fallback_reason": null,
+            "context": {
+              "included_citation_ids": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "budget_omitted_citation_ids": [],
+              "irrelevant_citation_ids": [],
+              "context_chars": 1699,
+              "max_chars": 20000,
+              "chunks": 1,
+              "neighbours": {
+                "added": [],
+                "neighbour_limit": 6
+              }
+            },
+            "fallback_selection": null
+          },
+          "request_id": "193fa9e910594d78926b0563905d0d07",
+          "attempts": 1,
+          "llm_ms": 1471.29,
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "fallback_used": false,
+          "provider_errors": []
+        }
+      }
+    },
+    {
+      "question": "Còn đang thử việc thì sao?",
+      "response": {
+        "answer": "Theo handbook lịch sử của Made Tech tại Anh [2], khoản vay mua vé mùa chỉ được cung cấp sau khi bạn đã hoàn thành thời gian thử việc [2]. Do đó, nhân viên đang trong thời gian thử việc chưa đủ điều kiện để nhận khoản vay này [2]. Nếu bạn cần thêm thông tin chi tiết, vui lòng liên hệ bộ phận HR.",
+        "sources": [
+          {
+            "source": "benefits/season_ticket_loan.md",
+            "title": "(season ticket loan) --[HAS_LIMIT]--> (one month's net salary)",
+            "file_type": "graph",
+            "citation": "section Season Ticket Loan",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+            "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 21.6293,
+            "entities": {
+              "source": {
+                "id": "766da0fd4621542b41ee6fe033d46aa71a1249d839c7131d1c2187884b965816",
+                "name": "season ticket loan",
+                "metadata": {
+                  "normalized_name": "season ticket loan",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "d3baf8e7952cd66ca442b5c8cf022fe21160e8022febfaab9bb8bc175b2beb1c",
+                "name": "one month's net salary",
+                "metadata": {
+                  "normalized_name": "one month's net salary",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "we offer a season ticket loan up to the value of one month's net salary.",
+            "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+            "qualifiers": {
+              "limit_type": "up to"
+            }
+          },
+          {
+            "source": "benefits/season_ticket_loan.md",
+            "title": "(season ticket loan) --[APPLIES_TO]--> (Employee)",
+            "file_type": "graph",
+            "citation": "section Season Ticket Loan",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "split_primary",
+            "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+            "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 21.6293,
+            "entities": {
+              "source": {
+                "id": "766da0fd4621542b41ee6fe033d46aa71a1249d839c7131d1c2187884b965816",
+                "name": "season ticket loan",
+                "metadata": {
+                  "normalized_name": "season ticket loan",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "1c03529ff8a4701efbcc8728da6e54328f3f5298a76d14390f6f6238b1e93be9",
+                "name": "Employee",
+                "metadata": {
+                  "display_name_en": "Employee",
+                  "display_name_vi": "Nhân viên",
+                  "normalized_name": "employee",
+                  "schema_version": 1,
+                  "tags": [
+                    "people"
+                  ]
+                }
+              }
+            },
+            "evidence": "On completion of the probation period, we offer a season ticket loan",
+            "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+            "qualifiers": {
+              "condition": "On completion of the probation period"
+            }
+          },
+          {
+            "source": "benefits/season_ticket_loan.md",
+            "title": "(loan) --[HAS_RATE]--> (no interest)",
+            "file_type": "graph",
+            "citation": "section Season Ticket Loan",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+            "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 21.5093,
+            "entities": {
+              "source": {
+                "id": "07587ff9516ddf2590fba1a490eeacaa553a16fb13f565335d6c697597ae6214",
+                "name": "loan",
+                "metadata": {
+                  "normalized_name": "loan",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "5c227d4af46bc86bfa1e72aef7c61cc1edd8dee89240261a88ab1cc558e11852",
+                "name": "no interest",
+                "metadata": {
+                  "normalized_name": "no interest",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "no interest is payable.",
+            "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+            "qualifiers": {
+              "negation": "no"
+            }
+          },
+          {
+            "source": "benefits/season_ticket_loan.md",
+            "title": "(loan) --[HAS_DURATION]--> (every month)",
+            "file_type": "graph",
+            "citation": "section Season Ticket Loan",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+            "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 21.5093,
+            "entities": {
+              "source": {
+                "id": "07587ff9516ddf2590fba1a490eeacaa553a16fb13f565335d6c697597ae6214",
+                "name": "loan",
+                "metadata": {
+                  "normalized_name": "loan",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "0847a28a79f80936836c020339d6de34a4775472e48bfa16ff03e146f9360ada",
+                "name": "every month",
+                "metadata": {
+                  "normalized_name": "every month",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "The loan will be repaid automatically at PAYE from your net salary every month.",
+            "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+            "qualifiers": {}
+          },
+          {
+            "source": "guides/line-management/probation.md",
+            "title": "(someone) --[ELIGIBLE_FOR]--> (probation)",
+            "file_type": "graph",
+            "citation": "section Probation at Made Tech",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+            "chunk_id": "dd7b67ed5dc57d6f2602053f36015a80cb50e7338e3f5ddc1a9cf99490f882d0",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 6.6435,
+            "entities": {
+              "source": {
+                "id": "cd6b0af2008bc4191d5e394a08f74c124cd791cf443af7f4d2fed188435eaefd",
+                "name": "someone",
+                "metadata": {
+                  "normalized_name": "someone",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "c3817b8d57805a19fd2b9af21193256c04e2a9eb9c929f21b1cf0a1a2284311a",
+                "name": "probation",
+                "metadata": {
+                  "normalized_name": "probation",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "When someone joins Made Tech, they're \"on probation\" for three months.",
+            "chunk_context": "# Probation at Made Tech\n\nWhen someone joins Made Tech, they're \"on probation\" for three months.\nThis means their notice period is shorter - usually one week.\n\nAt the end of probation, people either pass or fail. Most people pass.\nRarely, you'll extend probation, or pass someone early.\n\nThis guidance is written for line managers, but may be useful for people on probation too.\n\n- [What happens during probation?](#what-happens-during-probation)\n- [Explaining how to pass probation](#explaining-how-to-pass-probation)\n- [One-to-one meetings during probation](#one-to-one-121-meetings-during-probation)\n- [Finishing probation](#finishing-probation)",
+            "qualifiers": {
+              "condition": "When someone joins Made Tech"
+            }
+          },
+          {
+            "source": "guides/line-management/probation.md",
+            "title": "(guidance) --[APPLIES_TO]--> (people on probation)",
+            "file_type": "graph",
+            "citation": "section Probation at Made Tech",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+            "chunk_id": "dd7b67ed5dc57d6f2602053f36015a80cb50e7338e3f5ddc1a9cf99490f882d0",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 6.6435,
+            "entities": {
+              "source": {
+                "id": "f5623f6e405695b3d0a916018f35b8af30cdb8d69774b6f407a20d258b365595",
+                "name": "guidance",
+                "metadata": {
+                  "normalized_name": "guidance",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "260053fdb7b4b61f29bd1dd78a90eb719c8ec15daa8349a38fa15b821e9752fd",
+                "name": "people on probation",
+                "metadata": {
+                  "normalized_name": "people on probation",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "This guidance is written for line managers, but may be useful for people on probation too.",
+            "chunk_context": "# Probation at Made Tech\n\nWhen someone joins Made Tech, they're \"on probation\" for three months.\nThis means their notice period is shorter - usually one week.\n\nAt the end of probation, people either pass or fail. Most people pass.\nRarely, you'll extend probation, or pass someone early.\n\nThis guidance is written for line managers, but may be useful for people on probation too.\n\n- [What happens during probation?](#what-happens-during-probation)\n- [Explaining how to pass probation](#explaining-how-to-pass-probation)\n- [One-to-one meetings during probation](#one-to-one-121-meetings-during-probation)\n- [Finishing probation](#finishing-probation)",
+            "qualifiers": {}
+          },
+          {
+            "source": "guides/line-management/probation.md",
+            "title": "(probation) --[HAS_STEP]--> (explain probation to your direct report)",
+            "file_type": "graph",
+            "citation": "section What happens during probation?",
+            "chunk_index": 2,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+            "chunk_id": "bcfc63c0d890da3baec02319d21ea4754487b47059e4ea771d115c83527e51f8",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 6.6435,
+            "entities": {
+              "source": {
+                "id": "b8e4570ec98dfbede473a0f8b45ce2781d3decf39973f8c429cb37e4363843c9",
+                "name": "probation",
+                "metadata": {
+                  "normalized_name": "probation",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "473d59302f6f325bff566a05688759ec891ba0a75f17d21050846c62d82bd6c8",
+                "name": "explain probation to your direct report",
+                "metadata": {
+                  "normalized_name": "explain probation to your direct report",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "In the first week, explain probation to your direct report. Talk about what it is, and how to pass it.",
+            "chunk_context": "## What happens during probation?\n\nIn the first week, explain probation to your direct report. Talk about what it is, and how to pass it.\n\nEach week, meet them one-to-one.\nGet feedback from their team, and reflect on it together. You should clarify the need for constructive feedback here - it's important to set progression goals and this helps identify areas for development.\nEnsure clarity on role expectations and core values.\nTalk often about whether they're on-track to pass.\nBe honest and upfront about concerns or skills gaps and support your direct report by providing clarity on what those are, and discuss finding opportunities for them to demonstrate progress.\n\nBefore the end of the probation period you must have confidence that the team member meets their role expectations and is aligned with our core values. Demonstrating both of these generally means that they are a great addition to our team and will help drive the company goals forward. Absence of either of those needs to be looked into more closely.",
+            "qualifiers": {
+              "period": "first week"
+            }
+          },
+          {
+            "source": "guides/line-management/probation.md",
+            "title": "(probation) --[HAS_STEP]--> (meet them one-to-one)",
+            "file_type": "graph",
+            "citation": "section What happens during probation?",
+            "chunk_index": 2,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+            "chunk_id": "bcfc63c0d890da3baec02319d21ea4754487b47059e4ea771d115c83527e51f8",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 6.6435,
+            "entities": {
+              "source": {
+                "id": "b8e4570ec98dfbede473a0f8b45ce2781d3decf39973f8c429cb37e4363843c9",
+                "name": "probation",
+                "metadata": {
+                  "normalized_name": "probation",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "dcf279f78ff354220730a10607254d920146c215fcc420846f0113b39c8c428a",
+                "name": "meet them one-to-one",
+                "metadata": {
+                  "normalized_name": "meet them one-to-one",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "Each week, meet them one-to-one.",
+            "chunk_context": "## What happens during probation?\n\nIn the first week, explain probation to your direct report. Talk about what it is, and how to pass it.\n\nEach week, meet them one-to-one.\nGet feedback from their team, and reflect on it together. You should clarify the need for constructive feedback here - it's important to set progression goals and this helps identify areas for development.\nEnsure clarity on role expectations and core values.\nTalk often about whether they're on-track to pass.\nBe honest and upfront about concerns or skills gaps and support your direct report by providing clarity on what those are, and discuss finding opportunities for them to demonstrate progress.\n\nBefore the end of the probation period you must have confidence that the team member meets their role expectations and is aligned with our core values. Demonstrating both of these generally means that they are a great addition to our team and will help drive the company goals forward. Absence of either of those needs to be looked into more closely.",
+            "qualifiers": {
+              "period": "Each week"
+            }
+          },
+          {
+            "source": "guides/line-management/probation.md",
+            "title": "(probation) --[HAS_STEP]--> (Get feedback from their team)",
+            "file_type": "graph",
+            "citation": "section What happens during probation?",
+            "chunk_index": 2,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+            "chunk_id": "bcfc63c0d890da3baec02319d21ea4754487b47059e4ea771d115c83527e51f8",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 6.6435,
+            "entities": {
+              "source": {
+                "id": "b8e4570ec98dfbede473a0f8b45ce2781d3decf39973f8c429cb37e4363843c9",
+                "name": "probation",
+                "metadata": {
+                  "normalized_name": "probation",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "5e94a0c05656e76e55225de4804b45660a0c80499137b0388c624b33a91b7b46",
+                "name": "Get feedback from their team",
+                "metadata": {
+                  "normalized_name": "get feedback from their team",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "Get feedback from their team, and reflect on it together. You should clarify the need for constructive feedback here - it's important to set progression goals and this helps identify areas for development.",
+            "chunk_context": "## What happens during probation?\n\nIn the first week, explain probation to your direct report. Talk about what it is, and how to pass it.\n\nEach week, meet them one-to-one.\nGet feedback from their team, and reflect on it together. You should clarify the need for constructive feedback here - it's important to set progression goals and this helps identify areas for development.\nEnsure clarity on role expectations and core values.\nTalk often about whether they're on-track to pass.\nBe honest and upfront about concerns or skills gaps and support your direct report by providing clarity on what those are, and discuss finding opportunities for them to demonstrate progress.\n\nBefore the end of the probation period you must have confidence that the team member meets their role expectations and is aligned with our core values. Demonstrating both of these generally means that they are a great addition to our team and will help drive the company goals forward. Absence of either of those needs to be looked into more closely.",
+            "qualifiers": {}
+          },
+          {
+            "source": "guides/line-management/probation.md",
+            "title": "(probation feedback request) --[SUBMITS_TO]--> (team leads)",
+            "file_type": "graph",
+            "citation": "section Week 6",
+            "chunk_index": 3,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+            "chunk_id": "7b56f41afcba7f307ed86335f389669f5bf5f1be64fe7e6f561417bcd9822de6",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 6.6435,
+            "entities": {
+              "source": {
+                "id": "b7b3974cd471d5655afa7355ec5c208113a60eb8d18bba753291a91b091892ee",
+                "name": "probation feedback request",
+                "metadata": {
+                  "normalized_name": "probation feedback request",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "c2381c6135f45caca6d31a34126279d03c4dcc8140384716b7e57418f8610ca5",
+                "name": "team leads",
+                "metadata": {
+                  "normalized_name": "team leads",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "Feedback is easier to receive if you give colleagues a heads up and a chance to better observe you. Send out a probation feedback request to the team leads, peers and other stakeholders they work with via Small Improvements asking to observe the team member for the following 4 - 6 week. A template 'Probation Feedback' is available to use.",
+            "chunk_context": "### Week 6\n\nThis is a great time for a half way review. Discuss how their time has gone so far, reflect and review on feedback and work examples you have already discussed and identify what you want to focus on for the following 6 weeks.\nFeedback is easier to receive if you give colleagues a heads up and a chance to better observe you. Send out a probation feedback request to the team leads, peers and other stakeholders they work with via Small Improvements asking to observe the team member for the following 4 - 6 week. A template 'Probation Feedback' is available to use.",
+            "qualifiers": {}
+          },
+          {
+            "source": "guides/line-management/probation.md",
+            "title": "(probation review) --[HAS_DURATION]--> (week 12)",
+            "file_type": "graph",
+            "citation": "section Week 10",
+            "chunk_index": 4,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+            "chunk_id": "fa4f1688dce3dff52465796acc64f3b7b7dcc40cf416ec00af30099af9b4cc55",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 6.6435,
+            "entities": {
+              "source": {
+                "id": "436f43ce3cb3517b853a434e4b798a3ff444f08b5414e63a6ed2ed3da0f349ea",
+                "name": "probation review",
+                "metadata": {
+                  "normalized_name": "probation review",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "b274ce3ff750fd16bec69737dc2e56e6dace95c536030b5ce0a03be92ab4e83e",
+                "name": "week 12",
+                "metadata": {
+                  "normalized_name": "week 12",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "Reviewing the feedback during week 10 will allow a further 2 weeks (week 12 is your probation review) to reflect and work through anything that is unclear or outstanding.",
+            "chunk_context": "### Week 10\n\nIt's time to review the feedback you have received over the past few weeks. If you are missing feedback then this is a good time to nudge colleagues.\nReviewing the feedback during week 10 will allow a further 2 weeks (week 12 is your probation review) to reflect and work through anything that is unclear or outstanding.",
+            "qualifiers": {
+              "unit": "week"
+            }
+          },
+          {
+            "source": "guides/line-management/probation.md",
+            "title": "(One-to-one (121) meetings) --[APPLIES_TO]--> (probation)",
+            "file_type": "graph",
+            "citation": "section One-to-one (121) meetings during probation",
+            "chunk_index": 8,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+            "chunk_id": "ee4fd0e83fd53efe8f8622fae1f7364116ab5db08a74b3727c83fcb6371e8f09",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 6.6435,
+            "entities": {
+              "source": {
+                "id": "2e308b13cc42021742792352ac8bd0858156866702e09ef5b50b685122edd666",
+                "name": "One-to-one (121) meetings",
+                "metadata": {
+                  "normalized_name": "one-to-one (121) meetings",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "b8e4570ec98dfbede473a0f8b45ce2781d3decf39973f8c429cb37e4363843c9",
+                "name": "probation",
+                "metadata": {
+                  "normalized_name": "probation",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "## One-to-one (121) meetings during probation",
+            "chunk_context": "## One-to-one (121) meetings during probation\n\nRead our [general guidance for 121 meetings](./121s.md).\n\nIn probation, focus more on:\n\n- Giving and receiving feedback\n- Reflecting on feedback together\n- Whether they're on-track to pass\n\nFeedback can be difficult to get. If it's not clear whether they are on-track four weeks in, ask their team for feedback directly.",
+            "qualifiers": {}
+          },
+          {
+            "source": "guides/line-management/probation.md",
+            "title": "(Actioning a probation) --[USES]--> (Hibob)",
+            "file_type": "graph",
+            "citation": "section Finishing probation",
+            "chunk_index": 9,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+            "chunk_id": "c2a16b5024bed04dcf4f976ed6d4bb02dfafbbd3c7fc7243778829f79bcd92b0",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 6.6435,
+            "entities": {
+              "source": {
+                "id": "7c42092fd4ac118f365d7a6bb330c87a44cd4d271e73d54a7e66cbc179115044",
+                "name": "Actioning a probation",
+                "metadata": {
+                  "normalized_name": "actioning a probation",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "ad373217b980fad6366fdc85c1776904c941698078632c556664194d6497de90",
+                "name": "Hibob",
+                "metadata": {
+                  "normalized_name": "hibob",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "Actioning a probation through Hibob.",
+            "chunk_context": "## Finishing probation\n\nMake a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob.\n\nActioning a probation through Hibob.\nThis is done via your direct reports profile > Actions > Employee Updates > Probation.\n\nYou’ll have the space to add in all feedback gathered from you and your direct report, finishing this recommendation with either a “pass”, “Extend” or “Fail” decision before submitting. \nOnce submitted, this will go straight to your 'Head of’ for approval.\n\nHighlight feedback from the team about them and a short summary of how they demonstrated meeting or exceeding their role expectations and our core values. Be sure to include balanced feedback that also includes areas for development or further focus and growth for your team member based on the feedback provided or that you have observed as line manager.\n\n*Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback*",
+            "qualifiers": {}
+          },
+          {
+            "source": "guides/line-management/probation.md",
+            "title": "(Actioning a probation through Hibob) --[USES]--> (direct reports profile > Actions > Employee Updates > Probation)",
+            "file_type": "graph",
+            "citation": "section Finishing probation",
+            "chunk_index": 9,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "approved",
+            "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+            "chunk_id": "c2a16b5024bed04dcf4f976ed6d4bb02dfafbbd3c7fc7243778829f79bcd92b0",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 6.6435,
+            "entities": {
+              "source": {
+                "id": "3f4caf456ca94003c01e605f6534a5fd3e60cd8fd0d6ec4661de0884090baf96",
+                "name": "Actioning a probation through Hibob",
+                "metadata": {
+                  "normalized_name": "actioning a probation through hibob",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "e7f407a9939d8aa277f30041861e4dc54d37088a6e2be14c87e0bfc1d078ad71",
+                "name": "direct reports profile > Actions > Employee Updates > Probation",
+                "metadata": {
+                  "normalized_name": "direct reports profile > actions > employee updates > probation",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "This is done via your direct reports profile > Actions > Employee Updates > Probation.",
+            "chunk_context": "## Finishing probation\n\nMake a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob.\n\nActioning a probation through Hibob.\nThis is done via your direct reports profile > Actions > Employee Updates > Probation.\n\nYou’ll have the space to add in all feedback gathered from you and your direct report, finishing this recommendation with either a “pass”, “Extend” or “Fail” decision before submitting. \nOnce submitted, this will go straight to your 'Head of’ for approval.\n\nHighlight feedback from the team about them and a short summary of how they demonstrated meeting or exceeding their role expectations and our core values. Be sure to include balanced feedback that also includes areas for development or further focus and growth for your team member based on the feedback provided or that you have observed as line manager.\n\n*Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback*",
+            "qualifiers": {}
+          },
+          {
+            "source": "guides/line-management/probation.md",
+            "title": "(probation) --[MANAGED_BY]--> ('Head of')",
+            "file_type": "graph",
+            "citation": "section Finishing probation",
+            "chunk_index": 9,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "approved",
+            "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+            "chunk_id": "c2a16b5024bed04dcf4f976ed6d4bb02dfafbbd3c7fc7243778829f79bcd92b0",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 6.6435,
+            "entities": {
+              "source": {
+                "id": "b8e4570ec98dfbede473a0f8b45ce2781d3decf39973f8c429cb37e4363843c9",
+                "name": "probation",
+                "metadata": {
+                  "normalized_name": "probation",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              },
+              "target": {
+                "id": "439a5de9a2e6551aa70c14e8358fa3a33c2426c95c3fb9a02f0be8360ace6082",
+                "name": "'Head of'",
+                "metadata": {
+                  "normalized_name": "'head of'",
+                  "schema_version": 1,
+                  "tags": []
+                }
+              }
+            },
+            "evidence": "Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback",
+            "chunk_context": "## Finishing probation\n\nMake a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob.\n\nActioning a probation through Hibob.\nThis is done via your direct reports profile > Actions > Employee Updates > Probation.\n\nYou’ll have the space to add in all feedback gathered from you and your direct report, finishing this recommendation with either a “pass”, “Extend” or “Fail” decision before submitting. \nOnce submitted, this will go straight to your 'Head of’ for approval.\n\nHighlight feedback from the team about them and a short summary of how they demonstrated meeting or exceeding their role expectations and our core values. Be sure to include balanced feedback that also includes areas for development or further focus and growth for your team member based on the feedback provided or that you have observed as line manager.\n\n*Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback*",
+            "qualifiers": {}
+          }
+        ],
+        "retrieval": {
+          "strategy": "graph",
+          "best_score": 21.6293,
+          "used_context": true,
+          "graph_facts": [
+            {
+              "source_node": "season ticket loan",
+              "relation": "HAS_LIMIT",
+              "target_node": "one month's net salary",
+              "source_doc": "benefits/season_ticket_loan.md",
+              "fact": "(season ticket loan) --[HAS_LIMIT]--> (one month's net salary)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+              "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+              "chunk_index": 1,
+              "citation": "section Season Ticket Loan",
+              "evidence": "we offer a season ticket loan up to the value of one month's net salary.",
+              "qualifiers": {
+                "limit_type": "up to"
+              },
+              "score": 21.629316745740905,
+              "source_entity_id": "766da0fd4621542b41ee6fe033d46aa71a1249d839c7131d1c2187884b965816",
+              "target_entity_id": "d3baf8e7952cd66ca442b5c8cf022fe21160e8022febfaab9bb8bc175b2beb1c",
+              "source_metadata": {
+                "normalized_name": "season ticket loan",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "one month's net salary",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "season ticket loan",
+              "relation": "APPLIES_TO",
+              "target_node": "Employee",
+              "source_doc": "benefits/season_ticket_loan.md",
+              "fact": "(season ticket loan) --[APPLIES_TO]--> (Employee)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+              "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+              "chunk_index": 1,
+              "citation": "section Season Ticket Loan",
+              "evidence": "On completion of the probation period, we offer a season ticket loan",
+              "qualifiers": {
+                "condition": "On completion of the probation period"
+              },
+              "score": 21.629316745740905,
+              "source_entity_id": "766da0fd4621542b41ee6fe033d46aa71a1249d839c7131d1c2187884b965816",
+              "target_entity_id": "1c03529ff8a4701efbcc8728da6e54328f3f5298a76d14390f6f6238b1e93be9",
+              "source_metadata": {
+                "normalized_name": "season ticket loan",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "display_name_en": "Employee",
+                "display_name_vi": "Nhân viên",
+                "normalized_name": "employee",
+                "schema_version": 1,
+                "tags": [
+                  "people"
+                ]
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+              "evidence_kind": "semantic",
+              "review_status": "split_primary"
+            },
+            {
+              "source_node": "loan",
+              "relation": "HAS_RATE",
+              "target_node": "no interest",
+              "source_doc": "benefits/season_ticket_loan.md",
+              "fact": "(loan) --[HAS_RATE]--> (no interest)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+              "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+              "chunk_index": 1,
+              "citation": "section Season Ticket Loan",
+              "evidence": "no interest is payable.",
+              "qualifiers": {
+                "negation": "no"
+              },
+              "score": 21.509316745740904,
+              "source_entity_id": "07587ff9516ddf2590fba1a490eeacaa553a16fb13f565335d6c697597ae6214",
+              "target_entity_id": "5c227d4af46bc86bfa1e72aef7c61cc1edd8dee89240261a88ab1cc558e11852",
+              "source_metadata": {
+                "normalized_name": "loan",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "no interest",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "loan",
+              "relation": "HAS_DURATION",
+              "target_node": "every month",
+              "source_doc": "benefits/season_ticket_loan.md",
+              "fact": "(loan) --[HAS_DURATION]--> (every month)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "4a76bfe070398f64ce5fa9888707a67031c9defb5221f6b63ac433b23e630e71",
+              "chunk_id": "a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+              "chunk_index": 1,
+              "citation": "section Season Ticket Loan",
+              "evidence": "The loan will be repaid automatically at PAYE from your net salary every month.",
+              "qualifiers": {},
+              "score": 21.509316745740904,
+              "source_entity_id": "07587ff9516ddf2590fba1a490eeacaa553a16fb13f565335d6c697597ae6214",
+              "target_entity_id": "0847a28a79f80936836c020339d6de34a4775472e48bfa16ff03e146f9360ada",
+              "source_metadata": {
+                "normalized_name": "loan",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "every month",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "someone",
+              "relation": "ELIGIBLE_FOR",
+              "target_node": "probation",
+              "source_doc": "guides/line-management/probation.md",
+              "fact": "(someone) --[ELIGIBLE_FOR]--> (probation)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+              "chunk_id": "dd7b67ed5dc57d6f2602053f36015a80cb50e7338e3f5ddc1a9cf99490f882d0",
+              "chunk_index": 1,
+              "citation": "section Probation at Made Tech",
+              "evidence": "When someone joins Made Tech, they're \"on probation\" for three months.",
+              "qualifiers": {
+                "condition": "When someone joins Made Tech"
+              },
+              "score": 6.643486864797068,
+              "source_entity_id": "cd6b0af2008bc4191d5e394a08f74c124cd791cf443af7f4d2fed188435eaefd",
+              "target_entity_id": "c3817b8d57805a19fd2b9af21193256c04e2a9eb9c929f21b1cf0a1a2284311a",
+              "source_metadata": {
+                "normalized_name": "someone",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "probation",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Probation at Made Tech\n\nWhen someone joins Made Tech, they're \"on probation\" for three months.\nThis means their notice period is shorter - usually one week.\n\nAt the end of probation, people either pass or fail. Most people pass.\nRarely, you'll extend probation, or pass someone early.\n\nThis guidance is written for line managers, but may be useful for people on probation too.\n\n- [What happens during probation?](#what-happens-during-probation)\n- [Explaining how to pass probation](#explaining-how-to-pass-probation)\n- [One-to-one meetings during probation](#one-to-one-121-meetings-during-probation)\n- [Finishing probation](#finishing-probation)",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "guidance",
+              "relation": "APPLIES_TO",
+              "target_node": "people on probation",
+              "source_doc": "guides/line-management/probation.md",
+              "fact": "(guidance) --[APPLIES_TO]--> (people on probation)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+              "chunk_id": "dd7b67ed5dc57d6f2602053f36015a80cb50e7338e3f5ddc1a9cf99490f882d0",
+              "chunk_index": 1,
+              "citation": "section Probation at Made Tech",
+              "evidence": "This guidance is written for line managers, but may be useful for people on probation too.",
+              "qualifiers": {},
+              "score": 6.643486864797068,
+              "source_entity_id": "f5623f6e405695b3d0a916018f35b8af30cdb8d69774b6f407a20d258b365595",
+              "target_entity_id": "260053fdb7b4b61f29bd1dd78a90eb719c8ec15daa8349a38fa15b821e9752fd",
+              "source_metadata": {
+                "normalized_name": "guidance",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "people on probation",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Probation at Made Tech\n\nWhen someone joins Made Tech, they're \"on probation\" for three months.\nThis means their notice period is shorter - usually one week.\n\nAt the end of probation, people either pass or fail. Most people pass.\nRarely, you'll extend probation, or pass someone early.\n\nThis guidance is written for line managers, but may be useful for people on probation too.\n\n- [What happens during probation?](#what-happens-during-probation)\n- [Explaining how to pass probation](#explaining-how-to-pass-probation)\n- [One-to-one meetings during probation](#one-to-one-121-meetings-during-probation)\n- [Finishing probation](#finishing-probation)",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "probation",
+              "relation": "HAS_STEP",
+              "target_node": "explain probation to your direct report",
+              "source_doc": "guides/line-management/probation.md",
+              "fact": "(probation) --[HAS_STEP]--> (explain probation to your direct report)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+              "chunk_id": "bcfc63c0d890da3baec02319d21ea4754487b47059e4ea771d115c83527e51f8",
+              "chunk_index": 2,
+              "citation": "section What happens during probation?",
+              "evidence": "In the first week, explain probation to your direct report. Talk about what it is, and how to pass it.",
+              "qualifiers": {
+                "period": "first week"
+              },
+              "score": 6.643486864797068,
+              "source_entity_id": "b8e4570ec98dfbede473a0f8b45ce2781d3decf39973f8c429cb37e4363843c9",
+              "target_entity_id": "473d59302f6f325bff566a05688759ec891ba0a75f17d21050846c62d82bd6c8",
+              "source_metadata": {
+                "normalized_name": "probation",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "explain probation to your direct report",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "## What happens during probation?\n\nIn the first week, explain probation to your direct report. Talk about what it is, and how to pass it.\n\nEach week, meet them one-to-one.\nGet feedback from their team, and reflect on it together. You should clarify the need for constructive feedback here - it's important to set progression goals and this helps identify areas for development.\nEnsure clarity on role expectations and core values.\nTalk often about whether they're on-track to pass.\nBe honest and upfront about concerns or skills gaps and support your direct report by providing clarity on what those are, and discuss finding opportunities for them to demonstrate progress.\n\nBefore the end of the probation period you must have confidence that the team member meets their role expectations and is aligned with our core values. Demonstrating both of these generally means that they are a great addition to our team and will help drive the company goals forward. Absence of either of those needs to be looked into more closely.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "probation",
+              "relation": "HAS_STEP",
+              "target_node": "meet them one-to-one",
+              "source_doc": "guides/line-management/probation.md",
+              "fact": "(probation) --[HAS_STEP]--> (meet them one-to-one)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+              "chunk_id": "bcfc63c0d890da3baec02319d21ea4754487b47059e4ea771d115c83527e51f8",
+              "chunk_index": 2,
+              "citation": "section What happens during probation?",
+              "evidence": "Each week, meet them one-to-one.",
+              "qualifiers": {
+                "period": "Each week"
+              },
+              "score": 6.643486864797068,
+              "source_entity_id": "b8e4570ec98dfbede473a0f8b45ce2781d3decf39973f8c429cb37e4363843c9",
+              "target_entity_id": "dcf279f78ff354220730a10607254d920146c215fcc420846f0113b39c8c428a",
+              "source_metadata": {
+                "normalized_name": "probation",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "meet them one-to-one",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "## What happens during probation?\n\nIn the first week, explain probation to your direct report. Talk about what it is, and how to pass it.\n\nEach week, meet them one-to-one.\nGet feedback from their team, and reflect on it together. You should clarify the need for constructive feedback here - it's important to set progression goals and this helps identify areas for development.\nEnsure clarity on role expectations and core values.\nTalk often about whether they're on-track to pass.\nBe honest and upfront about concerns or skills gaps and support your direct report by providing clarity on what those are, and discuss finding opportunities for them to demonstrate progress.\n\nBefore the end of the probation period you must have confidence that the team member meets their role expectations and is aligned with our core values. Demonstrating both of these generally means that they are a great addition to our team and will help drive the company goals forward. Absence of either of those needs to be looked into more closely.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "probation",
+              "relation": "HAS_STEP",
+              "target_node": "Get feedback from their team",
+              "source_doc": "guides/line-management/probation.md",
+              "fact": "(probation) --[HAS_STEP]--> (Get feedback from their team)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+              "chunk_id": "bcfc63c0d890da3baec02319d21ea4754487b47059e4ea771d115c83527e51f8",
+              "chunk_index": 2,
+              "citation": "section What happens during probation?",
+              "evidence": "Get feedback from their team, and reflect on it together. You should clarify the need for constructive feedback here - it's important to set progression goals and this helps identify areas for development.",
+              "qualifiers": {},
+              "score": 6.643486864797068,
+              "source_entity_id": "b8e4570ec98dfbede473a0f8b45ce2781d3decf39973f8c429cb37e4363843c9",
+              "target_entity_id": "5e94a0c05656e76e55225de4804b45660a0c80499137b0388c624b33a91b7b46",
+              "source_metadata": {
+                "normalized_name": "probation",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "get feedback from their team",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "## What happens during probation?\n\nIn the first week, explain probation to your direct report. Talk about what it is, and how to pass it.\n\nEach week, meet them one-to-one.\nGet feedback from their team, and reflect on it together. You should clarify the need for constructive feedback here - it's important to set progression goals and this helps identify areas for development.\nEnsure clarity on role expectations and core values.\nTalk often about whether they're on-track to pass.\nBe honest and upfront about concerns or skills gaps and support your direct report by providing clarity on what those are, and discuss finding opportunities for them to demonstrate progress.\n\nBefore the end of the probation period you must have confidence that the team member meets their role expectations and is aligned with our core values. Demonstrating both of these generally means that they are a great addition to our team and will help drive the company goals forward. Absence of either of those needs to be looked into more closely.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "probation feedback request",
+              "relation": "SUBMITS_TO",
+              "target_node": "team leads",
+              "source_doc": "guides/line-management/probation.md",
+              "fact": "(probation feedback request) --[SUBMITS_TO]--> (team leads)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+              "chunk_id": "7b56f41afcba7f307ed86335f389669f5bf5f1be64fe7e6f561417bcd9822de6",
+              "chunk_index": 3,
+              "citation": "section Week 6",
+              "evidence": "Feedback is easier to receive if you give colleagues a heads up and a chance to better observe you. Send out a probation feedback request to the team leads, peers and other stakeholders they work with via Small Improvements asking to observe the team member for the following 4 - 6 week. A template 'Probation Feedback' is available to use.",
+              "qualifiers": {},
+              "score": 6.643486864797068,
+              "source_entity_id": "b7b3974cd471d5655afa7355ec5c208113a60eb8d18bba753291a91b091892ee",
+              "target_entity_id": "c2381c6135f45caca6d31a34126279d03c4dcc8140384716b7e57418f8610ca5",
+              "source_metadata": {
+                "normalized_name": "probation feedback request",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "team leads",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### Week 6\n\nThis is a great time for a half way review. Discuss how their time has gone so far, reflect and review on feedback and work examples you have already discussed and identify what you want to focus on for the following 6 weeks.\nFeedback is easier to receive if you give colleagues a heads up and a chance to better observe you. Send out a probation feedback request to the team leads, peers and other stakeholders they work with via Small Improvements asking to observe the team member for the following 4 - 6 week. A template 'Probation Feedback' is available to use.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "probation review",
+              "relation": "HAS_DURATION",
+              "target_node": "week 12",
+              "source_doc": "guides/line-management/probation.md",
+              "fact": "(probation review) --[HAS_DURATION]--> (week 12)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+              "chunk_id": "fa4f1688dce3dff52465796acc64f3b7b7dcc40cf416ec00af30099af9b4cc55",
+              "chunk_index": 4,
+              "citation": "section Week 10",
+              "evidence": "Reviewing the feedback during week 10 will allow a further 2 weeks (week 12 is your probation review) to reflect and work through anything that is unclear or outstanding.",
+              "qualifiers": {
+                "unit": "week"
+              },
+              "score": 6.643486864797068,
+              "source_entity_id": "436f43ce3cb3517b853a434e4b798a3ff444f08b5414e63a6ed2ed3da0f349ea",
+              "target_entity_id": "b274ce3ff750fd16bec69737dc2e56e6dace95c536030b5ce0a03be92ab4e83e",
+              "source_metadata": {
+                "normalized_name": "probation review",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "week 12",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### Week 10\n\nIt's time to review the feedback you have received over the past few weeks. If you are missing feedback then this is a good time to nudge colleagues.\nReviewing the feedback during week 10 will allow a further 2 weeks (week 12 is your probation review) to reflect and work through anything that is unclear or outstanding.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "One-to-one (121) meetings",
+              "relation": "APPLIES_TO",
+              "target_node": "probation",
+              "source_doc": "guides/line-management/probation.md",
+              "fact": "(One-to-one (121) meetings) --[APPLIES_TO]--> (probation)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+              "chunk_id": "ee4fd0e83fd53efe8f8622fae1f7364116ab5db08a74b3727c83fcb6371e8f09",
+              "chunk_index": 8,
+              "citation": "section One-to-one (121) meetings during probation",
+              "evidence": "## One-to-one (121) meetings during probation",
+              "qualifiers": {},
+              "score": 6.643486864797068,
+              "source_entity_id": "2e308b13cc42021742792352ac8bd0858156866702e09ef5b50b685122edd666",
+              "target_entity_id": "b8e4570ec98dfbede473a0f8b45ce2781d3decf39973f8c429cb37e4363843c9",
+              "source_metadata": {
+                "normalized_name": "one-to-one (121) meetings",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "probation",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "## One-to-one (121) meetings during probation\n\nRead our [general guidance for 121 meetings](./121s.md).\n\nIn probation, focus more on:\n\n- Giving and receiving feedback\n- Reflecting on feedback together\n- Whether they're on-track to pass\n\nFeedback can be difficult to get. If it's not clear whether they are on-track four weeks in, ask their team for feedback directly.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "Actioning a probation",
+              "relation": "USES",
+              "target_node": "Hibob",
+              "source_doc": "guides/line-management/probation.md",
+              "fact": "(Actioning a probation) --[USES]--> (Hibob)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+              "chunk_id": "c2a16b5024bed04dcf4f976ed6d4bb02dfafbbd3c7fc7243778829f79bcd92b0",
+              "chunk_index": 9,
+              "citation": "section Finishing probation",
+              "evidence": "Actioning a probation through Hibob.",
+              "qualifiers": {},
+              "score": 6.643486864797068,
+              "source_entity_id": "7c42092fd4ac118f365d7a6bb330c87a44cd4d271e73d54a7e66cbc179115044",
+              "target_entity_id": "ad373217b980fad6366fdc85c1776904c941698078632c556664194d6497de90",
+              "source_metadata": {
+                "normalized_name": "actioning a probation",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "hibob",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "## Finishing probation\n\nMake a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob.\n\nActioning a probation through Hibob.\nThis is done via your direct reports profile > Actions > Employee Updates > Probation.\n\nYou’ll have the space to add in all feedback gathered from you and your direct report, finishing this recommendation with either a “pass”, “Extend” or “Fail” decision before submitting. \nOnce submitted, this will go straight to your 'Head of’ for approval.\n\nHighlight feedback from the team about them and a short summary of how they demonstrated meeting or exceeding their role expectations and our core values. Be sure to include balanced feedback that also includes areas for development or further focus and growth for your team member based on the feedback provided or that you have observed as line manager.\n\n*Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback*",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "Actioning a probation through Hibob",
+              "relation": "USES",
+              "target_node": "direct reports profile > Actions > Employee Updates > Probation",
+              "source_doc": "guides/line-management/probation.md",
+              "fact": "(Actioning a probation through Hibob) --[USES]--> (direct reports profile > Actions > Employee Updates > Probation)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+              "chunk_id": "c2a16b5024bed04dcf4f976ed6d4bb02dfafbbd3c7fc7243778829f79bcd92b0",
+              "chunk_index": 9,
+              "citation": "section Finishing probation",
+              "evidence": "This is done via your direct reports profile > Actions > Employee Updates > Probation.",
+              "qualifiers": {},
+              "score": 6.643486864797068,
+              "source_entity_id": "3f4caf456ca94003c01e605f6534a5fd3e60cd8fd0d6ec4661de0884090baf96",
+              "target_entity_id": "e7f407a9939d8aa277f30041861e4dc54d37088a6e2be14c87e0bfc1d078ad71",
+              "source_metadata": {
+                "normalized_name": "actioning a probation through hibob",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "direct reports profile > actions > employee updates > probation",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "## Finishing probation\n\nMake a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob.\n\nActioning a probation through Hibob.\nThis is done via your direct reports profile > Actions > Employee Updates > Probation.\n\nYou’ll have the space to add in all feedback gathered from you and your direct report, finishing this recommendation with either a “pass”, “Extend” or “Fail” decision before submitting. \nOnce submitted, this will go straight to your 'Head of’ for approval.\n\nHighlight feedback from the team about them and a short summary of how they demonstrated meeting or exceeding their role expectations and our core values. Be sure to include balanced feedback that also includes areas for development or further focus and growth for your team member based on the feedback provided or that you have observed as line manager.\n\n*Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback*",
+              "evidence_kind": "semantic",
+              "review_status": "approved"
+            },
+            {
+              "source_node": "probation",
+              "relation": "MANAGED_BY",
+              "target_node": "'Head of'",
+              "source_doc": "guides/line-management/probation.md",
+              "fact": "(probation) --[MANAGED_BY]--> ('Head of')",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "d7288145f227dd54401776fd6c30e0edafb7f53f539137f7ac6a57458b956668",
+              "chunk_id": "c2a16b5024bed04dcf4f976ed6d4bb02dfafbbd3c7fc7243778829f79bcd92b0",
+              "chunk_index": 9,
+              "citation": "section Finishing probation",
+              "evidence": "Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback",
+              "qualifiers": {},
+              "score": 6.643486864797068,
+              "source_entity_id": "b8e4570ec98dfbede473a0f8b45ce2781d3decf39973f8c429cb37e4363843c9",
+              "target_entity_id": "439a5de9a2e6551aa70c14e8358fa3a33c2426c95c3fb9a02f0be8360ace6082",
+              "source_metadata": {
+                "normalized_name": "probation",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "'head of'",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "## Finishing probation\n\nMake a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob.\n\nActioning a probation through Hibob.\nThis is done via your direct reports profile > Actions > Employee Updates > Probation.\n\nYou’ll have the space to add in all feedback gathered from you and your direct report, finishing this recommendation with either a “pass”, “Extend” or “Fail” decision before submitting. \nOnce submitted, this will go straight to your 'Head of’ for approval.\n\nHighlight feedback from the team about them and a short summary of how they demonstrated meeting or exceeding their role expectations and our core values. Be sure to include balanced feedback that also includes areas for development or further focus and growth for your team member based on the feedback provided or that you have observed as line manager.\n\n*Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback*",
+              "evidence_kind": "semantic",
+              "review_status": "approved"
+            }
+          ],
+          "execution_ms": 1616.61,
+          "graph_ms": 108.9,
+          "answer_mode": "generated",
+          "contextualized_query": "Còn đang thử việc thì sao?\nChủ đề người dùng đang hỏi tiếp: What is the Season Ticket Loan?",
+          "answer_checks": [],
+          "answer_trace": {
+            "model_called": true,
+            "model_answer_before_checks": "Theo handbook lịch sử của Made Tech tại Anh [2], khoản vay mua vé mùa chỉ được cung cấp sau khi bạn đã hoàn thành thời gian thử việc [2]. Do đó, nhân viên đang trong thời gian thử việc chưa đủ điều kiện để nhận khoản vay này [2]. Nếu bạn cần thêm thông tin chi tiết, vui lòng liên hệ bộ phận HR.",
+            "gate_reasons": [],
+            "fallback_reason": null,
+            "context": {
+              "included_citation_ids": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "budget_omitted_citation_ids": [],
+              "irrelevant_citation_ids": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "context_chars": 1699,
+              "max_chars": 20000,
+              "chunks": 1,
+              "neighbours": {
+                "added": [],
+                "neighbour_limit": 6
+              }
+            },
+            "fallback_selection": null
+          },
+          "request_id": "bd299b0fb34049f0b81b30cf143c4c4b",
+          "attempts": 1,
+          "llm_ms": 1490.48,
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "fallback_used": false,
+          "provider_errors": []
+        }
+      }
+    }
+  ],
+  "notes": "Three live requests, no graph writes; bounded client-provided history."
+}

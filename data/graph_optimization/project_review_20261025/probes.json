@@ -1,0 +1,28 @@
+{
+  "failed_upload_overwrites_source": {
+    "http": 502,
+    "source_after": "REPLACEMENT",
+    "reproduced": true
+  },
+  "upload_blocks_event_loop": {
+    "requested_heartbeat_ms": 10,
+    "observed_heartbeat_ms": 201.93,
+    "simulated_ingest_ms": 200,
+    "reproduced": true
+  },
+  "new_document_auto_approved": {
+    "status": "approved",
+    "approved_by": "HR",
+    "reproduced": true
+  },
+  "invalid_claim_and_citation_returned": {
+    "model_output": "Bạn được 999 ngày phép [99].",
+    "returned": "Bạn được 999 ngày phép [99].",
+    "source_count": 1,
+    "answer_mode": "generated",
+    "mock_model_called": true,
+    "reproduced": true
+  },
+  "primary_graph_unchanged": true,
+  "graph_fingerprint": "a23046417c74a5a35bf067dcb70ef7d9c3ae74691c88e784930784018aec5e10"
+}

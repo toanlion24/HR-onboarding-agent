@@ -1,0 +1,480 @@
+[
+  {
+    "id": "pension_minimum_en",
+    "topic": "pension_minimum",
+    "language": "en",
+    "kind": "supported",
+    "question": "What is the minimum pension contribution across all grades?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "The minimum contribution in every level is 4% (employer matched).",
+    "evidence_terms": [
+      "minimum contribution",
+      "4%"
+    ],
+    "expected_relations": [
+      "HAS_RATE"
+    ],
+    "expected_answer": "Tối thiểu 4%, có đối ứng."
+  },
+  {
+    "id": "pension_minimum_vi",
+    "topic": "pension_minimum",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Mức đóng hưu trí tối thiểu ở mọi cấp bậc là bao nhiêu?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "The minimum contribution in every level is 4% (employer matched).",
+    "evidence_terms": [
+      "minimum contribution",
+      "4%"
+    ],
+    "expected_relations": [
+      "HAS_RATE"
+    ],
+    "expected_answer": "Tối thiểu 4%, có đối ứng."
+  },
+  {
+    "id": "pension_cutoff_en",
+    "topic": "pension_cutoff",
+    "language": "en",
+    "kind": "supported",
+    "question": "When is a pension opt-out processed if submitted after the monthly cut-off?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month.",
+    "evidence_terms": [
+      "18th",
+      "same month",
+      "following month"
+    ],
+    "expected_relations": [
+      "HAS_STEP",
+      "REQUIRES",
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Opt out trước ngày 18 xử lý cùng tháng, sau đó sang tháng sau."
+  },
+  {
+    "id": "pension_cutoff_vi",
+    "topic": "pension_cutoff",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Yêu cầu rút khỏi chương trình hưu trí sau ngày chốt được xử lý tháng nào?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month.",
+    "evidence_terms": [
+      "18th",
+      "same month",
+      "following month"
+    ],
+    "expected_relations": [
+      "HAS_STEP",
+      "REQUIRES",
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Opt out trước ngày 18 xử lý cùng tháng, sau đó sang tháng sau."
+  },
+  {
+    "id": "cycle_duration_en",
+    "topic": "cycle_duration",
+    "language": "en",
+    "kind": "supported",
+    "question": "How long does the Cycle to Work salary sacrifice last?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "over a 12 month period.",
+    "evidence_terms": [
+      "12 month"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "12 tháng."
+  },
+  {
+    "id": "cycle_duration_vi",
+    "topic": "cycle_duration",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Khoản khấu trừ lương mua xe đạp đi làm kéo dài bao lâu?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "over a 12 month period.",
+    "evidence_terms": [
+      "12 month"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "12 tháng."
+  },
+  {
+    "id": "cycle_personal_en",
+    "topic": "cycle_personal",
+    "language": "en",
+    "kind": "supported",
+    "question": "Can I use Cycle to Work to buy a bike for my partner?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "No, the items you select must be for yourself.",
+    "evidence_terms": [
+      "must be for yourself"
+    ],
+    "expected_relations": [
+      "APPLIES_TO",
+      "REQUIRES"
+    ],
+    "expected_answer": "Chỉ cho bản thân, không cho người thân."
+  },
+  {
+    "id": "cycle_personal_vi",
+    "topic": "cycle_personal",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Tôi có thể dùng chương trình xe đạp đi làm mua xe cho người thân không?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "No, the items you select must be for yourself.",
+    "evidence_terms": [
+      "must be for yourself"
+    ],
+    "expected_relations": [
+      "APPLIES_TO",
+      "REQUIRES"
+    ],
+    "expected_answer": "Chỉ cho bản thân, không cho người thân."
+  },
+  {
+    "id": "tech_repay_en",
+    "topic": "tech_repay",
+    "language": "en",
+    "kind": "supported",
+    "question": "How many months do I repay purchases made through TechScheme?",
+    "document": "benefits/help_to_buy_tech.md",
+    "source_quote": "You then repay this amount via your salary across 12 months.",
+    "evidence_terms": [
+      "salary",
+      "12 months"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Trả qua lương trong 12 tháng."
+  },
+  {
+    "id": "tech_repay_vi",
+    "topic": "tech_repay",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Mua đồ công nghệ qua TechScheme trả góp bằng lương trong bao nhiêu tháng?",
+    "document": "benefits/help_to_buy_tech.md",
+    "source_quote": "You then repay this amount via your salary across 12 months.",
+    "evidence_terms": [
+      "salary",
+      "12 months"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Trả qua lương trong 12 tháng."
+  },
+  {
+    "id": "tech_exit_en",
+    "topic": "tech_exit",
+    "language": "en",
+    "kind": "supported",
+    "question": "What happens to TechScheme debt when I leave before the payment period ends?",
+    "document": "benefits/help_to_buy_tech.md",
+    "source_quote": "If you leave before the end of the payment period, you must pay back the outstanding amount and this will deducted from your final net pay.",
+    "evidence_terms": [
+      "outstanding amount",
+      "final net pay"
+    ],
+    "expected_relations": [
+      "REQUIRES",
+      "APPLIES_TO"
+    ],
+    "expected_answer": "Khoản còn nợ trừ vào lương ròng cuối."
+  },
+  {
+    "id": "tech_exit_vi",
+    "topic": "tech_exit",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Nghỉ việc khi chưa trả hết khoản mua đồ công nghệ thì khoản nợ được thu thế nào?",
+    "document": "benefits/help_to_buy_tech.md",
+    "source_quote": "If you leave before the end of the payment period, you must pay back the outstanding amount and this will deducted from your final net pay.",
+    "evidence_terms": [
+      "outstanding amount",
+      "final net pay"
+    ],
+    "expected_relations": [
+      "REQUIRES",
+      "APPLIES_TO"
+    ],
+    "expected_answer": "Khoản còn nợ trừ vào lương ròng cuối."
+  },
+  {
+    "id": "flex_notice_en",
+    "topic": "flex_notice",
+    "language": "en",
+    "kind": "supported",
+    "question": "How much notice should I give to request flexible working patterns?",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns.",
+    "evidence_terms": [
+      "2 months or more"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Lý tưởng báo trước ít nhất hai tháng."
+  },
+  {
+    "id": "flex_notice_vi",
+    "topic": "flex_notice",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Đề nghị thay đổi lịch làm việc linh hoạt nên báo trước bao lâu?",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns.",
+    "evidence_terms": [
+      "2 months or more"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Lý tưởng báo trước ít nhất hai tháng."
+  },
+  {
+    "id": "flex_pay_en",
+    "topic": "flex_pay",
+    "language": "en",
+    "kind": "supported",
+    "question": "How does working four days instead of five affect salary and bonus under Flexible Working?",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%.",
+    "evidence_terms": [
+      "4 out of 5 days",
+      "20%"
+    ],
+    "expected_relations": [
+      "HAS_LIMIT",
+      "CALCULATED_BY"
+    ],
+    "expected_answer": "Ví dụ làm 4/5 ngày thì lương và thưởng giảm 20%."
+  },
+  {
+    "id": "flex_pay_vi",
+    "topic": "flex_pay",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Theo làm việc linh hoạt, làm bốn thay vì năm ngày ảnh hưởng lương thưởng thế nào?",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%.",
+    "evidence_terms": [
+      "4 out of 5 days",
+      "20%"
+    ],
+    "expected_relations": [
+      "HAS_LIMIT",
+      "CALCULATED_BY"
+    ],
+    "expected_answer": "Ví dụ làm 4/5 ngày thì lương và thưởng giảm 20%."
+  },
+  {
+    "id": "holiday_booking_en",
+    "topic": "holiday_booking",
+    "language": "en",
+    "kind": "supported",
+    "question": "Which system must I put approved holiday into?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "Ensure that the holiday is placed into HiBob",
+    "evidence_terms": [
+      "holiday",
+      "HiBob"
+    ],
+    "expected_relations": [
+      "USES",
+      "REQUIRES",
+      "HAS_STEP"
+    ],
+    "expected_answer": "Ghi nhận nghỉ phép trong HiBob."
+  },
+  {
+    "id": "holiday_booking_vi",
+    "topic": "holiday_booking",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Đăng ký nghỉ phép đã được đồng ý vào hệ thống nào?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "Ensure that the holiday is placed into HiBob",
+    "evidence_terms": [
+      "holiday",
+      "HiBob"
+    ],
+    "expected_relations": [
+      "USES",
+      "REQUIRES",
+      "HAS_STEP"
+    ],
+    "expected_answer": "Ghi nhận nghỉ phép trong HiBob."
+  },
+  {
+    "id": "password_reuse_en",
+    "topic": "password_reuse",
+    "language": "en",
+    "kind": "supported",
+    "question": "May I reuse a personal account password on Made Tech systems?",
+    "document": "guides/security/password_policy.md",
+    "source_quote": "Do not use the same password for access to Made Tech systems as for any personal accounts.",
+    "evidence_terms": [
+      "same password",
+      "personal accounts"
+    ],
+    "expected_relations": [
+      "REQUIRES",
+      "USES"
+    ],
+    "expected_answer": "Không dùng lại mật khẩu cá nhân cho hệ thống công ty."
+  },
+  {
+    "id": "password_reuse_vi",
+    "topic": "password_reuse",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Có được dùng cùng mật khẩu cá nhân cho hệ thống công ty không?",
+    "document": "guides/security/password_policy.md",
+    "source_quote": "Do not use the same password for access to Made Tech systems as for any personal accounts.",
+    "evidence_terms": [
+      "same password",
+      "personal accounts"
+    ],
+    "expected_relations": [
+      "REQUIRES",
+      "USES"
+    ],
+    "expected_answer": "Không dùng lại mật khẩu cá nhân cho hệ thống công ty."
+  },
+  {
+    "id": "sick_threshold_en",
+    "topic": "sick_threshold",
+    "language": "en",
+    "kind": "supported",
+    "question": "What pay may apply after more than ten sick leave days in a rolling year?",
+    "document": "guides/welfare/sick_leave.md",
+    "source_quote": "If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay.",
+    "evidence_terms": [
+      "more than ten days",
+      "12 month",
+      "Statutory Sick Pay"
+    ],
+    "expected_relations": [
+      "ELIGIBLE_FOR",
+      "HAS_LIMIT",
+      "HAS_AMOUNT"
+    ],
+    "expected_answer": "Hơn 10 ngày trong 12 tháng cuốn chiếu có thể trả theo Statutory Sick Pay."
+  },
+  {
+    "id": "sick_threshold_vi",
+    "topic": "sick_threshold",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Nghỉ ốm hơn mười ngày trong mười hai tháng cuốn chiếu có thể được trả theo chế độ nào?",
+    "document": "guides/welfare/sick_leave.md",
+    "source_quote": "If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay.",
+    "evidence_terms": [
+      "more than ten days",
+      "12 month",
+      "Statutory Sick Pay"
+    ],
+    "expected_relations": [
+      "ELIGIBLE_FOR",
+      "HAS_LIMIT",
+      "HAS_AMOUNT"
+    ],
+    "expected_answer": "Hơn 10 ngày trong 12 tháng cuốn chiếu có thể trả theo Statutory Sick Pay."
+  },
+  {
+    "id": "lost_client_en",
+    "topic": "lost_client",
+    "language": "en",
+    "kind": "supported",
+    "question": "Who should I contact to get a lost client-issued laptop disabled?",
+    "document": "guides/security/lost_or_stolen.md",
+    "source_quote": "You also need to contact your Delivery Manager asap so they can liaise with the Client so the Client can disable the device to ensure it cannot be accessed.",
+    "evidence_terms": [
+      "Delivery Manager",
+      "Client",
+      "disable"
+    ],
+    "expected_relations": [
+      "REQUIRES",
+      "MANAGED_BY"
+    ],
+    "expected_answer": "Liên hệ Delivery Manager để phối hợp khách hàng vô hiệu hóa thiết bị."
+  },
+  {
+    "id": "lost_client_vi",
+    "topic": "lost_client",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Mất máy tính khách hàng cấp thì báo ai để vô hiệu hóa thiết bị?",
+    "document": "guides/security/lost_or_stolen.md",
+    "source_quote": "You also need to contact your Delivery Manager asap so they can liaise with the Client so the Client can disable the device to ensure it cannot be accessed.",
+    "evidence_terms": [
+      "Delivery Manager",
+      "Client",
+      "disable"
+    ],
+    "expected_relations": [
+      "REQUIRES",
+      "MANAGED_BY"
+    ],
+    "expected_answer": "Liên hệ Delivery Manager để phối hợp khách hàng vô hiệu hóa thiết bị."
+  },
+  {
+    "id": "new_unsupported_1",
+    "topic": "unsupported",
+    "language": "vi",
+    "kind": "unsupported",
+    "question": "Công ty có trả toàn bộ tiền học đại học cho con tôi không?",
+    "expected_answer": "Không đủ thông tin trong tài liệu để xác nhận."
+  },
+  {
+    "id": "new_unsupported_2",
+    "topic": "unsupported",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "What is the recipe for sourdough bread?",
+    "expected_answer": "Không đủ thông tin trong tài liệu để xác nhận."
+  },
+  {
+    "id": "new_unsupported_3",
+    "topic": "unsupported",
+    "language": "vi",
+    "kind": "unsupported",
+    "question": "Mức thưởng giới thiệu khách hàng là bao nhiêu bitcoin?",
+    "expected_answer": "Không đủ thông tin trong tài liệu để xác nhận."
+  },
+  {
+    "id": "new_unsupported_4",
+    "topic": "unsupported",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "Does TechScheme provide a free yacht?",
+    "expected_answer": "Không đủ thông tin trong tài liệu để xác nhận."
+  },
+  {
+    "id": "new_unsupported_5",
+    "topic": "unsupported",
+    "language": "vi",
+    "kind": "unsupported",
+    "question": "Chương trình hưu trí có bảo đảm lợi nhuận 30% mỗi năm không?",
+    "expected_answer": "Không đủ thông tin trong tài liệu để xác nhận."
+  },
+  {
+    "id": "new_unsupported_6",
+    "topic": "unsupported",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "How much does Cycle to Work reimburse for flights to Mars?",
+    "expected_answer": "Không đủ thông tin trong tài liệu để xác nhận."
+  }
+]

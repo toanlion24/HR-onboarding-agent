@@ -1,0 +1,274 @@
+{
+  "scope": "hr-onboarding-agent",
+  "as_of": "2026-10-27",
+  "before_fingerprint": "57feea083cb4b99462a0c59326ad44b91d63b9936d2691f28ee5d7cac92188cc",
+  "after_fingerprint": "57feea083cb4b99462a0c59326ad44b91d63b9936d2691f28ee5d7cac92188cc",
+  "generation_revision_unchanged": true,
+  "results": {
+    "01_counts": [
+      {
+        "total_nodes": 15373,
+        "documents": 173,
+        "chunks": 1532,
+        "entities": 6736,
+        "facts": 6931,
+        "graph_states": 1
+      }
+    ],
+    "02_relationships": [
+      {
+        "physical_relationship": "CONTAINS",
+        "count": 1532
+      },
+      {
+        "physical_relationship": "OBJECT",
+        "count": 6931
+      },
+      {
+        "physical_relationship": "SUBJECT_OF",
+        "count": 6931
+      },
+      {
+        "physical_relationship": "SUPPORTS",
+        "count": 6931
+      }
+    ],
+    "03_document": [
+      {
+        "source": "benefits/season_ticket_loan.md",
+        "title": "Season Ticket Loan",
+        "version": "1.0",
+        "status": "approved",
+        "country": "GB",
+        "language": "en"
+      }
+    ],
+    "04_chunks": [
+      {
+        "chunk_index": 1,
+        "citation": "section Season Ticket Loan",
+        "original_text": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment."
+      }
+    ],
+    "05_entities": [
+      {
+        "subject": "Employee",
+        "subject_kind": "Role",
+        "object": "receipt for the season ticket",
+        "object_kind": "Procedure"
+      },
+      {
+        "subject": "Season Ticket Loan",
+        "subject_kind": "Benefit",
+        "object": "Employee",
+        "object_kind": "Role"
+      },
+      {
+        "subject": "Season Ticket Loan",
+        "subject_kind": "Benefit",
+        "object": "completion of probation period",
+        "object_kind": "Rule"
+      },
+      {
+        "subject": "Season Ticket Loan",
+        "subject_kind": "Benefit",
+        "object": "one month's net salary",
+        "object_kind": "Value"
+      },
+      {
+        "subject": "loan",
+        "subject_kind": "Benefit",
+        "object": "PAYE",
+        "object_kind": "System"
+      },
+      {
+        "subject": "loan",
+        "subject_kind": "Benefit",
+        "object": "deducted from your final salary payment",
+        "object_kind": "Procedure"
+      },
+      {
+        "subject": "loan",
+        "subject_kind": "Benefit",
+        "object": "every month",
+        "object_kind": "Value"
+      },
+      {
+        "subject": "loan",
+        "subject_kind": "Benefit",
+        "object": "no interest",
+        "object_kind": "Value"
+      }
+    ],
+    "06_facts_with_evidence": [
+      {
+        "subject": "season ticket loan",
+        "business_relation": "APPLIES_TO",
+        "object": "Employee",
+        "qualifiers": "{\"condition\": \"On completion of the probation period\"}",
+        "evidence": "On completion of the probation period, we offer a season ticket loan",
+        "source_location": "section Season Ticket Loan",
+        "review_status": "split_primary"
+      },
+      {
+        "subject": "loan",
+        "business_relation": "CALCULATED_BY",
+        "object": "PAYE",
+        "qualifiers": "{}",
+        "evidence": "The loan will be repaid automatically at PAYE from your net salary every month.",
+        "source_location": "section Season Ticket Loan",
+        "review_status": "type_checked"
+      },
+      {
+        "subject": "Season Ticket Loan",
+        "business_relation": "HAS_CONDITION",
+        "object": "completion of probation period",
+        "qualifiers": "{\"condition\": \"On completion of the probation period\"}",
+        "evidence": "On completion of the probation period, we offer a season ticket loan",
+        "source_location": "section Season Ticket Loan",
+        "review_status": "split_condition"
+      },
+      {
+        "subject": "loan",
+        "business_relation": "HAS_DURATION",
+        "object": "every month",
+        "qualifiers": "{}",
+        "evidence": "The loan will be repaid automatically at PAYE from your net salary every month.",
+        "source_location": "section Season Ticket Loan",
+        "review_status": "type_checked"
+      },
+      {
+        "subject": "season ticket loan",
+        "business_relation": "HAS_LIMIT",
+        "object": "one month's net salary",
+        "qualifiers": "{\"limit_type\": \"up to\"}",
+        "evidence": "we offer a season ticket loan up to the value of one month's net salary.",
+        "source_location": "section Season Ticket Loan",
+        "review_status": "type_checked"
+      },
+      {
+        "subject": "loan",
+        "business_relation": "HAS_RATE",
+        "object": "no interest",
+        "qualifiers": "{\"negation\": \"no\"}",
+        "evidence": "no interest is payable.",
+        "source_location": "section Season Ticket Loan",
+        "review_status": "type_checked"
+      },
+      {
+        "subject": "Employee",
+        "business_relation": "REQUIRES",
+        "object": "receipt for the season ticket",
+        "qualifiers": "{}",
+        "evidence": "You will need to provide a receipt for the season ticket.",
+        "source_location": "section Season Ticket Loan",
+        "review_status": "type_checked"
+      },
+      {
+        "subject": "loan",
+        "business_relation": "REQUIRES",
+        "object": "deducted from your final salary payment",
+        "qualifiers": "{\"condition\": \"If you leave the company prior to your loan being repaid\"}",
+        "evidence": "If you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+        "source_location": "section Season Ticket Loan",
+        "review_status": "type_checked"
+      }
+    ],
+    "07_answer_evidence": [
+      {
+        "relation": "APPLIES_TO",
+        "subject": "season ticket loan",
+        "object": "Employee",
+        "evidence": "On completion of the probation period, we offer a season ticket loan",
+        "qualifiers": "{\"condition\": \"On completion of the probation period\"}",
+        "source": "benefits/season_ticket_loan.md",
+        "citation": "section Season Ticket Loan"
+      },
+      {
+        "relation": "HAS_CONDITION",
+        "subject": "Season Ticket Loan",
+        "object": "completion of probation period",
+        "evidence": "On completion of the probation period, we offer a season ticket loan",
+        "qualifiers": "{\"condition\": \"On completion of the probation period\"}",
+        "source": "benefits/season_ticket_loan.md",
+        "citation": "section Season Ticket Loan"
+      },
+      {
+        "relation": "HAS_LIMIT",
+        "subject": "season ticket loan",
+        "object": "one month's net salary",
+        "evidence": "we offer a season ticket loan up to the value of one month's net salary.",
+        "qualifiers": "{\"limit_type\": \"up to\"}",
+        "source": "benefits/season_ticket_loan.md",
+        "citation": "section Season Ticket Loan"
+      },
+      {
+        "relation": "REQUIRES",
+        "subject": "Employee",
+        "object": "receipt for the season ticket",
+        "evidence": "You will need to provide a receipt for the season ticket.",
+        "qualifiers": "{}",
+        "source": "benefits/season_ticket_loan.md",
+        "citation": "section Season Ticket Loan"
+      },
+      {
+        "relation": "REQUIRES",
+        "subject": "loan",
+        "object": "deducted from your final salary payment",
+        "evidence": "If you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+        "qualifiers": "{\"condition\": \"If you leave the company prior to your loan being repaid\"}",
+        "source": "benefits/season_ticket_loan.md",
+        "citation": "section Season Ticket Loan"
+      }
+    ],
+    "08_graph_paths": {
+      "rows": 6,
+      "path_lengths": [
+        {
+          "source": 5,
+          "fact": 5
+        },
+        {
+          "source": 5,
+          "fact": 5
+        },
+        {
+          "source": 5,
+          "fact": 5
+        },
+        {
+          "source": 5,
+          "fact": 5
+        },
+        {
+          "source": 5,
+          "fact": 5
+        },
+        {
+          "source": 5,
+          "fact": 5
+        }
+      ]
+    },
+    "09_graph_state": [
+      {
+        "schema_version": 3,
+        "revision": 17,
+        "generation": "0444f6d3edca4be4bc65704191c023bb",
+        "ready": true
+      }
+    ],
+    "10_evidence_types": [
+      {
+        "evidence_kind": "document_passage",
+        "count": 207,
+        "quarantined": 0
+      },
+      {
+        "evidence_kind": "semantic",
+        "count": 6724,
+        "quarantined": 33
+      }
+    ]
+  }
+}

@@ -1,0 +1,1353 @@
+[
+  {
+    "id": "vi_01",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Tôi muốn hỏi mỗi năm công ty cấp cho nhân viên bao nhiêu ngày nghỉ có hưởng lương?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "38 days",
+      "leave available"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_02",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Khoản vay vé tàu đi lại hàng năm có mức trần tối đa là bao nhiêu tiền?",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "one month's net salary",
+      "season ticket"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_03",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Thời gian hoàn trả tiền vay mua vé xe lửa định kỳ là trong bao lâu?",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "10 months",
+      "repaid"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_04",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Nếu tôi chỉ xin nghỉ một ngày thì phải gửi thông báo trước mấy ngày?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "3 days notice",
+      "1 day"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_05",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Công ty có hỗ trợ kinh phí mua xe đạp để đi lại làm việc không và tiết kiệm được bao nhiêu?",
+    "reference_docs": [
+      "benefits/cycle_to_work_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "save up to 42%",
+      "salary sacrifice"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_06",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Quy định khung giờ làm việc cốt lõi của công ty bắt đầu và kết thúc lúc mấy giờ?",
+    "reference_docs": [
+      "benefits/flexible_working.md"
+    ],
+    "expected_evidence_groups": [
+      "10:00",
+      "16:00",
+      "core hours"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_07",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Sau bao nhiêu tháng làm việc tại công ty thì nhân viên được tự động đăng ký tham gia quỹ hưu trí?",
+    "reference_docs": [
+      "benefits/pension_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "3 months",
+      "auto-enrol"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_08",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Bảo hiểm nhân thọ và mất sức lao động chi trả quyền lợi tử tuất gấp mấy lần lương cơ bản?",
+    "reference_docs": [
+      "benefits/income_protection_and_life_insurance.md"
+    ],
+    "expected_evidence_groups": [
+      "4 times",
+      "base salary"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_09",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Khi nào thì năm nghỉ phép của công ty bắt đầu và kết thúc vào tháng nào?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "June",
+      "May"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_10",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Khoản vay hỗ trợ mua thiết bị công nghệ Techscheme được khấu trừ qua hình thức nào?",
+    "reference_docs": [
+      "benefits/help_to_buy_tech.md"
+    ],
+    "expected_evidence_groups": [
+      "salary sacrifice",
+      "payroll"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_11",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Chương trình bảo hiểm y tế tư nhân có bao gồm chăm sóc nha khoa và thị lực định kỳ không?",
+    "reference_docs": [
+      "benefits/private_medical_insurance.md"
+    ],
+    "expected_evidence_groups": [
+      "dental",
+      "optical",
+      "health"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_12",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Để xin nghỉ liên tục từ một tuần trở lên thì tôi cần phải báo trước ít nhất bao lâu?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "2 weeks notice",
+      "1 week"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_13",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Ngân sách Work Ready hỗ trợ mua sắm các thiết bị làm việc tại nhà gồm những gì?",
+    "reference_docs": [
+      "benefits/work_ready.md"
+    ],
+    "expected_evidence_groups": [
+      "screen",
+      "chair",
+      "desk",
+      "work ready"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_14",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Dịch vụ hỗ trợ nhân viên Unum Help at Hand có tư vấn tâm lý 24/7 không?",
+    "reference_docs": [
+      "benefits/Unum_Help_at_hand.md"
+    ],
+    "expected_evidence_groups": [
+      "counselling",
+      "24/7",
+      "mental health"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_15",
+    "category": "vietnamese_paraphrase",
+    "split": "development",
+    "question": "Quy định sử dụng nhà gỗ công ty chalet yêu cầu dọn dẹp vệ sinh trước khi rời đi như thế nào?",
+    "reference_docs": [
+      "guides/chalet_time_policy.md"
+    ],
+    "expected_evidence_groups": [
+      "clean",
+      "rubbish",
+      "chalet"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_16",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Nhân viên mới trong thời gian thử việc có được phép sử dụng chế độ làm việc từ xa không?",
+    "reference_docs": [
+      "benefits/hybrid_working.md"
+    ],
+    "expected_evidence_groups": [
+      "hybrid",
+      "home",
+      "office"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_17",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Nếu tôi thôi việc thì khoản tiền vay mua vé mùa chưa trả hết sẽ xử lý ra sao?",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "final salary",
+      "outstanding balance",
+      "repaid"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_18",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Chính sách hỗ trợ di chuyển nơi ở Relocation áp dụng thời hạn cam kết giữ việc là bao lâu?",
+    "reference_docs": [
+      "guides/Relocation.md"
+    ],
+    "expected_evidence_groups": [
+      "clawback",
+      "months",
+      "relocation"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_19",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Người đồng hành Buddy có trách nhiệm hỗ trợ nhân sự mới trong bao nhiêu ngày đầu tiên?",
+    "reference_docs": [
+      "guides/buddy_guidance.md"
+    ],
+    "expected_evidence_groups": [
+      "90 days",
+      "buddy",
+      "onboarding"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_20",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Hạn mức tối đa công ty hỗ trợ cho chương trình mua máy tính và thiết bị công nghệ là bao nhiêu?",
+    "reference_docs": [
+      "benefits/help_to_buy_tech.md"
+    ],
+    "expected_evidence_groups": [
+      "limit",
+      "tech",
+      "salary sacrifice"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_21",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Những ngày nghỉ lễ ngân hàng công cộng có được tính gộp trong tổng số 38 ngày phép không?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "bank holidays",
+      "inclusive",
+      "38 days"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_22",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Quỹ ăn trưa nhóm Lunchers được sử dụng vào những dịp nào và quy định chi tiêu ra sao?",
+    "reference_docs": [
+      "benefits/lunchers.md"
+    ],
+    "expected_evidence_groups": [
+      "lunch",
+      "team",
+      "budget"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_23",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Tỷ lệ đóng góp quỹ hưu trí tự nguyện tối thiểu của công ty là bao nhiêu phần trăm?",
+    "reference_docs": [
+      "benefits/pension_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "contribution",
+      "pension",
+      "percentage"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_24",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Bảo hiểm sức khỏe tư nhân có bị coi là phúc lợi chịu thuế thu nhập cá nhân không?",
+    "reference_docs": [
+      "benefits/private_medical_insurance.md"
+    ],
+    "expected_evidence_groups": [
+      "taxable benefit",
+      "P11D",
+      "medical"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_25",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Tôi có thể mua phụ kiện xe đạp như mũ bảo hiểm và đèn xe trong gói Cycle to Work không?",
+    "reference_docs": [
+      "benefits/cycle_to_work_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "safety equipment",
+      "helmet",
+      "lights",
+      "cycle"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_26",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Nếu muốn thay đổi mô hình thời gian làm việc linh hoạt thì nộp đơn cho ai xét duyệt?",
+    "reference_docs": [
+      "benefits/flexible_working.md"
+    ],
+    "expected_evidence_groups": [
+      "manager",
+      "people team",
+      "request"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_27",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Có được mang vật nuôi hoặc chó cưng đến khu nhà gỗ chalet của công ty không?",
+    "reference_docs": [
+      "guides/chalet_time_policy.md"
+    ],
+    "expected_evidence_groups": [
+      "pets",
+      "dogs",
+      "chalet"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_28",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Trong tuần đầu tiên đi làm, người mới nhận máy tính xách tay và tài khoản đăng nhập ở đâu?",
+    "reference_docs": [
+      "company/welcome_pack.md"
+    ],
+    "expected_evidence_groups": [
+      "IT",
+      "laptop",
+      "first day",
+      "credentials"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_29",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Quy định về việc chuyển số ngày nghỉ phép chưa sử dụng sang năm tiếp theo như thế nào?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "carry over",
+      "days",
+      "holiday"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "vi_30",
+    "category": "vietnamese_paraphrase",
+    "split": "holdout",
+    "question": "Bảo hiểm thu nhập khi nghỉ ốm dài hạn chi trả tối đa bao nhiêu phần trăm lương?",
+    "reference_docs": [
+      "benefits/income_protection_and_life_insurance.md"
+    ],
+    "expected_evidence_groups": [
+      "income protection",
+      "percentage",
+      "salary"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_01",
+    "category": "english_paraphrase",
+    "split": "development",
+    "question": "How many days off am I entitled to take each annual cycle?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "38 days",
+      "leave"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_02",
+    "category": "english_paraphrase",
+    "split": "development",
+    "question": "What is the borrowing cap when requesting an advance for my commuter train pass?",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "one month's net salary",
+      "season ticket"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_03",
+    "category": "english_paraphrase",
+    "split": "development",
+    "question": "Over how many monthly instalments do I have to pay back the public transport advance?",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "10 months",
+      "repaid"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_04",
+    "category": "english_paraphrase",
+    "split": "development",
+    "question": "How much advance warning must I provide if I plan to take a single day off?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "3 days notice",
+      "1 day"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_05",
+    "category": "english_paraphrase",
+    "split": "development",
+    "question": "Can I obtain a bicycle for my daily journey to the office and how much tax do I save?",
+    "reference_docs": [
+      "benefits/cycle_to_work_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "save up to 42%",
+      "salary sacrifice"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_06",
+    "category": "english_paraphrase",
+    "split": "development",
+    "question": "Between what hours is everyone required to be working or reachable?",
+    "reference_docs": [
+      "benefits/flexible_working.md"
+    ],
+    "expected_evidence_groups": [
+      "10:00",
+      "16:00",
+      "core hours"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_07",
+    "category": "english_paraphrase",
+    "split": "development",
+    "question": "When does automatic enrolment into the workplace retirement plan take effect?",
+    "reference_docs": [
+      "benefits/pension_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "3 months",
+      "auto-enrol"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_08",
+    "category": "english_paraphrase",
+    "split": "development",
+    "question": "How large is the financial payout to loved ones in the event of an employee death?",
+    "reference_docs": [
+      "benefits/income_protection_and_life_insurance.md"
+    ],
+    "expected_evidence_groups": [
+      "4 times",
+      "base salary"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_09",
+    "category": "english_paraphrase",
+    "split": "development",
+    "question": "When does the holiday calendar refresh and when does it conclude?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "June",
+      "May"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_10",
+    "category": "english_paraphrase",
+    "split": "development",
+    "question": "How does salary deduction work for purchasing laptops and personal computing hardware?",
+    "reference_docs": [
+      "benefits/help_to_buy_tech.md"
+    ],
+    "expected_evidence_groups": [
+      "salary sacrifice",
+      "payroll"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_11",
+    "category": "english_paraphrase",
+    "split": "holdout",
+    "question": "What notice period is mandatory when booking a full calendar week of absence?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "2 weeks notice",
+      "1 week"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_12",
+    "category": "english_paraphrase",
+    "split": "holdout",
+    "question": "What happens to the remaining debt on my travel pass if I leave the company?",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "final salary",
+      "outstanding balance"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_13",
+    "category": "english_paraphrase",
+    "split": "holdout",
+    "question": "What is the clawback duration if an employee resigns after receiving relocation expenses?",
+    "reference_docs": [
+      "guides/Relocation.md"
+    ],
+    "expected_evidence_groups": [
+      "clawback",
+      "months",
+      "relocation"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_14",
+    "category": "english_paraphrase",
+    "split": "holdout",
+    "question": "How many days should an assigned peer guide support a new team member?",
+    "reference_docs": [
+      "guides/buddy_guidance.md"
+    ],
+    "expected_evidence_groups": [
+      "90 days",
+      "buddy"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_15",
+    "category": "english_paraphrase",
+    "split": "holdout",
+    "question": "Are statutory public bank holidays included inside our total annual leave allowance?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "bank holidays",
+      "38 days"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_16",
+    "category": "english_paraphrase",
+    "split": "holdout",
+    "question": "What is the maximum subsidy for ergonomic furniture and displays for home setup?",
+    "reference_docs": [
+      "benefits/work_ready.md"
+    ],
+    "expected_evidence_groups": [
+      "work ready",
+      "screen",
+      "chair"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_17",
+    "category": "english_paraphrase",
+    "split": "holdout",
+    "question": "Is healthcare coverage considered a benefit in kind subject to payroll tax?",
+    "reference_docs": [
+      "benefits/private_medical_insurance.md"
+    ],
+    "expected_evidence_groups": [
+      "taxable benefit",
+      "P11D"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_18",
+    "category": "english_paraphrase",
+    "split": "holdout",
+    "question": "Can cycling helmets and reflective gear be packaged under the commuter bike benefit?",
+    "reference_docs": [
+      "benefits/cycle_to_work_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "safety equipment",
+      "helmet"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_19",
+    "category": "english_paraphrase",
+    "split": "holdout",
+    "question": "Are household animals allowed when staying at the corporate holiday lodge?",
+    "reference_docs": [
+      "guides/chalet_time_policy.md"
+    ],
+    "expected_evidence_groups": [
+      "pets",
+      "dogs",
+      "chalet"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "en_20",
+    "category": "english_paraphrase",
+    "split": "holdout",
+    "question": "How many unused annual leave days am I permitted to roll over into the following year?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "carry over",
+      "days"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "multi_01",
+    "category": "multi_intent",
+    "split": "development",
+    "question": "Hạn mức vay vé mùa là bao nhiêu và thời gian trả góp qua lương là mấy tháng?",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "one month's net salary",
+      "10 months"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_02",
+    "category": "multi_intent",
+    "split": "development",
+    "question": "What is the notice required for 1 day of leave versus taking a full week off?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "3 days notice",
+      "2 weeks notice"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_03",
+    "category": "multi_intent",
+    "split": "development",
+    "question": "Nhân viên được nghỉ bao nhiêu ngày phép một năm và khung giờ làm việc cốt lõi là mấy giờ?",
+    "reference_docs": [
+      "benefits/taking_holiday.md",
+      "benefits/flexible_working.md"
+    ],
+    "expected_evidence_groups": [
+      "38 days",
+      "10:00 to 16:00"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_04",
+    "category": "multi_intent",
+    "split": "development",
+    "question": "How does the cycle to work scheme save tax and who is eligible to apply?",
+    "reference_docs": [
+      "benefits/cycle_to_work_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "save up to 42%",
+      "salary sacrifice"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_05",
+    "category": "multi_intent",
+    "split": "development",
+    "question": "Bảo hiểm nhân thọ bồi thường bao nhiêu và khi nào thì được tự động tham gia quỹ hưu trí?",
+    "reference_docs": [
+      "benefits/income_protection_and_life_insurance.md",
+      "benefits/pension_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "4 times",
+      "3 months"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_06",
+    "category": "multi_intent",
+    "split": "development",
+    "question": "What equipment is covered under Work Ready and how do I submit the expense claim?",
+    "reference_docs": [
+      "benefits/work_ready.md"
+    ],
+    "expected_evidence_groups": [
+      "screen",
+      "chair",
+      "expense"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_07",
+    "category": "multi_intent",
+    "split": "development",
+    "question": "Khi nào năm nghỉ phép bắt đầu và tôi được phép chuyển tối đa bao nhiêu ngày sang năm sau?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "June",
+      "carry over"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_08",
+    "category": "multi_intent",
+    "split": "development",
+    "question": "What happens to a Season Ticket Loan upon leaving and is there any penalty interest?",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "final salary",
+      "interest-free"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_09",
+    "category": "multi_intent",
+    "split": "holdout",
+    "question": "Chương trình Techscheme mua máy tính tối đa bao nhiêu tiền và trả trong mấy tháng?",
+    "reference_docs": [
+      "benefits/help_to_buy_tech.md"
+    ],
+    "expected_evidence_groups": [
+      "salary sacrifice",
+      "payroll"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_10",
+    "category": "multi_intent",
+    "split": "holdout",
+    "question": "What are the rules for booking chalet time and who is responsible for cleaning?",
+    "reference_docs": [
+      "guides/chalet_time_policy.md"
+    ],
+    "expected_evidence_groups": [
+      "booking",
+      "clean",
+      "chalet"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_11",
+    "category": "multi_intent",
+    "split": "holdout",
+    "question": "Người hướng dẫn Buddy hỗ trợ những việc gì và kéo dài trong bao lâu đối với nhân viên mới?",
+    "reference_docs": [
+      "guides/buddy_guidance.md"
+    ],
+    "expected_evidence_groups": [
+      "buddy",
+      "90 days"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_12",
+    "category": "multi_intent",
+    "split": "holdout",
+    "question": "Is private medical insurance free for employees and does it cover dependents?",
+    "reference_docs": [
+      "benefits/private_medical_insurance.md"
+    ],
+    "expected_evidence_groups": [
+      "taxable benefit",
+      "medical"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_13",
+    "category": "multi_intent",
+    "split": "holdout",
+    "question": "Quy định làm việc kết hợp hybrid yêu cầu mấy ngày lên văn phòng và ai phê duyệt lịch làm việc linh hoạt?",
+    "reference_docs": [
+      "benefits/hybrid_working.md",
+      "benefits/flexible_working.md"
+    ],
+    "expected_evidence_groups": [
+      "office",
+      "manager",
+      "flexible"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_14",
+    "category": "multi_intent",
+    "split": "holdout",
+    "question": "What relocation costs are reimbursed and what is the clawback schedule upon resignation?",
+    "reference_docs": [
+      "guides/Relocation.md"
+    ],
+    "expected_evidence_groups": [
+      "relocation",
+      "clawback"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "multi_15",
+    "category": "multi_intent",
+    "split": "holdout",
+    "question": "Dịch vụ Help at Hand cung cấp những hỗ trợ gì và ai trong gia đình tôi được sử dụng?",
+    "reference_docs": [
+      "benefits/Unum_Help_at_hand.md"
+    ],
+    "expected_evidence_groups": [
+      "counselling",
+      "family",
+      "24/7"
+    ],
+    "requires_depth_2": true
+  },
+  {
+    "id": "ood_01",
+    "category": "out_of_domain",
+    "split": "development",
+    "question": "Công ty có chính sách tài trợ 100% học phí văn bằng hai đại học cho nhân viên không?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_02",
+    "category": "out_of_domain",
+    "split": "development",
+    "question": "What is the pet insurance reimbursement limit for veterinary surgical bills?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_03",
+    "category": "out_of_domain",
+    "split": "development",
+    "question": "Chính sách trợ cấp tiền thuê nhà chung cư hàng tháng cho nhân viên độc thân là bao nhiêu?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_04",
+    "category": "out_of_domain",
+    "split": "development",
+    "question": "Does the company provide company cars or corporate vehicle leasing allowances?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_05",
+    "category": "out_of_domain",
+    "split": "development",
+    "question": "Quy định về việc bảo lãnh visa làm việc dài hạn cho người thân của nhân viên như thế nào?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_06",
+    "category": "out_of_domain",
+    "split": "development",
+    "question": "How many days of paid paternity leave are granted for adopting a rescue parrot?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_07",
+    "category": "out_of_domain",
+    "split": "development",
+    "question": "Mức thưởng Tết nguyên đán âm lịch của công ty thông thường là bao nhiêu tháng lương?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_08",
+    "category": "out_of_domain",
+    "split": "holdout",
+    "question": "Công ty có hỗ trợ chi phí gửi trẻ mầm non tư thục cho con nhân viên không?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_09",
+    "category": "out_of_domain",
+    "split": "holdout",
+    "question": "What is the company stock option grant schedule for junior summer interns?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_10",
+    "category": "out_of_domain",
+    "split": "holdout",
+    "question": "Chính sách hoàn tiền vé máy bay đi du lịch cá nhân hàng năm quy định ở văn bản nào?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_11",
+    "category": "out_of_domain",
+    "split": "holdout",
+    "question": "Does the organisation offer interest-free mortgages for buying residential properties?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_12",
+    "category": "out_of_domain",
+    "split": "holdout",
+    "question": "Quy định bồi thường thiệt hại khi làm mất chìa khóa két sắt văn phòng như thế nào?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_13",
+    "category": "out_of_domain",
+    "split": "holdout",
+    "question": "How much allowance is given for professional golfing memberships?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_14",
+    "category": "out_of_domain",
+    "split": "holdout",
+    "question": "Công ty có chi trả tiền học lái xe ô tô hạng B2 cho kỹ sư phần mềm không?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ood_15",
+    "category": "out_of_domain",
+    "split": "holdout",
+    "question": "What is the daily per diem rate for traveling to Mars space station?",
+    "reference_docs": [],
+    "expected_evidence_groups": [],
+    "requires_depth_2": false
+  },
+  {
+    "id": "trap_01",
+    "category": "trap",
+    "split": "development",
+    "question": "Who approves Season Ticket Loan applications: the Facilities team or People team?",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "People team",
+      "season ticket"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "trap_02",
+    "category": "trap",
+    "split": "development",
+    "question": "Is the £2,500 limit for Cycle to Work or for Techscheme?",
+    "reference_docs": [
+      "benefits/cycle_to_work_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "cycle",
+      "limit"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "trap_03",
+    "category": "trap",
+    "split": "development",
+    "question": "Do you submit Work Ready expense claims through Cycle to Work portal?",
+    "reference_docs": [
+      "benefits/work_ready.md"
+    ],
+    "expected_evidence_groups": [
+      "Work Ready",
+      "expense"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "trap_04",
+    "category": "trap",
+    "split": "development",
+    "question": "Are dental benefits part of Unum Help at Hand or Private Medical Insurance?",
+    "reference_docs": [
+      "benefits/private_medical_insurance.md"
+    ],
+    "expected_evidence_groups": [
+      "Private Medical",
+      "dental"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "trap_05",
+    "category": "trap",
+    "split": "development",
+    "question": "Does the 4 times salary payout apply to Pension Scheme or Life Assurance?",
+    "reference_docs": [
+      "benefits/income_protection_and_life_insurance.md"
+    ],
+    "expected_evidence_groups": [
+      "Life Assurance",
+      "4 times",
+      "base salary"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "trap_06",
+    "category": "trap",
+    "split": "holdout",
+    "question": "Can you use Season Ticket Loan funds to buy personal computer hardware?",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "public transport",
+      "travel between home and work"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "trap_07",
+    "category": "trap",
+    "split": "holdout",
+    "question": "Is the 10-month repayment term applicable to Cycle to Work or Season Ticket Loan?",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "10 months",
+      "Season Ticket Loan"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "trap_08",
+    "category": "trap",
+    "split": "holdout",
+    "question": "Does 38 days leave apply to contractor freelancers or permanent team members?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "team members",
+      "38 days"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "trap_09",
+    "category": "trap",
+    "split": "holdout",
+    "question": "Is chalet booking managed through the corporate travel agency or internal guide?",
+    "reference_docs": [
+      "guides/chalet_time_policy.md"
+    ],
+    "expected_evidence_groups": [
+      "chalet",
+      "booking"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "trap_10",
+    "category": "trap",
+    "split": "holdout",
+    "question": "Does auto-enrolment after 3 months apply to Private Medical Insurance or Pension?",
+    "reference_docs": [
+      "benefits/pension_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "auto-enrol",
+      "pension",
+      "3 months"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ctrl_01",
+    "category": "direct_control",
+    "split": "development",
+    "question": "What is the exact number of days in the taking holiday annual leave policy?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "38 days"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ctrl_02",
+    "category": "direct_control",
+    "split": "development",
+    "question": "What is the repayment duration in months for Season Ticket Loan?",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "10 months"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ctrl_03",
+    "category": "direct_control",
+    "split": "development",
+    "question": "How many days notice must be given for taking 1 day of holiday?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "3 days notice"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ctrl_04",
+    "category": "direct_control",
+    "split": "development",
+    "question": "What are the core hours specified in flexible working policy?",
+    "reference_docs": [
+      "benefits/flexible_working.md"
+    ],
+    "expected_evidence_groups": [
+      "10:00 to 16:00"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ctrl_05",
+    "category": "direct_control",
+    "split": "development",
+    "question": "What is the multiple of base salary paid out under Group Life Assurance?",
+    "reference_docs": [
+      "benefits/income_protection_and_life_insurance.md"
+    ],
+    "expected_evidence_groups": [
+      "4 times base salary"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ctrl_06",
+    "category": "direct_control",
+    "split": "holdout",
+    "question": "How many months of service before auto-enrolment into the pension scheme?",
+    "reference_docs": [
+      "benefits/pension_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "3 months"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ctrl_07",
+    "category": "direct_control",
+    "split": "holdout",
+    "question": "How many days notice is required when taking 1 week of holiday?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "2 weeks notice"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ctrl_08",
+    "category": "direct_control",
+    "split": "holdout",
+    "question": "How many days does buddy support last in the buddy guidance document?",
+    "reference_docs": [
+      "guides/buddy_guidance.md"
+    ],
+    "expected_evidence_groups": [
+      "90 days"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ctrl_09",
+    "category": "direct_control",
+    "split": "holdout",
+    "question": "What percentage savings can employees achieve through Cycle to Work Scheme?",
+    "reference_docs": [
+      "benefits/cycle_to_work_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "up to 42%"
+    ],
+    "requires_depth_2": false
+  },
+  {
+    "id": "ctrl_10",
+    "category": "direct_control",
+    "split": "holdout",
+    "question": "What month marks the start of the holiday year according to taking holiday policy?",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "June"
+    ],
+    "requires_depth_2": false
+  }
+]

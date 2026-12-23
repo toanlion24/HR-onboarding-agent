@@ -1,0 +1,25 @@
+[
+  {
+    "route": "api/health",
+    "http": 200,
+    "graph_revision": 6,
+    "status": "healthy",
+    "graph_store": "neo4j"
+  },
+  {
+    "route": "api/stats",
+    "http": 200,
+    "graph_revision": 6,
+    "graph_edges": 6728,
+    "indexed_chunks": 1532,
+    "graph_store": "neo4j"
+  },
+  {
+    "route": "api/graph/search?q=How+much+annual+leave+do+employees+get%3F&limit=5",
+    "http": 200,
+    "facts_returned": 5,
+    "source_files": [
+      "benefits/taking_holiday.md"
+    ]
+  }
+]

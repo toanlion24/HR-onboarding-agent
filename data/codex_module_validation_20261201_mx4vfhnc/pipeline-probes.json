@@ -1,0 +1,27 @@
+{
+  "EXT-04": {
+    "status": "PASS",
+    "observed": "Payload từ 0 extracted facts chứa 1 passage fact; điều kiện được giữ=True.",
+    "layer": "contract"
+  },
+  "EXT-03": {
+    "status": "PASS",
+    "observed": "Lỗi ontology: gọi 2 lần, feedback=True; lỗi hai lần: 2 lần và chuẩn bị passage.",
+    "layer": "contract"
+  },
+  "EXT-05": {
+    "status": "PASS",
+    "observed": "Số lần extraction theo source, lặp, đổi metadata, đổi content, model, schema: [1, 1, 2, 3, 4, 5].",
+    "layer": "contract"
+  },
+  "ING-03": {
+    "status": "PASS",
+    "observed": "File khác hash: status=draft; approved_by trống=True.",
+    "layer": "contract"
+  },
+  "CFG-05": {
+    "status": "PASS",
+    "observed": "Chưa commit/đã commit/Neo4j offline: [('rolled_back', 'old'), ('committed', 'new'), ('installing', 'new')].",
+    "layer": "contract"
+  }
+}

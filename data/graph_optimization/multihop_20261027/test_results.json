@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-10-27T17:39:00+07:00",
+  "baseline_suite": {
+    "command": "python -m unittest discover -s tests -q",
+    "total_tests": 146,
+    "passed": 100,
+    "skipped": 46,
+    "failed": 0,
+    "duration_seconds": 27.63,
+    "status": "PASS"
+  },
+  "multihop_unit_suite": {
+    "command": "python -m unittest tests/test_multihop_unit.py -v",
+    "total_tests": 17,
+    "passed": 17,
+    "skipped": 0,
+    "failed": 0,
+    "duration_seconds": 0.036,
+    "tests_detail": [
+      "test_feature_flag_off_preserves_old_path",
+      "test_simple_question_does_not_call_planner",
+      "test_compound_question_detection",
+      "test_parse_plan_valid_decomposed_and_iterative",
+      "test_parse_plan_invalid_cyclic_and_oversized",
+      "test_parse_plan_prevents_number_invention",
+      "test_planner_timeout_or_unavailable_fallbacks_to_direct",
+      "test_multi_intent_not_forced_into_fake_dependency",
+      "test_no_duplicate_queries_and_max_search_calls_enforced",
+      "test_max_one_expansion_round_and_stops_when_no_new_evidence",
+      "test_secondary_requirement_source_not_pruned_by_topic_filter",
+      "test_deduplication_preserves_version_and_source_boundaries",
+      "test_citation_renumbering_after_budget_trimming",
+      "test_out_of_context_citations_blocked",
+      "test_fallback_uses_exact_same_evidence_bundle",
+      "test_graph_generation_change_detected",
+      "test_context_prompt_injection_sanitized"
+    ],
+    "status": "PASS"
+  },
+  "overall_regression_status": "ZERO_REGRESSION",
+  "active_tests_passed": 117,
+  "active_tests_failed": 0,
+  "skipped_integration_tests": 46
+}

@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "evaluated_at": "2026-11-17T16:51:51.626488+00:00",
+    "reviewer": "AI Assistant (Antigravity/Codex Semantic Protocol)",
+    "certification_status": "unverified_by_human_expert; AI automated rigorous semantic evaluation",
+    "raw_artifact_sha256": "70d507143d5283683c903d2782dfbbd055441147040308d57713d4205dbd6b30",
+    "collection_runtime_sha256": "7e8f9a68a760d64e1484f125a36c3167603330fd4c27815f79b758885e0d44a3",
+    "current_runtime_match": true,
+    "fixtures_sha256": {
+      "graph_retrieval_gold": "865b2a16cad7f97b1a11dfcd885ad46021298d42b7645479c55a6c5a30224efe",
+      "graph_retrieval_holdout": "576abfec81937e1b85ce60f8d99a7e09f3b771ee36e751a2516da59700764c12",
+      "extended_benchmark": "ef60818da166768d0d951faec147dd5b3f178d3b7b40a5407e9edefaa7ec2e9b",
+      "graph_optimization_holdout": "7d48c837a902de0f3c942532c93e11a69ac6a971141122196a29bcf35a1d0414"
+    }
+  },
+  "summary_metrics": {
+    "correct_complete_rate_on_supported": {
+      "numerator": 82,
+      "denominator": 98,
+      "pct": 83.67,
+      "definition": "Tỷ lệ câu hỏi được hỗ trợ trả lời đúng và đầy đủ mọi ý so với tài liệu nguồn."
+    },
+    "correct_partial_rate_on_supported": {
+      "numerator": 1,
+      "denominator": 98,
+      "pct": 1.02,
+      "definition": "Tỷ lệ câu hỏi được hỗ trợ trả lời đúng một phần nhưng còn thiếu sót hoặc mâu thuẫn nhẹ."
+    },
+    "incorrect_rate_on_supported": {
+      "numerator": 3,
+      "denominator": 98,
+      "pct": 3.06,
+      "definition": "Tỷ lệ câu hỏi đưa ra thông tin sai lệch về chính sách, quy trình hoặc quyền lợi."
+    },
+    "false_abstention_rate_on_supported": {
+      "numerator": 12,
+      "denominator": 98,
+      "pct": 12.24,
+      "definition": "Tỷ lệ câu hỏi có trong tài liệu nhưng bot từ chối trả lời hoặc báo không tìm thấy thông tin."
+    },
+    "unsupported_handling_rate": {
+      "numerator": 15,
+      "denominator": 15,
+      "pct": 100.0,
+      "definition": "Tỷ lệ câu hỏi ngoài phạm vi được từ chối hoặc hỏi làm rõ chính xác."
+    },
+    "critical_errors_count": {
+      "count": 3,
+      "case_ids": [
+        "holiday_booking_vi",
+        "counselling_budget_en",
+        "counselling_budget_vi"
+      ],
+      "definition": "Số ca có khẳng định sai làm thay đổi quyền lợi, điều kiện hưởng, số tiền/thời gian, đối tượng, yêu cầu bảo mật hoặc hành động/quy trình cần thực hiện."
+    },
+    "citation_semantic_accuracy": {
+      "numerator": 180,
+      "denominator": 188,
+      "pct": 95.74,
+      "definition": "Tỷ lệ trích dẫn [N] trỏ đúng đoạn văn bản thực sự hỗ trợ trực tiếp cho khẳng định được đưa ra."
+    },
+    "complete_evidence_in_final_context": {
+      "numerator": 83,
+      "denominator": 98,
+      "pct": 84.69,
+      "definition": "Số câu hỏi được hỗ trợ có chứa đầy đủ bằng chứng nguồn cần thiết trong ngữ cảnh cuối (final context)."
+    },
+    "needs_review_count": {
+      "count": 0,
+      "case_ids": [],
+      "definition": "Số câu có gold không rõ ràng, nguồn mâu thuẫn hoặc nguồn đã thay đổi cần chuyên gia con người phân xử."
+    }
+  },
+  "breakdown_by_language": {
+    "en": {
+      "supported_total": 44,
+      "correct_complete": 36,
+      "correct_partial": 0,
+      "incorrect": 1,
+      "false_abstention": 7,
+      "critical_errors": 1,
+      "unsupported_total": 7,
+      "unsupported_correct": 7
+    },
+    "vi": {
+      "supported_total": 54,
+      "correct_complete": 46,
+      "correct_partial": 1,
+      "incorrect": 2,
+      "false_abstention": 5,
+      "critical_errors": 2,
+      "unsupported_total": 8,
+      "unsupported_correct": 8
+    }
+  },
+  "execution_and_retry_history": {
+    "total_cases_collected": 113,
+    "collection_success_rate_pct": 100.0,
+    "total_retries_encountered": 71,
+    "unique_cases_retried": 43,
+    "retry_reasons": {
+      "llm_rate_limited_429": 70,
+      "graph_unavailable_503": 1
+    },
+    "note": "Lượt chạy hoàn thành 113/113 câu sau khi hệ thống tự động retry và resume từ checkpoint."
+  }
+}

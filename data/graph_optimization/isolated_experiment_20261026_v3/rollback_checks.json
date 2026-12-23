@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-10-25T18:09:13.575331+00:00",
+  "status": "PASSED",
+  "description": "Verification of atomic transaction rollback on fault injection in real Neo4jStore.write transaction",
+  "test_scope": "hr-test-rollback-32aa270c",
+  "fault_injection": {
+    "hook": "after_quarantine",
+    "triggered": true,
+    "error_message": "Injected test fault immediately after quarantine inside transaction"
+  },
+  "assertions": {
+    "fault_was_triggered_inside_transaction": true,
+    "fact1_review_status_reverted_to_approved": true,
+    "fact1_review_status_actual": "approved",
+    "fact2_review_status_unmodified": true,
+    "orphan_facts_count": 0,
+    "orphan_entities_count": 0,
+    "no_orphans_created": true,
+    "state_revision_unchanged": true,
+    "state_revision_value": 2,
+    "state_generation_unchanged": true,
+    "state_generation_value": "f1041a0b61244bd286ab0b7858d98c30",
+    "applied_patches_log_uncommitted": true,
+    "primary_graph_nodes_before": 15366,
+    "primary_graph_nodes_after": 15366,
+    "primary_graph_nodes_unchanged": true,
+    "primary_graph_state_unchanged": true
+  },
+  "conclusion": "Real Neo4j transaction rollback verified: partial mutations are completely reverted, leaving zero orphaned nodes/edges, preserving GraphState generation and revision, and having zero side-effects on the primary graph."
+}

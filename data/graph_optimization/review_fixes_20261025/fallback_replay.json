@@ -1,0 +1,16 @@
+[
+  {
+    "id": "new_one_to_one_minimum",
+    "question": "Theo 121 Meetings, quản lý cần dành tối thiểu bao nhiêu thời gian mỗi tháng cho từng nhân viên trực tiếp?",
+    "old_answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Hold regular 121 (one-to-one) meetings, at least once a month. [1]\n\n> - to start with, set the agenda and lead the 121 meetings [2]",
+    "new_local_fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> - spend a minimum of 1 hour per month with each direct report\n> - record 121s and notes on bob\n> - to start with, set the agenda and lead the 121 meetings\n> - provide clarity on role expectations and performance\n> - help prepare direct reports work towards career progression (or passing probation)\n> - share and encourage feedback [2]\n\n> You should meet frequently with your direct reports for a minimum of 1 hour per month. [4]",
+    "required_information_present": true
+  },
+  {
+    "id": "new_one_to_one_tool",
+    "question": "Theo 121 Meetings, ghi lịch và ghi chú cuộc họp ở đâu và các ghi chú dùng làm gì?",
+    "old_answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> - to start with, set the agenda and lead the 121 meetings [1]\n\n> - over time, take the lead with setting the agenda and leading the 121 meetings [2]",
+    "new_local_fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> We use the 121s section on bob to schedule and take notes of all our 121's. These notes become data points that your direct reports can use to prepare for annual reviews and promotions. A scheduled 121 will have a list of 'Talking points' (agenda) that you can setup in advance. It's also an easy way for direct reports to ask peers for feedback and set objectives for career progression. [3]\n\n> - spend a minimum of 1 hour per month with each direct report\n> - record 121s and notes on bob\n> - to start with, set the agenda and lead the 121 meetings\n> - provide clarity on role expectations and performance\n> - help prepare direct reports work towards career progression (or passing probation)\n> - share and encourage feedback [1]",
+    "required_information_present": true
+  }
+]

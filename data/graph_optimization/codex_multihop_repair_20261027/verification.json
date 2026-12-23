@@ -1,0 +1,33 @@
+{
+  "full_suite": {
+    "returncode": 0,
+    "log": "full_suite.log",
+    "total": 194,
+    "skipped": 46
+  },
+  "cold_import_host": {
+    "returncode": 0,
+    "log": "cold_import_host.log"
+  },
+  "cold_import_container": {
+    "returncode": 0,
+    "log": "cold_import_container.log"
+  },
+  "gold_validator": {
+    "returncode": 0,
+    "log": "gold_validator.log"
+  },
+  "file_sha256": {
+    "app/rag/service.py": "8119a5b047e98134dcd52219204b459d32aae8b0106898acbe2e183493a09eb0",
+    "app/rag/evidence_selection.py": "f0eb08011b488b720cde1285053b4f3ad034697da91f97eef4635d41aa4d7557",
+    "app/rag/multihop.py": "13599bd116ff0e6201c3c79f09c2bbbaca0681eaeaa23a5bed8740de9645abd2",
+    "app/rag/retrievers.py": "f190342c8f3eef4f410a773e88ac455a9cb01f0a38ad2dd10c60834155d4460c",
+    "app/rag/graph_search.py": "105f82ea66b17a9b02da58fd9c6fc28fd66b27c96221c6acba87ace0c00d80d3",
+    "scripts/evaluate_multihop_benchmark.py": "39593a0ab13e43ac8c6cae43099c14efb1612d001be34188834e43f5ebcc842e",
+    "tests/test_multihop_final_regressions.py": "54d415607fd7a92cbf0ca38e2dbda0c19f3697ceb854a1fc7a763ed0e3e5151e",
+    "tests/test_multihop_codex_fixes.py": "0e80c0e195b136cb34c4fd8ce66c0d91ff15d28ece8637d45b3b45a7e896cd58",
+    "tests/test_multihop_unit.py": "c76c5c0ba817791ea3548a16dae61b207412e33547b03074cead000a443a79dc"
+  },
+  "live_llm_benchmark_run": false,
+  "production_graph_modified": false
+}

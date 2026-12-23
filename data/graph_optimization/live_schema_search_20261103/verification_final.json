@@ -1,0 +1,55 @@
+{
+  "status": "LIVE_CHECKS_COMPLETED_BFS_STAYS_DISABLED",
+  "tests": {
+    "passed": 204,
+    "skipped": 46,
+    "failed": 0,
+    "log": "final_live_tests.log"
+  },
+  "live_neo4j_fixture_tests": 4,
+  "live_component_retrieval_calls": 30,
+  "initial_service_cohort_responses": 30,
+  "initial_rate_limit_errors": 3,
+  "resume_complete": true,
+  "latest_review": {
+    "PASS": 28,
+    "PARTIAL": 2
+  },
+  "baseline_latest": {
+    "PASS": 15
+  },
+  "candidate_latest": {
+    "PASS": 13,
+    "PARTIAL": 2
+  },
+  "evaluation_note": "30 initial responses plus targeted retests of changed paths; not a fresh 30-case run on one final version",
+  "graph_unchanged_all_phases": true,
+  "per_phase_graph_unchanged": {
+    "retrieval/results.json": true,
+    "answers/results.json": true,
+    "answers_resume/results.json": true,
+    "targeted_after_fixes/results.json": true,
+    "tech_rank_verified/results.json": true
+  },
+  "graph_sha256": "00b810df671524ecf2a26ece5dd77fe151c80c82c74fd2fc9bb33da13062f194",
+  "http_health": 200,
+  "http_tech_answer": 200,
+  "app_restarted_with_changes": true,
+  "runtime_flags": {
+    "multihop_enabled": false,
+    "graph_bfs_enabled": false
+  },
+  "isolated_test_containers_removed": true,
+  "source_sha256": {
+    "app/rag/graph_search.py": "3475731f7ef5a7400d694f4537f90b1f9867af60e3c48a5ca8b1e063ad927f80",
+    "app/rag/policy_support.py": "e0eaf724319c175ed1bcae7a1f341e34d31b0d43249c8b1c218c78f8fc479d16",
+    "app/rag/answer_checks.py": "8bc871aa4032fd5f4393dedf9661f0227f8f50ede54ad646dfcba6f28aa2dedf",
+    "app/rag/neo4j_store.py": "142bf94cd9d0450f68336adc4b9e5ff7ee60eeb049d5992c2881af7dbe50b156",
+    "app/rag/query_guidance.py": "6947cf242e1fafba5374fe2ce0ca5c9aad6a84445f8135322b5ece81aa356973",
+    "app/rag/service.py": "9f307df2b33877f59ff0fe8d569ecd2299fbf91b61450aca47064a248a915a03",
+    "tests/test_graph_search_contract.py": "c690634053b2297814bc29e955aad7b60cc7cb02b6da3d6c95b95e0a6e2cbe80",
+    "tests/test_graph_bfs_integration.py": "a0daa36ba761bdd69cfabd6e022e74fcb8c5b8cfc70ec16f8c1e32fa65753adc",
+    "tests/test_query_guidance.py": "2bf984f1ab0cbd5c3b25a2a213ccf90c10c2c11d60dfd49f9a78f59596c47738",
+    "scripts/verify_live_schema_search.py": "10a13b6366c935f84369ebce06a965390bdad5d1f8709a8bee53c0838ce4c8c9"
+  }
+}

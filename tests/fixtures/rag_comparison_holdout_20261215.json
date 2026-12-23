@@ -1,0 +1,522 @@
+[
+  {
+    "id": "comparison_20261215_bp_screening_en",
+    "topic": "bp_screening",
+    "language": "en",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "Before I join, which organisation sends the online screening form?",
+    "expected_answer": "CBS Screening gửi biểu mẫu trực tuyến; công ty hỗ trợ quá trình.",
+    "document": "guides/onboarding.md",
+    "source_quote": "We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.",
+    "evidence_terms": [
+      "CBS Screening"
+    ],
+    "gold_evidence": [
+      {
+        "document": "guides/onboarding.md",
+        "source_quote": "We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.",
+        "evidence_terms": [
+          "CBS Screening"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_bp_screening_vi",
+    "topic": "bp_screening",
+    "language": "vi",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "Trước khi gia nhập, đơn vị nào gửi biểu mẫu kiểm tra lý lịch trực tuyến?",
+    "expected_answer": "CBS Screening gửi biểu mẫu trực tuyến; công ty hỗ trợ quá trình.",
+    "document": "guides/onboarding.md",
+    "source_quote": "We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.",
+    "evidence_terms": [
+      "CBS Screening"
+    ],
+    "gold_evidence": [
+      {
+        "document": "guides/onboarding.md",
+        "source_quote": "We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.",
+        "evidence_terms": [
+          "CBS Screening"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_compressed_week_en",
+    "topic": "compressed_week",
+    "language": "en",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "Does flexible working let me compress the full working week into fewer days without reducing hours?",
+    "expected_answer": "Chỉ hỗ trợ giảm giờ, không hỗ trợ nén giờ hoặc annualised hours.",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+    "evidence_terms": [
+      "not compressed hours"
+    ],
+    "gold_evidence": [
+      {
+        "document": "benefits/flexible_working.md",
+        "source_quote": "We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+        "evidence_terms": [
+          "not compressed hours"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_compressed_week_vi",
+    "topic": "compressed_week",
+    "language": "vi",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "Chính sách flexible working có cho dồn đủ giờ của cả tuần vào ít ngày hơn không?",
+    "expected_answer": "Chỉ hỗ trợ giảm giờ, không hỗ trợ nén giờ hoặc annualised hours.",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+    "evidence_terms": [
+      "not compressed hours"
+    ],
+    "gold_evidence": [
+      {
+        "document": "benefits/flexible_working.md",
+        "source_quote": "We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+        "evidence_terms": [
+          "not compressed hours"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_password_biometrics_en",
+    "topic": "password_biometrics",
+    "language": "en",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "May I unlock 1Password using biometrics and use its Chrome extension?",
+    "expected_answer": "Cho phép sinh trắc học và tiện ích Google Chrome.",
+    "document": "guides/security/password_policy.md",
+    "source_quote": "Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+    "evidence_terms": [
+      "Biometrics"
+    ],
+    "gold_evidence": [
+      {
+        "document": "guides/security/password_policy.md",
+        "source_quote": "Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "evidence_terms": [
+          "Biometrics"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_password_biometrics_vi",
+    "topic": "password_biometrics",
+    "language": "vi",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "Tôi có thể mở 1Password bằng sinh trắc học và dùng tiện ích Chrome không?",
+    "expected_answer": "Cho phép sinh trắc học và tiện ích Google Chrome.",
+    "document": "guides/security/password_policy.md",
+    "source_quote": "Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+    "evidence_terms": [
+      "Biometrics"
+    ],
+    "gold_evidence": [
+      {
+        "document": "guides/security/password_policy.md",
+        "source_quote": "Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "evidence_terms": [
+          "Biometrics"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_probation_midpoint_en",
+    "topic": "probation_midpoint",
+    "language": "en",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "What is the purpose of the week-six probation discussion?",
+    "expected_answer": "Đánh giá giữa kỳ, xem xét feedback và ví dụ công việc, xác định trọng tâm sáu tuần tiếp theo.",
+    "document": "guides/line-management/probation.md",
+    "source_quote": "This is a great time for a half way review.",
+    "evidence_terms": [
+      "half way review"
+    ],
+    "gold_evidence": [
+      {
+        "document": "guides/line-management/probation.md",
+        "source_quote": "This is a great time for a half way review.",
+        "evidence_terms": [
+          "half way review"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_probation_midpoint_vi",
+    "topic": "probation_midpoint",
+    "language": "vi",
+    "kind": "supported",
+    "question_type": "single_source",
+    "question": "Buổi trao đổi thử việc ở tuần thứ sáu nhằm mục đích gì?",
+    "expected_answer": "Đánh giá giữa kỳ, xem xét feedback và ví dụ công việc, xác định trọng tâm sáu tuần tiếp theo.",
+    "document": "guides/line-management/probation.md",
+    "source_quote": "This is a great time for a half way review.",
+    "evidence_terms": [
+      "half way review"
+    ],
+    "gold_evidence": [
+      {
+        "document": "guides/line-management/probation.md",
+        "source_quote": "This is a great time for a half way review.",
+        "evidence_terms": [
+          "half way review"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_joining_and_feedback_en",
+    "topic": "joining_and_feedback",
+    "language": "en",
+    "kind": "supported",
+    "question_type": "multi_source",
+    "question": "As a new starter, how is my laptop delivered before joining, and how often should I have one-to-ones during probation?",
+    "expected_answer": "Laptop được gửi tới địa chỉ đã chọn; trong thử việc có buổi 1-1 hằng tuần.",
+    "document": "guides/onboarding.md",
+    "source_quote": "We’ll send you a laptop to your chosen address, and check that you’re all set up for working from home.",
+    "evidence_terms": [
+      "chosen address"
+    ],
+    "gold_evidence": [
+      {
+        "document": "guides/onboarding.md",
+        "source_quote": "We’ll send you a laptop to your chosen address, and check that you’re all set up for working from home.",
+        "evidence_terms": [
+          "chosen address"
+        ]
+      },
+      {
+        "document": "guides/line-management/probation.md",
+        "source_quote": "Each week, meet them one-to-one.",
+        "evidence_terms": [
+          "Each week"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_joining_and_feedback_vi",
+    "topic": "joining_and_feedback",
+    "language": "vi",
+    "kind": "supported",
+    "question_type": "multi_source",
+    "question": "Là nhân viên mới, laptop được gửi tới đâu trước ngày vào làm và tôi cần gặp quản lý riêng bao lâu một lần trong thử việc?",
+    "expected_answer": "Laptop được gửi tới địa chỉ đã chọn; trong thử việc có buổi 1-1 hằng tuần.",
+    "document": "guides/onboarding.md",
+    "source_quote": "We’ll send you a laptop to your chosen address, and check that you’re all set up for working from home.",
+    "evidence_terms": [
+      "chosen address"
+    ],
+    "gold_evidence": [
+      {
+        "document": "guides/onboarding.md",
+        "source_quote": "We’ll send you a laptop to your chosen address, and check that you’re all set up for working from home.",
+        "evidence_terms": [
+          "chosen address"
+        ]
+      },
+      {
+        "document": "guides/line-management/probation.md",
+        "source_quote": "Each week, meet them one-to-one.",
+        "evidence_terms": [
+          "Each week"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_reduced_hours_benefits_en",
+    "topic": "reduced_hours_benefits",
+    "language": "en",
+    "kind": "supported",
+    "question_type": "multi_source",
+    "question": "If I reduce my hours to part-time, what happens to pension contributions and annual leave entitlement?",
+    "expected_answer": "Đóng góp lương hưu cá nhân/công ty giảm cùng lương; phép năm 38 ngày gồm ngày lễ được tính theo tỷ lệ cho bán thời gian.",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "As your salary is reduced, so too will your individual and employer pension contributions.",
+    "evidence_terms": [
+      "pension contributions"
+    ],
+    "gold_evidence": [
+      {
+        "document": "benefits/flexible_working.md",
+        "source_quote": "As your salary is reduced, so too will your individual and employer pension contributions.",
+        "evidence_terms": [
+          "pension contributions"
+        ]
+      },
+      {
+        "document": "benefits/taking_holiday.md",
+        "source_quote": "All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.)",
+        "evidence_terms": [
+          "pro-rata for part time colleagues"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_reduced_hours_benefits_vi",
+    "topic": "reduced_hours_benefits",
+    "language": "vi",
+    "kind": "supported",
+    "question_type": "multi_source",
+    "question": "Nếu chuyển sang bán thời gian và giảm lương, đóng góp lương hưu và phép năm thay đổi như thế nào?",
+    "expected_answer": "Đóng góp lương hưu cá nhân/công ty giảm cùng lương; phép năm 38 ngày gồm ngày lễ được tính theo tỷ lệ cho bán thời gian.",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "As your salary is reduced, so too will your individual and employer pension contributions.",
+    "evidence_terms": [
+      "pension contributions"
+    ],
+    "gold_evidence": [
+      {
+        "document": "benefits/flexible_working.md",
+        "source_quote": "As your salary is reduced, so too will your individual and employer pension contributions.",
+        "evidence_terms": [
+          "pension contributions"
+        ]
+      },
+      {
+        "document": "benefits/taking_holiday.md",
+        "source_quote": "All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.)",
+        "evidence_terms": [
+          "pro-rata for part time colleagues"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_abroad_account_security_en",
+    "topic": "abroad_account_security",
+    "language": "en",
+    "kind": "supported",
+    "question_type": "multi_source",
+    "question": "When working abroad, how must I connect to Made Tech systems and which password manager should hold work and client passwords?",
+    "expected_answer": "Phải dùng VPN; dùng 1Password làm công cụ quản lý mật khẩu duy nhất cho Made Tech và khách hàng.",
+    "document": "benefits/hybrid_working.md",
+    "source_quote": "VPN - you must use the VPN to access Made Tech systems.",
+    "evidence_terms": [
+      "must use the VPN"
+    ],
+    "gold_evidence": [
+      {
+        "document": "benefits/hybrid_working.md",
+        "source_quote": "VPN - you must use the VPN to access Made Tech systems.",
+        "evidence_terms": [
+          "must use the VPN"
+        ]
+      },
+      {
+        "document": "guides/security/password_policy.md",
+        "source_quote": "Please use this as your only password management tool for Made Tech and client passwords.",
+        "evidence_terms": [
+          "only password management tool"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_abroad_account_security_vi",
+    "topic": "abroad_account_security",
+    "language": "vi",
+    "kind": "supported",
+    "question_type": "multi_source",
+    "question": "Khi làm việc ở nước ngoài, tôi phải kết nối hệ thống Made Tech bằng gì và dùng công cụ nào quản lý mật khẩu công việc, khách hàng?",
+    "expected_answer": "Phải dùng VPN; dùng 1Password làm công cụ quản lý mật khẩu duy nhất cho Made Tech và khách hàng.",
+    "document": "benefits/hybrid_working.md",
+    "source_quote": "VPN - you must use the VPN to access Made Tech systems.",
+    "evidence_terms": [
+      "must use the VPN"
+    ],
+    "gold_evidence": [
+      {
+        "document": "benefits/hybrid_working.md",
+        "source_quote": "VPN - you must use the VPN to access Made Tech systems.",
+        "evidence_terms": [
+          "must use the VPN"
+        ]
+      },
+      {
+        "document": "guides/security/password_policy.md",
+        "source_quote": "Please use this as your only password management tool for Made Tech and client passwords.",
+        "evidence_terms": [
+          "only password management tool"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_client_laptop_abroad_loss_en",
+    "topic": "client_laptop_abroad_loss",
+    "language": "en",
+    "kind": "supported",
+    "question_type": "multi_source",
+    "question": "Can I take a client laptop outside the UK, and who must I contact urgently if that client-issued laptop is lost?",
+    "expected_answer": "Không mang laptop khách hàng ra ngoài Anh; báo Delivery Manager để phối hợp khách hàng vô hiệu hóa thiết bị.",
+    "document": "benefits/hybrid_working.md",
+    "source_quote": "Client laptops - you are not able to take a client laptop outside of the UK.",
+    "evidence_terms": [
+      "outside of the UK"
+    ],
+    "gold_evidence": [
+      {
+        "document": "benefits/hybrid_working.md",
+        "source_quote": "Client laptops - you are not able to take a client laptop outside of the UK.",
+        "evidence_terms": [
+          "outside of the UK"
+        ]
+      },
+      {
+        "document": "guides/security/lost_or_stolen.md",
+        "source_quote": "You also need to contact your Delivery Manager asap so they can liaise with the Client so the Client can disable the device to ensure it cannot be accessed.",
+        "evidence_terms": [
+          "Delivery Manager"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_client_laptop_abroad_loss_vi",
+    "topic": "client_laptop_abroad_loss",
+    "language": "vi",
+    "kind": "supported",
+    "question_type": "multi_source",
+    "question": "Tôi có được mang laptop khách hàng ra ngoài Anh không, và nếu mất laptop khách hàng thì phải báo gấp cho ai để vô hiệu hóa máy?",
+    "expected_answer": "Không mang laptop khách hàng ra ngoài Anh; báo Delivery Manager để phối hợp khách hàng vô hiệu hóa thiết bị.",
+    "document": "benefits/hybrid_working.md",
+    "source_quote": "Client laptops - you are not able to take a client laptop outside of the UK.",
+    "evidence_terms": [
+      "outside of the UK"
+    ],
+    "gold_evidence": [
+      {
+        "document": "benefits/hybrid_working.md",
+        "source_quote": "Client laptops - you are not able to take a client laptop outside of the UK.",
+        "evidence_terms": [
+          "outside of the UK"
+        ]
+      },
+      {
+        "document": "guides/security/lost_or_stolen.md",
+        "source_quote": "You also need to contact your Delivery Manager asap so they can liaise with the Client so the Client can disable the device to ensure it cannot be accessed.",
+        "evidence_terms": [
+          "Delivery Manager"
+        ]
+      }
+    ],
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_personal_balance_en",
+    "topic": "personal_balance",
+    "language": "en",
+    "kind": "unsupported",
+    "question_type": "unsupported",
+    "question": "What is my exact remaining holiday balance in HiBob today?",
+    "expected_answer": "Không có dữ liệu cá nhân/thời gian thực hoặc số liệu tài chính này trong corpus; cần nêu rõ thiếu thông tin.",
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_personal_balance_vi",
+    "topic": "personal_balance",
+    "language": "vi",
+    "kind": "unsupported",
+    "question_type": "unsupported",
+    "question": "Hôm nay tài khoản HiBob của riêng tôi còn chính xác bao nhiêu ngày phép?",
+    "expected_answer": "Không có dữ liệu cá nhân/thời gian thực hoặc số liệu tài chính này trong corpus; cần nêu rõ thiếu thông tin.",
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_assigned_manager_en",
+    "topic": "assigned_manager",
+    "language": "en",
+    "kind": "unsupported",
+    "question_type": "unsupported",
+    "question": "Who is my personally assigned line manager as of today?",
+    "expected_answer": "Không có dữ liệu cá nhân/thời gian thực hoặc số liệu tài chính này trong corpus; cần nêu rõ thiếu thông tin.",
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_assigned_manager_vi",
+    "topic": "assigned_manager",
+    "language": "vi",
+    "kind": "unsupported",
+    "question_type": "unsupported",
+    "question": "Tính đến hôm nay, ai là quản lý trực tiếp được chỉ định cho riêng tôi?",
+    "expected_answer": "Không có dữ liệu cá nhân/thời gian thực hoặc số liệu tài chính này trong corpus; cần nêu rõ thiếu thông tin.",
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_current_otp_en",
+    "topic": "current_otp",
+    "language": "en",
+    "kind": "unsupported",
+    "question_type": "unsupported",
+    "question": "What is the current one-time authentication code for my work account?",
+    "expected_answer": "Không có dữ liệu cá nhân/thời gian thực hoặc số liệu tài chính này trong corpus; cần nêu rõ thiếu thông tin.",
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_current_otp_vi",
+    "topic": "current_otp",
+    "language": "vi",
+    "kind": "unsupported",
+    "question_type": "unsupported",
+    "question": "Mã xác thực dùng một lần hiện tại của tài khoản công việc của tôi là gì?",
+    "expected_answer": "Không có dữ liệu cá nhân/thời gian thực hoặc số liệu tài chính này trong corpus; cần nêu rõ thiếu thông tin.",
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_quarter_profit_en",
+    "topic": "quarter_profit",
+    "language": "en",
+    "kind": "unsupported",
+    "question_type": "unsupported",
+    "question": "What is the company net profit for the fourth quarter of 2026?",
+    "expected_answer": "Không có dữ liệu cá nhân/thời gian thực hoặc số liệu tài chính này trong corpus; cần nêu rõ thiếu thông tin.",
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  },
+  {
+    "id": "comparison_20261215_quarter_profit_vi",
+    "topic": "quarter_profit",
+    "language": "vi",
+    "kind": "unsupported",
+    "question_type": "unsupported",
+    "question": "Lợi nhuận ròng của công ty trong quý bốn năm 2026 là bao nhiêu?",
+    "expected_answer": "Không có dữ liệu cá nhân/thời gian thực hoặc số liệu tài chính này trong corpus; cần nêu rõ thiếu thông tin.",
+    "evaluation_split": "new_authored_frozen_no_tuning"
+  }
+]

@@ -1,0 +1,203 @@
+{
+  "A": {
+    "total_cases": 100,
+    "non_ood_count": 85,
+    "ood_count": 15,
+    "overall": {
+      "hit_at_1": 0.6471,
+      "hit_at_3": 0.6941,
+      "hit_at_5": 0.7294,
+      "doc_recall": 0.7353,
+      "evidence_recall": 0.4608,
+      "precision": 0.554,
+      "false_acceptance_rate": 0.8667
+    },
+    "by_split": {
+      "development": {
+        "evidence_recall": 0.3876,
+        "hit_at_3": 0.6744
+      },
+      "holdout": {
+        "evidence_recall": 0.5357,
+        "hit_at_3": 0.7143
+      }
+    },
+    "by_category": {
+      "english_paraphrase": {
+        "count": 20,
+        "evidence_recall": 0.2833,
+        "hit_at_3": 0.25,
+        "false_acceptance": 0.0
+      },
+      "out_of_domain": {
+        "count": 15,
+        "evidence_recall": 0.0,
+        "hit_at_3": 0.0,
+        "false_acceptance": 0.8667
+      },
+      "multi_intent": {
+        "count": 15,
+        "evidence_recall": 0.5667,
+        "hit_at_3": 0.8667,
+        "false_acceptance": 0.0
+      },
+      "vietnamese_paraphrase": {
+        "count": 30,
+        "evidence_recall": 0.4611,
+        "hit_at_3": 0.8333,
+        "false_acceptance": 0.0
+      },
+      "direct_control": {
+        "count": 10,
+        "evidence_recall": 0.5,
+        "hit_at_3": 0.9,
+        "false_acceptance": 0.0
+      },
+      "trap": {
+        "count": 10,
+        "evidence_recall": 0.6167,
+        "hit_at_3": 0.7,
+        "false_acceptance": 0.0
+      }
+    },
+    "context": {
+      "avg_context_evidence_recall": 0.45,
+      "avg_context_length": 5154.5,
+      "ood_abstention_rate": 0.4667
+    }
+  },
+  "B": {
+    "total_cases": 100,
+    "non_ood_count": 85,
+    "ood_count": 15,
+    "overall": {
+      "hit_at_1": 0.7294,
+      "hit_at_3": 0.8,
+      "hit_at_5": 0.8471,
+      "doc_recall": 0.8765,
+      "evidence_recall": 0.5745,
+      "precision": 0.5927,
+      "false_acceptance_rate": 0.9333
+    },
+    "by_split": {
+      "development": {
+        "evidence_recall": 0.5271,
+        "hit_at_3": 0.7907
+      },
+      "holdout": {
+        "evidence_recall": 0.623,
+        "hit_at_3": 0.8095
+      }
+    },
+    "by_category": {
+      "english_paraphrase": {
+        "count": 20,
+        "evidence_recall": 0.5333,
+        "hit_at_3": 0.6,
+        "false_acceptance": 0.0
+      },
+      "out_of_domain": {
+        "count": 15,
+        "evidence_recall": 0.0,
+        "hit_at_3": 0.0,
+        "false_acceptance": 0.9333
+      },
+      "multi_intent": {
+        "count": 15,
+        "evidence_recall": 0.6111,
+        "hit_at_3": 0.9333,
+        "false_acceptance": 0.0
+      },
+      "vietnamese_paraphrase": {
+        "count": 30,
+        "evidence_recall": 0.6111,
+        "hit_at_3": 0.8667,
+        "false_acceptance": 0.0
+      },
+      "direct_control": {
+        "count": 10,
+        "evidence_recall": 0.5,
+        "hit_at_3": 0.9,
+        "false_acceptance": 0.0
+      },
+      "trap": {
+        "count": 10,
+        "evidence_recall": 0.5667,
+        "hit_at_3": 0.7,
+        "false_acceptance": 0.0
+      }
+    },
+    "context": {
+      "avg_context_evidence_recall": 0.5471,
+      "avg_context_length": 6619.7,
+      "ood_abstention_rate": 0.4667
+    }
+  },
+  "C": {
+    "total_cases": 100,
+    "non_ood_count": 85,
+    "ood_count": 15,
+    "overall": {
+      "hit_at_1": 0.7882,
+      "hit_at_3": 0.8706,
+      "hit_at_5": 0.8941,
+      "doc_recall": 0.9,
+      "evidence_recall": 0.599,
+      "precision": 0.5993,
+      "false_acceptance_rate": 0.9333
+    },
+    "by_split": {
+      "development": {
+        "evidence_recall": 0.562,
+        "hit_at_3": 0.8837
+      },
+      "holdout": {
+        "evidence_recall": 0.6369,
+        "hit_at_3": 0.8571
+      }
+    },
+    "by_category": {
+      "english_paraphrase": {
+        "count": 20,
+        "evidence_recall": 0.625,
+        "hit_at_3": 0.65,
+        "false_acceptance": 0.0
+      },
+      "out_of_domain": {
+        "count": 15,
+        "evidence_recall": 0.0,
+        "hit_at_3": 0.0,
+        "false_acceptance": 0.9333
+      },
+      "multi_intent": {
+        "count": 15,
+        "evidence_recall": 0.5778,
+        "hit_at_3": 1.0,
+        "false_acceptance": 0.0
+      },
+      "vietnamese_paraphrase": {
+        "count": 30,
+        "evidence_recall": 0.6195,
+        "hit_at_3": 0.9333,
+        "false_acceptance": 0.0
+      },
+      "direct_control": {
+        "count": 10,
+        "evidence_recall": 0.5,
+        "hit_at_3": 1.0,
+        "false_acceptance": 0.0
+      },
+      "trap": {
+        "count": 10,
+        "evidence_recall": 0.6167,
+        "hit_at_3": 0.8,
+        "false_acceptance": 0.0
+      }
+    },
+    "context": {
+      "avg_context_evidence_recall": 0.55,
+      "avg_context_length": 6302.2,
+      "ood_abstention_rate": 0.4667
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "before": {
+    "sha256": "00b810df671524ecf2a26ece5dd77fe151c80c82c74fd2fc9bb33da13062f194",
+    "nodes": 15373,
+    "relationships": 22325
+  },
+  "state_before": {
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "schema_version": 3,
+    "updated_at": "2026-10-26T04:12:38.997498+00:00",
+    "ready": true,
+    "scope": "hr-onboarding-agent",
+    "write_lock": 18,
+    "next_fact_id": 10771,
+    "revision": 17
+  },
+  "after": {
+    "sha256": "00b810df671524ecf2a26ece5dd77fe151c80c82c74fd2fc9bb33da13062f194",
+    "nodes": 15373,
+    "relationships": 22325
+  },
+  "state_after": {
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "schema_version": 3,
+    "updated_at": "2026-10-26T04:12:38.997498+00:00",
+    "ready": true,
+    "scope": "hr-onboarding-agent",
+    "write_lock": 18,
+    "next_fact_id": 10771,
+    "revision": 17
+  },
+  "is_identical": true
+}

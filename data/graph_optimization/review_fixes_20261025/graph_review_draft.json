@@ -1,0 +1,136 @@
+{
+  "mode": "draft_only_no_apply",
+  "reviewer": "Codex AI - direct source review of the listed 17 records",
+  "queue_sha256": "4de29b366c48ec5b46080f00cb1ce9f593f22f1c682c9a9f61080ab701982214",
+  "graph_fingerprint": "b59394489a30a8a530ce84d517a5eea885db93ce8770b78059d4eb39cf032a32",
+  "generation": "a78d332efd4f46abbf79a4994e8a230a",
+  "reviewed": 17,
+  "pending": 719,
+  "verdict_counts": {
+    "partial": 12,
+    "fail": 3,
+    "pass": 2
+  },
+  "production_graph_changes": 0,
+  "decisions": [
+    {
+      "fact_id": "dfb96ffdb64da565ce67244e4d3e34ad49edea8313ea212fae76323e09980ee4",
+      "binding_sha256": "52a45ed15b80fbdbb110f5ee67be36fc8d393ea5288f3190b3771e5bf4f4e2a4",
+      "verdict": "partial",
+      "proposed_action": "propose_repair",
+      "reason": "The benefit is conditional on an optician confirming screen/VDU-only use and offers alternatives. Preserve that condition and replace unresolved you/additional entitlement with scoped actors and benefits."
+    },
+    {
+      "fact_id": "0932b8cb42a40034f02c1a037ecb7867ea0d5847ba584aef622f274d7725cb85",
+      "binding_sha256": "73265c55e59a91bb6b7833eceb4bd88dbf5211a54abdc5cb032907129bf3b757",
+      "verdict": "partial",
+      "proposed_action": "propose_repair",
+      "reason": "The text is conditional, not universal eligibility. Retain the hiring window, continued employment and policy eligibility as applicable; resolve you. Cross-chunk duplicate evidence should retain provenance rather than be blindly deleted."
+    },
+    {
+      "fact_id": "69c969dea043ff1cda30a680cef99417564c8df23e3b1d17e9dcc62d3425cc83",
+      "binding_sha256": "501d556ac0b44a391400bd5c464944cb8a247c5ff6d12501a4e74e3972292826",
+      "verdict": "partial",
+      "proposed_action": "propose_repair",
+      "reason": "The text is conditional, not universal eligibility. Retain the hiring window, continued employment and policy eligibility as applicable; resolve you. Cross-chunk duplicate evidence should retain provenance rather than be blindly deleted."
+    },
+    {
+      "fact_id": "6c596c1bb50d7dab8a0b8952f472ac4309657b398274194a3d630e1a50bcbe1d",
+      "binding_sha256": "114e8a0d87f50913336d0b9e06a8f09187f8774a5334343cec808637532e916d",
+      "verdict": "partial",
+      "proposed_action": "propose_repair",
+      "reason": "The text is conditional, not universal eligibility. Retain the hiring window, continued employment and policy eligibility as applicable; resolve you. Cross-chunk duplicate evidence should retain provenance rather than be blindly deleted."
+    },
+    {
+      "fact_id": "14068d318baeaacf5706ae7a00fd269ad9fcccbac2c7c68b8b821eb8307a25f1",
+      "binding_sha256": "47929b317a08669319912253cf18b4dc263ea2f2a072bfd77ae6511e7ba1a594",
+      "verdict": "partial",
+      "proposed_action": "propose_repair",
+      "reason": "The statement says may be eligible, requiring neonatal hospital care and individual circumstances. Do not infer unconditional applicability; resolve the person/group and preserve the full conditions."
+    },
+    {
+      "fact_id": "7f4881e82c0d7cebd1f63c4c8cba89aa83648c020e04c09a6d4baa4a009e89c1",
+      "binding_sha256": "de6e0532c59292201323cc53e0a0f58a1b24215c768b09255bdf1a6eceb65ab4",
+      "verdict": "partial",
+      "proposed_action": "propose_repair",
+      "reason": "The right to appeal is conditional on warning or dismissal. The evidence is grounded, but the actor you and the conditional rule must be explicit before calling the graph representation complete."
+    },
+    {
+      "fact_id": "3aa12b798c09982453b548cf26c965e47f17abab735c737ea8909d67918622fe",
+      "binding_sha256": "27eaed47b56cc24e87f45d962cce4394a0881228db5943ff1f1c600fd8b8a923",
+      "verdict": "partial",
+      "proposed_action": "propose_repair",
+      "reason": "Access to assistance for sickness is supported, but you is not a reusable role identity. Resolve the employee actor and keep the health-support condition."
+    },
+    {
+      "fact_id": "a6dbfe5740ebe1d57f991cbd2e26c4ce9821cadbc9cdfba7f6ee13ba07c6f36e",
+      "binding_sha256": "5663b37f949dcf907d15c8c6015b32293904da95a29b89b5b16ad1d5f764a912",
+      "verdict": "partial",
+      "proposed_action": "propose_repair",
+      "reason": "The text provides an application route when the position is hiring. Resolve the applicant and named position and use an application procedure/career portal; generic you APPLIES_TO this role does not model that workflow reliably."
+    },
+    {
+      "fact_id": "bfe610c533cc2d963dfdc712cf116d139d9ab9b51cb414f4c979bc4f325c8716",
+      "binding_sha256": "7a4fcfc71fcc3fc7a88c5c17159a2b66a8ef115d09836aca6f61e5f40d021a98",
+      "verdict": "partial",
+      "proposed_action": "propose_repair",
+      "reason": "The text provides an application route when the position is hiring. Resolve the applicant and named position and use an application procedure/career portal; generic you APPLIES_TO this role does not model that workflow reliably."
+    },
+    {
+      "fact_id": "2f00d8dd948b8354f125955ea7da94ed43d672ae118db8ca20fc98fc189fb478",
+      "binding_sha256": "695012f7171dc59e98d76e351ff31a39b112e6cf787d45fa1a76adcc0085d498",
+      "verdict": "fail",
+      "proposed_action": "propose_quarantine",
+      "reason": "The quote describes taking part in recruitment of designers/researchers, not those candidates managing recruitment."
+    },
+    {
+      "fact_id": "6de35c503b4654671342b9641c11b0ca40ecc5a10dc2fe2233fcb364e6de6d65",
+      "binding_sha256": "ff0233cf4fae21c7c157283e614901409442c9e00942722061d0ba63ed1e636c",
+      "verdict": "partial",
+      "proposed_action": "propose_repair",
+      "reason": "The text provides an application route when the position is hiring. Resolve the applicant and named position and use an application procedure/career portal; generic you APPLIES_TO this role does not model that workflow reliably."
+    },
+    {
+      "fact_id": "7be97930454524bb3a6c7bc1ab3be87f88c416464d27681523378230e89e6744",
+      "binding_sha256": "1759ec90c51f7a0623be3d2602a283f6bc4a55d765693d1390a89181ea33b375",
+      "verdict": "partial",
+      "proposed_action": "propose_repair",
+      "reason": "The text provides an application route when the position is hiring. Resolve the applicant and named position and use an application procedure/career portal; generic you APPLIES_TO this role does not model that workflow reliably."
+    },
+    {
+      "fact_id": "129f6ecda07486f5109c1d6bf75d102cec5e3353f0182e2e6672043f2554721f",
+      "binding_sha256": "87bba355e7427be036fe2ee9017b7cd052b0ca83f648f7c1eae322f61c516da1",
+      "verdict": "fail",
+      "proposed_action": "propose_quarantine",
+      "reason": "The quote describes a role planning and monitoring work; work itself is not a managerial Role. The reversed MANAGED_BY assertion is not entailed."
+    },
+    {
+      "fact_id": "75e5716858a504ac73dbed1f7c3d1a2091c0b643ae11be75244b1d7754d73970",
+      "binding_sha256": "576f4d89387493652a21777f5611340fb0bf831fbe746c6c09e35d0630a9746e",
+      "verdict": "fail",
+      "proposed_action": "propose_quarantine",
+      "reason": "The quote describes a role planning and monitoring work; work itself is not a managerial Role. The reversed MANAGED_BY assertion is not entailed."
+    },
+    {
+      "fact_id": "7d7203495e96899c134d6279841e2e844bdff2c89783b448649b4cb1cb816426",
+      "binding_sha256": "66b3d2f90d30ea3b8f2319abb3cad02e710d859210c95229c2ec3a38165079c2",
+      "verdict": "partial",
+      "proposed_action": "propose_repair",
+      "reason": "The management direction and Made Tech actor are supported, but the global entity named this policy is an unresolved reference. Resolve it to the equal-opportunities policy before using it for cross-document joins."
+    },
+    {
+      "fact_id": "63cf05c6524c2f47a82e3c0dd00366635b9902febd2ada5b1ad7c33dfe42751e",
+      "binding_sha256": "a84711b88c3a5c6bb0bf6b6e05879ac8635ccceab33d3903c4ffa7e6a123a35f",
+      "verdict": "pass",
+      "proposed_action": "propose_retain",
+      "reason": "The source explicitly says the Made Tech Compliance Team manages security-clearance activities; the actor and direction of MANAGED_BY are supported."
+    },
+    {
+      "fact_id": "37e72bd28f8d2f35d79758df3816bc205b7cfcd6e70d7872d0a6134664019cdf",
+      "binding_sha256": "ad9af6b06e74693e591b697cc5960107b8ab2a9118e50adfc586c0ca78a1f508",
+      "verdict": "pass",
+      "proposed_action": "propose_retain",
+      "reason": "The Lead Delivery Manager role page explicitly includes managing team resourcing, supporting the managerial assignment in this page context."
+    }
+  ]
+}

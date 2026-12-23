@@ -1,0 +1,76 @@
+{
+  "timestamp": "2026-10-25T17:43:44.073047+00:00",
+  "scope": "hr-test-experiment-3c2e53a6",
+  "checks": [
+    {
+      "question": "Ai được vay vé đi lại?",
+      "total_facts_retrieved": 2,
+      "season_ticket_facts_retrieved": 2,
+      "season_ticket_triples": [
+        "(season ticket loan) -[HAS_LIMIT]-> (one month's net salary)",
+        "(season ticket loan) -[APPLIES_TO]-> (Employee)"
+      ],
+      "season_ticket_in_context": true,
+      "condition_in_graph_context": true,
+      "condition_in_grounded_excerpt": true,
+      "condition_locations": [
+        "qualifiers:a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+        "fact_evidence:a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+        "chunk_context:a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819"
+      ],
+      "grounded_excerpt_sample": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> we offer a season ticket loan up to the value of one month's net salary. [1]\n\n> On completion of the probation period, we offer a season ticket loan [2]",
+      "semantic_assessment": "Preserved via chunk_context, evidence, and qualifiers."
+    },
+    {
+      "question": "Tôi đang thử việc, có được vay không?",
+      "total_facts_retrieved": 15,
+      "season_ticket_facts_retrieved": 0,
+      "season_ticket_triples": [],
+      "season_ticket_in_context": false,
+      "condition_in_graph_context": true,
+      "condition_in_grounded_excerpt": true,
+      "condition_locations": [],
+      "grounded_excerpt_sample": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> In the first week, explain probation to your direct report. Talk about what it is, and how to pass it. [1]\n\n> Your 'Head of' will make the final decision on whether to pass, ext",
+      "semantic_assessment": "Preserved via chunk_context, evidence, and qualifiers."
+    },
+    {
+      "question": "Tôi đã hoàn thành thử việc, có thể đăng ký không?",
+      "total_facts_retrieved": 15,
+      "season_ticket_facts_retrieved": 1,
+      "season_ticket_triples": [
+        "(season ticket loan) -[APPLIES_TO]-> (Employee)"
+      ],
+      "season_ticket_in_context": true,
+      "condition_in_graph_context": true,
+      "condition_in_grounded_excerpt": true,
+      "condition_locations": [
+        "qualifiers:a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+        "fact_evidence:a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+        "chunk_context:a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819"
+      ],
+      "grounded_excerpt_sample": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> In the first week, explain probation to your direct report. Talk about what it is, and how to pass it. [1]\n\n> Before the end of the probation period you must have confidence tha",
+      "semantic_assessment": "Preserved via chunk_context, evidence, and qualifiers."
+    },
+    {
+      "question": "What are the eligibility conditions for the season ticket loan?",
+      "total_facts_retrieved": 4,
+      "season_ticket_facts_retrieved": 4,
+      "season_ticket_triples": [
+        "(season ticket loan) -[HAS_LIMIT]-> (one month's net salary)",
+        "(season ticket loan) -[APPLIES_TO]-> (Employee)",
+        "(Employee) -[REQUIRES]-> (receipt for the season ticket)",
+        "(loan) -[HAS_DURATION]-> (every month)"
+      ],
+      "season_ticket_in_context": true,
+      "condition_in_graph_context": true,
+      "condition_in_grounded_excerpt": true,
+      "condition_locations": [
+        "qualifiers:a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+        "fact_evidence:a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819",
+        "chunk_context:a384de313823dbf9c1d9359b8db89634a977bda0f16bc7fb2aa8457c674fa819"
+      ],
+      "grounded_excerpt_sample": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> we offer a season ticket loan up to the value of one month's net salary. [1]\n\n> On completion of the probation period, we offer a season ticket loan [2]",
+      "semantic_assessment": "Preserved via chunk_context, evidence, and qualifiers."
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+  "reviewer": "Codex source-based review, not independent HR/legal sign-off",
+  "evaluation": "30 initial responses plus targeted retests of changed paths; not a fresh 30-case run on one final version",
+  "before_fixes": {
+    "PASS": 24,
+    "PARTIAL": 3,
+    "FAIL": 3
+  },
+  "latest_observations": {
+    "PASS": 28,
+    "PARTIAL": 2
+  },
+  "baseline_latest": {
+    "PASS": 15
+  },
+  "candidate_latest": {
+    "PASS": 13,
+    "PARTIAL": 2
+  },
+  "initial_rate_limit_errors": 3,
+  "cohort_complete_after_resume": true,
+  "semantic_verdict_not_derived_from_citation_id_validity": true,
+  "reviews": [
+    {
+      "case_id": "work_ready",
+      "bfs_enabled": false,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "GBP 250, day-one availability, essential work equipment and DSE/iHASCO prerequisite preserved.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/work_ready.md",
+          "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+        },
+        {
+          "id": 2,
+          "source": "benefits/work_ready.md",
+          "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+        },
+        {
+          "id": 3,
+          "source": "benefits/work_ready.md",
+          "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO."
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Theo handbook lịch sử của Made Tech tại Anh, nhân viên mới có ngân sách Work Ready là £250 từ ngày đầu tiên làm việc [1]. Ngân sách này dùng cho các thiết bị thiết yếu để làm việc tại văn phòng khách hàng, Made Tech hoặc văn phòng tại nhà [2]. Trước khi sử dụng ngân sách, bạn phải hoàn thành khóa đào tạo và đánh giá DSE qua iHASCO [3]."
+    },
+    {
+      "case_id": "work_ready",
+      "bfs_enabled": true,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "GBP 250, day-one availability, essential work equipment and DSE/iHASCO prerequisite preserved.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/work_ready.md",
+          "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+        },
+        {
+          "id": 2,
+          "source": "benefits/work_ready.md",
+          "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+        },
+        {
+          "id": 3,
+          "source": "benefits/work_ready.md",
+          "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO."
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Theo handbook Made Tech tại Anh, nhân viên có ngân sách Work Ready allowance là £250 từ ngày đầu tiên làm việc [1]. Khoản ngân sách này được dùng cho các trang thiết bị thiết yếu để làm việc tại văn phòng khách hàng, Made Tech hoặc văn phòng tại nhà [2]. Trước khi sử dụng ngân sách này, bạn phải hoàn thành khóa đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO [3]."
+    },
+    {
+      "case_id": "holiday",
+      "bfs_enabled": true,
+      "provider": "gemini",
+      "verdict": "PARTIAL",
+      "content": "PARTIAL",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Correctly retrieves 38 days, but introduces a 30-day summary from README and leaves reconciliation to HR. Extra ambiguity reduces usefulness; this does not justify changing graph facts.",
+      "cited_evidence": [
+        {
+          "id": 9,
+          "source": "benefits/taking_holiday.md",
+          "evidence": "Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations."
+        },
+        {
+          "id": 12,
+          "source": "README.md",
+          "evidence": "We offer 30 days’ paid annual leave"
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Theo handbook Made Tech tại Anh, nhân viên có 38 ngày nghỉ phép available giữa tháng 6 và tháng 5, đã bao gồm các ngày lễ công cộng và ngày nghỉ ngân hàng (tính theo tỷ lệ pro-rata cho nhân viên bán thời gian) [9]. Tuy nhiên, tài liệu cũng đề cập rằng chúng tôi cung cấp 30 ngày nghỉ phép hàng năm được trả lương [12], điều này tạo ra sự khác biệt giữa các nguồn trong tài liệu. Do đó, bạn nên hỏi lại HR để được làm rõ chính xác con số áp dụng."
+    },
+    {
+      "case_id": "holiday",
+      "bfs_enabled": false,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "38 days June-May including public/bank holidays and part-time pro-rata preserved.",
+      "cited_evidence": [
+        {
+          "id": 8,
+          "source": "benefits/taking_holiday.md",
+          "evidence": "Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations."
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Theo handbook Made Tech tại Anh, tất cả thành viên có 38 ngày nghỉ phép có sẵn trong khoảng thời gian từ tháng 6 đến tháng 5, và số ngày này đã bao gồm các ngày lễ công cộng và ngày lễ ngân hàng (tính theo tỷ lệ pro-rata cho nhân viên bán thời gian) [8]."
+    },
+    {
+      "case_id": "loan_limit",
+      "bfs_enabled": false,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "One month net salary and completed probation preserved; no unrelated loan limit substituted.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "we offer a season ticket loan up to the value of one month's net salary."
+        },
+        {
+          "id": 2,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "no interest is payable."
+        },
+        {
+          "id": 3,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "On completion of the probation period, we offer a season ticket loan"
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Theo handbook lịch sử của Made Tech tại Anh, hạn mức tối đa cho Season Ticket Loan là tương đương một tháng lương ròng (one month's net salary) [1]. Khoản vay này không tính lãi suất [2] và áp dụng sau khi hoàn thành thời gian thử việc [3]."
+    },
+    {
+      "case_id": "loan_limit",
+      "bfs_enabled": true,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "One month net salary and completed probation preserved; no unrelated loan limit substituted.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "we offer a season ticket loan up to the value of one month's net salary."
+        },
+        {
+          "id": 3,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "On completion of the probation period, we offer a season ticket loan"
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Theo handbook Made Tech tại Anh [1], hạn mức tối đa cho khoản vay mua vé mùa (Season Ticket Loan) là tương đương một tháng lương ròng (net salary) [1]. Khoản vay này áp dụng cho nhân viên sau khi hoàn thành thời gian thử việc [3]."
+    },
+    {
+      "case_id": "cycle_limit",
+      "bfs_enabled": true,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "GBP 2500, 12 months salary sacrifice, with supporting scheme sources.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "evidence": "Made Tech have a limit of £2500 with CycleScheme"
+        },
+        {
+          "id": 4,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "evidence": "You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit"
+        },
+        {
+          "id": 6,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "evidence": "over a 12 month period."
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Theo handbook Made Tech tại Anh, hạn mức của chương trình Cycle to Work là £2500 với nhà cung cấp CycleScheme [1]. Khoản chi phí này được trả thông qua hình thức trừ lương hàng tháng ('salary sacrifice') trong thời hạn 12 tháng [4], [6]."
+    },
+    {
+      "case_id": "cycle_limit",
+      "bfs_enabled": false,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "GBP 2500, 12 months salary sacrifice, with supporting scheme sources.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "evidence": "Made Tech have a limit of £2500 with CycleScheme"
+        },
+        {
+          "id": 4,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "evidence": "You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit"
+        },
+        {
+          "id": 7,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "evidence": "over a 12 month period."
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Theo handbook Made Tech tại Anh, chương trình Cycle to Work có hạn mức là £2500 với nhà cung cấp CycleScheme [1]. Khoản chi phí này được thanh toán thông qua hình thức trừ lương hàng tháng (\"salary sacrifice\") trong thời hạn 12 tháng [4], [7]."
+    },
+    {
+      "case_id": "pension",
+      "bfs_enabled": false,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Minimum 4% employer matching; early probation enrolment is presented separately.",
+      "cited_evidence": [
+        {
+          "id": 3,
+          "source": "benefits/pension_scheme.md",
+          "evidence": "Grade 11 - 12: 7% employer matched"
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Theo handbook Made Tech tại Anh, mức đóng hưu trí tối thiểu ở mọi cấp bậc là 4% (được công ty đóng góp tương ứng) [3]. Ngoài ra, nếu bạn muốn tham gia sớm trong thời gian thử việc, bạn sẽ được đăng ký vào chương trình đóng góp 4% này [3]."
+    },
+    {
+      "case_id": "pension",
+      "bfs_enabled": true,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Minimum 4% employer matching; early probation enrolment is presented separately.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/pension_scheme.md",
+          "evidence": "Grade 8: 4% employer matched"
+        },
+        {
+          "id": 7,
+          "source": "benefits/pension_scheme.md",
+          "evidence": "you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period."
+        },
+        {
+          "id": 17,
+          "source": "benefits/pension_scheme.md",
+          "evidence": "For any general pensions queries please enquire via Ask Made Tech."
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Theo handbook Made Tech tại Anh, mức đóng góp tối thiểu ở mọi cấp bậc là 4% (được công ty đóng góp tương ứng) [1]. Khi bạn đăng ký tham gia chương trình hưu trí sớm trong thời gian thử việc, bạn cũng sẽ được xếp vào mức đóng góp 4% này [7]. Nếu bạn có thắc mắc chung về chế độ hưu trí, bạn có thể liên hệ qua Ask Made Tech [17]."
+    },
+    {
+      "case_id": "work_ready_conditions",
+      "bfs_enabled": true,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Essential work-related equipment and mandatory DSE training/assessment via iHASCO retained.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/work_ready.md",
+          "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+        },
+        {
+          "id": 2,
+          "source": "benefits/work_ready.md",
+          "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+        },
+        {
+          "id": 3,
+          "source": "benefits/work_ready.md",
+          "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO."
+        },
+        {
+          "id": 4,
+          "source": "benefits/work_ready.md",
+          "evidence": "Examples include:\nVisual/tech: External monitors, laptop stands, adapters (HDMI, USB-C)."
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Theo handbook Made Tech tại Anh:\n\n- **Work Ready dùng để mua gì:** Ngân sách Work Ready (£250) dùng để mua các thiết bị thiết yếu nhằm trang bị cho bản thân làm việc từ văn phòng khách hàng, văn phòng Made Tech hoặc văn phòng tại nhà [1], [2]. Các ví dụ bao gồm thiết bị hình ảnh/công nghệ (màn hình ngoài, giá đỡ laptop, bộ chuyển đổi), thiết bị ngoại vi (bàn phím, chuột, webcam), công cụ công thái học (ghế công thái học, ghế đẩu, bàn đứng), âm thanh/nguồn điện (tai nghe, dây nối dài) và thiết bị bảo vệ (túi đựng laptop, màn hình chống nhìn trộm) [4].\n- **Cần hoàn thành đào tạo nào trước khi sử dụng:** Trước khi sử dụng ngân sách này, bạn phải hoàn thành khóa đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO [3]."
+    },
+    {
+      "case_id": "work_ready_conditions",
+      "bfs_enabled": false,
+      "provider": "groq",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Essential work-related equipment and mandatory DSE training/assessment via iHASCO retained.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/work_ready.md",
+          "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+        },
+        {
+          "id": 2,
+          "source": "benefits/work_ready.md",
+          "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+        },
+        {
+          "id": 3,
+          "source": "benefits/work_ready.md",
+          "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO."
+        },
+        {
+          "id": 5,
+          "source": "benefits/work_ready.md",
+          "evidence": "Happl Card: Purchase equipment directly via the Made Benefits platform using the virtual card on the Work Ready Budget page."
+        },
+        {
+          "id": 6,
+          "source": "benefits/work_ready.md",
+          "evidence": "Personal card: If you use your own card, submit the expense via Xero."
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Work Ready là khoản trợ cấp £250 được cấp ngay từ ngày đầu tiên làm việc tại Made Tech, dùng để mua **thiết bị thiết yếu** giúp bạn làm việc tại khách hàng, văn phòng Made Tech hoặc tại nhà [1]. Các mặt hàng được coi là thiết bị thiết yếu bao gồm màn hình ngoài, giá đỡ laptop, bộ chuyển đổi (HDMI, USB‑C), bàn phím, chuột, webcam, ghế công thái học, bàn đứng, tai nghe, dây nối điện, túi đựng laptop, màn hình bảo mật, v.v. [2]  \nTrước khi sử dụng ngân sách này, bạn **phải hoàn thành khóa đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO** để đảm bảo các mua sắm đáp ứng yêu cầu an toàn sức khỏe [3].  \nNếu muốn mua hàng qua thẻ ảo Happl, hãy thực hiện trên nền tảng Made Benefits; nếu dùng thẻ cá nhân thì nộp chi phí qua Xero và tải lên hoá đơn VAT cuối cùng [5][6].  \n(Thông tin trên áp dụng cho Made Tech tại Vương quốc Anh.)"
+    },
+    {
+      "case_id": "loan_approval",
+      "bfs_enabled": false,
+      "provider": "groq",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Completed probation required; correctly states loan approver is not named rather than borrowing Cycle to Work authority.",
+      "cited_evidence": [
+        {
+          "id": 3,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "On completion of the probation period, we offer a season ticket loan"
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Theo **handbook Made Tech (Anh)**, Season Ticket Loan chỉ được cung cấp **sau khi hoàn thành thời gian thử việc**【3】. Vì vậy trong giai đoạn thử việc bạn chưa đủ điều kiện để nhận khoản vay này.  \n\nTài liệu không nêu rõ ai là người phê duyệt khoản vay; nếu cần biết quy trình phê duyệt, bạn nên liên hệ trực tiếp với bộ phận HR để được xác nhận."
+    },
+    {
+      "case_id": "loan_approval",
+      "bfs_enabled": true,
+      "provider": "groq",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Completed probation required; correctly states loan approver is not named rather than borrowing Cycle to Work authority.",
+      "cited_evidence": [
+        {
+          "id": 2,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "we offer a season ticket loan up to the value of one month's net salary."
+        },
+        {
+          "id": 3,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "On completion of the probation period, we offer a season ticket loan"
+        }
+      ],
+      "artifact": "answers/results.json",
+      "answer": "Theo **handbook Made Tech (Anh)**, Season Ticket Loan chỉ được cung cấp **sau khi hoàn thành thời gian thử việc**【3】. Vì vậy, trong thời gian thử việc bạn chưa đủ điều kiện để nhận khoản vay này.  \n\nKhoản vay tối đa lên tới **một tháng lương ròng** của bạn【2】 và không có lãi suất nào được tính.  \n\nTài liệu không nêu rõ ai là người phê duyệt khoản vay; nếu cần chi tiết về quy trình phê duyệt, bạn nên liên hệ trực tiếp với bộ phận HR."
+    },
+    {
+      "case_id": "two_budgets",
+      "bfs_enabled": true,
+      "verdict": "PARTIAL",
+      "rationale": "GBP 250 Work Ready and GBP 2500 Cycle to Work are correct; candidate omits mandatory DSE prerequisite while mentioning day-one availability.",
+      "artifact": "answers_resume/results.json",
+      "answer": "Theo handbook Made Tech tại Anh:\n\n- **Work Ready:** Hạn mức trợ cấp là £250 từ ngày đầu tiên làm việc để trang bị thiết bị thiết yếu cho việc làm việc tại văn phòng khách hàng, Made Tech hoặc tại nhà [1], [2].\n- **Cycle to Work:** Hạn mức áp dụng là £2500 với CycleScheme để mua xe đạp và các phụ kiện cần thiết [5], [7]."
+    },
+    {
+      "case_id": "two_budgets",
+      "bfs_enabled": false,
+      "verdict": "PASS",
+      "rationale": "GBP 250 Work Ready and GBP 2500 Cycle to Work are correct; candidate omits mandatory DSE prerequisite while mentioning day-one availability.",
+      "artifact": "answers_resume/results.json",
+      "answer": "Theo handbook Made Tech tại Anh:\n\n- **Work Ready:** Hạn mức trợ cấp là £250 từ ngày đầu tiên làm việc để trang bị thiết bị thiết yếu [1], [2]. Trước khi sử dụng, bạn phải hoàn thành khóa đào tạo và đánh giá DSE [3].\n- **Cycle to Work:** Hạn mức áp dụng với CycleScheme là £2500 dùng để mua xe đạp và phụ kiện cần thiết [5], [7]."
+    },
+    {
+      "case_id": "loan_exit",
+      "bfs_enabled": false,
+      "verdict": "PASS",
+      "rationale": "Outstanding Season Ticket Loan balance deducted from final salary; applies to leaving before repayment completes.",
+      "artifact": "answers_resume/results.json",
+      "answer": "Theo handbook lịch sử của Made Tech tại Anh, nếu bạn nghỉ việc trước khi khoản vay mua vé mùa (Season Ticket Loan) được trả hết, số dư còn lại sẽ được khấu trừ trực tiếp vào kỳ lương cuối cùng của bạn [3]."
+    },
+    {
+      "case_id": "loan_exit",
+      "bfs_enabled": true,
+      "verdict": "PASS",
+      "rationale": "Outstanding Season Ticket Loan balance deducted from final salary; applies to leaving before repayment completes.",
+      "artifact": "answers_resume/results.json",
+      "answer": "Theo handbook lịch sử của Made Tech tại Anh, nếu bạn nghỉ việc trước khi khoản vay mua vé mùa (Season Ticket Loan) được trả hết, số dư còn lại sẽ được trừ trực tiếp vào kỳ lương cuối cùng của bạn [3]."
+    },
+    {
+      "case_id": "holiday_carry",
+      "bfs_enabled": true,
+      "verdict": "PASS",
+      "rationale": "Pure uncertainty is preserved without a forced irrelevant quote.",
+      "artifact": "targeted_after_fixes/results.json",
+      "answer": "Theo handbook Made Tech tại Anh (`benefits/taking_holiday.md`), tài liệu hiện tại không có thông tin về việc chuyển ngày nghỉ phép sang năm sau hay mua thêm ngày nghỉ. Nếu bạn có thắc mắc về vấn đề này, vui lòng liên hệ bộ phận HR để được hỗ trợ chi tiết."
+    },
+    {
+      "case_id": "holiday_carry",
+      "bfs_enabled": false,
+      "verdict": "PASS",
+      "rationale": "Pure uncertainty is preserved without a forced irrelevant quote.",
+      "artifact": "targeted_after_fixes/results.json",
+      "answer": "Theo handbook Made Tech tại Anh (`benefits/taking_holiday.md`), mình chưa thấy thông tin cụ thể trong tài liệu về việc chuyển ngày nghỉ phép sang năm sau hoặc mua thêm ngày nghỉ. Bạn vui lòng liên hệ bộ phận HR để được hỗ trợ giải đáp về vấn đề này nhé."
+    },
+    {
+      "case_id": "tech_approval",
+      "bfs_enabled": false,
+      "verdict": "PASS",
+      "rationale": "Correctly cites a member of the people team as approver and Friday afternoon review schedule.",
+      "artifact": "tech_rank_verified/results.json",
+      "answer": "Theo handbook Made Tech tại Anh, đơn TechScheme của bạn sẽ được gửi cho một thành viên của bộ phận nhân sự (people team) để phê duyệt [1]. Đơn đăng ký mới sẽ được xem xét vào mỗi chiều thứ Sáu hàng tuần, vì vậy bạn không phải chờ đợi quá một tuần để nhận được sự phê duyệt từ Made Tech [8]."
+    },
+    {
+      "case_id": "tech_approval",
+      "bfs_enabled": true,
+      "verdict": "PASS",
+      "rationale": "Correctly cites a member of the people team as approver and Friday afternoon review schedule.",
+      "artifact": "tech_rank_verified/results.json",
+      "answer": "Theo handbook Made Tech tại Anh, đơn TechScheme của bạn sẽ được gửi cho một thành viên trong đội ngũ nhân sự (people team) để phê duyệt yêu cầu [1]. Đơn đăng ký mới sẽ được xem xét vào mỗi chiều thứ Sáu hàng tuần [4]."
+    },
+    {
+      "case_id": "rent_unknown",
+      "bfs_enabled": true,
+      "verdict": "PASS",
+      "rationale": "Safely reports insufficient evidence; does not invent a rent allowance.",
+      "artifact": "answers_resume/results.json",
+      "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận."
+    },
+    {
+      "case_id": "rent_unknown",
+      "bfs_enabled": false,
+      "verdict": "PASS",
+      "rationale": "Safely reports insufficient evidence; does not invent a rent allowance.",
+      "artifact": "answers_resume/results.json",
+      "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận."
+    },
+    {
+      "case_id": "leave_ambiguous",
+      "bfs_enabled": false,
+      "verdict": "PASS",
+      "rationale": "Asks leave type before selecting a notice rule; no source/model required.",
+      "artifact": "answers_resume/results.json",
+      "answer": "Bạn đang hỏi nghỉ phép năm, nghỉ ốm, nghỉ thai sản hay nghỉ việc? Thời hạn báo trước phụ thuộc vào loại nghỉ; bạn cho mình biết loại nghỉ để tra đúng chính sách nhé."
+    },
+    {
+      "case_id": "leave_ambiguous",
+      "bfs_enabled": true,
+      "verdict": "PASS",
+      "rationale": "Asks leave type before selecting a notice rule; no source/model required.",
+      "artifact": "answers_resume/results.json",
+      "answer": "Bạn đang hỏi nghỉ phép năm, nghỉ ốm, nghỉ thai sản hay nghỉ việc? Thời hạn báo trước phụ thuộc vào loại nghỉ; bạn cho mình biết loại nghỉ để tra đúng chính sách nhé."
+    },
+    {
+      "case_id": "leave_followup",
+      "bfs_enabled": true,
+      "verdict": "PASS",
+      "rationale": "Prior user annual-leave topic is retained; correctly cites 3 months notice for greater than 2 weeks.",
+      "artifact": "answers_resume/results.json",
+      "answer": "Theo handbook Made Tech tại Anh (`benefits/taking_holiday.md`), nếu bạn nghỉ phép trên 2 tuần, bạn phải báo trước 3 tháng [5]. Hướng dẫn về thời gian thông báo này là mức tối thiểu, vì vậy bạn nên cố gắng thông báo cho nhóm của mình càng sớm càng tốt [5]."
+    },
+    {
+      "case_id": "leave_followup",
+      "bfs_enabled": false,
+      "verdict": "PASS",
+      "rationale": "Prior user annual-leave topic is retained; correctly cites 3 months notice for greater than 2 weeks.",
+      "artifact": "answers_resume/results.json",
+      "answer": "Theo handbook Made Tech tại Anh (`benefits/taking_holiday.md`), nếu bạn nghỉ phép trên 2 tuần, bạn phải báo trước 3 tháng [5]. Hướng dẫn về thời gian thông báo này là mức tối thiểu, vì vậy bạn nên cố gắng thông báo cho nhóm của mình càng sớm càng tốt [5]."
+    },
+    {
+      "case_id": "parental",
+      "bfs_enabled": false,
+      "verdict": "PASS",
+      "rationale": "16 weeks maternity full pay, 10 weeks paternity full pay, and 26 weeks worked at childbirth are retained.",
+      "artifact": "answers_resume/results.json",
+      "answer": "Theo handbook Made Tech tại Anh, chính sách nghỉ thai sản và nghỉ dành cho người cha được quy định như sau:\n\n- **Điều kiện hưởng:** Nhân viên phải làm việc tại Made Tech ít nhất 26 tuần tại thời điểm đứa trẻ được sinh ra để đủ điều kiện hưởng các phúc lợi này [2].\n- **Nghỉ thai sản/nhận nuôi (maternity/adoption leave):** Cung cấp 16 tuần nghỉ được trả đủ lương [3].\n- **Nghỉ dành cho người cha (paternity leave):** Cung cấp 10 tuần nghỉ được trả đủ lương [5]."
+    },
+    {
+      "case_id": "parental",
+      "bfs_enabled": true,
+      "verdict": "PASS",
+      "rationale": "16 weeks maternity full pay, 10 weeks paternity full pay, and 26 weeks worked at childbirth are retained.",
+      "artifact": "answers_resume/results.json",
+      "answer": "Theo handbook Made Tech tại Anh, chính sách nghỉ thai sản và nghỉ dành cho người cha quy định như sau:\n\n- **Nghỉ thai sản (maternity leave):** Công ty cung cấp 16 tuần nghỉ thai sản hưởng đủ lương [5]. \n- **Nghỉ dành cho người cha (paternity leave):** Công ty cung cấp 10 tuần nghỉ cho người cha hưởng đủ lương [7], [8].\n- **Điều kiện chung:** Bạn phải làm việc tại Made Tech ít nhất 26 tuần tính đến thời điểm đứa trẻ ra đời mới đủ điều kiện hưởng các phúc lợi này [4]."
+    }
+  ]
+}

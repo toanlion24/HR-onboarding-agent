@@ -1,0 +1,198 @@
+{
+  "graphrag": {
+    "all": {
+      "total": 6,
+      "errors": 0,
+      "supported_scored": 6,
+      "unsupported_scored": 0,
+      "source_hit_rate": 0.8333,
+      "exact_evidence_recall": 0.5,
+      "source_mrr": 0.75,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 441.25,
+      "retrieval_p95_ms": 615.39
+    },
+    "language:en": {
+      "total": 3,
+      "errors": 0,
+      "supported_scored": 3,
+      "unsupported_scored": 0,
+      "source_hit_rate": 1.0,
+      "exact_evidence_recall": 0.6667,
+      "source_mrr": 0.8333,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 410.48,
+      "retrieval_p95_ms": 596.48
+    },
+    "language:vi": {
+      "total": 3,
+      "errors": 0,
+      "supported_scored": 3,
+      "unsupported_scored": 0,
+      "source_hit_rate": 0.6667,
+      "exact_evidence_recall": 0.3333,
+      "source_mrr": 0.6667,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 472.01,
+      "retrieval_p95_ms": 596.3
+    },
+    "kind:supported": {
+      "total": 6,
+      "errors": 0,
+      "supported_scored": 6,
+      "unsupported_scored": 0,
+      "source_hit_rate": 0.8333,
+      "exact_evidence_recall": 0.5,
+      "source_mrr": 0.75,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 441.25,
+      "retrieval_p95_ms": 615.39
+    },
+    "topic:bp_screening": {
+      "total": 2,
+      "errors": 0,
+      "supported_scored": 2,
+      "unsupported_scored": 0,
+      "source_hit_rate": 0.5,
+      "exact_evidence_recall": 0.5,
+      "source_mrr": 0.5,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 309.84,
+      "retrieval_p95_ms": 314.12
+    },
+    "topic:compressed_week": {
+      "total": 2,
+      "errors": 0,
+      "supported_scored": 2,
+      "unsupported_scored": 0,
+      "source_hit_rate": 1.0,
+      "exact_evidence_recall": 0.0,
+      "source_mrr": 0.75,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 510.3,
+      "retrieval_p95_ms": 600.13
+    },
+    "topic:password_biometrics": {
+      "total": 2,
+      "errors": 0,
+      "supported_scored": 2,
+      "unsupported_scored": 0,
+      "source_hit_rate": 1.0,
+      "exact_evidence_recall": 1.0,
+      "source_mrr": 1.0,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 544.58,
+      "retrieval_p95_ms": 609.89
+    },
+    "question_type:single_source": {
+      "total": 6,
+      "errors": 0,
+      "supported_scored": 6,
+      "unsupported_scored": 0,
+      "source_hit_rate": 0.8333,
+      "exact_evidence_recall": 0.5,
+      "source_mrr": 0.75,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 441.25,
+      "retrieval_p95_ms": 615.39
+    }
+  },
+  "rag": {
+    "all": {
+      "total": 6,
+      "errors": 0,
+      "supported_scored": 6,
+      "unsupported_scored": 0,
+      "source_hit_rate": 0.8333,
+      "exact_evidence_recall": 0.8333,
+      "source_mrr": 0.8333,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 401.94,
+      "retrieval_p95_ms": 530.27
+    },
+    "language:en": {
+      "total": 3,
+      "errors": 0,
+      "supported_scored": 3,
+      "unsupported_scored": 0,
+      "source_hit_rate": 1.0,
+      "exact_evidence_recall": 1.0,
+      "source_mrr": 1.0,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 386.93,
+      "retrieval_p95_ms": 521.41
+    },
+    "language:vi": {
+      "total": 3,
+      "errors": 0,
+      "supported_scored": 3,
+      "unsupported_scored": 0,
+      "source_hit_rate": 0.6667,
+      "exact_evidence_recall": 0.6667,
+      "source_mrr": 0.6667,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 416.96,
+      "retrieval_p95_ms": 502.52
+    },
+    "kind:supported": {
+      "total": 6,
+      "errors": 0,
+      "supported_scored": 6,
+      "unsupported_scored": 0,
+      "source_hit_rate": 0.8333,
+      "exact_evidence_recall": 0.8333,
+      "source_mrr": 0.8333,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 401.94,
+      "retrieval_p95_ms": 530.27
+    },
+    "topic:bp_screening": {
+      "total": 2,
+      "errors": 0,
+      "supported_scored": 2,
+      "unsupported_scored": 0,
+      "source_hit_rate": 0.5,
+      "exact_evidence_recall": 0.5,
+      "source_mrr": 0.5,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 341.92,
+      "retrieval_p95_ms": 409.46
+    },
+    "topic:compressed_week": {
+      "total": 2,
+      "errors": 0,
+      "supported_scored": 2,
+      "unsupported_scored": 0,
+      "source_hit_rate": 1.0,
+      "exact_evidence_recall": 1.0,
+      "source_mrr": 1.0,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 524.19,
+      "retrieval_p95_ms": 535.13
+    },
+    "topic:password_biometrics": {
+      "total": 2,
+      "errors": 0,
+      "supported_scored": 2,
+      "unsupported_scored": 0,
+      "source_hit_rate": 1.0,
+      "exact_evidence_recall": 1.0,
+      "source_mrr": 1.0,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 379.47,
+      "retrieval_p95_ms": 386.18
+    },
+    "question_type:single_source": {
+      "total": 6,
+      "errors": 0,
+      "supported_scored": 6,
+      "unsupported_scored": 0,
+      "source_hit_rate": 0.8333,
+      "exact_evidence_recall": 0.8333,
+      "source_mrr": 0.8333,
+      "unsupported_context_rate": null,
+      "retrieval_p50_ms": 401.94,
+      "retrieval_p95_ms": 530.27
+    }
+  }
+}

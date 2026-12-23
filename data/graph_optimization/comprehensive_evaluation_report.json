@@ -1,0 +1,10 @@
+{
+  "status": "withdrawn_unvalidated_heuristic",
+  "system_accuracy_pct": null,
+  "reason": "The old score automatically passed source-excerpt fallbacks and did not establish semantic correctness.",
+  "previous_report": "data\\graph_optimization\\review_fixes_20261025\\legacy_comprehensive_evaluation_report.json",
+  "current_report": "data\\graph_optimization\\review_fixes_20261025\\answer_review_report.json",
+  "reviewed_cases": 2,
+  "pending_cases": 111,
+  "production_graph_modified": false
+}

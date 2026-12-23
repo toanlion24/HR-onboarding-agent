@@ -1,0 +1,30 @@
+{
+  "valid_plus_unsupported_question_blocked": false,
+  "has_vocab_blacklist": false,
+  "context_budget": {
+    "context_chars": 0,
+    "configured_max": 1,
+    "citation_count": 0,
+    "source_count": 0,
+    "second_citation_in_context": false
+  },
+  "duplicate_first_layer_stops_bfs": {
+    "returned_facts": 2,
+    "stop_reason": "max_depth",
+    "depth": 2,
+    "batch_calls": [
+      [
+        "A"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "passage_encodes": 1,
+    "failed_closed": false
+  },
+  "post_state_failure_returns_evidence": {
+    "failed_closed": true
+  },
+  "carryover_credit_for_hibob_only": 0.0
+}

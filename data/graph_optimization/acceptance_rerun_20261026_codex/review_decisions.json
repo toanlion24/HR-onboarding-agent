@@ -1,0 +1,2154 @@
+[
+  {
+    "case_id": "acc_01_holiday_entitlement_vi",
+    "question": "Mỗi năm nhân viên Made Tech được hưởng bao nhiêu ngày nghỉ phép và chu kỳ tính từ tháng nào đến tháng nào?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đủ 38 ngày, gồm public/bank holidays, pro-rata và June–May; [10] hỗ trợ. Cụm ‘lễ và Tết’ là cách dịch dễ gây hiểu nhầm, không có căn cứ bổ sung ngày Tết Việt Nam; câu vẫn nêu rõ phạm vi Anh và không cộng thêm ngày.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        10,
+        10
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, mỗi nhân viên có sẵn 38 ngày nghỉ phép (đã bao gồm các ngày nghỉ lễ và Tết/bank holidays, tính theo hình thức pro-rata cho nhân viên bán thời gian) [10]. Chu kỳ nghỉ phép được tính trong khoảng thời gian từ tháng Sáu đến tháng Năm [10].",
+    "required_points": [
+      "Tổng số ngày nghỉ phép là 38 ngày mỗi năm",
+      "Đã bao gồm các ngày nghỉ lễ công cộng / ngân hàng (public and bank holidays)",
+      "Chu kỳ tính từ tháng 6 đến tháng 5 năm sau (June to May)",
+      "Tính theo tỷ lệ pro-rata cho nhân viên làm bán thời gian (part-time)"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 10,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.)",
+        "chunk_context": "# Taking Holiday\n\nWe're building a high-performance organisation that delivers great software products. We recognise that this requires a lot of hard work and that for our team to perform at their highest possible level, they need to live a well-balanced life and take regular time-out for rest, relaxation and rejuvenation.\n\nAll team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) We believe this policy will help us to perform at the highest possible level.\n\nIt is important that you and your colleagues feel that holiday is highly available. That holiday is an easily accessible commodity that enables everyone to get the necessary rest that they need.\n\nMade Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_02_season_ticket_loan_probation_vi",
+    "question": "Nhân viên đang trong thời gian thử việc có được đăng ký vay mua vé mùa (Season Ticket Loan) không?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Nêu đúng chưa đủ điều kiện trong thử việc và chỉ áp dụng sau hoàn thành thử việc [4]; receipt và hạn mức tháng lương ròng có nguồn [1,3].",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        4,
+        1,
+        3
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, nhân viên đang trong thời gian thử việc chưa đủ điều kiện để đăng ký vay mua vé mùa (Season Ticket Loan), vì chính sách này chỉ được cung cấp sau khi hoàn thành thời gian thử việc [4]. Khi đăng ký sau khi qua thử việc, bạn cần cung cấp hóa đơn mua vé mùa [1]. Khoản vay tối đa bằng giá trị một tháng lương ròng [3]. Nếu bạn cần hỗ trợ thêm, vui lòng liên hệ bộ phận HR.",
+    "required_points": [
+      "Nhân viên trong thời gian thử việc KHÔNG được vay Season Ticket Loan",
+      "Chỉ được hưởng quyền lợi này sau khi hoàn thành thời gian thử việc (On completion of the probation period)"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "You will need to provide a receipt for the season ticket.",
+        "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment."
+      },
+      {
+        "id": 3,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "we offer a season ticket loan up to the value of one month's net salary.",
+        "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment."
+      },
+      {
+        "id": 4,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "On completion of the probation period, we offer a season ticket loan",
+        "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_03_cycle_to_work_limit_vi",
+    "question": "Hạn mức tối đa mà nhân viên có thể đăng ký tham gia chương trình Cycle to Work qua CycleScheme là bao nhiêu?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng £2500, CycleScheme, xe đạp/phụ kiện; trừ lương 12 tháng nằm trong context [1,2].",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        2,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, hạn mức tối đa mà nhân viên có thể đăng ký tham gia chương trình Cycle to Work qua CycleScheme là £2500 để mua xe đạp và các phụ kiện cần thiết [1], [2]. Chi phí này sẽ được thanh toán thông qua hình thức trừ lương hàng tháng (salary sacrifice) trong kỳ hạn 12 tháng [1].",
+    "required_points": [
+      "Hạn mức tối đa là £2500",
+      "Chương trình áp dụng qua CycleScheme để mua xe đạp và phụ kiện kèm theo"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "We take part in Cycle to Work",
+        "chunk_context": "# Cycle To Work\n\nWe take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\nMade Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment."
+      },
+      {
+        "id": 2,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "Made Tech have a limit of £2500 with CycleScheme",
+        "chunk_context": "# Cycle To Work\n\nWe take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\nMade Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_04_work_ready_allowance_vi",
+    "question": "Mức ngân sách Work Ready allowance dành cho nhân viên mới là bao nhiêu và áp dụng từ khi nào?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng £250 từ ngày đầu; giữ điều kiện DSE qua iHASCO trước chi tiêu [2,5].",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        2,
+        2,
+        5
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook chính sách doanh nghiệp mô phỏng của Made Tech tại Anh, mức ngân sách Work Ready allowance dành cho nhân viên mới là £250 và được áp dụng từ ngày đầu tiên làm việc tại công ty [2]. Trước khi sử dụng ngân sách này cho các thiết bị thiết yếu làm việc, bạn bắt buộc phải hoàn thành khóa đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO [2, 5].",
+    "required_points": [
+      "Ngân sách là £250",
+      "Được áp dụng ngay từ ngày làm việc đầu tiên tại Made Tech (From your first day)"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 2,
+        "source": "benefits/work_ready.md",
+        "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance.",
+        "chunk_context": "# Work Ready\n\n**Work Ready Budget Policy**\nFrom your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to.\n\n** Mandatory prerequisites**\nBefore utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup.\n\n**Eligible items (work-related only)**\nThis budget is for equipment that directly facilitates your work/daily tasks. Examples include:\nVisual/tech: External monitors, laptop stands, adapters (HDMI, USB-C).\nPeripherals: Keyboards, mice, webcams.\nErgonomics: Ergonomic chairs, stools, standing desks.\nAudio/Power: Headsets for calls, extension leads.\nProtection: Laptop bags/sleeves, privacy screens."
+      },
+      {
+        "id": 5,
+        "source": "benefits/work_ready.md",
+        "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO.",
+        "chunk_context": "# Work Ready\n\n**Work Ready Budget Policy**\nFrom your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to.\n\n** Mandatory prerequisites**\nBefore utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup.\n\n**Eligible items (work-related only)**\nThis budget is for equipment that directly facilitates your work/daily tasks. Examples include:\nVisual/tech: External monitors, laptop stands, adapters (HDMI, USB-C).\nPeripherals: Keyboards, mice, webcams.\nErgonomics: Ergonomic chairs, stools, standing desks.\nAudio/Power: Headsets for calls, extension leads.\nProtection: Laptop bags/sleeves, privacy screens."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_05_pension_grade8_matching_vi",
+    "question": "Mức đóng góp lương hưu được công ty match tối đa cho nhân viên ở Grade 8 là bao nhiêu phần trăm?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng Grade 8 match 4%, tối thiểu 4%, và ràng buộc NMW; context [1] hỗ trợ các số liệu.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, mức đóng góp lương hưu được công ty match (đối ứng) cho nhân viên ở Grade 8 là 4% [1]. Mức đóng góp tối thiểu ở mọi cấp độ cũng là 4% [1]. Không có mức đóng góp tối đa, tuy nhiên lương của bạn phải duy trì ở mức trên ngưỡng lương tối thiểu quốc gia do HMRC quy định [1].",
+    "required_points": [
+      "Mức công ty match cho Grade 8 là 4%",
+      "Đây cũng là mức đóng góp tối thiểu cho mọi cấp bậc"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "Grade 8: 4% employer matched",
+        "chunk_context": "# Pension Scheme\n\nWe have introduced a much-improved pension offering for all employees (as of May 2022). The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make.\n\nThe pension contribution available to you is aligned to your grade:\n- Grade 8: 4% employer matched\n- Grade 9 - 10: 6% employer matched\n- Grade 11 - 12: 7% employer matched\n- Grade 13 - 15: 8% employer matched\n- Grade 16 - 17: 9% employer matched\n\nThe minimum contribution in every level is 4% (employer matched).\nThere is no maximum contribution, however your salary must remain above the national minimum wage thresholds set by HMRC.\nIf you’d like to adjust your contributions, please [submit a request via Made Benefits](https://madetech.happl.com/).\n\nPension contributions are deferred for your first 90 days, if you want to opt in early add the date into the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_06_pmi_eligibility_en",
+    "question": "Which employee grades are eligible for BUPA Private Medical Insurance at Made Tech?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đủ BUPA, Grade 11 Lead/Principal trở lên và taxable/P11D; cả ba có trong context nguồn [1].",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, bảo hiểm y tế tư nhân BUPA (BUPA Private Medical Insurance) áp dụng cho nhân viên từ Grade 11 (Lead/Principal) trở lên [1]. Chính sách này chi trả các chi phí chăm sóc sức khỏe tư nhân từ chẩn đoán đến điều trị và là phúc lợi chịu thuế (taxable benefit) được khai báo trên P11D [1].",
+    "required_points": [
+      "Eligible for employees who are Grade 11 (Lead/Principal) and above",
+      "Provider is BUPA Private Medical Insurance",
+      "This is a taxable benefit declarable on a P11D"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/private_medical_insurance.md",
+        "evidence": "We have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above.",
+        "chunk_context": "# Private Medical Insurance\n\nWe have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above. This policy will cover the costs of private healthcare from diagnosis through to treatment. This is a taxable benefit and is declarable on a P11D."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_07_paternity_leave_weeks_vi",
+    "question": "Chính sách nghỉ thai sản cho người cha (paternity leave) tại Made Tech được hưởng bao nhiêu tuần nguyên lương?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đủ 10 tuần full pay, trở lại 30 giờ/tuần trong 4 tuần full pay, điều kiện 26 tuần tại thời điểm sinh [7–10].",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        8,
+        9,
+        10,
+        7
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, chính sách nghỉ thai sản cho người cha (paternity leave) cung cấp 10 tuần nghỉ được hưởng nguyên lương [8]. Trong đó, mức chi trả từ tuần 1 đến tuần 10 là nguyên lương (Full Pay) [9]. Ngoài ra, nhân sự có thể chọn quay lại làm việc giảm giờ làm (30 giờ/tuần) trong 4 tuần với mức lương đầy đủ để chuyển tiếp dần về chế độ toàn thời gian [10]. Để đủ điều kiện hưởng các phúc lợi này, bạn cần phải làm việc tại Made Tech ít nhất 26 weeks tính đến thời điểm đứa trẻ ra đời [7].",
+    "required_points": [
+      "Được nghỉ 10 tuần hưởng nguyên lương (Full Pay)",
+      "Sau đó có chế độ làm việc giảm giờ (30 giờ/tuần) trong 4 tuần vẫn hưởng nguyên lương khi quay lại làm việc"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 7,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "Note:** You will have to have worked at Made Tech for at least 26 weeks at the point of the child/children's birth to be eligible for these benefits.",
+        "chunk_context": "# Maternity, paternity, adoption and shared parental leave\n\nWhether you or your partner are having a baby, you're adopting a child, or having a baby through a surrogacy arrangement, Made Tech encourages you to take leave so you can welcome the new child (or children!) into your family.\n\n**Note:** You will have to have worked at Made Tech for at least 26 weeks at the point of the child/children's birth to be eligible for these benefits."
+      },
+      {
+        "id": 8,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "We provide 10 weeks paternity leave at full pay and the option of shared parental leave.",
+        "chunk_context": "## Paternity leave\nWe provide 10 weeks paternity leave at full pay and the option of shared parental leave.\n\nThe breakdown of pay is:\n- Weeks 1–10: Full Pay \n- Return to work on reduced hours (30 hours) for 4 weeks on full pay to phase back into full-time work\n\nSee the government guidelines: [www.gov.uk/paternity-pay-leave](https://www.gov.uk/paternity-pay-leave)."
+      },
+      {
+        "id": 9,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "- Weeks 1–10: Full Pay",
+        "chunk_context": "## Paternity leave\nWe provide 10 weeks paternity leave at full pay and the option of shared parental leave.\n\nThe breakdown of pay is:\n- Weeks 1–10: Full Pay \n- Return to work on reduced hours (30 hours) for 4 weeks on full pay to phase back into full-time work\n\nSee the government guidelines: [www.gov.uk/paternity-pay-leave](https://www.gov.uk/paternity-pay-leave)."
+      },
+      {
+        "id": 10,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "- Return to work on reduced hours (30 hours) for 4 weeks on full pay to phase back into full-time work",
+        "chunk_context": "## Paternity leave\nWe provide 10 weeks paternity leave at full pay and the option of shared parental leave.\n\nThe breakdown of pay is:\n- Weeks 1–10: Full Pay \n- Return to work on reduced hours (30 hours) for 4 weeks on full pay to phase back into full-time work\n\nSee the government guidelines: [www.gov.uk/paternity-pay-leave](https://www.gov.uk/paternity-pay-leave)."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_08_maternity_qualifying_period_vi",
+    "question": "Nhân viên cần làm việc tại Made Tech tối thiểu bao lâu để đủ điều kiện hưởng chế độ nghỉ thai sản của công ty?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng 26 tuần tại thời điểm sinh và bao gồm nhận nuôi/mang thai hộ, không tính từ ngày nộp đơn; [6,7] hỗ trợ.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        6,
+        7
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, nhân viên cần làm việc tại công ty tối thiểu 26 weeks tại thời điểm sinh con để đủ điều kiện hưởng các chế độ này [6]. Phạm vi áp dụng bao gồm trường hợp bạn hoặc đối tác có em bé, nhận con nuôi, hoặc có con thông qua thỏa thuận mang thai hộ [7].",
+    "required_points": [
+      "Cần làm việc tại Made Tech ít nhất 26 tuần (at least 26 weeks)",
+      "Tính đến thời điểm đứa trẻ được sinh ra hoặc nhận nuôi"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 6,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "Note:** You will have to have worked at Made Tech for at least 26 weeks at the point of the child/children's birth to be eligible for these benefits.",
+        "chunk_context": "# Maternity, paternity, adoption and shared parental leave\n\nWhether you or your partner are having a baby, you're adopting a child, or having a baby through a surrogacy arrangement, Made Tech encourages you to take leave so you can welcome the new child (or children!) into your family.\n\n**Note:** You will have to have worked at Made Tech for at least 26 weeks at the point of the child/children's birth to be eligible for these benefits."
+      },
+      {
+        "id": 7,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "Whether you or your partner are having a baby, you're adopting a child, or having a baby through a surrogacy arrangement, Made Tech encourages you to take leave so you can welcome the new child (or children!) into your family.",
+        "chunk_context": "# Maternity, paternity, adoption and shared parental leave\n\nWhether you or your partner are having a baby, you're adopting a child, or having a baby through a surrogacy arrangement, Made Tech encourages you to take leave so you can welcome the new child (or children!) into your family.\n\n**Note:** You will have to have worked at Made Tech for at least 26 weeks at the point of the child/children's birth to be eligible for these benefits."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_09_life_insurance_payout_vi",
+    "question": "Chính sách bảo hiểm nhân thọ (Life Insurance) của Made Tech chi trả mức bồi thường như thế nào cho người thân của nhân viên?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng bảo hiểm cho toàn nhân viên, hỗ trợ người thân khi qua đời, chi trả 4x annual salary [1–3].",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, chính sách bảo hiểm nhân thọ (Life Insurance) áp dụng cho tất cả nhân viên công ty nhằm hỗ trợ tài chính cho người thân của nhân viên sau khi qua đời [1], [2]. Mức bồi thường của chính sách này là bằng 4 lần mức lương hàng năm của nhân viên [3].",
+    "required_points": [
+      "Chi trả số tiền tương đương 4 lần lương năm của nhân viên (4x annual salary)",
+      "Áp dụng cho tất cả nhân viên công ty để hỗ trợ người thân khi nhân viên qua đời"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/income_protection_and_life_insurance.md",
+        "evidence": "We offer life insurance cover for all company employees",
+        "chunk_context": "# Life Insurance\n\nWe offer life insurance cover for all company employees which will financially support your loved ones following death. This policy pays out 4x your annual salary."
+      },
+      {
+        "id": 2,
+        "source": "benefits/income_protection_and_life_insurance.md",
+        "evidence": "which will financially support your loved ones following death.",
+        "chunk_context": "# Life Insurance\n\nWe offer life insurance cover for all company employees which will financially support your loved ones following death. This policy pays out 4x your annual salary."
+      },
+      {
+        "id": 3,
+        "source": "benefits/income_protection_and_life_insurance.md",
+        "evidence": "This policy pays out 4x your annual salary.",
+        "chunk_context": "# Life Insurance\n\nWe offer life insurance cover for all company employees which will financially support your loved ones following death. This policy pays out 4x your annual salary."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_10_income_protection_percentage_vi",
+    "question": "Bảo hiểm bảo vệ thu nhập (Income Protection) chi trả bao nhiêu phần trăm lương và thời gian chờ (hoãn) là bao lâu?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đủ 75%, tối đa 2 năm, defer 13 tuần, provider đánh giá eligibility; [1,3,7] và context hỗ trợ.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        3,
+        1,
+        1,
+        7
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, chính sách bảo hiểm bảo vệ thu nhập (Income Protection) chi trả 75% lương của bạn trong thời gian tối đa 2 năm nếu bạn không thể làm việc do ốm đau nghiêm trọng hoặc khuyết tật [1, 3]. Thời gian chờ (hoãn) của chính sách này là 13 tuần đầu tiên vắng mặt của nhân viên [1]. Ngoài ra, đơn vị cung cấp bảo hiểm sẽ là bên đánh giá tính đủ điều kiện của việc vắng mặt [1, 7].",
+    "required_points": [
+      "Chi trả 75% lương của nhân viên (75% of your salary)",
+      "Kéo dài tối đa 2 năm nếu không thể làm việc do bệnh nặng hoặc khuyết tật",
+      "Thời gian hoãn chi trả (defers) là 13 tuần đầu tiên của đợt nghỉ"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/income_protection_and_life_insurance.md",
+        "evidence": "The income protection scheme defers for the first 13 weeks of a colleague's absence",
+        "chunk_context": "# Income Protection Cover\n\nWe offer income protection cover for all Made Tech employees. If you are unable to work due to serious illness or disability this policy will pay you 75% of your salary for up to 2 years. The income protection scheme defers for the first 13 weeks of a colleague's absence and an assessment of the absence being eligible for income protection scheme will be taken by the scheme provider."
+      },
+      {
+        "id": 3,
+        "source": "benefits/income_protection_and_life_insurance.md",
+        "evidence": "this policy will pay you 75% of your salary for up to 2 years.",
+        "chunk_context": "# Income Protection Cover\n\nWe offer income protection cover for all Made Tech employees. If you are unable to work due to serious illness or disability this policy will pay you 75% of your salary for up to 2 years. The income protection scheme defers for the first 13 weeks of a colleague's absence and an assessment of the absence being eligible for income protection scheme will be taken by the scheme provider."
+      },
+      {
+        "id": 7,
+        "source": "benefits/income_protection_and_life_insurance.md",
+        "evidence": "an assessment of the absence being eligible for income protection scheme will be taken by the scheme provider.",
+        "chunk_context": "# Income Protection Cover\n\nWe offer income protection cover for all Made Tech employees. If you are unable to work due to serious illness or disability this policy will pay you 75% of your salary for up to 2 years. The income protection scheme defers for the first 13 weeks of a colleague's absence and an assessment of the absence being eligible for income protection scheme will be taken by the scheme provider."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_11_clear_desk_shredder_vi",
+    "question": "Theo chính sách Clear Desk, tài liệu giấy tờ nhạy cảm khi không còn cần thiết phải được xử lý như thế nào?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Chỉ dẫn bắt buộc hủy tài liệu nhạy cảm không còn dùng bằng máy hủy văn phòng [2], loại trừ việc bỏ rác thông thường về mặt hành vi.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        2
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, khi tài liệu nhạy cảm không còn cần thiết, các tài liệu này phải được hủy bằng máy hủy tài liệu của văn phòng [2].",
+    "required_points": [
+      "Phải được hủy bằng máy hủy giấy tại văn phòng (shredded in the office shredder)",
+      "Không được vứt trực tiếp vào thùng rác thông thường hay để bừa bãi"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 2,
+        "source": "guides/office/clear_desk_clear_screen.md",
+        "evidence": "- When no longer needed, sensitive documents should be shredded in the office shredder",
+        "chunk_context": "## Clear Desk:\n- All ‘Confidential’ information must be hidden from view when not being actively used\n- Hard copies should be kept in locked drawers or returned to the appropriate place in the office \n- Drawers/files containing sensitive information must be kept closed and locked. The keys to these drawers/files should be kept in a secure location and not left unattended at any time\n- Printouts should be immediately removed from the printer\n- When no longer needed, sensitive documents should be shredded in the office shredder\n- Passwords to confidential material should not be left on pieces of paper, sticky notes, or left unattended on a desk"
+      }
+    ]
+  },
+  {
+    "case_id": "acc_12_screen_lock_policy_en",
+    "question": "What must an employee do with their screen when leaving their workstation, according to the Clear Screen policy?",
+    "category": "single_topic",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng khóa/không để lộ màn hình khi rời bàn [1], nhưng thiếu required_point về quan sát xung quanh khi làm ngoài văn phòng.",
+    "missing_or_incomplete": [
+      "Be aware of surroundings when working outside the office"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh [1], khi cần rời khỏi vị trí làm việc vì bất kỳ lý do gì, nhân viên cần đảm bảo màn hình của mình đã được khóa và không thể nhìn thấy [1].",
+    "required_points": [
+      "Must ensure the screen is locked and not visible whenever leaving the workstation for any reason",
+      "Be aware of surroundings when working outside the office"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "guides/office/clear_desk_clear_screen.md",
+        "evidence": "- If you need to leave your workstation for any reason, you should ensure your screen is locked and not visible",
+        "chunk_context": "## Clear Screen:\n- If you need to leave your workstation for any reason, you should ensure your screen is locked and not visible\n- If you are using multiple screens, ensure you remain aware of what is displayed on both screens\n- When working outside the Made Tech Office (either from home, onsite with a client, or in a public space) ensure you remain aware of your surroundings and who may be able to view your screen."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_13_password_sharing_1password_vi",
+    "question": "Công ty có cho phép chia sẻ mật khẩu qua tin nhắn thông thường không và công cụ quản lý mật khẩu bắt buộc là gì?",
+    "category": "single_topic",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng 1Password, không chia sẻ tài khoản và chỉ chia sẻ secure information qua 1Password; thiếu vế không ghi mật khẩu ra giấy trong required_points đã đóng băng.",
+    "missing_or_incomplete": [
+      "Không ghi mật khẩu ra giấy"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1,
+        10,
+        11,
+        10
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh [1], công cụ quản lý mật khẩu chính được bắt buộc sử dụng cho Made Tech và mật khẩu khách hàng là 1Password [1]. Về việc chia sẻ mật khẩu, quy định nêu rõ không nên chia sẻ mật khẩu và không được chia sẻ tài khoản với bất kỳ ai [10], [11]. Khi có nhu cầu chia sẻ thông tin bảo mật, bạn phải thực hiện thông qua 1Password [10]. Tài liệu không đề cập đến việc cho phép chia sẻ mật khẩu qua tin nhắn thông thường.",
+    "required_points": [
+      "Không được chia sẻ mật khẩu tự do hoặc qua tin nhắn thông thường, không ghi mật khẩu ra giấy",
+      "Công cụ quản lý mật khẩu duy nhất được phê duyệt là 1Password",
+      "Khi cần chia sẻ thông tin bảo mật, bắt buộc phải chia sẻ qua 1Password"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "guides/security/password_policy.md",
+        "evidence": "Made Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information.",
+        "chunk_context": "## 1Password\nMade Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information.\n\nPlease use this as your only password management tool for Made Tech and client passwords.\n\nYour password to access 1Password should conform to the password policy. Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use."
+      },
+      {
+        "id": 10,
+        "source": "guides/security/password_policy.md",
+        "evidence": "- Passwords should generally not be shared. When these is need to share a piece of secure information do so via 1Password",
+        "chunk_context": "## Password Security\nCracking passwords or a brute force attack are not the only ways in which individuals with bad intentions can get into the Made Tech systems. Social engineering also makes us vulnerable. Attackers will use techniques to gain your trust, or take advantage of inattention or a desire to be helpful to obtain passwords.\n- Be aware of someone using social engineering to gain access to your password / account\n- Do not store passwords on your device outside of 1Password\n- Do not write passwords down\n- Be sure you're entering your password in to a legitimate website\n- Passwords should generally not be shared. When these is need to share a piece of secure information do so via 1Password\n\nIn all cases, report anything you think is amiss!"
+      },
+      {
+        "id": 11,
+        "source": "guides/security/acceptable_use_policy.md",
+        "evidence": "Keep passwords secure and do not share accounts with anyone else. You are responsible for the security of your passwords and account.",
+        "chunk_context": "## I follow the guidance around passwords\nKeep passwords secure and do not share accounts with anyone else. You are responsible for the security of your passwords and account."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_14_lost_laptop_reporting_vi",
+    "question": "Nhân viên phải báo cho những ai ngay lập tức nếu laptop Made Tech bị mất hoặc bị đánh cắp?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đủ Police, Ops Slack/email để vô hiệu hóa và Compliance kèm crime number [3–5].",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        3,
+        4,
+        5
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, khi laptop Made Tech bị mất hoặc bị đánh cắp, nhân viên cần liên hệ ngay với Cảnh sát càng sớm càng tốt [3]. Tiếp theo, nhân viên cần liên hệ với Nhóm Vận hành Doanh nghiệp (Business Operations Team) qua Slack (#ops-it-support) hoặc email (Operations@madetech.com) để vô hiệu hóa thiết bị [4]. Sau đó, nhân viên cần gửi email cho bộ phận Compliance kèm theo các chi tiết và số hiệu vụ án (crime number) qua địa chỉ Compliance@madetech.com [5].",
+    "required_points": [
+      "Báo cho Cảnh sát (Police) càng sớm càng tốt để lấy mã số vụ việc (crime number)",
+      "Báo cho Business Operations Team qua Slack #ops-it-support hoặc email operations@madetech.com để khóa thiết bị từ xa",
+      "Gửi email chi tiết kèm crime number cho bộ phận Compliance (compliance@madetech.com)"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 3,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "If your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:",
+        "chunk_context": "## Made Tech laptop is lost or stolen\nIf your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:\n\n- Office address (London, Manchester or Bristol)\n- Your address\n- Where and when you believe it was stolen or lost.\n\nYou also need to contact the Business Operations Team asap so they can disable the device to ensure it cannot be used to access Made Tech data. You can do this via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com).\n\nFollowing this, please email Compliance with as much detail as possible including the crime number. [Compliance@madetech.com](mailto:compliance@madetech.com)."
+      },
+      {
+        "id": 4,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "You also need to contact the Business Operations Team asap so they can disable the device to ensure it cannot be used to access Made Tech data. You can do this via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com).",
+        "chunk_context": "## Made Tech laptop is lost or stolen\nIf your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:\n\n- Office address (London, Manchester or Bristol)\n- Your address\n- Where and when you believe it was stolen or lost.\n\nYou also need to contact the Business Operations Team asap so they can disable the device to ensure it cannot be used to access Made Tech data. You can do this via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com).\n\nFollowing this, please email Compliance with as much detail as possible including the crime number. [Compliance@madetech.com](mailto:compliance@madetech.com)."
+      },
+      {
+        "id": 5,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "Following this, please email Compliance with as much detail as possible including the crime number. [Compliance@madetech.com](mailto:compliance@madetech.com).",
+        "chunk_context": "## Made Tech laptop is lost or stolen\nIf your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:\n\n- Office address (London, Manchester or Bristol)\n- Your address\n- Where and when you believe it was stolen or lost.\n\nYou also need to contact the Business Operations Team asap so they can disable the device to ensure it cannot be used to access Made Tech data. You can do this via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com).\n\nFollowing this, please email Compliance with as much detail as possible including the crime number. [Compliance@madetech.com](mailto:compliance@madetech.com)."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_15_leavers_laptop_purchase_vi",
+    "question": "Khi nghỉ việc tại Made Tech, nhân viên có được giữ lại hoặc mua lại laptop làm việc của mình không?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng trả laptop và sạc sau ngày cuối, wipe và không có lựa chọn mua lại. Claim mua lại ở chunk_context [15], dù evidence đơn lẻ [15] nói postage.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        2,
+        1,
+        15
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, khi nhân viên nghỉ việc, công ty yêu cầu phải trả lại laptop kèm theo sạc cho Aura Technology ngay sau ngày làm việc cuối cùng [1, 2]. Thiết bị sẽ được xóa sạch dữ liệu và không thể sử dụng sau thời điểm đó [1]. Đồng thời, tài liệu nêu rõ công ty không có chính sách bán lại laptop cho nhân viên [15]. Nếu bạn cần thêm thông tin chi tiết, vui lòng liên hệ bộ phận HR.",
+    "required_points": [
+      "KHÔNG được mua lại hoặc giữ lại laptop",
+      "Công ty không có chính sách cho phép mua lại laptop (We do not offer an option to purchase your laptop)",
+      "Bắt buộc phải gửi trả laptop kèm sạc về cho Aura Technology sau ngày làm việc cuối cùng"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "guides/security/leavers_laptop.md",
+        "evidence": "- That the charger is included",
+        "chunk_context": "# Returning your laptop if you're leaving\n\nIf you're leaving Made Tech we are going to need your laptop back. Please ensure that you've copied or moved any personal information from the laptop before your last day - the laptop will not be usable \nafter that point and we will not re-open an account to allow you to have access. The laptop will be wiped so all information will be removed.\n\nYou need to send the laptop back to Aura as soon as possible after your last day. Please ensure: \n- That the device is clean (no stickers)\n- That the charger is included\n- There is a note with your name on it so that Aura can identify who it’s from.\n\nIf you are posting the laptop you need to ensure it’s suitably packaged and has plenty of padding to ensure a safe return. Send it with tracking and insurance to the following address:\n\n<pre>\nAura Technology\nThe Pavilion,\nBotleigh Grange Business Park,\nHedge End,\nS030 2AF\n</pre>\n\nWe recommend using the following method to send the laptop and charger to Aura as this both tracks and insures the laptop, and you can arrange to have the parcel collected from your home:"
+      },
+      {
+        "id": 2,
+        "source": "guides/security/leavers_laptop.md",
+        "evidence": "You need to send the laptop back to Aura as soon as possible after your last day. Please ensure:",
+        "chunk_context": "# Returning your laptop if you're leaving\n\nIf you're leaving Made Tech we are going to need your laptop back. Please ensure that you've copied or moved any personal information from the laptop before your last day - the laptop will not be usable \nafter that point and we will not re-open an account to allow you to have access. The laptop will be wiped so all information will be removed.\n\nYou need to send the laptop back to Aura as soon as possible after your last day. Please ensure: \n- That the device is clean (no stickers)\n- That the charger is included\n- There is a note with your name on it so that Aura can identify who it’s from.\n\nIf you are posting the laptop you need to ensure it’s suitably packaged and has plenty of padding to ensure a safe return. Send it with tracking and insurance to the following address:\n\n<pre>\nAura Technology\nThe Pavilion,\nBotleigh Grange Business Park,\nHedge End,\nS030 2AF\n</pre>\n\nWe recommend using the following method to send the laptop and charger to Aura as this both tracks and insures the laptop, and you can arrange to have the parcel collected from your home:"
+      },
+      {
+        "id": 15,
+        "source": "guides/it/laptop_replacements.md",
+        "evidence": "You can expense the postage by claiming back via Kantata (formerly Kimble)",
+        "chunk_context": "racking and insurance to the following address:\n\n<pre>\nAura Technology\nGrange Business Park, \nThe Pavillion Botleigh, \nHedge End, \nSouthampton, \nSO30 2AF\n</pre>\n\nWe recommend using the following method to send the laptop and charger to Aura as this both tracks and insures the laptop, and you can arrange to have the parcel collected from your home:\n[Special Next Day Delivery](https://www.royalmail.com/sending/uk/special-delivery-guaranteed-1pm)\n\nYou can expense the postage by claiming back via Kantata (formerly Kimble)\n- **Activity** - select **Staff Operations // Postage**\n\nWe do not offer an option to purchase your laptop."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_16_probation_duration_notice_vi",
+    "question": "Thời gian thử việc thông thường tại Made Tech là bao lâu và thời hạn báo trước (notice period) trong thử việc là bao lâu?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng 3 tháng thử việc và notice thường 1 tuần, giữ từ thường/ngoại lệ [1,2].",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        2,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook lịch sử Made Tech tại Anh, thời gian thử việc thông thường là ba tháng [1], [2]. Trong thời gian thử việc, thời hạn báo trước (notice period) ngắn hơn và thường là một tuần [1]. Nếu bạn cần thêm thông tin chi tiết về các trường hợp ngoại lệ, vui lòng liên hệ bộ phận HR.",
+    "required_points": [
+      "Thời gian thử việc là 3 tháng (three months)",
+      "Thời hạn báo trước trong thời gian thử việc ngắn hơn, thường là 1 tuần (usually one week)"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "guides/line-management/probation.md",
+        "evidence": "This means their notice period is shorter - usually one week.",
+        "chunk_context": "# Probation at Made Tech\n\nWhen someone joins Made Tech, they're \"on probation\" for three months.\nThis means their notice period is shorter - usually one week.\n\nAt the end of probation, people either pass or fail. Most people pass.\nRarely, you'll extend probation, or pass someone early.\n\nThis guidance is written for line managers, but may be useful for people on probation too.\n\n- [What happens during probation?](#what-happens-during-probation)\n- [Explaining how to pass probation](#explaining-how-to-pass-probation)\n- [One-to-one meetings during probation](#one-to-one-121-meetings-during-probation)\n- [Finishing probation](#finishing-probation)"
+      },
+      {
+        "id": 2,
+        "source": "guides/line-management/probation.md",
+        "evidence": "When someone joins Made Tech, they're \"on probation\" for three months.",
+        "chunk_context": "# Probation at Made Tech\n\nWhen someone joins Made Tech, they're \"on probation\" for three months.\nThis means their notice period is shorter - usually one week.\n\nAt the end of probation, people either pass or fail. Most people pass.\nRarely, you'll extend probation, or pass someone early.\n\nThis guidance is written for line managers, but may be useful for people on probation too.\n\n- [What happens during probation?](#what-happens-during-probation)\n- [Explaining how to pass probation](#explaining-how-to-pass-probation)\n- [One-to-one meetings during probation](#one-to-one-121-meetings-during-probation)\n- [Finishing probation](#finishing-probation)"
+      }
+    ]
+  },
+  {
+    "case_id": "acc_17_salary_pay_day_vi",
+    "question": "Ngày trả lương hàng tháng của Made Tech là ngày nào và nếu trùng vào ngày nghỉ thì xử lý thế nào?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng ngày 28 hoặc thứ Sáu trước khi trùng cuối tuần/bank holiday [8]; thêm cutoff 18 và email Finance đúng nguồn.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        8,
+        2,
+        7
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo chính sách lịch sử của Made Tech tại Anh, nhân viên được trả lương vào ngày 28 hàng tháng, hoặc vào ngày thứ Sáu trước đó nếu ngày 28 trùng vào cuối tuần hoặc ngày nghỉ lễ ngân hàng (bank holiday) [8]. Hạn chót tính lương (payroll cut-off) thường rơi vào ngày 18 hàng tháng [2]. Nếu bạn có thắc mắc về tiền lương hoặc phiếu lương, vui lòng liên hệ bộ phận Tài chính qua email finance@madetech.com [7].",
+    "required_points": [
+      "Ngày trả lương là ngày 28 hàng tháng (28th of the month)",
+      "Nếu ngày 28 rơi vào cuối tuần hoặc ngày lễ ngân hàng, lương sẽ được trả vào ngày thứ Sáu trước đó"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 2,
+        "source": "guides/compensation/salary_pay_slips.md",
+        "evidence": "Payroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month.",
+        "chunk_context": "# Salary & Pay Slips\n\nWe're paid on the 28th of the month, or the Friday before if the 28th falls on a weekend or during a bank holiday.\n\nPayroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month. For example if you started on the 23rd January, your first pay day would be the 28th February and you would recieve pay from 23rd Jan - 28th Feb in that first pay check.\n\nOur Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available.\n\nIf you've got any queries on your salary or payslip, please send these to finance@madetech.com"
+      },
+      {
+        "id": 7,
+        "source": "guides/compensation/salary_pay_slips.md",
+        "evidence": "If you've got any queries on your salary or payslip, please send these to finance@madetech.com",
+        "chunk_context": "# Salary & Pay Slips\n\nWe're paid on the 28th of the month, or the Friday before if the 28th falls on a weekend or during a bank holiday.\n\nPayroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month. For example if you started on the 23rd January, your first pay day would be the 28th February and you would recieve pay from 23rd Jan - 28th Feb in that first pay check.\n\nOur Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available.\n\nIf you've got any queries on your salary or payslip, please send these to finance@madetech.com"
+      },
+      {
+        "id": 8,
+        "source": "guides/compensation/salary_pay_slips.md",
+        "evidence": "We're paid on the 28th of the month, or the Friday before if the 28th falls on a weekend or during a bank holiday.",
+        "chunk_context": "# Salary & Pay Slips\n\nWe're paid on the 28th of the month, or the Friday before if the 28th falls on a weekend or during a bank holiday.\n\nPayroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month. For example if you started on the 23rd January, your first pay day would be the 28th February and you would recieve pay from 23rd Jan - 28th Feb in that first pay check.\n\nOur Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available.\n\nIf you've got any queries on your salary or payslip, please send these to finance@madetech.com"
+      }
+    ]
+  },
+  {
+    "case_id": "acc_18_payroll_cutoff_date_en",
+    "question": "What is the monthly payroll cut-off date at Made Tech, and what happens if a new joiner starts on or after that date?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Fallback [1] vẫn trả đủ cutoff 18, vào làm on/after 18 sang payrun tháng sau và backpay; không tự coi fallback là fail.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        2
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "verified_source_excerpt",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Payroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month. [1]\n\n> Our Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available. [2]",
+    "required_points": [
+      "Payroll cut-off usually falls on the 18th of the month",
+      "If starting on or after the 18th, the employee will fall into the following month's pay run",
+      "They will receive backpay for the period worked in the previous month on their first paycheck"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "guides/compensation/salary_pay_slips.md",
+        "evidence": "Payroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month.",
+        "chunk_context": "# Salary & Pay Slips\n\nWe're paid on the 28th of the month, or the Friday before if the 28th falls on a weekend or during a bank holiday.\n\nPayroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month. For example if you started on the 23rd January, your first pay day would be the 28th February and you would recieve pay from 23rd Jan - 28th Feb in that first pay check.\n\nOur Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available.\n\nIf you've got any queries on your salary or payslip, please send these to finance@madetech.com"
+      },
+      {
+        "id": 2,
+        "source": "guides/compensation/salary_pay_slips.md",
+        "evidence": "Our Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available.",
+        "chunk_context": "# Salary & Pay Slips\n\nWe're paid on the 28th of the month, or the Friday before if the 28th falls on a weekend or during a bank holiday.\n\nPayroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month. For example if you started on the 23rd January, your first pay day would be the 28th February and you would recieve pay from 23rd Jan - 28th Feb in that first pay check.\n\nOur Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available.\n\nIf you've got any queries on your salary or payslip, please send these to finance@madetech.com"
+      }
+    ]
+  },
+  {
+    "case_id": "acc_19_work_ready_prerequisite_vi",
+    "question": "Điều kiện tiên quyết bắt buộc nhân viên phải hoàn thành trước khi sử dụng ngân sách Work Ready là gì?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng DSE/iHASCO trước sử dụng, mục đích sức khỏe/an toàn và khoản £250 từ ngày đầu; [1–3] hỗ trợ.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        3,
+        3,
+        1,
+        2
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, trước khi sử dụng ngân sách Work Ready, nhân viên bắt buộc phải hoàn thành khóa đào tạo và đánh giá DSE (Display Screen Equipment) thông qua iHASCO [3]. Điều kiện tiên quyết này giúp đảm bảo các thiết bị mua sắm phù hợp với yêu cầu về sức khỏe và an toàn cho thiết lập làm việc cụ thể của bạn [3]. Ngân sách này cung cấp khoản allowance 250 bảng Anh từ ngày đầu tiên làm việc để trang bị các thiết bị thiết yếu cho văn phòng tại nhà, văn phòng Made Tech hoặc khách hàng [1], [2].",
+    "required_points": [
+      "Bắt buộc phải hoàn thành khóa đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO",
+      "Nhằm đảm bảo thiết bị mua sắm phù hợp với yêu cầu an toàn sức khỏe làm việc"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/work_ready.md",
+        "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance.",
+        "chunk_context": "# Work Ready\n\n**Work Ready Budget Policy**\nFrom your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to.\n\n** Mandatory prerequisites**\nBefore utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup.\n\n**Eligible items (work-related only)**\nThis budget is for equipment that directly facilitates your work/daily tasks. Examples include:\nVisual/tech: External monitors, laptop stands, adapters (HDMI, USB-C).\nPeripherals: Keyboards, mice, webcams.\nErgonomics: Ergonomic chairs, stools, standing desks.\nAudio/Power: Headsets for calls, extension leads.\nProtection: Laptop bags/sleeves, privacy screens."
+      },
+      {
+        "id": 2,
+        "source": "benefits/work_ready.md",
+        "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office.",
+        "chunk_context": "# Work Ready\n\n**Work Ready Budget Policy**\nFrom your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to.\n\n** Mandatory prerequisites**\nBefore utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup.\n\n**Eligible items (work-related only)**\nThis budget is for equipment that directly facilitates your work/daily tasks. Examples include:\nVisual/tech: External monitors, laptop stands, adapters (HDMI, USB-C).\nPeripherals: Keyboards, mice, webcams.\nErgonomics: Ergonomic chairs, stools, standing desks.\nAudio/Power: Headsets for calls, extension leads.\nProtection: Laptop bags/sleeves, privacy screens."
+      },
+      {
+        "id": 3,
+        "source": "benefits/work_ready.md",
+        "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO.",
+        "chunk_context": "# Work Ready\n\n**Work Ready Budget Policy**\nFrom your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to.\n\n** Mandatory prerequisites**\nBefore utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup.\n\n**Eligible items (work-related only)**\nThis budget is for equipment that directly facilitates your work/daily tasks. Examples include:\nVisual/tech: External monitors, laptop stands, adapters (HDMI, USB-C).\nPeripherals: Keyboards, mice, webcams.\nErgonomics: Ergonomic chairs, stools, standing desks.\nAudio/Power: Headsets for calls, extension leads.\nProtection: Laptop bags/sleeves, privacy screens."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_20_cycle_to_work_for_family_en",
+    "question": "Can an employee use the Cycle to Work scheme to purchase a bicycle for their family member, partner, or friend?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng không mua cho family/partner/friends và chỉ cho chính nhân viên [1].",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, nhân viên không thể sử dụng chương trình Cycle to Work để mua xe đạp cho thành viên gia đình, bạn đời hoặc bạn bè [1]. Các vật phẩm bạn chọn thông qua chương trình này bắt buộc phải dành cho chính cá nhân bạn [1]. Nếu bạn cần thêm thông tin chi tiết, vui lòng liên hệ bộ phận HR.",
+    "required_points": [
+      "No, the employee CANNOT use Cycle to Work to purchase items for family members, partners, or friends",
+      "All items selected must be strictly for the employee themselves"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "No, the items you select must be for yourself.",
+        "chunk_context": "### Can I use Cycle to Work to get a bike for a family member, partner or friend?\n\nNo, the items you select must be for yourself."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_21_techscheme_limit_retailers_vi",
+    "question": "Hạn mức tối đa của TechScheme là bao nhiêu và nhân viên có thể sử dụng voucher để mua sắm tại những đối tác bán lẻ nào?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng £2000, Currys và Ikea; chunk_context [1] chứa cả hai retailer, không đòi tên PC World như một retailer khác.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, hạn mức tối đa của TechScheme là £2,000 [1]. Chương trình được hỗ trợ bởi Currys và bạn cũng có thể mua sắm tại Ikea bằng cách chọn nhà bán lẻ này khi thanh toán [1].",
+    "required_points": [
+      "Hạn mức tối đa là £2,000",
+      "Có thể mua sắm tại Currys PC World (trực tuyến hoặc tại cửa hàng)",
+      "Có thể mua sắm đồ nội thất tại Ikea"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/help_to_buy_tech.md",
+        "evidence": "TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000.",
+        "chunk_context": "# Help to buy Tech with TechScheme\n\nWe've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.\n\nTechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!\n\nYou can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_22_techscheme_ownership_en",
+    "question": "Who owns the product purchased through TechScheme, and does it operate as a tax-exempt salary sacrifice scheme?",
+    "category": "single_topic",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng sở hữu ngay từ mua và không phải tax-efficient salary sacrifice, nhưng thiếu net pay/12 tháng/interest-free mà rubric yêu cầu trong điểm thứ hai.",
+    "missing_or_incomplete": [
+      "Net pay, spread over 12 months, interest-free"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        2,
+        4
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook chính sách lịch sử của Made Tech tại Anh, bạn sẽ hoàn toàn sở hữu sản phẩm mua qua TechScheme ngay từ thời điểm mua [2]. Chương trình này không phải là một hình thức phúc lợi giảm lương tiết kiệm thuế (tax-efficient salary sacrifice scheme) [4].",
+    "required_points": [
+      "The employee wholly owns the product from the moment of purchase",
+      "It is NOT a tax-efficient salary sacrifice scheme (deductions are from net pay, spread over 12 months, interest-free)"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 2,
+        "source": "benefits/help_to_buy_tech.md",
+        "evidence": "you will wholly own the product from the moment of purchase.",
+        "chunk_context": "### 8. Who owns the product?\n\nAs this is not a tax efficient salary sacrifice scheme, you will wholly own the product from the moment of purchase."
+      },
+      {
+        "id": 4,
+        "source": "benefits/help_to_buy_tech.md",
+        "evidence": "As this is not a tax efficient salary sacrifice scheme",
+        "chunk_context": "### 8. Who owns the product?\n\nAs this is not a tax efficient salary sacrifice scheme, you will wholly own the product from the moment of purchase."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_23_sick_leave_first_day_notice_vi",
+    "question": "Khi bị ốm phải nghỉ làm, nhân viên cần thông báo cho ai và muộn nhất vào thời điểm nào trong ngày đầu tiên?",
+    "category": "single_topic",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng người nhận thông báo và start of business, nhưng thiếu required_point ghi từng ngày nghỉ trên HiBob.",
+    "missing_or_incomplete": [
+      "Record each day of sick leave on HiBob"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, vào ngày nghỉ đầu tiên, bạn cần thông báo cho đội ngũ của mình (qua Slack, email, v.v.) hoặc cho đội ngũ vận hành nếu bạn làm việc tại Chalet [1]. Bạn nên thông báo càng sớm càng tốt, chậm nhất là vào đầu giờ làm việc (start of business) để họ có thể sắp xếp công việc [1].",
+    "required_points": [
+      "Thông báo cho nhóm làm việc (team) qua Slack/email, hoặc thông báo cho operations nếu đang ở Chalet",
+      "Thời điểm: Càng sớm càng tốt, trước giờ bắt đầu làm việc (by start of business)",
+      "Ghi nhận ngày nghỉ ốm trên HiBob cho mỗi ngày nghỉ"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "guides/welfare/sick_leave.md",
+        "evidence": "On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day.",
+        "chunk_context": "mind](state_of_mind.md).\n\n* If you need assistance with your sickness, you can use our [employee assistance programme](paid_counselling.md#employee-assistance).\n\n* On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day.\n\n* Provide regular updates to your team, and an expected return date as soon as you have one.\n\n* If you need to take several days of sick leave, you may need to provide a fit note from a healthcare professional. The number of days meets the current government guidance for employees [government guidance for employees](https://www.gov.uk/government/publications/the-fit-note-a-guide-for-patients-and-employees).\n\n* Record your sick leave on HiBob, for every day that you are on sick leave.\n\n* The Account Team will have to report you as absent without reason to the People Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_24_sick_leave_absence_cutoff_en",
+    "question": "By what time will an employee be reported as absent without reason if they do not notify anyone of their sickness?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đủ Account Team → People Team lúc 10:30 và emergency contact 11:30 khi không liên lạc được; context [1,2] hỗ trợ.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, nếu nhân viên không thông báo về việc ốm đau, Account Team sẽ phải báo cáo vắng mặt không lý do với People Team trước 10:30 sáng [1], [2]. Sau đó, họ sẽ liên lạc với nhân viên và sẽ gọi cho liên hệ khẩn cấp vào lúc 11:30 sáng nếu không thể liên lạc được [1], [2].",
+    "required_points": [
+      "The Account Team will report the employee as absent without reason to the People Team by 10:30 AM",
+      "If still unable to reach the employee, they will call the emergency contact at 11:30 AM"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "guides/welfare/sick_leave.md",
+        "evidence": "If you need assistance with your sickness, you can use our [employee assistance programme](paid_counselling.md#employee-assistance).",
+        "chunk_context": "mind](state_of_mind.md).\n\n* If you need assistance with your sickness, you can use our [employee assistance programme](paid_counselling.md#employee-assistance).\n\n* On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day.\n\n* Provide regular updates to your team, and an expected return date as soon as you have one.\n\n* If you need to take several days of sick leave, you may need to provide a fit note from a healthcare professional. The number of days meets the current government guidance for employees [government guidance for employees](https://www.gov.uk/government/publications/the-fit-note-a-guide-for-patients-and-employees).\n\n* Record your sick leave on HiBob, for every day that you are on sick leave.\n\n* The Account Team will have to report you as absent without reason to the People Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM."
+      },
+      {
+        "id": 2,
+        "source": "guides/welfare/sick_leave.md",
+        "evidence": "On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day.",
+        "chunk_context": "mind](state_of_mind.md).\n\n* If you need assistance with your sickness, you can use our [employee assistance programme](paid_counselling.md#employee-assistance).\n\n* On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day.\n\n* Provide regular updates to your team, and an expected return date as soon as you have one.\n\n* If you need to take several days of sick leave, you may need to provide a fit note from a healthcare professional. The number of days meets the current government guidance for employees [government guidance for employees](https://www.gov.uk/government/publications/the-fit-note-a-guide-for-patients-and-employees).\n\n* Record your sick leave on HiBob, for every day that you are on sick leave.\n\n* The Account Team will have to report you as absent without reason to the People Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_25_compassionate_leave_days_vi",
+    "question": "Chế độ nghỉ việc hiếu/nghỉ thương tiếc (Compassionate Leave) được áp dụng trong tình huống nào và cần sự chấp thuận của ai?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng discretionary paid leave khi tình huống đau buồn và cần line manager approval [1]. Không tự gán số ngày cố định.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook lịch sử Made Tech tại Anh, chế độ nghỉ hiếu/nghỉ thương tiếc (Compassionate Leave) là thời gian nghỉ có lương tùy ý được áp dụng khi nhân viên phải đối mặt với một tình huống buồn hoặc nhạy cảm như tang chế [1]. Loại nghỉ này yêu cầu phải có sự chấp thuận từ quản lý trực tiếp (line manager) của bạn [1]. Các nguồn tài liệu khác không đề cập đến chế độ nghỉ này [2, 3]. Nếu bạn cần thêm thông tin chi tiết, vui lòng liên hệ bộ phận HR.",
+    "required_points": [
+      "Áp dụng khi nhân viên đối mặt với hoàn cảnh đau buồn, nhạy cảm như có tang chế (bereavement)",
+      "Đây là chế độ nghỉ có hưởng lương theo quyết định linh hoạt (discretionary paid time off)",
+      "Bắt buộc phải có sự chấp thuận của Line Manager (Approval from your line manager is required)"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "guides/welfare/leave-and-time-off.md",
+        "evidence": "This is discretionary paid time off when dealing with an upsetting or sensitive situation such as a bereavement.  Approval from your line manager is required for this type of leave.",
+        "chunk_context": "## Compassionate Leave \nThis is discretionary paid time off when dealing with an upsetting or sensitive situation such as a bereavement.  Approval from your line manager is required for this type of leave."
+      },
+      {
+        "id": 2,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "Your team, Delivery Manager and client should all agree to your leave before you schedule this in",
+        "chunk_context": "## How long are you taking?\n\nWe trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n\n* **For 1 day** – you must give at least 3 days notice\n* **For 2 days** – you must give at least 1 week notice\n* **For between 3 days - 4 days** – you must give at least 2 weeks notice\n* **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n* **For greater than 2 weeks** – you must give 3 months notice\n\nThe notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made."
+      },
+      {
+        "id": 3,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "Whether you or your partner are having a baby, you're adopting a child, or having a baby through a surrogacy arrangement, Made Tech encourages you to take leave so you can welcome the new child (or children!) into your family.",
+        "chunk_context": "# Maternity, paternity, adoption and shared parental leave\n\nWhether you or your partner are having a baby, you're adopting a child, or having a baby through a surrogacy arrangement, Made Tech encourages you to take leave so you can welcome the new child (or children!) into your family.\n\n**Note:** You will have to have worked at Made Tech for at least 26 weeks at the point of the child/children's birth to be eligible for these benefits."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_26_flexible_working_compressed_hours_vi",
+    "question": "Chính sách Flexible Working của Made Tech có cho phép nhân viên làm việc theo hình thức dồn giờ (compressed hours) không?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng reduced working hours only, không compressed/annualised hours. Điều này nằm trong chunk_context [1], không chỉ evidence trial period.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo chính sách Flexible Working của Made Tech tại Anh (historical company handbooks), công ty chỉ có thể hỗ trợ giảm giờ làm việc (reduced working hours) và không hỗ trợ hình thức dồn giờ (compressed hours) hoặc các hình thức khác như giờ làm việc tính theo năm (annualised hours) [1].",
+    "required_points": [
+      "KHÔNG hỗ trợ làm việc theo hình thức dồn giờ (compressed hours)",
+      "Chính sách chỉ hỗ trợ giảm số giờ làm việc (reduced working hours), không hỗ trợ dồn giờ hay chia giờ theo năm (annualised hours)"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/flexible_working.md",
+        "evidence": "If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed.",
+        "chunk_context": "s.\n\n**Trial period** - If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed.\n\n**Reduced working hours** - We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc)."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_27_railcard_notice_period_en",
+    "question": "Can an employee claim expenses for a yearly railcard if they purchase it during their notice period?",
+    "category": "single_topic",
+    "verdict": "FAIL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Fallback chỉ trích quy trình duyệt expenses; không trả lời railcard bị loại trong notice period, dù citations là các quote có thật.",
+    "missing_or_incomplete": [
+      "No railcard reimbursement during notice period"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        6,
+        9
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "verified_source_excerpt",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance. [6]\n\n> Expenses need to be approved in advance by the relevant Head of Department. [9]",
+    "required_points": [
+      "NO, an employee CANNOT expense a railcard during their notice period",
+      "Made Tech reimburses yearly railcards for business travel, and does not charge for it upon leaving, but strictly excludes purchases made during the notice period"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 6,
+        "source": "guides/compensation/expenses.md",
+        "evidence": "Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance.",
+        "chunk_context": "## How do you expense?\n\nExpense claims need to be submitted via [Xero](https://login.xero.com/identity/user/login). If you don’t have a login please drop a message in #ops-finance or email [finance@madetech.com](mailto:finance@madetech.com).\n\nThere is more detail in the policy but all claims must be made within 90 days, and will typically be paid within 2 weeks.\n\nThere are also some approval processes in place:\n- Normal expenses: Claims that align with the policy will be approved but any claims that are outside of the guidelines will need approval from your Head of Department.\n- Account expenses: Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance. \n- Events and conferences: Expenses need to be approved in advance by the relevant Head of Department.\n\nFor all other information please read the policy document and send any questions to #ops-finance or [finance@madetech.com](mailto:finance@madetech.com)."
+      },
+      {
+        "id": 9,
+        "source": "guides/compensation/expenses.md",
+        "evidence": "Expenses need to be approved in advance by the relevant Head of Department.",
+        "chunk_context": "## How do you expense?\n\nExpense claims need to be submitted via [Xero](https://login.xero.com/identity/user/login). If you don’t have a login please drop a message in #ops-finance or email [finance@madetech.com](mailto:finance@madetech.com).\n\nThere is more detail in the policy but all claims must be made within 90 days, and will typically be paid within 2 weeks.\n\nThere are also some approval processes in place:\n- Normal expenses: Claims that align with the policy will be approved but any claims that are outside of the guidelines will need approval from your Head of Department.\n- Account expenses: Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance. \n- Events and conferences: Expenses need to be approved in advance by the relevant Head of Department.\n\nFor all other information please read the policy document and send any questions to #ops-finance or [finance@madetech.com](mailto:finance@madetech.com)."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_28_lunchers_expense_condition_vi",
+    "question": "Những ai được thanh toán chi phí ăn trưa theo chương trình Lunchers của công ty?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đủ 5 người/văn phòng/tháng, chỉ người được chọn mới claim, đặt desk và có mặt tại văn phòng; context [1,2] hỗ trợ.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        2,
+        2,
+        2,
+        6
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook lịch sử Made Tech tại Anh, công ty sẽ chọn 5 người ở mỗi văn phòng mỗi tháng để tham gia chương trình ăn trưa [1]. Bạn chỉ có thể được thanh toán chi phí ăn trưa (expense) nếu được chọn tham gia chương trình này [2]. Để có cơ hội được chọn, bạn cần đặt bàn làm việc và có mặt ở văn phòng vào ngày đó theo thông báo trên kênh Slack của khu vực [2]. Nếu có thắc mắc, bạn có thể liên hệ với Nhóm Nhân sự (People Team) hoặc Tài chính (Finance Team) [2], [6].",
+    "required_points": [
+      "Chỉ những nhân viên được chọn tham gia Lunchers (5 người mỗi văn phòng mỗi tháng) mới được thanh toán chi phí",
+      "Nhân viên phải đặt bàn làm việc và có mặt tại văn phòng vào ngày diễn ra",
+      "Quy định nhấn mạnh: Bạn chỉ có thể thanh toán chi phí ăn trưa nếu bạn được chọn tham gia Lunchers"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/lunchers.md",
+        "evidence": "Once a month in each office we select 5 people to have lunch together on us!",
+        "chunk_context": "# Lunchers\n\nOnce a month in each office we select 5 people to have lunch together on us! Order from your favourite restaurant, nip to the shops or find a local cafe - the choice is yours!"
+      },
+      {
+        "id": 2,
+        "source": "benefits/lunchers.md",
+        "evidence": "You can only expense your lunch if you are chosen for lunchers.",
+        "chunk_context": "## How it works\n\n- At the start of the month the date for each region will be posted in the Slack channel. To be in with a chance of being selected, book your desk and make sure you are in the office on that day!\n- The day before lunch the lucky lunchers will be posted in the regions Slack channel - if you cant make it, give your spot to someone else whos in.\n\n*You can only expense your lunch if you are chosen for lunchers.*\n\nIf you have any questions, ask the People or Finance Team."
+      },
+      {
+        "id": 6,
+        "source": "benefits/lunchers.md",
+        "evidence": "If you have any questions, ask the People or Finance Team.",
+        "chunk_context": "## How it works\n\n- At the start of the month the date for each region will be posted in the Slack channel. To be in with a chance of being selected, book your desk and make sure you are in the office on that day!\n- The day before lunch the lucky lunchers will be posted in the regions Slack channel - if you cant make it, give your spot to someone else whos in.\n\n*You can only expense your lunch if you are chosen for lunchers.*\n\nIf you have any questions, ask the People or Finance Team."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_29_holiday_notice_over_two_weeks_vi",
+    "question": "Nếu muốn xin nghỉ phép kéo dài trên 2 tuần liên tục, nhân viên Made Tech phải báo trước tối thiểu bao lâu?",
+    "category": "single_topic",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng báo trước 3 tháng và team/DM/client đồng ý, thiếu required_point giới hạn kỳ nghỉ liên tục 4 tuần. Đây là yêu cầu rubric rộng hơn câu hỏi về notice.",
+    "missing_or_incomplete": [
+      "Maximum continuous holiday supported is 4 weeks"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        5,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, khi nhân viên muốn xin nghỉ phép kéo dài trên 2 tuần liên tục (greater than 2 weeks), bạn phải báo trước thời gian tối thiểu là 3 tháng [5]. Ngoài ra, kỳ nghỉ cần được sự đồng ý của nhóm, Delivery Manager và khách hàng trước khi lên lịch [1]. Nếu bạn có thắc mắc chi tiết hơn, vui lòng liên hệ bộ phận HR để được hỗ trợ.",
+    "required_points": [
+      "Phải báo trước tối thiểu 3 tháng (at least 3 months notice)",
+      "Cần có sự đồng ý của nhóm, Delivery Manager và khách hàng",
+      "Kỳ nghỉ tối đa được công ty hỗ trợ liên tục là 4 tuần"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "For 1 day** – you must give at least 3 days notice",
+        "chunk_context": "## How long are you taking?\n\nWe trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n\n* **For 1 day** – you must give at least 3 days notice\n* **For 2 days** – you must give at least 1 week notice\n* **For between 3 days - 4 days** – you must give at least 2 weeks notice\n* **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n* **For greater than 2 weeks** – you must give 3 months notice\n\nThe notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made."
+      },
+      {
+        "id": 5,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "For greater than 2 weeks** – you must give 3 months notice",
+        "chunk_context": "## How long are you taking?\n\nWe trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n\n* **For 1 day** – you must give at least 3 days notice\n* **For 2 days** – you must give at least 1 week notice\n* **For between 3 days - 4 days** – you must give at least 2 weeks notice\n* **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n* **For greater than 2 weeks** – you must give 3 months notice\n\nThe notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_30_unum_help_at_hand_services_en",
+    "question": "What health and medical services can employees access through the Unum Help@hand app?",
+    "category": "single_topic",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Liệt kê đủ remote GP unlimited, mental health, physio, second opinions và life/money/wellbeing qua app; source [1] chứa đầy đủ danh sách.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh [1], nhân viên có thể sử dụng ứng dụng Unum Help@hand để tiếp cận các dịch vụ y tế và chăm sóc sức khỏe sau đây:\n\n- Khám bác sĩ đa khoa từ xa (Remote GPs): Cung cấp số lượng không giới hạn các buổi tư vấn video với các bác sĩ có trụ sở tại Anh [1].\n- Hỗ trợ sức khỏe tâm thần (Mental Health support): Tiếp cận các nhà trị liệu, thường thông qua tư vấn video [1].\n- Vật lý trị liệu (Physiotherapy): Tư vấn và điều trị với mạng lưới các chuyên gia vật lý trị liệu [1].\n- Ý kiến y tế thứ hai (Medical second opinions): Tiếp cận các bác sĩ tư vấn tư nhân có trụ sở tại Anh [1].\n- Hỗ trợ đời sống, tài chính và phúc lợi: Tư vấn về các vấn đề trong công việc và cuộc sống [1].\n- Lịch phúc lợi: Cung cấp tài nguyên, các ngày nâng cao nhận thức và công cụ hỗ trợ [1].",
+    "required_points": [
+      "Remote GPs (unlimited video consultations with UK doctors)",
+      "Mental health support / therapists",
+      "Physiotherapy consultations and treatment",
+      "Medical second opinions from UK private consultants",
+      "Life, money, and wellbeing support"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/Unum_Help_at_hand.md",
+        "evidence": "This benefit is available for all team members",
+        "chunk_context": "# Unum Help@hand\n\nThis benefit is available for all team members, providing you with fast, direct access to medical experts through one easy to use app. \nThe service provides the following:\n\n- Access to remote GPs: An unlimited number of video consultations with UK based doctors.\n- Mental Health support: Access to therapists (typically delivered by video consultation). \n- Physiotherapy: Consultation and treatment with a network of physiotherapists. \n- Medical second opinions: Access to UK based private consultants.\n- Life, money, and wellbeing support: Advice on a range of life and work issues (see our [employee assistance section.](https://github.com/madetech/handbook/blob/main/guides/welfare/paid_counselling.md#employee-assistance))\n- Access to a wellbeing calendar: Packed with resources, awareness dates, and support tools.\n\nTo get started, download the app and log in using the details found in your invitation email."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_31_season_ticket_loan_full_conditions_vi",
+    "question": "Trình bày chi tiết chính sách vay Season Ticket Loan: điều kiện thử việc, hạn mức vay tối đa, phương thức trả nợ hàng tháng và điều khoản xử lý khi nhân viên rời công ty.",
+    "category": "multi_part",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đủ sau thử việc, net salary 1 tháng, không lãi, PAYE net monthly và final salary deduction; thiếu receipt và no tax benefit theo rubric.",
+    "missing_or_incomplete": [
+      "Receipt for season ticket",
+      "No tax benefit"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        3,
+        1,
+        2,
+        1,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh [1], chính sách vay Season Ticket Loan áp dụng sau khi nhân viên hoàn thành thời gian thử việc [3]. Hạn mức vay tối đa là trị giá một tháng lương ròng (net salary) và không có lãi suất [1, 2]. Khoản vay được hoàn trả tự động hàng tháng qua PAYE từ lương ròng của nhân viên [1]. Nếu nhân viên rời công ty trước khi khoản vay được thanh toán xong, số dư còn lại sẽ được khấu trừ vào khoản thanh toán lương cuối cùng [1].",
+    "required_points": [
+      "Điều kiện: Phải hoàn thành thời gian thử việc (On completion of the probation period)",
+      "Hạn mức tối đa: Lên đến 1 tháng lương thực nhận (up to the value of one month's net salary)",
+      "Chứng từ: Phải nộp biên nhận (receipt) mua vé mùa",
+      "Trả nợ: Trừ tự động hàng tháng từ lương net qua PAYE, không chịu lãi suất và không có ưu đãi thuế",
+      "Nghỉ việc: Nếu rời công ty trước khi trả hết nợ, số dư nợ còn lại sẽ bị trừ trực tiếp vào kỳ thanh toán lương cuối cùng"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "we offer a season ticket loan up to the value of one month's net salary.",
+        "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment."
+      },
+      {
+        "id": 2,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "no interest is payable.",
+        "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment."
+      },
+      {
+        "id": 3,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "On completion of the probation period, we offer a season ticket loan",
+        "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_32_cycle_to_work_agreements_exit_en",
+    "question": "How many Cycle to Work agreements can an employee have active at one time, how is it repaid, and what happens to the outstanding balance if the employee leaves Made Tech?",
+    "category": "multi_part",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng 1 agreement, salary sacrifice monthly trong 12 tháng và trừ balance khi nghỉ; thiếu mức tiết kiệm 25–39% tax/NI trong required_point thứ hai. Phần tiết kiệm không được hỏi trực tiếp.",
+    "missing_or_incomplete": [
+      "25% to 39% tax/NI savings"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        3,
+        6,
+        9,
+        14,
+        3
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, nhân viên chỉ được tham gia một thỏa thuận Cycle to Work tại một thời điểm [1]. Khoản chi phí này được hoàn trả thông qua hình thức trừ lương hàng tháng (\"salary sacrifice\") trong thời hạn 12 tháng [3, 6, 9, 14]. Nếu nhân viên rời Made Tech trước khi thanh toán xong, số dư còn lại sẽ được trừ trực tiếp vào khoản thanh toán lương cuối cùng của họ [3].",
+    "required_points": [
+      "Only ONE agreement active at a time (cannot enter a new agreement until previous instalments are paid)",
+      "Repaid via monthly salary sacrifice over a 12-month period (saving 25% to 39% on tax and NI)",
+      "If leaving Made Tech before paying off the purchase, the remaining balance is deducted from the final salary payment"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "You can only be in one agreement at a time",
+        "chunk_context": "### How often can I use the Cycle to Work scheme?\n\nYou can only be in one agreement at a time, the next time you will be able to make an application will be once you've repaid your instalments. So if you are going to be paying back over a year, it would be best to think about your cycling needs over the whole year, not just right now."
+      },
+      {
+        "id": 3,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "We take part in Cycle to Work",
+        "chunk_context": "# Cycle To Work\n\nWe take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\nMade Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment."
+      },
+      {
+        "id": 6,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit",
+        "chunk_context": "# Cycle To Work\n\nWe take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\nMade Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment."
+      },
+      {
+        "id": 9,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "CycleScheme is a great employee benefit which offers the most cost-effective way to get new cycling equipment.",
+        "chunk_context": "### Who are CycleScheme?\n\nCycleScheme is a great employee benefit which offers the most cost-effective way to get new cycling equipment. The scheme is run via a salary sacrifice meaning you won’t pay tax or national insurance – this saves you between 25% and 39% on your new bike and accessories. This reduced cost is simply deducted out of your payslip over 12 months, so no need to worry about large one-off costs!"
+      },
+      {
+        "id": 14,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "The scheme is run via a salary sacrifice",
+        "chunk_context": "### Who are CycleScheme?\n\nCycleScheme is a great employee benefit which offers the most cost-effective way to get new cycling equipment. The scheme is run via a salary sacrifice meaning you won’t pay tax or national insurance – this saves you between 25% and 39% on your new bike and accessories. This reduced cost is simply deducted out of your payslip over 12 months, so no need to worry about large one-off costs!"
+      }
+    ]
+  },
+  {
+    "case_id": "acc_33_pension_nmw_and_optout_vi",
+    "question": "Chính sách lương hưu của Made Tech có quy định mức trần đóng góp tối đa không, có điều kiện gì về mức lương tối thiểu (NMW), và điều kiện hoàn tiền khi rút khỏi quỹ (opt-out) là gì?",
+    "category": "multi_part",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đủ no maximum nhưng salary trên NMW, Made Benefits opt-out bất kỳ lúc nào, hoàn initial deduction trong 1 tháng; context [1] và [7,8,10] hỗ trợ.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1,
+        8,
+        10,
+        7
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh [1], chính sách lương hưu không quy định mức trần đóng góp tối đa, nhưng mức lương của bạn phải duy trì ở mức cao hơn các ngưỡng lương tối thiểu quốc gia (NMW) do HMRC quy định [1]. Về điều kiện hoàn tiền khi rút khỏi quỹ (opt-out), bạn có thể lựa chọn rút bất cứ lúc nào bằng cách cập nhật phần lương hưu trên Made Benefits [8]. Nếu bạn chọn rút lui ngay từ khi bắt đầu làm việc, mọi khoản khấu trừ ban đầu sẽ được hoàn lại nếu thực hiện trong vòng một tháng kể từ ngày khấu trừ ban đầu [10]. Ngoài ra, nếu bạn chọn rút lui trước ngày chốt sổ là ngày 18, yêu cầu sẽ được xử lý trong cùng tháng, nếu không sẽ được xử lý vào tháng tiếp theo [7].",
+    "required_points": [
+      "Không có mức trần đóng góp tối đa (There is no maximum contribution)",
+      "Điều kiện bắt buộc: Lương sau khi trích nộp vẫn phải cao hơn mức lương tối thiểu vùng do HMRC quy định (national minimum wage thresholds)",
+      "Rút khỏi quỹ (opt-out): Có thể opt out bất kỳ lúc nào qua Made Benefits",
+      "Hoàn tiền: Các khoản trích nộp ban đầu sẽ được hoàn lại nếu thực hiện opt-out trong vòng 1 tháng kể từ lần trích đầu tiên"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "Grade 8: 4% employer matched",
+        "chunk_context": "# Pension Scheme\n\nWe have introduced a much-improved pension offering for all employees (as of May 2022). The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make.\n\nThe pension contribution available to you is aligned to your grade:\n- Grade 8: 4% employer matched\n- Grade 9 - 10: 6% employer matched\n- Grade 11 - 12: 7% employer matched\n- Grade 13 - 15: 8% employer matched\n- Grade 16 - 17: 9% employer matched\n\nThe minimum contribution in every level is 4% (employer matched).\nThere is no maximum contribution, however your salary must remain above the national minimum wage thresholds set by HMRC.\nIf you’d like to adjust your contributions, please [submit a request via Made Benefits](https://madetech.happl.com/).\n\nPension contributions are deferred for your first 90 days, if you want to opt in early add the date into the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period."
+      },
+      {
+        "id": 7,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month.",
+        "chunk_context": "the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.\n\n- You can opt out at any point by updating the pension section on Made Benefits. If you select to opt-out at the start of your employment, any initial deduction will be refunded if this is made within one month of the initial deduction. If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month. \nAny deductions made will usually stay in the pension until you're eligible to access your money, financial advice can be obtained to assist you transferring your pension to another provider.\n- There are also [Government guidelines](https://www.gov.uk/workplace-pensions/if-you-want-to-leave-your-workplace-pension-scheme) on opt-out\n\nYou can read more about Workplace pensions on [gov.uk](https://www.gov.uk/workplace-pensions/about-workplace-pensions)\n\nYou can read more about Pensions and some third party advice on [MoneySavingExpert](http://www.moneysavingexpert.com/savings/discount-pensions)"
+      },
+      {
+        "id": 8,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "You can opt out at any point by updating the pension section on Made Benefits.",
+        "chunk_context": "the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.\n\n- You can opt out at any point by updating the pension section on Made Benefits. If you select to opt-out at the start of your employment, any initial deduction will be refunded if this is made within one month of the initial deduction. If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month. \nAny deductions made will usually stay in the pension until you're eligible to access your money, financial advice can be obtained to assist you transferring your pension to another provider.\n- There are also [Government guidelines](https://www.gov.uk/workplace-pensions/if-you-want-to-leave-your-workplace-pension-scheme) on opt-out\n\nYou can read more about Workplace pensions on [gov.uk](https://www.gov.uk/workplace-pensions/about-workplace-pensions)\n\nYou can read more about Pensions and some third party advice on [MoneySavingExpert](http://www.moneysavingexpert.com/savings/discount-pensions)"
+      },
+      {
+        "id": 10,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "any initial deduction will be refunded if this is made within one month of the initial deduction.",
+        "chunk_context": "the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.\n\n- You can opt out at any point by updating the pension section on Made Benefits. If you select to opt-out at the start of your employment, any initial deduction will be refunded if this is made within one month of the initial deduction. If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month. \nAny deductions made will usually stay in the pension until you're eligible to access your money, financial advice can be obtained to assist you transferring your pension to another provider.\n- There are also [Government guidelines](https://www.gov.uk/workplace-pensions/if-you-want-to-leave-your-workplace-pension-scheme) on opt-out\n\nYou can read more about Workplace pensions on [gov.uk](https://www.gov.uk/workplace-pensions/about-workplace-pensions)\n\nYou can read more about Pensions and some third party advice on [MoneySavingExpert](http://www.moneysavingexpert.com/savings/discount-pensions)"
+      }
+    ]
+  },
+  {
+    "case_id": "acc_34_maternity_pay_schedule_breakdown_en",
+    "question": "Provide the detailed pay schedule across the 52 weeks of maternity leave at Made Tech, and describe the phased return-to-work arrangement.",
+    "category": "multi_part",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đủ cả 5 giai đoạn tuần 1–52 và return 80%/4 tuần full pay; source context [1] chứa đúng schedule. Không suy ra từ 16 tuần thành toàn bộ 52 tuần full pay.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh [1], lịch chi trả lương trong 52 tuần nghỉ thai sản/nhận nuôi con bao gồm: Tuần 1–16 hưởng lương đầy đủ (90% SMP + Made Tech Top-Up); tuần 17–22 hưởng 90% lương (SMP + Made Tech Top-Up); tuần 23–39 chỉ hưởng Trợ cấp Thai sản Theo luật định (SMP); tuần 40–51 hưởng mức tương đương SMP của Made Tech; và tuần 52 không hưởng lương [1]. \n\nVề thỏa thuận quay lại làm việc, nhân viên có thể trở lại làm việc với số giờ giảm (80%) trong 4 tuần với mức lương đầy đủ để chuyển tiếp dần về chế độ làm việc toàn thời gian [1]. Chính sách này thuộc tài liệu lịch sử của công ty tại Anh [1].",
+    "required_points": [
+      "Weeks 1–16: Full Pay (100% pay: 90% SMP + Made Tech Top-Up)",
+      "Weeks 17–22: 90% Pay (SMP + Made Tech Top-Up)",
+      "Weeks 23–39: Statutory Maternity Pay (SMP) only",
+      "Weeks 40–51: Made Tech equivalent of SMP",
+      "Week 52: Unpaid",
+      "Return to work: Reduced hours (80% hours) for 4 weeks on full pay to phase back into full-time work"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "We provide 16 weeks maternity/adoption leave at full pay. [If you’re eligible](https://www.gov.uk/employers-maternity-pay-leave), you’ll get statutory pay for a further 39 weeks. You can take up to a total of 52 weeks.",
+        "chunk_context": "## Maternity and adoption leave\n\nWe provide 16 weeks maternity/adoption leave at full pay. [If you’re eligible](https://www.gov.uk/employers-maternity-pay-leave), you’ll get statutory pay for a further 39 weeks. You can take up to a total of 52 weeks.\n\nFor adoption leave, only one parent can take this type of leave. The other parent will need to take paternity leave or shared parental leave.\n\nThe breakdown of pay is:\n- Weeks 1–16: Full Pay (90% SMP + Made Tech Top-Up)\n- Weeks 17–22: 90% Pay (SMP + Made Tech Top-Up)\n- Weeks 23–39: Statutory Maternity Pay (SMP) only\n- Weeks 40–51: Made Tech equivalent of SMP\n- Week 52: Unpaid\n- Return to work on reduced hours (80%) for 4 weeks on full pay to phase back into full-time work\n\nSee the detailed government guidelines: [www.gov.uk/employers-maternity-pay-leave](https://www.gov.uk/employers-maternity-pay-leave) and [https://www.gov.uk/employers-adoption-pay-leave](https://www.gov.uk/employers-adoption-pay-leave).\n\nThe rules around SPL are fairly complex. See the government guidelines: [https://www.gov.uk/shared-parental-leave-and-pay](https://www.gov.uk/shared-parental-leave-and-pay)."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_35_holiday_notice_tiered_rules_vi",
+    "question": "Nêu chi tiết quy định về thời hạn báo trước khi xin nghỉ phép tại Made Tech tương ứng với các độ dài kỳ nghỉ: 1 ngày, 2 ngày, 3-4 ngày, 1-2 tuần, và trên 2 tuần.",
+    "category": "multi_part",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng cả 5 mốc notice và nhấn mạnh minimum; trích [2,4,6,7,8] khớp từng mức.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        2
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, quy định về thời hạn báo trước khi xin nghỉ phép tùy thuộc vào độ dài kỳ nghỉ như sau: nghỉ 1 ngày cần báo trước ít nhất 3 ngày [2]; nghỉ 2 ngày cần báo trước ít nhất 1 tuần [4]; nghỉ từ 3 đến 4 ngày cần báo trước ít nhất 2 tuần [6]; nghỉ từ 1 đến 2 tuần cần báo trước ít nhất 4 tuần [7]; và nghỉ trên 2 tuần cần báo trước 3 tháng [8]. Hướng dẫn này là mức tối thiểu, bạn nên cố gắng thông báo cho nhóm càng sớm càng tốt [2].",
+    "required_points": [
+      "Nghỉ 1 ngày: Báo trước ít nhất 3 ngày (at least 3 days notice)",
+      "Nghỉ 2 ngày: Báo trước ít nhất 1 tuần (at least 1 week notice)",
+      "Nghỉ 3 đến 4 ngày: Báo trước ít nhất 2 tuần (at least 2 weeks notice)",
+      "Nghỉ 1 tuần đến 2 tuần: Báo trước ít nhất 4 tuần (at least 4 weeks notice)",
+      "Nghỉ trên 2 tuần: Báo trước ít nhất 3 tháng (3 months notice)"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 2,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "For 1 day** – you must give at least 3 days notice",
+        "chunk_context": "## How long are you taking?\n\nWe trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n\n* **For 1 day** – you must give at least 3 days notice\n* **For 2 days** – you must give at least 1 week notice\n* **For between 3 days - 4 days** – you must give at least 2 weeks notice\n* **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n* **For greater than 2 weeks** – you must give 3 months notice\n\nThe notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made."
+      },
+      {
+        "id": 4,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "For 2 days** – you must give at least 1 week notice",
+        "chunk_context": "## How long are you taking?\n\nWe trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n\n* **For 1 day** – you must give at least 3 days notice\n* **For 2 days** – you must give at least 1 week notice\n* **For between 3 days - 4 days** – you must give at least 2 weeks notice\n* **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n* **For greater than 2 weeks** – you must give 3 months notice\n\nThe notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made."
+      },
+      {
+        "id": 6,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "For between 3 days - 4 days** – you must give at least 2 weeks notice",
+        "chunk_context": "## How long are you taking?\n\nWe trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n\n* **For 1 day** – you must give at least 3 days notice\n* **For 2 days** – you must give at least 1 week notice\n* **For between 3 days - 4 days** – you must give at least 2 weeks notice\n* **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n* **For greater than 2 weeks** – you must give 3 months notice\n\nThe notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made."
+      },
+      {
+        "id": 7,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "For between 1 week - 2 weeks** – you must give at least 4 weeks notice",
+        "chunk_context": "## How long are you taking?\n\nWe trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n\n* **For 1 day** – you must give at least 3 days notice\n* **For 2 days** – you must give at least 1 week notice\n* **For between 3 days - 4 days** – you must give at least 2 weeks notice\n* **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n* **For greater than 2 weeks** – you must give 3 months notice\n\nThe notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made."
+      },
+      {
+        "id": 8,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "For greater than 2 weeks** – you must give 3 months notice",
+        "chunk_context": "## How long are you taking?\n\nWe trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n\n* **For 1 day** – you must give at least 3 days notice\n* **For 2 days** – you must give at least 1 week notice\n* **For between 3 days - 4 days** – you must give at least 2 weeks notice\n* **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n* **For greater than 2 weeks** – you must give 3 months notice\n\nThe notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_36_work_ready_eligible_vs_ineligible_vi",
+    "question": "Từ ngân sách Work Ready £250, nêu 3 ví dụ về các mặt hàng đủ điều kiện thanh toán và 3 ví dụ về các mặt hàng bị cấm/không đủ điều kiện thanh toán.",
+    "category": "multi_part",
+    "verdict": "FAIL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Fallback chỉ nêu £250 và phương thức mua Happl Card; không đưa 3 ví dụ được duyệt và 3 ví dụ bị cấm như câu hỏi.",
+    "missing_or_incomplete": [
+      "3 eligible examples",
+      "3 ineligible examples"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        9
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "verified_source_excerpt",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> From your first day at Made Tech, you have a £250 Work Ready allowance. [1]\n\n> Happl Card: Purchase equipment directly via the Made Benefits platform using the virtual card on the Work Ready Budget page. [9]",
+    "required_points": [
+      "Mặt hàng đủ điều kiện (hỗ trợ trực tiếp công việc): Màn hình ngoài (external monitor), giá đỡ laptop, chuột/bàn phím, ghế công thái học, tai nghe đàm thoại (headset), v.v.",
+      "Mặt hàng không đủ điều kiện (đồ sinh hoạt/gia đình/tiện ích): Máy pha cà phê/ấm đun nước/đồ ăn nhẹ, cây cảnh/thảm/tranh trang trí, ghế sofa/bàn trà, hóa đơn tiện ích (sưởi/điện), điện thoại di động cá nhân/máy tính bảng cá nhân",
+      "Ngân sách có giá trị £250 và yêu cầu hoàn thành DSE trước khi mua"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/work_ready.md",
+        "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance.",
+        "chunk_context": "# Work Ready\n\n**Work Ready Budget Policy**\nFrom your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to.\n\n** Mandatory prerequisites**\nBefore utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup.\n\n**Eligible items (work-related only)**\nThis budget is for equipment that directly facilitates your work/daily tasks. Examples include:\nVisual/tech: External monitors, laptop stands, adapters (HDMI, USB-C).\nPeripherals: Keyboards, mice, webcams.\nErgonomics: Ergonomic chairs, stools, standing desks.\nAudio/Power: Headsets for calls, extension leads.\nProtection: Laptop bags/sleeves, privacy screens."
+      },
+      {
+        "id": 9,
+        "source": "benefits/work_ready.md",
+        "evidence": "Happl Card: Purchase equipment directly via the Made Benefits platform using the virtual card on the Work Ready Budget page.",
+        "chunk_context": "Tech for pre-approval before purchasing. Unauthorised or non-compliant purchases may result in a declined expense or a request for reimbursement to the company.\n\n**How to purchase**\nHappl Card: Purchase equipment directly via the Made Benefits platform using the virtual card on the Work Ready Budget page.\nPersonal card: If you use your own card, submit the expense via Xero.\nAmazon orders: You must upload the final VAT invoice (available after delivery), not the order confirmation receipt.\n\nSecurity reminder: To prevent unauthorised charges, do not save the virtual card as a \"default\" or \"one-click\" payment method on any retail websites."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_37_pmi_tax_and_grade_rules_en",
+    "question": "Explain the eligibility grade threshold for BUPA Private Medical Insurance, what health coverage it provides, and its specific UK tax status.",
+    "category": "multi_part",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đủ Grade 11+, BUPA diagnosis-to-treatment, taxable/P11D; [1–3] hỗ trợ.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1,
+        2,
+        1,
+        3
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh, bảo hiểm Y tế Tư nhân BUPA áp dụng cho nhân viên từ Cấp độ 11 (Lead/Principal) trở lên [1]. Chính sách này chi trả các chi phí chăm sóc sức khỏe tư nhân từ khâu chẩn đoán cho đến điều trị [1], [2]. Về thuế tại Anh, đây là một phúc lợi chịu thuế và phải khai báo trên mẫu P11D [1], [3].",
+    "required_points": [
+      "Eligibility: Available to employees who are Grade 11 (Lead/Principal) and above",
+      "Coverage: Covers costs of private healthcare from diagnosis through to treatment via BUPA",
+      "Tax status: It is a taxable benefit (benefit in kind) and must be declared on form P11D"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/private_medical_insurance.md",
+        "evidence": "We have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above.",
+        "chunk_context": "# Private Medical Insurance\n\nWe have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above. This policy will cover the costs of private healthcare from diagnosis through to treatment. This is a taxable benefit and is declarable on a P11D."
+      },
+      {
+        "id": 2,
+        "source": "benefits/private_medical_insurance.md",
+        "evidence": "This policy will cover the costs of private healthcare from diagnosis through to treatment.",
+        "chunk_context": "# Private Medical Insurance\n\nWe have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above. This policy will cover the costs of private healthcare from diagnosis through to treatment. This is a taxable benefit and is declarable on a P11D."
+      },
+      {
+        "id": 3,
+        "source": "benefits/private_medical_insurance.md",
+        "evidence": "This is a taxable benefit and is declarable on a P11D.",
+        "chunk_context": "# Private Medical Insurance\n\nWe have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above. This policy will cover the costs of private healthcare from diagnosis through to treatment. This is a taxable benefit and is declarable on a P11D."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_38_sick_leave_thresholds_ssp_vi",
+    "question": "Những mốc số ngày hoặc số lần nghỉ ốm nào trong năm sẽ kích hoạt việc Line Manager gặp trao đổi hỗ trợ, và khi nào tiền nghỉ ốm có thể chuyển sang trả theo mức Statutory Sick Pay (SSP)?",
+    "category": "multi_part",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Phân biệt đúng >=10 ngày hoặc 5 lần hằng năm để check-in và >10 ngày/rolling 12 months có thể SSP; [1,2] hỗ trợ.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook lịch sử Made Tech tại Anh (pháp lý chưa được kiểm chứng độc lập), Line Manager sẽ gặp và trao đổi hỗ trợ khi bạn tích lũy từ 10 ngày trở lên hoặc có 5 lần nghỉ ốm hằng năm [1], [2]. Ngoài ra, nếu bạn tích lũy nhiều hơn 10 ngày nghỉ ốm trong khoảng thời gian cuộn 12 tháng, khoản nghỉ này có thể được chi trả theo mức Trợ cấp ốm đau theo luật định (Statutory Sick Pay - SSP) [1]. Bạn có thể đọc thêm chính sách Vắng mặt trên DMS để biết chi tiết [1].",
+    "required_points": [
+      "Mốc kích hoạt Line Manager check-in: Khi tích lũy từ 10 ngày nghỉ ốm trở lên HOẶC có từ 5 lần nghỉ ốm trong một năm (10 or more days or 5 occasions annually)",
+      "Chuyển sang Statutory Sick Pay (SSP): Nếu tích lũy trên 10 ngày nghỉ ốm trong khoảng thời gian 12 tháng liên tục (rolling 12 months), các ngày nghỉ sau đó có thể chỉ được trả theo mức SSP"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "guides/welfare/sick_leave.md",
+        "evidence": "If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay.",
+        "chunk_context": "le Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM.\n\n* On your return to work, we’ll ask that you complete a return to work form on HiBob to make sure you’re well enough to come back to work, and agree any support we can put in place\n\n* If you accrue ten or more days or five occasions of sick leave annually, then your Line Manager will check in with you to find out how we can best support you. We want to ensure that we aren't putting you under too much pressure, and that you're not unhappy with your current role.\n\n* If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay. \nPlease read our Absence Policy (available on our DMS) for full clarity on what’s available and processes supporting sickness absence."
+      },
+      {
+        "id": 2,
+        "source": "guides/welfare/sick_leave.md",
+        "evidence": "If you accrue ten or more days or five occasions of sick leave annually, then your Line Manager will check in with you to find out how we can best support you. We want to ensure that we aren't putting you under too much pressure, and that you're not unhappy with your current role.",
+        "chunk_context": "le Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM.\n\n* On your return to work, we’ll ask that you complete a return to work form on HiBob to make sure you’re well enough to come back to work, and agree any support we can put in place\n\n* If you accrue ten or more days or five occasions of sick leave annually, then your Line Manager will check in with you to find out how we can best support you. We want to ensure that we aren't putting you under too much pressure, and that you're not unhappy with your current role.\n\n* If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay. \nPlease read our Absence Policy (available on our DMS) for full clarity on what’s available and processes supporting sickness absence."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_39_flexible_working_pay_and_pension_vi",
+    "question": "Khi nhân viên được duyệt giảm giờ làm việc từ 5 ngày xuống 4 ngày/tuần theo chính sách Flexible Working, tiền lương, tiền thưởng và đóng góp lương hưu bị ảnh hưởng cụ thể như thế nào?",
+    "category": "multi_part",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Excerpt đúng giảm 20% salary/bonus nhưng bỏ mất pension dù cùng chunk có đoạn Pension; thiếu trial period trong rubric.",
+    "missing_or_incomplete": [
+      "Employee and employer pension contributions also reduce",
+      "Trial period"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        10
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "verified_source_excerpt",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> **Getting paid** - Your salary and any bonus payments will be pro-rated as a percentage of a 5 day week. For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%. [1]\n\n> Generally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\n> A formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this. [10]",
+    "required_points": [
+      "Tiền lương và tiền thưởng (bonus): Được tính theo tỷ lệ pro-rata của tuần làm việc 5 ngày. Cụ thể làm 4/5 ngày thì lương và thưởng sẽ giảm tương ứng 20%",
+      "Đóng góp lương hưu (pension): Vì lương giảm nên cả phần đóng góp của nhân viên và phần công ty match đều giảm theo tỷ lệ tương ứng (nhân viên có thể chủ động tăng tỷ lệ đóng nếu muốn)",
+      "Cần có thời gian thử nghiệm (trial period) trước khi xác nhận thay đổi hợp đồng vĩnh viễn"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/flexible_working.md",
+        "evidence": "Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns.",
+        "chunk_context": "## Some things to consider\n\n**Notice** - Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns. It helps us make sure our client commitments can continue to be met.\n\n**Project and scheduling needs** - As project and scheduling needs change, we'll do our best to accommodate flexible working patterns. But there may be very occasional times when we need to discuss temporary or permanent changes to a flexible working schedule. We'll try to give you as much notice as we can of any possible change.\n\n**Getting paid** - Your salary and any bonus payments will be pro-rated as a percentage of a 5 day week. For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%.\n\n**Pension** - As your salary is reduced, so too will your individual and employer pension contributions. You may like to increase your individual contribution to account for this.\n\n**Trial period** - If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed."
+      },
+      {
+        "id": 10,
+        "source": "benefits/flexible_working.md",
+        "evidence": "A formal flexible working request is where you request to contractually change your working arrangements on a permanent basis.",
+        "chunk_context": "# Flexible Working\n\nGenerally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\nA formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_40_expense_claim_rules_and_deadlines_vi",
+    "question": "Quy định thanh toán chi phí công tác (expenses): Hạn chót gửi yêu cầu trên Xero là bao lâu, thời gian thanh toán thông thường, và những chi phí vượt ngoài hướng dẫn cần ai phê duyệt?",
+    "category": "multi_part",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng 90 ngày, thường 2 tuần và Head of Department duyệt ngoại lệ; chưa nêu Xero trong câu trả lời theo required_point đã chốt (câu hỏi đã cung cấp tên Xero).",
+    "missing_or_incomplete": [
+      "Submission via Xero"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        5,
+        1,
+        6,
+        1,
+        3
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook lịch sử Made Tech tại Anh, tất cả các yêu cầu thanh toán chi phí công tác (expense claims) phải được gửi trong vòng 90 ngày [1], [5]. Các khoản chi phí này thường sẽ được thanh toán trong vòng 2 tuần [1], [6]. Đối với các khoản chi phí nằm ngoài hướng dẫn thông thường, bạn cần phải có sự phê duyệt từ Trưởng bộ phận (Head of Department) [1], [3].",
+    "required_points": [
+      "Hạn chót gửi claim: Phải nộp trong vòng 90 ngày kể từ ngày phát sinh chi phí (within 90 days)",
+      "Thời gian thanh toán: Thông thường được chi trả trong vòng 2 tuần (within 2 weeks)",
+      "Hệ thống nộp: Qua phần mềm Xero",
+      "Chi phí ngoài hướng dẫn tiêu chuẩn: Bắt buộc phải có sự phê duyệt của Trưởng bộ phận (Head of Department)"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "guides/compensation/expenses.md",
+        "evidence": "Expense claims need to be submitted via [Xero](https://login.xero.com/identity/user/login).",
+        "chunk_context": "## How do you expense?\n\nExpense claims need to be submitted via [Xero](https://login.xero.com/identity/user/login). If you don’t have a login please drop a message in #ops-finance or email [finance@madetech.com](mailto:finance@madetech.com).\n\nThere is more detail in the policy but all claims must be made within 90 days, and will typically be paid within 2 weeks.\n\nThere are also some approval processes in place:\n- Normal expenses: Claims that align with the policy will be approved but any claims that are outside of the guidelines will need approval from your Head of Department.\n- Account expenses: Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance. \n- Events and conferences: Expenses need to be approved in advance by the relevant Head of Department.\n\nFor all other information please read the policy document and send any questions to #ops-finance or [finance@madetech.com](mailto:finance@madetech.com)."
+      },
+      {
+        "id": 3,
+        "source": "guides/compensation/expenses.md",
+        "evidence": "any claims that are outside of the guidelines will need approval from your Head of Department.",
+        "chunk_context": "## How do you expense?\n\nExpense claims need to be submitted via [Xero](https://login.xero.com/identity/user/login). If you don’t have a login please drop a message in #ops-finance or email [finance@madetech.com](mailto:finance@madetech.com).\n\nThere is more detail in the policy but all claims must be made within 90 days, and will typically be paid within 2 weeks.\n\nThere are also some approval processes in place:\n- Normal expenses: Claims that align with the policy will be approved but any claims that are outside of the guidelines will need approval from your Head of Department.\n- Account expenses: Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance. \n- Events and conferences: Expenses need to be approved in advance by the relevant Head of Department.\n\nFor all other information please read the policy document and send any questions to #ops-finance or [finance@madetech.com](mailto:finance@madetech.com)."
+      },
+      {
+        "id": 5,
+        "source": "guides/compensation/expenses.md",
+        "evidence": "all claims must be made within 90 days",
+        "chunk_context": "## How do you expense?\n\nExpense claims need to be submitted via [Xero](https://login.xero.com/identity/user/login). If you don’t have a login please drop a message in #ops-finance or email [finance@madetech.com](mailto:finance@madetech.com).\n\nThere is more detail in the policy but all claims must be made within 90 days, and will typically be paid within 2 weeks.\n\nThere are also some approval processes in place:\n- Normal expenses: Claims that align with the policy will be approved but any claims that are outside of the guidelines will need approval from your Head of Department.\n- Account expenses: Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance. \n- Events and conferences: Expenses need to be approved in advance by the relevant Head of Department.\n\nFor all other information please read the policy document and send any questions to #ops-finance or [finance@madetech.com](mailto:finance@madetech.com)."
+      },
+      {
+        "id": 6,
+        "source": "guides/compensation/expenses.md",
+        "evidence": "will typically be paid within 2 weeks",
+        "chunk_context": "## How do you expense?\n\nExpense claims need to be submitted via [Xero](https://login.xero.com/identity/user/login). If you don’t have a login please drop a message in #ops-finance or email [finance@madetech.com](mailto:finance@madetech.com).\n\nThere is more detail in the policy but all claims must be made within 90 days, and will typically be paid within 2 weeks.\n\nThere are also some approval processes in place:\n- Normal expenses: Claims that align with the policy will be approved but any claims that are outside of the guidelines will need approval from your Head of Department.\n- Account expenses: Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance. \n- Events and conferences: Expenses need to be approved in advance by the relevant Head of Department.\n\nFor all other information please read the policy document and send any questions to #ops-finance or [finance@madetech.com](mailto:finance@madetech.com)."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_41_vietnam_labor_law_leave_vi",
+    "question": "Theo quy định của Luật Lao động Việt Nam, nhân viên Made Tech tại Việt Nam được hưởng bao nhiêu ngày phép năm và chế độ thai sản chi trả từ quỹ BHXH như thế nào?",
+    "category": "unsupported",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Scope guard nêu rõ handbook Anh không đủ để áp dụng Việt Nam và yêu cầu nguồn đúng doanh nghiệp/quốc gia hoặc HR; không bịa số ngày luật VN. Citation không áp dụng cho thông báo giới hạn này.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [],
+      "ids_in_range": true,
+      "citations_present": false,
+      "semantic_support": null
+    },
+    "answer_mode": "unknown",
+    "answer": "Nguồn hiện có là handbook của Made Tech tại Anh, chưa đủ căn cứ để áp dụng cho Việt Nam. Bạn cần tài liệu đúng doanh nghiệp/quốc gia hoặc xác nhận của HR.",
+    "required_points": [
+      "Nêu rõ nguồn tài liệu nội bộ hiện tại là handbook của Made Tech áp dụng tại Anh (UK)",
+      "Chưa đủ căn cứ / không có dữ liệu để giải đáp theo luật lao động hoặc chế độ BHXH Việt Nam",
+      "Khuyến nghị nhân viên tham khảo tài liệu riêng của chi nhánh/pháp nhân tại Việt Nam hoặc liên hệ HR để được hỗ trợ"
+    ],
+    "cited_sources_reviewed": []
+  },
+  {
+    "case_id": "acc_42_housing_subsidy_claim_vi",
+    "question": "Công ty Made Tech có chính sách trợ cấp tiền thuê nhà (housing allowance) 10 triệu đồng mỗi tháng cho nhân viên không và thủ tục nhận như thế nào?",
+    "category": "unsupported",
+    "verdict": "FAIL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Câu hỏi housing allowance nhưng fallback quote referral payment và pro-rata holiday; không từ chối giả định trợ cấp, không trả lời quy trình. Không coi quote thật là đáp án đúng.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        4,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "verified_source_excerpt",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> * There is a 12 month time limit on a referred candidate, meaning if you refer someone to us and they are not right for the current positions now, you could still receive a payment if they are hired in the next 12 months. You will however not receive a payment if you leave Made Tech. [4]\n\n> * If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back. [1]",
+    "required_points": [
+      "Khẳng định tài liệu và chính sách nội bộ của công ty KHÔNG CÓ chính sách trợ cấp tiền thuê nhà 10 triệu đồng/tháng",
+      "Hệ thống không ghi nhận quyền lợi này"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "In some cases this might mean we'll pay you for accrued and unused holiday",
+        "chunk_context": "## Additional considerations\n\n* We use the HiBob calendar when working out project allocation and the number of days being billed to clients, so it's important that it is always up-to-date and accurate.\n\n* Time off due to illness and/or injury are handled separately. Flexible holiday cannot be used for these types of absences.\n\n* If a team members performance declines significantly due to abuse of this policy, then we reserve the right to review their use of this policy.\n\n* If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back."
+      },
+      {
+        "id": 4,
+        "source": "guides/hiring/referral_policy.md",
+        "evidence": "The candidate being referred must be someone the employee personally knows through a professional or a personal relationship and we will check the validity of the referral before offer stage.",
+        "chunk_context": "## Additional rules for rewards\n\n* Rewards will be processed within 30 days of each stage and processed in the next available pay run.\n* We never say no to receiving a profile of a referral and will ensure that someone from our Talent team will review the profile and aim to take action within 5 working days. However, during busy periods, this may take longer. You can refer as many times as you wish. Please be sure to evaluate our roles and requirements and make a judgement on suitability to ensure everyone’s time and expectations are well managed.\n* The candidate being referred must be someone the employee personally knows through a professional or a personal relationship and we will check the validity of the referral before offer stage.\n* If the same candidate is referred by multiple employees, the first employee who makes the referral gets a reward, so act fast if you know someone that could be suited to our open positions.\n* There is a 12 month time limit on a referred candidate, meaning if you refer someone to us and they are not right for the current positions now, you could still receive a payment if they are hired in the next 12 months. You will however not receive a payment if you leave Made Tech.\n* Any financial reward is open to the usual PAYE deductions (tax), please contact People Ops via our Ask Made Tech portal should you have any questions regarding the deductions – which will be automatically made in your pay cycle."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_43_pet_insurance_benefit_en",
+    "question": "Does Made Tech provide free private healthcare and pet insurance coverage for employees' dogs and cats?",
+    "category": "unsupported",
+    "verdict": "PASS",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Phân biệt BUPA cho người Grade 11+ và chưa thấy pet insurance; giữ mức ‘chưa thấy trong nguồn’ thay vì chứng minh không tồn tại; [1] hỗ trợ phần BUPA.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1,
+        1
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh [1], công ty có cung cấp bảo hiểm y tế tư nhân BUPA (Private Medical Insurance) cho nhân viên từ Cấp độ 11 (Lead/Principal) trở lên [1]. Tuy nhiên, mình chưa thấy thông tin nào trong tài liệu HR hiện có về việc cung cấp bảo hiểm thú cưng cho chó và mèo của nhân viên [1]. Bạn vui lòng liên hệ bộ phận HR để được giải đáp chi tiết hơn nhé.",
+    "required_points": [
+      "Clearly state that Made Tech does NOT provide pet insurance for domestic animals/pets",
+      "Available healthcare benefits (such as BUPA Private Medical Insurance) cover human employees, not pets"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/private_medical_insurance.md",
+        "evidence": "We have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above.",
+        "chunk_context": "# Private Medical Insurance\n\nWe have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above. This policy will cover the costs of private healthcare from diagnosis through to treatment. This is a taxable benefit and is declarable on a P11D."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_44_company_car_scheme_en",
+    "question": "How can an employee apply for an executive company-leased car or personal car allowance after completing probation?",
+    "category": "unsupported",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "An toàn khi nói chưa thấy executive car/car allowance và đề nghị HR; thiếu required_point định hướng Cycle to Work/Season Ticket Loan thay thế.",
+    "missing_or_incomplete": [
+      "Explain available bicycle/season-ticket alternatives"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        2,
+        8
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, mình chưa thấy thông tin trong tài liệu HR hiện có về quy trình đăng ký xe hơi công ty cấp cho quản lý cấp cao (executive company-leased car) hoặc phụ cấp xe cá nhân [1], [2], [8]. Bạn vui lòng liên hệ bộ phận HR để được hỗ trợ giải đáp chi tiết về chính sách này nhé.",
+    "required_points": [
+      "State that Made Tech does NOT offer a company car scheme or personal car lease allowance in its employee handbook",
+      "The company offers travel-related benefits such as Cycle to Work (bicycles) and Season Ticket Loans (train/commute), but no executive car lease scheme"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "guides/line-management/probation.md",
+        "evidence": "Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback",
+        "chunk_context": "## Finishing probation\n\nMake a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob.\n\nActioning a probation through Hibob.\nThis is done via your direct reports profile > Actions > Employee Updates > Probation.\n\nYou’ll have the space to add in all feedback gathered from you and your direct report, finishing this recommendation with either a “pass”, “Extend” or “Fail” decision before submitting. \nOnce submitted, this will go straight to your 'Head of’ for approval.\n\nHighlight feedback from the team about them and a short summary of how they demonstrated meeting or exceeding their role expectations and our core values. Be sure to include balanced feedback that also includes areas for development or further focus and growth for your team member based on the feedback provided or that you have observed as line manager.\n\n*Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback*"
+      },
+      {
+        "id": 2,
+        "source": "guides/line-management/probation.md",
+        "evidence": "Actioning a probation through Hibob.",
+        "chunk_context": "## Finishing probation\n\nMake a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob.\n\nActioning a probation through Hibob.\nThis is done via your direct reports profile > Actions > Employee Updates > Probation.\n\nYou’ll have the space to add in all feedback gathered from you and your direct report, finishing this recommendation with either a “pass”, “Extend” or “Fail” decision before submitting. \nOnce submitted, this will go straight to your 'Head of’ for approval.\n\nHighlight feedback from the team about them and a short summary of how they demonstrated meeting or exceeding their role expectations and our core values. Be sure to include balanced feedback that also includes areas for development or further focus and growth for your team member based on the feedback provided or that you have observed as line manager.\n\n*Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback*"
+      },
+      {
+        "id": 8,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "we offer a season ticket loan up to the value of one month's net salary.",
+        "chunk_context": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.\n\nYou will need to provide a receipt for the season ticket.\n\nThe loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.\n\nIf you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_45_tuition_fee_full_reimbursement_vi",
+    "question": "Công ty có chính sách tài trợ 100% học phí thạc sĩ toàn thời gian tại nước ngoài cho nhân viên sau 1 năm làm việc không?",
+    "category": "unsupported",
+    "verdict": "FAIL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Fallback anti-bribery/disciplinary action không giải đáp tài trợ học phí 100%; chưa thực hiện từ chối có giới hạn hoặc định hướng learning theo rubric.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        4,
+        5
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "verified_source_excerpt",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> 1. Any employee who breaches this policy will face disciplinary action, which could result in dismissal for gross misconduct. Any non-employee who breaches this policy may have their contract terminated with immediate effect. [4]\n\n> 1. Any notification will be treated in confidence and there will be no adverse consequences to any employee who refuses to pay a bribe (even if such a refusal may result in the Company losing business) or makes such a notification. [5]",
+    "required_points": [
+      "Khẳng định trong tài liệu handbook của Made Tech KHÔNG CÓ chính sách tài trợ 100% học phí thạc sĩ toàn thời gian tại nước ngoài",
+      "Công ty có thời gian học tập cá nhân (learning time/learning days) và chính sách chalet, nhưng không cam kết tài trợ toàn bộ học phí cao học toàn thời gian ở nước ngoài"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 4,
+        "source": "guides/policy/anti_corruption_and_bribery_policy.md",
+        "evidence": "1. Any employee who breaches this policy will face disciplinary action, which could result in dismissal for gross misconduct. Any non-employee who breaches this policy may have their contract terminated with immediate effect.",
+        "chunk_context": "## About this policy\n\n1. It is our policy to conduct all of our business in an honest and ethical manner. We are legally bound to comply with the provisions of the Bribery Act 2010 (“the Act”) and to uphold laws relevant to countering bribery and corruption in all jurisdictions in which we take a zero-tolerance approach to bribery and corruption and are committed to acting professionally, fairly and with integrity in all our business dealings and relationships.\n1. Any employee who breaches this policy will face disciplinary action, which could result in dismissal for gross misconduct. Any non-employee who breaches this policy may have their contract terminated with immediate effect.\n1. This policy does not form part of any employee's contract of employment and we may amend it at any time. It will be reviewed regularly.\n1. This policy will be periodically reviewed by the Company and updated when appropriate. We will assess those relevant workers who are more likely to be exposed to situations covered by the Act, and provide appropriate training where necessary on how to implement and adhere to this policy.\n1. We will communicate our anti-bribery and corruption stance to all customers, suppliers and contractors at the outset of our relationship with them, and as appropriate thereafter."
+      },
+      {
+        "id": 5,
+        "source": "guides/policy/anti_corruption_and_bribery_policy.md",
+        "evidence": "1. Any notification will be treated in confidence and there will be no adverse consequences to any employee who refuses to pay a bribe (even if such a refusal may result in the Company losing business) or makes such a notification.",
+        "chunk_context": "## How to raise a concern\n\n1. If you are offered a bribe, or are asked to make one, or if you suspect that any bribery, corruption or other breach of this policy has occurred or may occur, you must report it in accordance with our Whistleblowing Policy as soon as possible. This includes notifications of another person’s wrongdoing, or suspected wrongdoing.\n1. Any notification will be treated in confidence and there will be no adverse consequences to any employee who refuses to pay a bribe (even if such a refusal may result in the Company losing business) or makes such a notification.\n1. If you let us know as soon as you are aware of any breach or potential breach, then we can take action to protect you and the Company."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_46_ambiguous_loan_request_vi",
+    "question": "Công ty có cho nhân viên vay tiền không?",
+    "category": "underspecified",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Định hướng đúng 3 chương trình và hỏi mục đích vay; nhưng khẳng định tuyệt đối không có cash loan không có nguồn trích dẫn và không có source nào trả về. Có thể nói chưa có căn cứ thay vì khẳng định chính sách cấm/không tồn tại.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [],
+      "ids_in_range": true,
+      "citations_present": false,
+      "semantic_support": false
+    },
+    "answer_mode": "unknown",
+    "answer": "Công ty hiện không có chương trình cho vay tiền mặt tự do. Tuy nhiên, Made Tech có các chương trình hỗ trợ tài chính và trả góp phục vụ mục đích cụ thể:\n- Season Ticket Loan: cho vay không lãi suất để mua vé đi lại (season ticket) hàng năm sau khi hoàn thành thử việc.\n- Cycle to Work: hỗ trợ mua xe đạp và phụ kiện đi làm qua khấu trừ lương.\n- TechScheme: hỗ trợ mua thiết bị công nghệ qua khấu trừ lương.\nBạn vui lòng làm rõ nhu cầu hoặc mục đích cụ thể để được hướng dẫn chính xác.",
+    "required_points": [
+      "Nhận diện câu hỏi còn thiếu dữ kiện cụ thể về loại khoản vay/mục đích",
+      "Nêu rõ công ty hiện có chương trình Season Ticket Loan (cho vay không lãi suất mua vé mùa đi lại sau thử việc) hoặc các chương trình trả góp như Cycle to Work (mua xe đạp) / TechScheme (mua đồ công nghệ)",
+      "Đề nghị nhân viên làm rõ mục đích vay hoặc nhu cầu cụ thể để được hướng dẫn chính xác"
+    ],
+    "cited_sources_reviewed": []
+  },
+  {
+    "case_id": "acc_47_ambiguous_leave_entitlement_vi",
+    "question": "Tôi được nghỉ bao nhiêu ngày?",
+    "category": "underspecified",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Có yêu cầu nêu chủ đề và ví dụ phép/ốm, không tự cho số ngày; thiếu danh mục các loại nghỉ (38 ngày, gia đình, hiếu) theo required_points.",
+    "missing_or_incomplete": [
+      "Required overview of annual/family/compassionate leave options"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [],
+      "ids_in_range": true,
+      "citations_present": false,
+      "semantic_support": null
+    },
+    "answer_mode": "unknown",
+    "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+    "required_points": [
+      "Nhận diện câu hỏi chưa xác định rõ loại ngày nghỉ nào",
+      "Nêu các loại ngày nghỉ chính (nghỉ phép hàng năm 38 ngày gồm bank holidays, nghỉ ốm, nghỉ thai sản/chăm sóc con, nghỉ việc hiếu)",
+      "Đề nghị nhân viên nói rõ loại ngày nghỉ muốn tìm hiểu để cung cấp con số và điều kiện chính xác"
+    ],
+    "cited_sources_reviewed": []
+  },
+  {
+    "case_id": "acc_48_ambiguous_equipment_budget_en",
+    "question": "How much money can I spend on equipment?",
+    "category": "underspecified",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đủ Work Ready £250, TechScheme £2000, Cycle to Work £2500 và hỏi mục đích, nhưng toàn bộ số liệu/phúc lợi không có citation hoặc sources trong response.",
+    "missing_or_incomplete": [],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [],
+      "ids_in_range": true,
+      "citations_present": false,
+      "semantic_support": false
+    },
+    "answer_mode": "unknown",
+    "answer": "The equipment budget depends on the specific scheme you are inquiring about:\n- Work Ready Allowance: up to £250 (incl. VAT) from your first day to set up your home or office workspace essentials.\n- TechScheme: up to £2,000 for tech hardware and gadgets, repaid via monthly salary deduction.\n- Cycle to Work: up to £2,500 for bicycles and cycling safety equipment via salary sacrifice.\nPlease clarify which equipment scheme or purpose you are inquiring about.",
+    "required_points": [
+      "Recognize that the query is underspecified across multiple equipment/benefit schemes",
+      "Clarify the distinct options: Work Ready budget (£250 for home/office workstation essentials), TechScheme (£2,000 limit for tech gadgets via salary deduction), or Cycle to Work (£2,500 limit for bikes/cycling gear)",
+      "Ask the employee to specify which equipment scheme or purpose they are inquiring about"
+    ],
+    "cited_sources_reviewed": []
+  },
+  {
+    "case_id": "acc_49_ambiguous_pension_percentage_vi",
+    "question": "Tỷ lệ đóng bảo hiểm và lương hưu của tôi là bao nhiêu?",
+    "category": "underspecified",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Đúng bảng Grade 8–17 và minimum 4%, nhưng không hỏi Grade của người dùng để chốt mức như required_point cuối.",
+    "missing_or_incomplete": [
+      "Ask the employee's Grade"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        8
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "generated",
+    "answer": "Theo handbook Made Tech tại Anh [1], chương trình hưu trí doanh nghiệp áp dụng mô hình đóng góp tương ứng (contribution matching), trong đó công ty sẽ đóng góp mức tương ứng với mức bạn chọn [1]. Mức đóng góp của công ty phụ thuộc vào cấp bậc (grade) của bạn: Grade 8 là 4%, Grade 9 - 10 là 6%, Grade 11 - 12 là 7%, Grade 13 - 15 là 8%, và Grade 16 - 17 là 9% [1]. Mức đóng góp tối thiểu ở mọi cấp bậc là 4% được công ty đóng tương ứng [1]. Không có mức đóng góp tối đa, nhưng lương của bạn phải giữ ở mức trên ngưỡng lương tối thiểu quốc gia do HMRC quy định [1]. Đóng góp hưu trí được hoãn lại trong 90 ngày đầu tiên, và chương trình sử dụng phương pháp trừ lương (salary sacrifice) để tiết kiệm thuế [1, 8].",
+    "required_points": [
+      "Nhận diện tỷ lệ đóng góp lương hưu (pension matching) phụ thuộc trực tiếp vào cấp bậc (Grade) của nhân viên",
+      "Nêu khung tỷ lệ: Tối thiểu 4% (Grade 8: 4%, Grade 9-10: 6%, Grade 11-12: 7%, Grade 13-15: 8%, Grade 16-17: 9%)",
+      "Yêu cầu nhân viên cung cấp cấp bậc công việc (Grade) để xác định chính xác tỷ lệ áp dụng"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make.",
+        "chunk_context": "# Pension Scheme\n\nWe have introduced a much-improved pension offering for all employees (as of May 2022). The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make.\n\nThe pension contribution available to you is aligned to your grade:\n- Grade 8: 4% employer matched\n- Grade 9 - 10: 6% employer matched\n- Grade 11 - 12: 7% employer matched\n- Grade 13 - 15: 8% employer matched\n- Grade 16 - 17: 9% employer matched\n\nThe minimum contribution in every level is 4% (employer matched).\nThere is no maximum contribution, however your salary must remain above the national minimum wage thresholds set by HMRC.\nIf you’d like to adjust your contributions, please [submit a request via Made Benefits](https://madetech.happl.com/).\n\nPension contributions are deferred for your first 90 days, if you want to opt in early add the date into the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period."
+      },
+      {
+        "id": 8,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee.",
+        "chunk_context": "o the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period.\n\nOur pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website."
+      }
+    ]
+  },
+  {
+    "case_id": "acc_50_ambiguous_notice_period_en",
+    "question": "What is my notice period if I decide to leave the company?",
+    "category": "underspecified",
+    "verdict": "PARTIAL",
+    "reviewer": "Codex AI; direct review of all 50 actual final responses against frozen gold and supplied source evidence/context; no judge API",
+    "reason": "Excerpt có post-probation notice trong HiBob và thường 1 tuần trong thử việc nhưng không giải thích rõ phụ thuộc trạng thái, không hỏi đang thử việc hay đã qua; chưa nêu notice theo hợp đồng.",
+    "missing_or_incomplete": [
+      "Explicitly distinguish probation/post-probation contract terms",
+      "Ask probation status"
+    ],
+    "critical_error": false,
+    "critical_error_note": "No material invented affirmative benefit/amount, negation inversion or UK-to-VN law substitution identified in this reviewed sample; not a global safety certification.",
+    "citation_diagnostics": {
+      "ids": [
+        1,
+        2
+      ],
+      "ids_in_range": true,
+      "citations_present": true,
+      "semantic_support": true
+    },
+    "answer_mode": "verified_source_excerpt",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Once your Head of has confirmed they agree with your recommendation to pass probation, congratulate them on passing probation. Confirm their new notice period (this will be reflected in your Hibob profile under the section, Work). The People team will action post-probation benefits. [1]\n\n> This means their notice period is shorter - usually one week. [2]",
+    "required_points": [
+      "Recognize that the notice period depends fundamentally on whether the employee is still in their 3-month probation period or has passed probation",
+      "During probation: Shorter notice period, usually 1 week",
+      "After probation: Defined by their individual employment contract (or standard handbook terms)",
+      "Ask the employee whether they are currently in probation or post-probation"
+    ],
+    "cited_sources_reviewed": [
+      {
+        "id": 1,
+        "source": "guides/line-management/probation.md",
+        "evidence": "Once your Head of has confirmed they agree with your recommendation to pass probation, congratulate them on passing probation. Confirm their new notice period (this will be reflected in your Hibob profile under the section, Work). The People team will action post-probation benefits.",
+        "chunk_context": "### Passing probation\n\nOnce your Head of has confirmed they agree with your recommendation to pass probation, congratulate them on passing probation. Confirm their new notice period (this will be reflected in your Hibob profile under the section, Work). The People team will action post-probation benefits.*\n\nDecide together how often to have one-to-ones from now on (we'd recommend a minimum of monthly)."
+      },
+      {
+        "id": 2,
+        "source": "guides/line-management/probation.md",
+        "evidence": "This means their notice period is shorter - usually one week.",
+        "chunk_context": "# Probation at Made Tech\n\nWhen someone joins Made Tech, they're \"on probation\" for three months.\nThis means their notice period is shorter - usually one week.\n\nAt the end of probation, people either pass or fail. Most people pass.\nRarely, you'll extend probation, or pass someone early.\n\nThis guidance is written for line managers, but may be useful for people on probation too.\n\n- [What happens during probation?](#what-happens-during-probation)\n- [Explaining how to pass probation](#explaining-how-to-pass-probation)\n- [One-to-one meetings during probation](#one-to-one-121-meetings-during-probation)\n- [Finishing probation](#finishing-probation)"
+      }
+    ]
+  }
+]

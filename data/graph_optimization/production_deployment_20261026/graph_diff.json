@@ -1,0 +1,413 @@
+{
+  "timestamp": "2026-10-26T04:12:38.599369+00:00",
+  "scope": "hr-onboarding-agent",
+  "nodes_added": [
+    {
+      "type": "Fact",
+      "fact_id": "27b618b1db784f5198197578dee8130a5974d4c098182bff4c355c23054751b5",
+      "id": 10770,
+      "relation": "HAS_CONDITION",
+      "source_node": "Season Ticket Loan",
+      "target_node": "completion of probation period"
+    }
+  ],
+  "nodes_updated": [
+    {
+      "fact_id": "2f00d8dd948b8354f125955ea7da94ed43d672ae118db8ca20fc98fc189fb478",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "6de35c503b4654671342b9641c11b0ca40ecc5a10dc2fe2233fcb364e6de6d65",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "7be97930454524bb3a6c7bc1ab3be87f88c416464d27681523378230e89e6744",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "129f6ecda07486f5109c1d6bf75d102cec5e3353f0182e2e6672043f2554721f",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "75e5716858a504ac73dbed1f7c3d1a2091c0b643ae11be75244b1d7754d73970",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "9fea1418f5d8fb0fb1c35eb7d5aa96c1a3e5f205faa23d77902ab8ddeb39841c",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "a3d04401a786993f8254024a67dafcb7c4eee2379c3774f15e5a562ae322fc41",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "e9872586e39e7e7d3c5db92c1d8674b9cf21ab61f86182a2b23132cfcaaafc62",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "4b6971c53c77a660d5f93237cd5526249312166ada59c6aa3d09aef5b1deac24",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "a602e5be8c77860950510bd6b596033022b849aad5cbce187020d25ca6540b3a",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "ced33728703e19d162a8485e117b808f1005c90382fbaf7ebbd671b52cf3b67e",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "64b3b7e6b790f28b5032c7130d2dc289b1304dfe83e19cbd4f6fa1e45185acb3",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "1e4be1a5581d5bd7686be2f34a4bece873da4f955e1be4768b04b7c0dbef8777",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "4d3c92d6ebddfd61e0d1b71d59e985f60394ac4cfd8c3ec664e5df57b80625f1",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "8ebbc70cfc4a8727673ba4b01b16e76380db6b0e442550ff3adfd01ffae8117a",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "91f7b6e03eb1b95ac51a0641c5d1667b797f53125b3c9ff8bd56e0229faf0df8",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "a8be0ebc40c5a763c734a2c4a46e61159306b37d4eed66637fb76ef9e3fd5d3a",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "ca5818e0b55c7343f533ecff2cf4b76cf8e65ac994d075ca46f16dee07b872b7",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "d663c0ee299de0bb2ccd9ba39eb30d1119538c79d2e4d341860bc39d9ffa0128",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "d965fb53ae8c55e0f2358cb3874e27b1e368801a42a13386381d0cee3591255e",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "23fedfc6d867f05695adfdfde21fbcbcc1840a2c6e980bd6c4f22587631f2e59",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "2e1aae8e7483218604ffb04dcc2379b56a7b87053b86b39d25c16d705024bc2a",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "a0d6c2dda7d345c89792db2615225ee75997c20f3b2c72d2fdd64c4567b688b1",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "6d15b36eb177286dc3eedc7535ee1066757dd549f33f5c26e05e5c1160dd3e29",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "4af22e2047f20250d018a811670c3f30d003e5357b20e2d33720081d0dbdee20",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "939661ce3a8661dd4b5772b81fced5f1c160602dbf93c06ca192a4d30198ca08",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "c958cd78a8d7207d5ee9a8b64a5849bfb70460b749f798f8328b71d377a3dc2c",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "61ef7afe67de0511cb98f1d75ec1cabef950910ff85104e4a3639853273a70fb",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "26f7e97b9e3ed1d25f0d69b62c993174ac7dc25111e25e3e9dac0210948275ee",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "9d4b29f7b812587609aa7c72826cb6f2c68d7c847b4532d06a1d73ec0e69f67d",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "bbb5275f7706c4a9bac53d08c5260b16d12dfa9412325c6e8c87dde8b2fa769b",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "e48197a3bde3565989561fe3ddd04f184d7657c6a858722f2c6c51dc6a6b9e6f",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "ac1d8a8781b7b3baac0a3acd8140b0432009a9145fb3c441a1f76d9973993497",
+      "property_changed": "review_status",
+      "old_value": "approved",
+      "new_value": "quarantined"
+    },
+    {
+      "fact_id": "3f0f33d5f8fa3b1dfeff15321cdc0f6cd63373795ce8c028e7d16b7301efd03d",
+      "property_changed": "repaired",
+      "old": {
+        "source_node": "Cycle To Work Scheme",
+        "source_kind": "Benefit",
+        "relation": "HAS_CONDITION",
+        "target_node": "one agreement",
+        "target_kind": "Policy",
+        "evidence": "You can only be in one agreement at a time"
+      },
+      "new": {
+        "source_node": "Cycle To Work Scheme",
+        "source_label": "Benefit",
+        "relation": "HAS_CONDITION",
+        "target_node": "maximum one active agreement at a time",
+        "target_label": "Rule"
+      }
+    },
+    {
+      "fact_id": "5c9a32c58f7b32885a7421f720c15fdf051944b517081b8d00dd6e68a0cfde2a",
+      "property_changed": "repaired",
+      "old": {
+        "source_node": "remaining gross balance",
+        "source_kind": "Value",
+        "relation": "REQUIRES",
+        "target_node": "deducted from your last payslip",
+        "target_kind": "Procedure",
+        "evidence": "If you were to leave your company or be made redundant in your hire period, the remaining gross balance would simply be deducted from your last payslip."
+      },
+      "new": {
+        "source_node": "CycleScheme hire agreement",
+        "source_label": "Policy",
+        "relation": "HAS_CONDITION",
+        "target_node": "deduction of remaining balance from final payslip on exit",
+        "target_label": "Procedure"
+      }
+    },
+    {
+      "fact_id": "43bed9d55831b663f8e801e63f656d32e26127136dfb58370eb89a4274b90c11",
+      "property_changed": "repaired",
+      "old": {
+        "source_node": "pension contribution",
+        "source_kind": "Benefit",
+        "relation": "HAS_CONDITION",
+        "target_node": "no maximum contribution",
+        "target_kind": "Policy",
+        "evidence": "There is no maximum contribution, however your salary must remain above the national minimum wage thresholds set by HMRC."
+      },
+      "new": {
+        "source_node": "pension contribution",
+        "source_label": "Benefit",
+        "relation": "HAS_CONDITION",
+        "target_node": "salary must remain above national minimum wage thresholds",
+        "target_label": "Rule"
+      }
+    },
+    {
+      "fact_id": "0423bbfea94dfec418369d077989d60285a5e9ebbe36760f1c8e3bb80176bbfa",
+      "property_changed": "repaired",
+      "old": {
+        "source_node": "Work Ready allowance",
+        "source_kind": "Benefit",
+        "relation": "APPLIES_TO",
+        "target_node": "essential equipment",
+        "target_kind": "Equipment",
+        "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+      },
+      "new": {
+        "source_node": "Work Ready allowance",
+        "source_label": "Benefit",
+        "relation": "PROVIDES",
+        "target_node": "essential equipment",
+        "target_label": "Equipment"
+      }
+    },
+    {
+      "fact_id": "7d7203495e96899c134d6279841e2e844bdff2c89783b448649b4cb1cb816426",
+      "property_changed": "repaired",
+      "old": {
+        "source_node": "this policy",
+        "source_kind": "Policy",
+        "relation": "MANAGED_BY",
+        "target_node": "Made Tech",
+        "target_kind": "Organization",
+        "evidence": "Made Tech is responsible for this policy, and for ensuring that all our staff understand their rights and obligations as detailed within it, and for any necessary training on equal opportunities."
+      },
+      "new": {
+        "source_node": "Equal Opportunities Policy",
+        "source_label": "Policy",
+        "relation": "MANAGED_BY",
+        "target_node": "Made Tech",
+        "target_label": "Organization"
+      }
+    }
+  ],
+  "relationships_added": [
+    {
+      "fact_id": "3f0f33d5f8fa3b1dfeff15321cdc0f6cd63373795ce8c028e7d16b7301efd03d",
+      "source": "a0c2abc81461cb8ab834167fccf26fd41201309ddf64af43008b07322f89156c",
+      "target": "5c0679f7fde1bb27cca8a2d36897176238b2328835d876476839c163797b6fcf"
+    },
+    {
+      "fact_id": "5c9a32c58f7b32885a7421f720c15fdf051944b517081b8d00dd6e68a0cfde2a",
+      "source": "df47e8772c9b52177bf6d7699d28d390a42dbf1e175dbb5893e6c7b69685c605",
+      "target": "b5ef37b8c1dc493f395c6825b2ed47a23b82feb99177d09521b76a10aa625e98"
+    },
+    {
+      "fact_id": "43bed9d55831b663f8e801e63f656d32e26127136dfb58370eb89a4274b90c11",
+      "source": "b7aaf929cc422f7c7ed88bf865e31a49d8a519db857151ef834581b4aa0f04a7",
+      "target": "a143d1ff57223f7814037a8c65fa1cbdd0b51608754435fcc0702122d80c73f7"
+    },
+    {
+      "fact_id": "0423bbfea94dfec418369d077989d60285a5e9ebbe36760f1c8e3bb80176bbfa",
+      "source": "8c5b02c31166c4471cd89bce0177fafea43a15333a30175fa27ea094494385e2",
+      "target": "20390689cc1865b2dd31d693038ddee2a726a9d7e9b88ab86456be72aec86c93"
+    },
+    {
+      "fact_id": "7d7203495e96899c134d6279841e2e844bdff2c89783b448649b4cb1cb816426",
+      "source": "404cd1b71f0159377e4e3540a69e7efe6f023e57ac372cf007c864e74e758651",
+      "target": "ee7b0c49c697a5e19a3743d4122abf261ac7f654b9837ad587038b952bd2043d"
+    }
+  ],
+  "relationships_deleted": [
+    {
+      "fact_id": "3f0f33d5f8fa3b1dfeff15321cdc0f6cd63373795ce8c028e7d16b7301efd03d",
+      "types": [
+        "SUBJECT_OF",
+        "OBJECT"
+      ]
+    },
+    {
+      "fact_id": "5c9a32c58f7b32885a7421f720c15fdf051944b517081b8d00dd6e68a0cfde2a",
+      "types": [
+        "SUBJECT_OF",
+        "OBJECT"
+      ]
+    },
+    {
+      "fact_id": "43bed9d55831b663f8e801e63f656d32e26127136dfb58370eb89a4274b90c11",
+      "types": [
+        "SUBJECT_OF",
+        "OBJECT"
+      ]
+    },
+    {
+      "fact_id": "0423bbfea94dfec418369d077989d60285a5e9ebbe36760f1c8e3bb80176bbfa",
+      "types": [
+        "SUBJECT_OF",
+        "OBJECT"
+      ]
+    },
+    {
+      "fact_id": "7d7203495e96899c134d6279841e2e844bdff2c89783b448649b4cb1cb816426",
+      "types": [
+        "SUBJECT_OF",
+        "OBJECT"
+      ]
+    }
+  ],
+  "graph_state_before": {
+    "generation": "a78d332efd4f46abbf79a4994e8a230a",
+    "schema_version": 3,
+    "ready": true,
+    "scope": "hr-onboarding-agent",
+    "_lock": 1792987958995,
+    "write_lock": 18,
+    "next_fact_id": 10771,
+    "revision": 16
+  },
+  "graph_state_after": {
+    "scope": "hr-onboarding-agent",
+    "revision": 17,
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "fingerprint": "57feea083cb4b99462a0c59326ad44b91d63b9936d2691f28ee5d7cac92188cc",
+    "updated_at": "2026-10-26T04:12:38.997498+00:00"
+  },
+  "stats_summary": {
+    "before": {
+      "docs": 173,
+      "chunks": 1532,
+      "entities": 6730,
+      "facts": 6930,
+      "total": 15366
+    },
+    "after": {
+      "docs": 173,
+      "chunks": 1532,
+      "entities": 6736,
+      "facts": 6931,
+      "total": 15373
+    },
+    "delta": {
+      "docs": 0,
+      "chunks": 0,
+      "entities": 6,
+      "facts": 1,
+      "total_nodes": 7
+    }
+  }
+}

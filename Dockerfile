@@ -7,9 +7,13 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 WORKDIR /app
 
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+COPY requirements-semantic.txt .
+RUN pip install --no-cache-dir -r requirements.txt && \
+    pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-semantic.txt
 
 COPY app ./app
+COPY scripts ./scripts
+COPY tests/fixtures ./tests/fixtures
 COPY data/documents ./data/documents
 
 EXPOSE 8060

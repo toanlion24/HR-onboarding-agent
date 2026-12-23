@@ -1,0 +1,111 @@
+{
+  "overall": {
+    "planned": 98,
+    "success": 97,
+    "failed": 1,
+    "source_hits_at_5": 93,
+    "source_hits_at_10": 93,
+    "full_quote_hits_at_5": 84,
+    "full_quote_hits_at_10": 87,
+    "mrr_source_at_10": 0.9308,
+    "search_ms_percentiles": {
+      "0.5": 412.4,
+      "0.95": 760.6,
+      "0.99": 1521.9
+    }
+  },
+  "language": {
+    "en": {
+      "planned": 44,
+      "success": 43,
+      "failed": 1,
+      "source_hits_at_5": 43,
+      "source_hits_at_10": 43,
+      "full_quote_hits_at_5": 41,
+      "full_quote_hits_at_10": 41,
+      "mrr_source_at_10": 0.9698,
+      "search_ms_percentiles": {
+        "0.5": 441.2,
+        "0.95": 701.4,
+        "0.99": 1521.9
+      }
+    },
+    "vi": {
+      "planned": 54,
+      "success": 54,
+      "failed": 0,
+      "source_hits_at_5": 50,
+      "source_hits_at_10": 50,
+      "full_quote_hits_at_5": 43,
+      "full_quote_hits_at_10": 46,
+      "mrr_source_at_10": 0.8997,
+      "search_ms_percentiles": {
+        "0.5": 397.7,
+        "0.95": 760.6,
+        "0.99": 1120.6
+      }
+    }
+  },
+  "dataset": {
+    "extended_benchmark": {
+      "planned": 38,
+      "success": 37,
+      "failed": 1,
+      "source_hits_at_5": 34,
+      "source_hits_at_10": 34,
+      "full_quote_hits_at_5": 30,
+      "full_quote_hits_at_10": 30,
+      "mrr_source_at_10": 0.877,
+      "search_ms_percentiles": {
+        "0.5": 450.4,
+        "0.95": 1120.6,
+        "0.99": 1521.9
+      }
+    },
+    "graph_optimization_holdout": {
+      "planned": 10,
+      "success": 10,
+      "failed": 0,
+      "source_hits_at_5": 10,
+      "source_hits_at_10": 10,
+      "full_quote_hits_at_5": 8,
+      "full_quote_hits_at_10": 10,
+      "mrr_source_at_10": 1.0,
+      "search_ms_percentiles": {
+        "0.5": 479.7,
+        "0.95": 722.7,
+        "0.99": 722.7
+      }
+    },
+    "graph_retrieval_gold": {
+      "planned": 26,
+      "success": 26,
+      "failed": 0,
+      "source_hits_at_5": 26,
+      "source_hits_at_10": 26,
+      "full_quote_hits_at_5": 24,
+      "full_quote_hits_at_10": 25,
+      "mrr_source_at_10": 1.0,
+      "search_ms_percentiles": {
+        "0.5": 406.2,
+        "0.95": 589.8,
+        "0.99": 701.4
+      }
+    },
+    "graph_retrieval_holdout": {
+      "planned": 24,
+      "success": 24,
+      "failed": 0,
+      "source_hits_at_5": 23,
+      "source_hits_at_10": 23,
+      "full_quote_hits_at_5": 22,
+      "full_quote_hits_at_10": 22,
+      "mrr_source_at_10": 0.9097,
+      "search_ms_percentiles": {
+        "0.5": 384.0,
+        "0.95": 569.6,
+        "0.99": 619.1
+      }
+    }
+  }
+}

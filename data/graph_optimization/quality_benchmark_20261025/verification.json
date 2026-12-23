@@ -1,0 +1,41 @@
+{
+  "mode": "local_code_only_not_deployed",
+  "primary_graph": {
+    "fingerprint": "b59394489a30a8a530ce84d517a5eea885db93ce8770b78059d4eb39cf032a32",
+    "expected_fingerprint": "b59394489a30a8a530ce84d517a5eea885db93ce8770b78059d4eb39cf032a32",
+    "generation": "a78d332efd4f46abbf79a4994e8a230a",
+    "revision": 16,
+    "unchanged": true
+  },
+  "original_source_files": {
+    "checked": 173,
+    "changed": []
+  },
+  "live_llm_calls": 0,
+  "graph_review_coverage": {
+    "total_facts_scanned": 736,
+    "directly_reviewed": 168,
+    "pending": 568,
+    "reviewed_pct": 22.83,
+    "system_accuracy_claimed": null,
+    "note": "Partial review does not publish full graph accuracy; 568 facts remain pending."
+  },
+  "retrieval_benchmark": {
+    "total_queries_evaluated": 113,
+    "datasets": [
+      "regression",
+      "holdout",
+      "tuned_new_holdout",
+      "extended"
+    ],
+    "llm_called": false,
+    "endpoint_chat_used": false
+  },
+  "artifact_sha256": {
+    "graph_edge_decisions.json": "a874754f67613fb0cad9ce8aa0b2989df8d70eb5260583ca94e7bb66386f6687",
+    "prioritized_issues.json": "530c7579646d1e7b1c38d042278c05b63e53c47e73228deb3710310817f3df59",
+    "proposed_edge_fixes.json": "4025d89cfbf80962c4505655ba174d1e98d587249a6b463a8a5cad5da38d2e53",
+    "report.md": "08940b8f8bd387aad1822af9968d887687c2e69df6f8a03c47e0cfb4376052d2",
+    "retrieval_benchmark_results.json": "6939017ecfacb27ce3d1bda7ffbb5db4f94a5ee2544e6d7e7453913ac473be2e"
+  }
+}

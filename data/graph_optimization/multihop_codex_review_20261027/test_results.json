@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-27",
+  "full_suite": {"total": 163, "passed": 117, "skipped": 46, "failed": 0, "seconds": 27.722},
+  "multihop_suite": {"total": 17, "passed": 17, "skipped": 0, "failed": 0},
+  "additional_probes": "probe_results.json",
+  "production_code_modified": false,
+  "env_modified": false,
+  "graph_write_operations_executed_by_review": 0,
+  "live_llm_benchmark_rerun": false,
+  "verdict": "Changes requested; benchmark conclusions not validated"
+}

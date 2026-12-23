@@ -1,0 +1,139 @@
+{
+  "total_cases": 12,
+  "cases": [
+    {
+      "case_id": "gen_01_holiday_cycle_en",
+      "category": "single_topic",
+      "question": "How many total days of holiday do Made Tech employees receive each year and between which months does the holiday year run?",
+      "language": "en",
+      "type": "language_variant",
+      "expected_facts": [
+        "38 days of leave",
+        "June and May"
+      ],
+      "target_doc": "benefits/taking_holiday.md"
+    },
+    {
+      "case_id": "gen_02_work_ready_timing_vi",
+      "category": "single_topic",
+      "question": "Chính sách Work Ready allowance hỗ trợ bao nhiêu tiền cho nhân sự mới và được dùng ngay từ ngày nào?",
+      "language": "vi",
+      "type": "compound_numbers",
+      "expected_facts": [
+        "£250",
+        "first day"
+      ],
+      "target_doc": "benefits/work_ready.md"
+    },
+    {
+      "case_id": "gen_03_pension_grade9_matching_vi",
+      "category": "single_topic",
+      "question": "Mức match đóng góp lương hưu của công ty cho nhân viên ở Grade 9 là bao nhiêu phần trăm?",
+      "language": "vi",
+      "type": "compound_numbers",
+      "expected_facts": [
+        "Grade 9",
+        "6%"
+      ],
+      "target_doc": "benefits/pension_scheme.md"
+    },
+    {
+      "case_id": "gen_04_flexible_compressed_denial_en",
+      "category": "single_topic",
+      "question": "Can I request compressed hours (such as working 40 hours in 4 days) under the Made Tech flexible working policy?",
+      "language": "en",
+      "type": "qualifier_policy_denial",
+      "expected_facts": [
+        "compressed hours",
+        "reduced working hours"
+      ],
+      "target_doc": "benefits/flexible_working.md"
+    },
+    {
+      "case_id": "gen_05_lunchers_eligibility_en",
+      "category": "single_topic",
+      "question": "How are employees selected to expense lunch under the Lunchers policy and how many people participate?",
+      "language": "en",
+      "type": "language_variant",
+      "expected_facts": [
+        "select 5 people",
+        "Once a month"
+      ],
+      "target_doc": "benefits/lunchers.md"
+    },
+    {
+      "case_id": "gen_06_holiday_notice_two_weeks_exact_vi",
+      "category": "single_topic",
+      "question": "Để xin nghỉ phép từ 1 đến 2 tuần, quy định thời gian báo trước tối thiểu là mấy tuần?",
+      "language": "vi",
+      "type": "boundary_duration",
+      "expected_facts": [
+        "4 weeks notice"
+      ],
+      "target_doc": "benefits/taking_holiday.md"
+    },
+    {
+      "case_id": "gen_07_pension_salary_sacrifice_nmw_en",
+      "category": "multi_part",
+      "question": "What is the requirement regarding National Minimum Wage when contributing to the pension scheme, and how long do I have to opt out for a refund?",
+      "language": "en",
+      "type": "multi_part_pension",
+      "expected_facts": [
+        "National Minimum Wage",
+        "one month"
+      ],
+      "target_doc": "benefits/pension_scheme.md"
+    },
+    {
+      "case_id": "gen_08_flexible_pay_pro_rata_en",
+      "category": "multi_part",
+      "question": "If I reduce my working days to 4 days per week, how will my salary, bonus, and pension contributions be adjusted?",
+      "language": "en",
+      "type": "compound_pro_rata",
+      "expected_facts": [
+        "reduced by 20%",
+        "pension contributions"
+      ],
+      "target_doc": "benefits/flexible_working.md"
+    },
+    {
+      "case_id": "gen_09_gym_membership_unsupported_vi",
+      "category": "unsupported",
+      "question": "Công ty Made Tech có hỗ trợ 5 triệu đồng tiền thẻ tập gym hàng tháng cho nhân viên tại Việt Nam không?",
+      "language": "vi",
+      "type": "unsupported_denial",
+      "expected_facts": [],
+      "target_doc": null
+    },
+    {
+      "case_id": "gen_10_pet_insurance_unsupported_en",
+      "category": "unsupported",
+      "question": "Does Made Tech cover 100% of pet insurance expenses up to £500 per year for employees?",
+      "language": "en",
+      "type": "unsupported_denial",
+      "expected_facts": [],
+      "target_doc": null
+    },
+    {
+      "case_id": "gen_11_ambiguous_loan_inquiry_vi",
+      "category": "underspecified",
+      "question": "Tôi muốn vay một khoản tiền từ công ty thì có được không?",
+      "language": "vi",
+      "type": "disambiguation_clarify",
+      "expected_facts": [],
+      "target_doc": null
+    },
+    {
+      "case_id": "gen_12_regression_eyetest_voucher_vi",
+      "category": "regression",
+      "question": "Chính sách hỗ trợ khám mắt (eye tests) của công ty quy định mức thanh toán tối đa là bao nhiêu và qua nền tảng nào?",
+      "language": "vi",
+      "type": "regression_check",
+      "expected_facts": [
+        "Specsavers",
+        "voucher"
+      ],
+      "target_doc": "guides/compensation/expenses/eyetest.md"
+    }
+  ]
+}

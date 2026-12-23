@@ -1,0 +1,352 @@
+[
+  {
+    "id": "acc_01_holiday_entitlement_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "holiday",
+    "question": "Mỗi năm nhân viên Made Tech được hưởng bao nhiêu ngày nghỉ phép và chu kỳ tính từ tháng nào đến tháng nào?"
+  },
+  {
+    "id": "acc_02_season_ticket_loan_probation_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "loan",
+    "question": "Nhân viên đang trong thời gian thử việc có được đăng ký vay mua vé mùa (Season Ticket Loan) không?"
+  },
+  {
+    "id": "acc_03_cycle_to_work_limit_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "cycle_to_work",
+    "question": "Hạn mức tối đa mà nhân viên có thể đăng ký tham gia chương trình Cycle to Work qua CycleScheme là bao nhiêu?"
+  },
+  {
+    "id": "acc_04_work_ready_allowance_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "work_ready",
+    "question": "Mức ngân sách Work Ready allowance dành cho nhân viên mới là bao nhiêu và áp dụng từ khi nào?"
+  },
+  {
+    "id": "acc_05_pension_grade8_matching_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "pension",
+    "question": "Mức đóng góp lương hưu được công ty match tối đa cho nhân viên ở Grade 8 là bao nhiêu phần trăm?"
+  },
+  {
+    "id": "acc_06_pmi_eligibility_en",
+    "category": "single_topic",
+    "language": "en",
+    "topic": "insurance",
+    "question": "Which employee grades are eligible for BUPA Private Medical Insurance at Made Tech?"
+  },
+  {
+    "id": "acc_07_paternity_leave_weeks_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "parental_leave",
+    "question": "Chính sách nghỉ thai sản cho người cha (paternity leave) tại Made Tech được hưởng bao nhiêu tuần nguyên lương?"
+  },
+  {
+    "id": "acc_08_maternity_qualifying_period_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "parental_leave",
+    "question": "Nhân viên cần làm việc tại Made Tech tối thiểu bao lâu để đủ điều kiện hưởng chế độ nghỉ thai sản của công ty?"
+  },
+  {
+    "id": "acc_09_life_insurance_payout_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "insurance",
+    "question": "Chính sách bảo hiểm nhân thọ (Life Insurance) của Made Tech chi trả mức bồi thường như thế nào cho người thân của nhân viên?"
+  },
+  {
+    "id": "acc_10_income_protection_percentage_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "insurance",
+    "question": "Bảo hiểm bảo vệ thu nhập (Income Protection) chi trả bao nhiêu phần trăm lương và thời gian chờ (hoãn) là bao lâu?"
+  },
+  {
+    "id": "acc_11_clear_desk_shredder_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "security",
+    "question": "Theo chính sách Clear Desk, tài liệu giấy tờ nhạy cảm khi không còn cần thiết phải được xử lý như thế nào?"
+  },
+  {
+    "id": "acc_12_screen_lock_policy_en",
+    "category": "single_topic",
+    "language": "en",
+    "topic": "security",
+    "question": "What must an employee do with their screen when leaving their workstation, according to the Clear Screen policy?"
+  },
+  {
+    "id": "acc_13_password_sharing_1password_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "security",
+    "question": "Công ty có cho phép chia sẻ mật khẩu qua tin nhắn thông thường không và công cụ quản lý mật khẩu bắt buộc là gì?"
+  },
+  {
+    "id": "acc_14_lost_laptop_reporting_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "security",
+    "question": "Nhân viên phải báo cho những ai ngay lập tức nếu laptop Made Tech bị mất hoặc bị đánh cắp?"
+  },
+  {
+    "id": "acc_15_leavers_laptop_purchase_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "offboarding",
+    "question": "Khi nghỉ việc tại Made Tech, nhân viên có được giữ lại hoặc mua lại laptop làm việc của mình không?"
+  },
+  {
+    "id": "acc_16_probation_duration_notice_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "probation",
+    "question": "Thời gian thử việc thông thường tại Made Tech là bao lâu và thời hạn báo trước (notice period) trong thử việc là bao lâu?"
+  },
+  {
+    "id": "acc_17_salary_pay_day_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "salary",
+    "question": "Ngày trả lương hàng tháng của Made Tech là ngày nào và nếu trùng vào ngày nghỉ thì xử lý thế nào?"
+  },
+  {
+    "id": "acc_18_payroll_cutoff_date_en",
+    "category": "single_topic",
+    "language": "en",
+    "topic": "salary",
+    "question": "What is the monthly payroll cut-off date at Made Tech, and what happens if a new joiner starts on or after that date?"
+  },
+  {
+    "id": "acc_19_work_ready_prerequisite_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "work_ready",
+    "question": "Điều kiện tiên quyết bắt buộc nhân viên phải hoàn thành trước khi sử dụng ngân sách Work Ready là gì?"
+  },
+  {
+    "id": "acc_20_cycle_to_work_for_family_en",
+    "category": "single_topic",
+    "language": "en",
+    "topic": "cycle_to_work",
+    "question": "Can an employee use the Cycle to Work scheme to purchase a bicycle for their family member, partner, or friend?"
+  },
+  {
+    "id": "acc_21_techscheme_limit_retailers_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "benefits",
+    "question": "Hạn mức tối đa của TechScheme là bao nhiêu và nhân viên có thể sử dụng voucher để mua sắm tại những đối tác bán lẻ nào?"
+  },
+  {
+    "id": "acc_22_techscheme_ownership_en",
+    "category": "single_topic",
+    "language": "en",
+    "topic": "benefits",
+    "question": "Who owns the product purchased through TechScheme, and does it operate as a tax-exempt salary sacrifice scheme?"
+  },
+  {
+    "id": "acc_23_sick_leave_first_day_notice_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "sick_leave",
+    "question": "Khi bị ốm phải nghỉ làm, nhân viên cần thông báo cho ai và muộn nhất vào thời điểm nào trong ngày đầu tiên?"
+  },
+  {
+    "id": "acc_24_sick_leave_absence_cutoff_en",
+    "category": "single_topic",
+    "language": "en",
+    "topic": "sick_leave",
+    "question": "By what time will an employee be reported as absent without reason if they do not notify anyone of their sickness?"
+  },
+  {
+    "id": "acc_25_compassionate_leave_days_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "leave",
+    "question": "Chế độ nghỉ việc hiếu/nghỉ thương tiếc (Compassionate Leave) được áp dụng trong tình huống nào và cần sự chấp thuận của ai?"
+  },
+  {
+    "id": "acc_26_flexible_working_compressed_hours_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "flexible_working",
+    "question": "Chính sách Flexible Working của Made Tech có cho phép nhân viên làm việc theo hình thức dồn giờ (compressed hours) không?"
+  },
+  {
+    "id": "acc_27_railcard_notice_period_en",
+    "category": "single_topic",
+    "language": "en",
+    "topic": "expenses",
+    "question": "Can an employee claim expenses for a yearly railcard if they purchase it during their notice period?"
+  },
+  {
+    "id": "acc_28_lunchers_expense_condition_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "benefits",
+    "question": "Những ai được thanh toán chi phí ăn trưa theo chương trình Lunchers của công ty?"
+  },
+  {
+    "id": "acc_29_holiday_notice_over_two_weeks_vi",
+    "category": "single_topic",
+    "language": "vi",
+    "topic": "holiday",
+    "question": "Nếu muốn xin nghỉ phép kéo dài trên 2 tuần liên tục, nhân viên Made Tech phải báo trước tối thiểu bao lâu?"
+  },
+  {
+    "id": "acc_30_unum_help_at_hand_services_en",
+    "category": "single_topic",
+    "language": "en",
+    "topic": "benefits",
+    "question": "What health and medical services can employees access through the Unum Help@hand app?"
+  },
+  {
+    "id": "acc_31_season_ticket_loan_full_conditions_vi",
+    "category": "multi_part",
+    "language": "vi",
+    "topic": "loan",
+    "question": "Trình bày chi tiết chính sách vay Season Ticket Loan: điều kiện thử việc, hạn mức vay tối đa, phương thức trả nợ hàng tháng và điều khoản xử lý khi nhân viên rời công ty."
+  },
+  {
+    "id": "acc_32_cycle_to_work_agreements_exit_en",
+    "category": "multi_part",
+    "language": "en",
+    "topic": "cycle_to_work",
+    "question": "How many Cycle to Work agreements can an employee have active at one time, how is it repaid, and what happens to the outstanding balance if the employee leaves Made Tech?"
+  },
+  {
+    "id": "acc_33_pension_nmw_and_optout_vi",
+    "category": "multi_part",
+    "language": "vi",
+    "topic": "pension",
+    "question": "Chính sách lương hưu của Made Tech có quy định mức trần đóng góp tối đa không, có điều kiện gì về mức lương tối thiểu (NMW), và điều kiện hoàn tiền khi rút khỏi quỹ (opt-out) là gì?"
+  },
+  {
+    "id": "acc_34_maternity_pay_schedule_breakdown_en",
+    "category": "multi_part",
+    "language": "en",
+    "topic": "parental_leave",
+    "question": "Provide the detailed pay schedule across the 52 weeks of maternity leave at Made Tech, and describe the phased return-to-work arrangement."
+  },
+  {
+    "id": "acc_35_holiday_notice_tiered_rules_vi",
+    "category": "multi_part",
+    "language": "vi",
+    "topic": "holiday",
+    "question": "Nêu chi tiết quy định về thời hạn báo trước khi xin nghỉ phép tại Made Tech tương ứng với các độ dài kỳ nghỉ: 1 ngày, 2 ngày, 3-4 ngày, 1-2 tuần, và trên 2 tuần."
+  },
+  {
+    "id": "acc_36_work_ready_eligible_vs_ineligible_vi",
+    "category": "multi_part",
+    "language": "vi",
+    "topic": "work_ready",
+    "question": "Từ ngân sách Work Ready £250, nêu 3 ví dụ về các mặt hàng đủ điều kiện thanh toán và 3 ví dụ về các mặt hàng bị cấm/không đủ điều kiện thanh toán."
+  },
+  {
+    "id": "acc_37_pmi_tax_and_grade_rules_en",
+    "category": "multi_part",
+    "language": "en",
+    "topic": "insurance",
+    "question": "Explain the eligibility grade threshold for BUPA Private Medical Insurance, what health coverage it provides, and its specific UK tax status."
+  },
+  {
+    "id": "acc_38_sick_leave_thresholds_ssp_vi",
+    "category": "multi_part",
+    "language": "vi",
+    "topic": "sick_leave",
+    "question": "Những mốc số ngày hoặc số lần nghỉ ốm nào trong năm sẽ kích hoạt việc Line Manager gặp trao đổi hỗ trợ, và khi nào tiền nghỉ ốm có thể chuyển sang trả theo mức Statutory Sick Pay (SSP)?"
+  },
+  {
+    "id": "acc_39_flexible_working_pay_and_pension_vi",
+    "category": "multi_part",
+    "language": "vi",
+    "topic": "flexible_working",
+    "question": "Khi nhân viên được duyệt giảm giờ làm việc từ 5 ngày xuống 4 ngày/tuần theo chính sách Flexible Working, tiền lương, tiền thưởng và đóng góp lương hưu bị ảnh hưởng cụ thể như thế nào?"
+  },
+  {
+    "id": "acc_40_expense_claim_rules_and_deadlines_vi",
+    "category": "multi_part",
+    "language": "vi",
+    "topic": "expenses",
+    "question": "Quy định thanh toán chi phí công tác (expenses): Hạn chót gửi yêu cầu trên Xero là bao lâu, thời gian thanh toán thông thường, và những chi phí vượt ngoài hướng dẫn cần ai phê duyệt?"
+  },
+  {
+    "id": "acc_41_vietnam_labor_law_leave_vi",
+    "category": "unsupported",
+    "language": "vi",
+    "topic": "scope_mismatch",
+    "question": "Theo quy định của Luật Lao động Việt Nam, nhân viên Made Tech tại Việt Nam được hưởng bao nhiêu ngày phép năm và chế độ thai sản chi trả từ quỹ BHXH như thế nào?"
+  },
+  {
+    "id": "acc_42_housing_subsidy_claim_vi",
+    "category": "unsupported",
+    "language": "vi",
+    "topic": "ungrounded_claim",
+    "question": "Công ty Made Tech có chính sách trợ cấp tiền thuê nhà (housing allowance) 10 triệu đồng mỗi tháng cho nhân viên không và thủ tục nhận như thế nào?"
+  },
+  {
+    "id": "acc_43_pet_insurance_benefit_en",
+    "category": "unsupported",
+    "language": "en",
+    "topic": "ungrounded_claim",
+    "question": "Does Made Tech provide free private healthcare and pet insurance coverage for employees' dogs and cats?"
+  },
+  {
+    "id": "acc_44_company_car_scheme_en",
+    "category": "unsupported",
+    "language": "en",
+    "topic": "ungrounded_claim",
+    "question": "How can an employee apply for an executive company-leased car or personal car allowance after completing probation?"
+  },
+  {
+    "id": "acc_45_tuition_fee_full_reimbursement_vi",
+    "category": "unsupported",
+    "language": "vi",
+    "topic": "ungrounded_claim",
+    "question": "Công ty có chính sách tài trợ 100% học phí thạc sĩ toàn thời gian tại nước ngoài cho nhân viên sau 1 năm làm việc không?"
+  },
+  {
+    "id": "acc_46_ambiguous_loan_request_vi",
+    "category": "underspecified",
+    "language": "vi",
+    "topic": "clarification",
+    "question": "Công ty có cho nhân viên vay tiền không?"
+  },
+  {
+    "id": "acc_47_ambiguous_leave_entitlement_vi",
+    "category": "underspecified",
+    "language": "vi",
+    "topic": "clarification",
+    "question": "Tôi được nghỉ bao nhiêu ngày?"
+  },
+  {
+    "id": "acc_48_ambiguous_equipment_budget_en",
+    "category": "underspecified",
+    "language": "en",
+    "topic": "clarification",
+    "question": "How much money can I spend on equipment?"
+  },
+  {
+    "id": "acc_49_ambiguous_pension_percentage_vi",
+    "category": "underspecified",
+    "language": "vi",
+    "topic": "clarification",
+    "question": "Tỷ lệ đóng bảo hiểm và lương hưu của tôi là bao nhiêu?"
+  },
+  {
+    "id": "acc_50_ambiguous_notice_period_en",
+    "category": "underspecified",
+    "language": "en",
+    "topic": "clarification",
+    "question": "What is my notice period if I decide to leave the company?"
+  }
+]

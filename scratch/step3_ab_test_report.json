@@ -1,0 +1,55 @@
+{
+  "fixture_scope": "hr-fixture-bfs-b32fc823",
+  "generation": "2ccdbf6cf6f54beb881d081a63ad6d65",
+  "query": "Employee Welfare Fund",
+  "proof_2": {
+    "passed": true,
+    "target_fact_id": "0a0b75769e9e749e6690cca3447e3d9c03318c60f27730ff6727603fb397614a",
+    "business_depth": 1,
+    "retrieval_path": "neo4j_bfs",
+    "score": 0.8628058433532715,
+    "pages_fetched": 4,
+    "total_facts_discovered": 12,
+    "total_facts_selected": 12,
+    "stop_reason": "query_budget"
+  },
+  "ab_comparison": {
+    "embedding_bfs": {
+      "found_target_fact": true,
+      "in_selected_facts": true,
+      "total_facts": 12,
+      "selected_facts_count": 12,
+      "stop_reason": "query_budget",
+      "queries_executed_count": 6,
+      "queries_breakdown": [
+        {"type": "index_search"},
+        {"type": "hydration"},
+        {"type": "batch_adjacency", "page": 1},
+        {"type": "batch_adjacency", "page": 2},
+        {"type": "batch_adjacency", "page": 3},
+        {"type": "batch_adjacency", "page": 4}
+      ],
+      "target_fact_path": "neo4j_bfs",
+      "target_fact_depth": 1
+    },
+    "embedding_only": {
+      "found_target_fact": false,
+      "in_selected_facts": false,
+      "total_facts": 1,
+      "selected_facts_count": 1,
+      "stop_reason": "embedding_only",
+      "queries_executed_count": 2,
+      "queries_breakdown": [
+        {"type": "index_search"},
+        {"type": "hydration"}
+      ],
+      "target_fact_path": null,
+      "target_fact_depth": null
+    }
+  },
+  "mandatory_outcomes": {
+    "outcome_1_bfs_found_target": "YES (Found on Page 2 at business_depth=1)",
+    "outcome_2_target_in_context": "YES (Admitted to selected_facts)",
+    "outcome_3_target_disappears_without_bfs": "YES (0 target facts in embedding_only)"
+  }
+}

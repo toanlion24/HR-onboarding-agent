@@ -1,0 +1,62 @@
+[
+  {
+    "review_id": "review-0001",
+    "case_id": "comparison_20261215_bp_screening_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0002",
+    "case_id": "comparison_20261215_bp_screening_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0003",
+    "case_id": "comparison_20261215_compressed_week_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0004",
+    "case_id": "comparison_20261215_password_biometrics_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0005",
+    "case_id": "comparison_20261215_compressed_week_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0006",
+    "case_id": "comparison_20261215_compressed_week_vi",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0007",
+    "case_id": "comparison_20261215_bp_screening_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0008",
+    "case_id": "comparison_20261215_compressed_week_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0009",
+    "case_id": "comparison_20261215_password_biometrics_vi",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0010",
+    "case_id": "comparison_20261215_password_biometrics_en",
+    "mode": "graphrag"
+  },
+  {
+    "review_id": "review-0011",
+    "case_id": "comparison_20261215_bp_screening_en",
+    "mode": "rag"
+  },
+  {
+    "review_id": "review-0012",
+    "case_id": "comparison_20261215_password_biometrics_vi",
+    "mode": "rag"
+  }
+]

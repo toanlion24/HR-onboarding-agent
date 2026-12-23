@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-10-25T18:16:20.860781+00:00",
+  "scope": "hr-test-experiment-1ee72d4f",
+  "checks": [
+    {
+      "id": "q1_vietnamese_generic_who",
+      "question": "Ai được vay vé đi lại?",
+      "target_benefit_specified": true,
+      "is_ambiguous": false,
+      "total_facts_retrieved": 2,
+      "season_ticket_facts_retrieved": 2,
+      "season_ticket_in_top15": true,
+      "season_ticket_triples": [
+        "(season ticket loan) -[HAS_LIMIT]-> (one month's net salary)",
+        "(season ticket loan) -[APPLIES_TO]-> (Employee)"
+      ],
+      "provenance_condition_in_evidence": true,
+      "provenance_condition_in_qualifiers": true,
+      "provenance_condition_in_chunk_context": true,
+      "provenance_condition_in_graph_context": true,
+      "condition_in_grounded_excerpt": true,
+      "condition_preserved": true,
+      "condition_status": "condition_preserved",
+      "grounded_excerpt_sample": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> we offer a season ticket loan up to the value of one month's net salary. [1]\n\n> On completion of the probation period, we offer a season ticket loan [2]",
+      "semantic_assessment": "Condition 'On completion of the probation period' strictly preserved and tied to Season Ticket Loan provenance via chunk_context, evidence, and qualifiers."
+    },
+    {
+      "id": "q2_vietnamese_ambiguous_on_probation",
+      "question": "Tôi đang thử việc, có được vay không?",
+      "target_benefit_specified": false,
+      "is_ambiguous": true,
+      "total_facts_retrieved": 15,
+      "season_ticket_facts_retrieved": 0,
+      "season_ticket_in_top15": false,
+      "season_ticket_triples": [],
+      "provenance_condition_in_evidence": false,
+      "provenance_condition_in_qualifiers": false,
+      "provenance_condition_in_chunk_context": false,
+      "provenance_condition_in_graph_context": false,
+      "condition_in_grounded_excerpt": false,
+      "condition_preserved": null,
+      "condition_status": "unverified_ambiguous_query",
+      "grounded_excerpt_sample": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> When someone joins Made Tech, they're \"on probation\" for three months. [1]\n\n> This guidance is written for line managers, but may be useful for people on probation too. [2]",
+      "semantic_assessment": "Ambiguous query lacking benefit name. Offline retrieval correctly does not assume Season Ticket Loan. Requires clarification flow with user before providing a loan policy answer."
+    },
+    {
+      "id": "q3_vietnamese_explicit_on_probation",
+      "question": "Tôi đang thử việc, có được vay vé đi lại theo Season Ticket Loan không?",
+      "target_benefit_specified": true,
+      "is_ambiguous": false,
+      "total_facts_retrieved": 15,
+      "season_ticket_facts_retrieved": 4,
+      "season_ticket_in_top15": true,
+      "season_ticket_triples": [
+        "(season ticket loan) -[APPLIES_TO]-> (Employee)",
+        "(season ticket loan) -[HAS_LIMIT]-> (one month's net salary)",
+        "(Employee) -[REQUIRES]-> (receipt for the season ticket)",
+        "(loan) -[HAS_DURATION]-> (every month)"
+      ],
+      "provenance_condition_in_evidence": true,
+      "provenance_condition_in_qualifiers": true,
+      "provenance_condition_in_chunk_context": true,
+      "provenance_condition_in_graph_context": true,
+      "condition_in_grounded_excerpt": true,
+      "condition_preserved": true,
+      "condition_status": "condition_preserved",
+      "grounded_excerpt_sample": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> On completion of the probation period, we offer a season ticket loan [1]\n\n> On completion of the probation period, we offer a season ticket loan up to the value of one month's n",
+      "semantic_assessment": "Condition 'On completion of the probation period' strictly preserved and tied to Season Ticket Loan provenance via chunk_context, evidence, and qualifiers."
+    },
+    {
+      "id": "q4_vietnamese_explicit_post_probation",
+      "question": "Tôi đã hoàn thành thử việc, điều kiện đăng ký Season Ticket Loan là gì?",
+      "target_benefit_specified": true,
+      "is_ambiguous": false,
+      "total_facts_retrieved": 15,
+      "season_ticket_facts_retrieved": 4,
+      "season_ticket_in_top15": true,
+      "season_ticket_triples": [
+        "(season ticket loan) -[APPLIES_TO]-> (Employee)",
+        "(season ticket loan) -[HAS_LIMIT]-> (one month's net salary)",
+        "(Employee) -[REQUIRES]-> (receipt for the season ticket)",
+        "(loan) -[REQUIRES]-> (deducted from your final salary payment)"
+      ],
+      "provenance_condition_in_evidence": true,
+      "provenance_condition_in_qualifiers": true,
+      "provenance_condition_in_chunk_context": true,
+      "provenance_condition_in_graph_context": true,
+      "condition_in_grounded_excerpt": true,
+      "condition_preserved": true,
+      "condition_status": "condition_preserved",
+      "grounded_excerpt_sample": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> On completion of the probation period, we offer a season ticket loan [1]\n\n> On completion of the probation period, we offer a season ticket loan up to the value of one month's n",
+      "semantic_assessment": "Condition 'On completion of the probation period' strictly preserved and tied to Season Ticket Loan provenance via chunk_context, evidence, and qualifiers."
+    },
+    {
+      "id": "q5_english_eligibility_conditions",
+      "question": "What are the eligibility conditions for the season ticket loan?",
+      "target_benefit_specified": true,
+      "is_ambiguous": false,
+      "total_facts_retrieved": 4,
+      "season_ticket_facts_retrieved": 4,
+      "season_ticket_in_top15": true,
+      "season_ticket_triples": [
+        "(season ticket loan) -[HAS_LIMIT]-> (one month's net salary)",
+        "(season ticket loan) -[APPLIES_TO]-> (Employee)",
+        "(Employee) -[REQUIRES]-> (receipt for the season ticket)",
+        "(loan) -[HAS_DURATION]-> (every month)"
+      ],
+      "provenance_condition_in_evidence": true,
+      "provenance_condition_in_qualifiers": true,
+      "provenance_condition_in_chunk_context": true,
+      "provenance_condition_in_graph_context": true,
+      "condition_in_grounded_excerpt": true,
+      "condition_preserved": true,
+      "condition_status": "condition_preserved",
+      "grounded_excerpt_sample": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> we offer a season ticket loan up to the value of one month's net salary. [1]\n\n> On completion of the probation period, we offer a season ticket loan [2]",
+      "semantic_assessment": "Condition 'On completion of the probation period' strictly preserved and tied to Season Ticket Loan provenance via chunk_context, evidence, and qualifiers."
+    }
+  ]
+}

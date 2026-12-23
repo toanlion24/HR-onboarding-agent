@@ -1,0 +1,4164 @@
+diff --git a/.env.example b/.env.example
+index 05bacfe..26d2ec1 100644
+--- a/.env.example
++++ b/.env.example
+@@ -1,19 +1,56 @@
+-# Gemini / OpenAI-compatible API
+-# You can set either GEMINI_API_KEY or LLM_API_KEY.
+-GEMINI_API_KEY=your-gemini-api-key
+-LLM_API_KEY=
++# Gemini primary; Groq fallback for interactive answers on quota/transient errors.
+ LLM_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai/
+-LLM_MODEL=gemini-2.5-flash
++GEMINI_API_KEY=replace-with-your-gemini-key
++LLM_MODEL=gemini-3.5-flash-lite
++LLM_FALLBACK_BASE_URL=https://api.groq.com/openai/v1
++LLM_FALLBACK_MODEL=openai/gpt-oss-120b
++GROQ_API_KEY=replace-with-your-groq-key
++# Alternatively set LLM_API_KEY / LLM_FALLBACK_API_KEY for custom providers.
++# Used for Gemini 3 on Google and GPT-OSS on Groq: low, medium, high.
++LLM_REASONING_EFFORT=low
++# Interactive chat: explicit retries, bounded queue and concurrent provider calls.
++LLM_REQUEST_TIMEOUT=60
++LLM_TOTAL_TIMEOUT=90
++LLM_QUEUE_TIMEOUT=3
++LLM_MAX_RETRIES=2
++LLM_MAX_CONCURRENCY=2
+ 
+-# Embeddings
+-EMBEDDING_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai/
+-EMBEDDING_MODEL=gemini-embedding-001
++
++# Multi-hop retrieval configuration
++MULTIHOP_ENABLED=false
++MULTIHOP_MAX_REQUIREMENTS=3
++MULTIHOP_MAX_EXPANSION_ROUNDS=1
++MULTIHOP_MAX_SEARCH_CALLS=4
++MULTIHOP_PER_QUERY_LIMIT=8
++MULTIHOP_CONTEXT_MAX_CHARS=20000
++
++# Graph BFS traversal (experimental retrieval feature flag, default disabled)
++GRAPH_BFS_ENABLED=false
++GRAPH_BFS_MAX_DEPTH=2
++GRAPH_BFS_MAX_SEEDS=8
++GRAPH_BFS_MAX_FRONTIER=12
++GRAPH_BFS_MAX_CANDIDATES_PER_ENTITY=20
++GRAPH_BFS_MAX_TOTAL_CANDIDATES=120
++GRAPH_BFS_MAX_ADJACENCY_CALLS=4
++GRAPH_BFS_MAX_ELAPSED_MS=1500
++
++# Semantic graph entry configuration (experimental, default disabled)
++SEMANTIC_GRAPH_ENTRY_ENABLED=false
++SEMANTIC_GRAPH_ENTRY_MODE=entity_fact
++GRAPH_EMBEDDING_MODEL=intfloat/multilingual-e5-base
++GRAPH_EMBEDDING_REVISION=d128750597153bb5987e10b1c3493a34e5a4502a
++GRAPH_SEMANTIC_INDEX_DIR=data/search_indexes
++GRAPH_SEMANTIC_CANDIDATE_LIMIT=20
++GRAPH_SEMANTIC_SCORE_THRESHOLD=0.70
++GRAPH_SEMANTIC_AMBIGUITY_MARGIN=0.03
+ 
+ # Local app
+ APP_HOST=0.0.0.0
+ APP_PORT=8060
+ DATA_DIR=/app/data
+ DOCUMENTS_DIR=/app/data/documents
+-INDEX_DB=/app/data/hr_agent.sqlite3
+-TOP_K=5
+-MIN_RELEVANCE_SCORE=0.2
++NEO4J_URI=bolt://127.0.0.1:7688
++NEO4J_USER=neo4j
++NEO4J_PASSWORD=change-me
++NEO4J_DATABASE=neo4j
++NEO4J_SCOPE=hr-onboarding-agent
+diff --git a/.gitignore b/.gitignore
+index 182ec17..b7f7c26 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -6,5 +6,15 @@ __pycache__/
+ venv/
+ data/hr_agent.sqlite3
+ data/*.sqlite3
++data/backups/
++data/graph_optimization/*.sqlite3
+ data/uploads/
+ 
++
++.test-deps/
++.graph-test-deps/
++data/graph_ingest_cache/
++data/graph_ingest_result.json
++data/graph_ingest.log
++data/localization_vi/
++data/localization_*.log
+diff --git a/Dockerfile b/Dockerfile
+index b1837c3..d17fd60 100644
+--- a/Dockerfile
++++ b/Dockerfile
+@@ -10,6 +10,8 @@ COPY requirements.txt .
+ RUN pip install --no-cache-dir -r requirements.txt
+ 
+ COPY app ./app
++COPY scripts ./scripts
++COPY tests/fixtures ./tests/fixtures
+ COPY data/documents ./data/documents
+ 
+ EXPOSE 8060
+diff --git a/README.md b/README.md
+index cffa9b9..f3d2fb7 100644
+--- a/README.md
++++ b/README.md
+@@ -1,129 +1,106 @@
+-# HR Vector RAG Assistant
+-
+-Demo này chọn hướng **Vector Retrieval** cho bài toán HR onboarding và tra cứu chính sách nội bộ.
+-
+-Luồng chính:
+-
+-```text
+-PDF / CSV / Excel / Markdown
+--> extract text
+--> chunk + citation
+--> embedding
+--> SQLite vector index
+--> semantic search
+--> LLM answer with sources
+-```
+-
+-## Chức Năng
+-
+-- Chat với HR assistant bằng tiếng Việt.
+-- Tra cứu tài liệu nội bộ bằng Vector RAG.
+-- Upload file `.md`, `.markdown`, `.txt`, `.pdf`, `.csv`, `.xlsx`, `.xls`.
+-- Re-index knowledge base khi tài liệu thay đổi.
+-- Lưu chunk, embedding, metadata và citation trong SQLite.
+-- Chỉ search trên tài liệu có `status = approved`.
+-- Trả nguồn rõ hơn theo file, section/page/row, version và score.
+-- Chạy gọn bằng Docker ở `http://127.0.0.1:8060`.
+-
+-## Cấu Trúc
+-
+-```text
+-app/
+-  main.py          FastAPI endpoints
+-  rag.py           Vector Retrieval: ingest, chunk, embed, search, answer
+-  static/          chat UI
+-data/
+-  documents/       tài liệu HR nguồn
+-  documents/metadata.json
+-                   metadata quản lý tài liệu
+-  hr_agent.sqlite3 SQLite vector index
+-```
+-
+-## Data Và Metadata
+-
+-Data chính vẫn là các file tài liệu:
+-
+-```text
+-data/documents/hr_onboarding_sample.md
+-data/documents/hr_leave_policy_sample.csv
+-data/documents/hr_remote_policy_sample.pdf
+-data/documents/hr_training_matrix_sample.xlsx
+-```
+-
+-`metadata.json` chỉ bổ sung thông tin quản trị:
+-
+-```json
+-{
+-  "hr_onboarding_sample.md": {
+-    "department": "HR",
+-    "effective_from": "2026-08-01",
+-    "version": "1.0",
+-    "approved_by": "HR Manager",
+-    "status": "approved"
+-  }
+-}
+-```
+-
+-## Citation
+-
+-Khi ingest, hệ thống lưu citation theo từng loại file:
+-
+-```text
+-Markdown/Text -> section heading
+-PDF           -> page number
+-CSV           -> row number
+-Excel         -> sheet name + row number
+-```
+-
+-Ví dụ source trả về từ API:
+-
+-```json
+-{
+-  "source": "hr_leave_policy_sample.csv",
+-  "title": "Hr Leave Policy Sample",
+-  "citation": "row 1",
+-  "version": "1.0",
+-  "score": 0.8421
+-}
+-```
+-
+-## Chạy Local Bằng Docker
+-
+-```powershell
+-copy .env.example .env
+-# điền GEMINI_API_KEY trong .env
+-docker compose up -d --build
++# HR Graph Assistant — Neo4j primary
++
++Tài liệu → chunks → facts có evidence → **Neo4j** → truy vấn Cypher và xếp hạng
++evidence → LLM trả lời kèm citation. Neo4j lưu cả nội dung chunk, alias và
++metadata. Ứng dụng không mở SQLite và không fallback sang graph khác.
++Ranking lexical chạy bằng Python; chưa có suy luận multi-hop theo nghiệp vụ.
++
++Corpus hiện tại: **173 tài liệu tiếng Anh gốc Made Tech Handbook**. Đã phục hồi
++nguyên trạng graph trước khi Việt hóa: 1.532 chunk, 6.431 entity, 6.728 fact.
++Bản tiếng Việt và các annotation chính sách Việt Nam đã được bỏ khỏi dữ liệu
++hoạt động; không tự gắn annotation Việt Nam khi ingest. Chatbot vẫn có thể trả
++lời bằng tiếng Việt, sử dụng tài liệu nguồn tiếng Anh.
++
++Xem [hồ sơ phục hồi](data/graph_optimization/english_restoration_20261025/report.md)
++và [trạng thái phục hồi JSON](data/english_restoration.json). Các báo cáo Việt hóa,
++bộ 200 câu tiếng Việt và review 50 câu cũ là lịch sử của corpus đã ngừng sử dụng;
++không dùng điểm đó để kết luận chất lượng graph tiếng Anh đang hoạt động.
++Kiểm tra retrieval với bộ nguồn tiếng Anh trong `graph_retrieval_gold.json` và
++`graph_retrieval_holdout.json`; kết quả nằm trong hồ sơ phục hồi.
++
++## Chạy
++
++1. Cấu hình `.env` theo `.env.example` với kết nối LLM và Neo4j.
++2. Chạy `docker compose up -d --build` nếu graph primary đã được khởi tạo.
++3. Mở http://localhost:8060. Neo4j Browser: http://localhost:7475.
++
++Với cài đặt mới chưa có graph:
++
++```sh
++docker compose up -d neo4j
++docker compose build hr-agent
++docker compose run --rm --no-deps hr-agent python -m scripts.reindex_graph
++docker compose up -d hr-agent
+ ```
+ 
+-Mở app:
+-
+-```text
+-http://127.0.0.1:8060
++API chỉ khởi động khi graph schema v3 sẵn sàng. Graph local đã phục hồi corpus
++tiếng Anh; không cần re-index lại chỉ để khởi động ứng dụng.
++
++## API và giao dịch
++
++- `/api/health`: `graph_store=neo4j`, `neo4j_role=primary` và revision.
++- `/api/graph/search?q=...`: retrieval không gọi model.
++- `/api/graph/nodes`: lọc/paginate Entity theo label/tag.
++- `/api/stats`: thống kê trực tiếp Neo4j.
++- `/api/chat`: evidence Neo4j → LLM; không có context thì từ chối.
++- `/api/ingest`, `/api/upload`: chuẩn bị/xác thực trước khi xuất bản.
++
++Một giao dịch Neo4j xuất bản toàn bộ batch. Extraction/ghi lỗi thì rollback;
++writer chuẩn bị trên generation cũ trả 409. `reset=true` thay toàn bộ scope,
++bao gồm nguồn bị gỡ; `reset=false` thay nguồn trong batch, giữ nguồn khác.
++Các scope khác không bị xóa. Ingest hiện vẫn chuẩn bị cả folder tài liệu.
++
++Alias lưu trong Neo4j. Approval/version ở Document/Chunk/Fact, metadata intrinsic
++ở Entity. Cache chỉ giữ catalog alias, được làm mới theo GraphState generation.
++Thao tác qua API/scripts để generation được cập nhật; ad-hoc Cypher phải tuân thủ
++cùng cơ chế, tránh catalog cũ.
++
++Neo4j mất kết nối trả 503. LLM timeout trả 504; retry có giới hạn. Cấu hình
++timeout/retry nằm trong `.env.example`.
++
++Chat ưu tiên Gemini, chuyển sang Groq khi gặp giới hạn quota, timeout hoặc lỗi
++tạm thời. Cấu hình `GEMINI_API_KEY`, `GROQ_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL`
++và cặp `LLM_FALLBACK_BASE_URL`/`LLM_FALLBACK_MODEL` theo `.env.example`.
++Mỗi lượt chat có chung ngân sách thời gian và một slot concurrency cho cả hai API.
++API đang lỗi được tạm bỏ qua theo cooldown; hết cooldown sẽ ưu tiên Gemini lại.
++Lỗi khóa/cấu hình trả về rõ ràng để sửa. Response ghi `provider`, `model`,
++`fallback_used`, `provider_errors`; cả hai API lỗi thì trả lỗi có `Retry-After`.
++Cooldown lưu trong tiến trình, được đặt lại khi restart. Ingest/extraction vẫn dùng
++API chính; cơ chế chuyển API này áp dụng cho câu trả lời chat.
++Kiểm thử Gemini/Groq nằm trong `tests/test_llm_gateway.py`.
++
++## Bảo trì và đánh giá
++
++Chạy trong container, ví dụ `docker compose exec hr-agent python -m scripts.backup_graph`:
++
++```sh
++python -m scripts.backup_graph
++python -m scripts.update_node_metadata
++python -m scripts.update_node_metadata --apply
++python -m scripts.update_graph_aliases --apply
++python -m scripts.reindex_graph
++python -m scripts.evaluate_neo4j
++python -m scripts.evaluate_graph_answers
+ ```
+ 
+-## API Nhanh
+-
+-```text
+-GET  /api/health
+-GET  /api/stats
+-POST /api/ingest
+-POST /api/upload
+-POST /api/chat
+-```
++Metadata/alias xem trước theo mặc định, có backup trước khi apply. Re-index có
++checkpoint. `evaluate_neo4j` đo retrieval production, ghi
++`data/graph_optimization/neo4j_primary_evaluation.md/json`.
++`evaluate_graph_answers` chỉ thu câu trả lời để Codex chấm, không tự gọi Gemini
++judge. Điểm trước migration được giữ làm lịch sử, không gán sang runtime mới.
+ 
+-Ví dụ chat:
++Kiểm thử: `python -m unittest discover -s tests -q`. Đặt `RUN_NEO4J_TESTS=1`
++để chạy kiểm thử Neo4j thật; tests chỉ ghi các scope `hr-test-*`.
++Tests hiện hành kiểm tra transaction/version/metadata/retrieval/error của Neo4j.
+ 
+-```powershell
+-$body = @{ message = "Nhân viên mới ngày đầu cần làm gì?" } | ConvertTo-Json
+-Invoke-WebRequest -UseBasicParsing http://127.0.0.1:8060/api/chat -Method POST -ContentType "application/json" -Body $body
+-```
++Importer SQLite một lần và công cụ Việt hóa đã được bỏ khỏi cây mã đang dùng.
++Phục hồi hiện dùng snapshot Neo4j qua `scripts.restore_english_corpus`; các backup
++nguồn/graph cần thiết vẫn được giữ. Mã cũ và báo cáo lịch sử được lưu trong
++`data/backups`, không tham gia runtime hoặc bộ kiểm thử hiện hành.
++Chi tiết hiện tại: [Neo4j primary](docs/graph-phase-one.md).
+ 
+-## Cách Trình Bày Với Thầy
+-
+-Project này không triển khai cả Graph Retrieval và Rule Engine. Demo chọn một hướng:
+-
+-```text
+-Vector Retrieval
+-```
++Xem [mục lục đánh giá và review](data/graph_optimization/report.md).
+ 
+-SQLite đang đóng vai trò vector store đơn giản cho demo: lưu embedding dạng JSON và tính cosine similarity khi search.
++Đã [dọn công cụ và dữ liệu thử nghiệm ngừng sử dụng](data/graph_optimization/cleanup_20261025/report.md).
++Cây mã hiện giữ các công cụ Neo4j/đánh giá/phục hồi tiếng Anh; báo cáo cũ và bản
++lưu mã đã gỡ nằm trong `data/backups`. Bộ kiểm thử hiện hành gồm 75 test.
+diff --git a/app/config.py b/app/config.py
+index f4d5a81..6255bea 100644
+--- a/app/config.py
++++ b/app/config.py
+@@ -11,31 +11,138 @@ class Settings:
+     api_key: str
+     llm_base_url: str
+     llm_model: str
+-    embedding_base_url: str
+-    embedding_model: str
++    llm_reasoning_effort: str
+     data_dir: Path
+     documents_dir: Path
+-    index_db: Path
+-    top_k: int
+-    min_relevance_score: float
++    neo4j_uri: str
++    neo4j_user: str
++    neo4j_password: str
++    neo4j_database: str
++    multihop_enabled: bool
++    multihop_max_requirements: int
++    multihop_max_expansion_rounds: int
++    multihop_max_search_calls: int
++    multihop_per_query_limit: int
++    multihop_context_max_chars: int
++    graph_bfs_enabled: bool
++    bfs_max_business_depth: int
++    bfs_max_seed_entities: int
++    bfs_max_frontier_entities: int
++    bfs_max_candidates_per_entity: int
++    bfs_max_total_candidates: int
++    bfs_max_adjacency_calls: int
++    bfs_max_elapsed_ms: int
++    semantic_entry_enabled: bool
++    semantic_entry_mode: str
++    graph_embedding_model: str
++    graph_embedding_revision: str
++    graph_semantic_index_dir: Path
++    graph_semantic_candidate_limit: int
++    graph_semantic_score_threshold: float
++    graph_semantic_ambiguity_margin: float
+ 
+     def __init__(self) -> None:
+-        self.api_key = os.getenv("GEMINI_API_KEY") or os.getenv("LLM_API_KEY") or ""
++        self.api_key = os.getenv("LLM_API_KEY") or os.getenv("GEMINI_API_KEY") or "local"
+         self.llm_base_url = os.getenv(
+-            "LLM_BASE_URL", "https://generativelanguage.googleapis.com/v1beta/openai/"
++            "LLM_BASE_URL", "http://127.0.0.1:8000/v1"
+         )
+-        self.llm_model = os.getenv("LLM_MODEL", "gemini-2.5-flash")
+-        self.embedding_base_url = os.getenv("EMBEDDING_BASE_URL", self.llm_base_url)
+-        self.embedding_model = os.getenv("EMBEDDING_MODEL", "gemini-embedding-001")
+-        self.data_dir = Path(os.getenv("DATA_DIR", "data"))
+-        self.documents_dir = Path(os.getenv("DOCUMENTS_DIR", str(self.data_dir / "documents")))
+-        self.index_db = Path(os.getenv("INDEX_DB", str(self.data_dir / "hr_agent.sqlite3")))
+-        self.top_k = int(os.getenv("TOP_K", "5"))
+-        self.min_relevance_score = float(os.getenv("MIN_RELEVANCE_SCORE", "0.2"))
+-
+-    def validate(self) -> None:
+-        if not self.api_key:
+-            raise RuntimeError("Missing GEMINI_API_KEY or LLM_API_KEY")
++        self.llm_model = os.getenv("LLM_MODEL", "hr-qwen3-4b")
++        if "generativelanguage.googleapis.com" in self.llm_base_url:
++            self.api_key = os.getenv("GEMINI_API_KEY") or self.api_key
++        self.llm_fallback_base_url = os.getenv("LLM_FALLBACK_BASE_URL", "").strip()
++        self.llm_fallback_model = os.getenv("LLM_FALLBACK_MODEL", "").strip()
++        self.llm_fallback_api_key = os.getenv("LLM_FALLBACK_API_KEY", "").strip()
++        if "api.groq.com" in self.llm_fallback_base_url:
++            self.llm_fallback_api_key = self.llm_fallback_api_key or os.getenv("GROQ_API_KEY", "")
++        if any((self.llm_fallback_base_url, self.llm_fallback_model, self.llm_fallback_api_key)) and not all(
++                (self.llm_fallback_base_url, self.llm_fallback_model, self.llm_fallback_api_key)):
++            raise ValueError("Fallback requires base URL, model and API key")
++        self.llm_reasoning_effort = os.getenv("LLM_REASONING_EFFORT", "low")
++        if self.llm_reasoning_effort not in {"low", "medium", "high"}:
++            raise ValueError("LLM_REASONING_EFFORT must be low, medium or high")
++        self.llm_request_timeout = float(os.getenv("LLM_REQUEST_TIMEOUT", "20"))
++        self.llm_total_timeout = float(os.getenv("LLM_TOTAL_TIMEOUT", "60"))
++        self.llm_queue_timeout = float(os.getenv("LLM_QUEUE_TIMEOUT", "3"))
++        self.llm_max_retries = int(os.getenv("LLM_MAX_RETRIES", "2"))
++        self.llm_max_concurrency = int(os.getenv("LLM_MAX_CONCURRENCY", "2"))
++        if (not 1 <= self.llm_request_timeout <= 120 or not 1 <= self.llm_total_timeout <= 180
++                or not 0 <= self.llm_queue_timeout <= 10 or not 0 <= self.llm_max_retries <= 3
++                or not 1 <= self.llm_max_concurrency <= 8):
++            raise ValueError("Invalid LLM timeout, retry or concurrency limits")
+ 
++        self.multihop_enabled = os.getenv("MULTIHOP_ENABLED", "false").lower() in ("true", "1", "yes")
++        self.multihop_max_requirements = int(os.getenv("MULTIHOP_MAX_REQUIREMENTS", "3"))
++        self.multihop_max_expansion_rounds = int(os.getenv("MULTIHOP_MAX_EXPANSION_ROUNDS", "1"))
++        self.multihop_max_search_calls = int(os.getenv("MULTIHOP_MAX_SEARCH_CALLS", "4"))
++        self.multihop_per_query_limit = int(os.getenv("MULTIHOP_PER_QUERY_LIMIT", "8"))
++        self.multihop_context_max_chars = int(os.getenv("MULTIHOP_CONTEXT_MAX_CHARS", "20000"))
++        if (not 1 <= self.multihop_max_requirements <= 5
++                or not 0 <= self.multihop_max_expansion_rounds <= 2
++                or not 1 <= self.multihop_max_search_calls <= 10
++                or not 1 <= self.multihop_per_query_limit <= 30
++                or not 1000 <= self.multihop_context_max_chars <= 50000):
++            raise ValueError("Invalid multihop limits configuration")
++
++        self.graph_bfs_enabled = os.getenv("GRAPH_BFS_ENABLED", "false").lower() in ("true", "1", "yes")
++        self.bfs_max_business_depth = int(os.getenv("GRAPH_BFS_MAX_DEPTH", "2"))
++        self.bfs_max_seed_entities = int(os.getenv("GRAPH_BFS_MAX_SEEDS", "8"))
++        self.bfs_max_frontier_entities = int(os.getenv("GRAPH_BFS_MAX_FRONTIER", "12"))
++        self.bfs_max_candidates_per_entity = int(os.getenv("GRAPH_BFS_MAX_CANDIDATES_PER_ENTITY", "20"))
++        self.bfs_max_total_candidates = int(os.getenv("GRAPH_BFS_MAX_TOTAL_CANDIDATES", "120"))
++        self.bfs_max_adjacency_calls = int(os.getenv("GRAPH_BFS_MAX_ADJACENCY_CALLS", "4"))
++        self.bfs_max_elapsed_ms = int(os.getenv("GRAPH_BFS_MAX_ELAPSED_MS", "1500"))
++        if (not 1 <= self.bfs_max_business_depth <= 3
++                or not 1 <= self.bfs_max_seed_entities <= 15
++                or not 1 <= self.bfs_max_frontier_entities <= 30
++                or not 1 <= self.bfs_max_candidates_per_entity <= 50
++                or not 10 <= self.bfs_max_total_candidates <= 300
++                or not 1 <= self.bfs_max_adjacency_calls <= 10
++                or not 100 <= self.bfs_max_elapsed_ms <= 10000):
++            raise ValueError("Invalid graph BFS limits configuration")
++
++        self.semantic_entry_enabled = os.getenv("SEMANTIC_GRAPH_ENTRY_ENABLED", "false").lower() in ("true", "1", "yes")
++        self.semantic_entry_mode = os.getenv("SEMANTIC_GRAPH_ENTRY_MODE", "entity_fact").strip().lower()
++        if self.semantic_entry_mode not in {"entity", "entity_fact", "fact"}:
++            raise ValueError("SEMANTIC_GRAPH_ENTRY_MODE must be entity, fact, or entity_fact")
++        self.graph_embedding_model = os.getenv("GRAPH_EMBEDDING_MODEL", "intfloat/multilingual-e5-base").strip()
++        self.graph_embedding_revision = os.getenv(
++            "GRAPH_EMBEDDING_REVISION", "d128750597153bb5987e10b1c3493a34e5a4502a"
++        ).strip()
++        self.graph_semantic_candidate_limit = int(os.getenv("GRAPH_SEMANTIC_CANDIDATE_LIMIT", "20"))
++        if not 1 <= self.graph_semantic_candidate_limit <= 100:
++            raise ValueError("GRAPH_SEMANTIC_CANDIDATE_LIMIT must be between 1 and 100")
++        self.graph_semantic_score_threshold = float(os.getenv("GRAPH_SEMANTIC_SCORE_THRESHOLD", "0.70"))
++        if not 0.0 <= self.graph_semantic_score_threshold <= 1.0:
++            raise ValueError("GRAPH_SEMANTIC_SCORE_THRESHOLD must be between 0.0 and 1.0")
++        self.graph_semantic_ambiguity_margin = float(os.getenv("GRAPH_SEMANTIC_AMBIGUITY_MARGIN", "0.03"))
++        if not 0.0 <= self.graph_semantic_ambiguity_margin <= 0.5:
++            raise ValueError("GRAPH_SEMANTIC_AMBIGUITY_MARGIN must be between 0.0 and 0.5")
++
++        base_dir = Path(__file__).resolve().parent.parent
++        data_dir_env = os.getenv("DATA_DIR", "data")
++        data_path = Path(data_dir_env)
++        if data_dir_env.startswith("/app") or not data_path.exists():
++            data_path = base_dir / "data"
++        self.data_dir = data_path
++
++        index_dir_env = os.getenv("GRAPH_SEMANTIC_INDEX_DIR")
++        if index_dir_env and not index_dir_env.startswith("/app") and Path(index_dir_env).exists():
++            self.graph_semantic_index_dir = Path(index_dir_env)
++        else:
++            self.graph_semantic_index_dir = self.data_dir / "search_indexes"
++
++        docs_dir_env = os.getenv("DOCUMENTS_DIR")
++        if docs_dir_env and not docs_dir_env.startswith("/app") and Path(docs_dir_env).exists():
++            self.documents_dir = Path(docs_dir_env)
++        else:
++            self.documents_dir = self.data_dir / "documents"
++
++        self.neo4j_scope = os.getenv("NEO4J_SCOPE", "hr-onboarding-agent")
++        if not self.neo4j_scope or len(self.neo4j_scope)>100 or any(not(c.isalnum() or c in '-_') for c in self.neo4j_scope):
++            raise ValueError("NEO4J_SCOPE must contain 1–100 letters, digits, hyphens or underscores")
++        self.neo4j_uri = os.getenv("NEO4J_URI", "bolt://127.0.0.1:7687")
++        self.neo4j_user = os.getenv("NEO4J_USER", "neo4j")
++        self.neo4j_password = os.getenv("NEO4J_PASSWORD", "hr_agent_neo4j_2026")
++        self.neo4j_database = os.getenv("NEO4J_DATABASE", "neo4j")
+ 
+ settings = Settings()
+diff --git a/app/main.py b/app/main.py
+index 068cb17..bce11bb 100644
+--- a/app/main.py
++++ b/app/main.py
+@@ -1,68 +1,234 @@
+ from pathlib import Path
+-
+-from fastapi import FastAPI, File, HTTPException, UploadFile
+-from fastapi.responses import FileResponse
++from functools import lru_cache
++from contextlib import asynccontextmanager
++from dataclasses import asdict
++from time import perf_counter
++import logging
++from uuid import uuid4
++from typing import Literal
++from hashlib import sha256
++
++from fastapi import FastAPI, File, HTTPException, Query, UploadFile
++from fastapi.responses import FileResponse, JSONResponse, HTMLResponse
+ from fastapi.staticfiles import StaticFiles
+-from pydantic import BaseModel, Field
++from pydantic import BaseModel, ConfigDict, Field
+ 
+ from .rag import HRKnowledgeBase
++from .rag.llm_gateway import LLMUnavailable
++from .rag.neo4j_store import Neo4jStore, GraphUnavailable, GraphConflict
++from .rag.retrievers import GraphExtractionError
++from .rag.jobs import MaintenanceBusy
++
++logger = logging.getLogger(__name__)
++
++
++@asynccontextmanager
++async def lifespan(app):
++    instance = kb()
++    from .rag.graph_search import GraphSearch
++    try:
++        Neo4jStore.state()
++        from .rag.ingestion import recover_uploads
++        from .rag.jobs import interrupt_old_jobs
++        recover_uploads()
++        interrupt_old_jobs()
++        GraphSearch.search('pension',limit=1)
++        yield
++    finally:
++        from starlette.concurrency import run_in_threadpool
++        from .rag.jobs import shutdown_jobs
++        await run_in_threadpool(shutdown_jobs)
++        instance.client.close()
++        if instance.fallback_client:instance.fallback_client.close()
++        GraphSearch.clear()
++        Neo4jStore.close()
++        kb.cache_clear()
++
++
++app = FastAPI(title="HR Graph Assistant", version="0.4.0", lifespan=lifespan)
++class RevalidatedStaticFiles(StaticFiles):
++    async def get_response(self, path, scope):
++        response = await super().get_response(path, scope)
++        response.headers['Cache-Control'] = 'no-cache, must-revalidate'
++        return response
++
++
++app.mount("/static", RevalidatedStaticFiles(directory=Path(__file__).parent / "static"), name="static")
++
++
++@app.exception_handler(MaintenanceBusy)
++async def maintenance_busy(request, exc):
++    return JSONResponse(status_code=503,content={'detail':'Maintenance queue is full','code':'maintenance_busy'},headers={'Retry-After':'3'})
++
++
++@app.exception_handler(GraphUnavailable)
++async def graph_unavailable(request, exc):
++    return JSONResponse(status_code=503,content={'detail':str(exc),'code':'graph_unavailable'},headers={'Retry-After':'3'})
++
++
++@app.exception_handler(GraphConflict)
++async def graph_conflict(request, exc):
++    return JSONResponse(status_code=409,content={'detail':str(exc),'code':'graph_conflict'})
++
+ 
++@app.exception_handler(GraphExtractionError)
++async def extraction_failed(request, exc):
++    return JSONResponse(status_code=502,content={'detail':'Trích xuất facts thất bại. Graph hiện tại được giữ nguyên.','code':'extraction_failed'})
+ 
+-app = FastAPI(title="HR Vector RAG Assistant", version="0.2.0")
+-app.mount("/static", StaticFiles(directory=Path(__file__).parent / "static"), name="static")
++
++class ChatTurn(BaseModel):
++    model_config = ConfigDict(extra="forbid")
++    role: Literal['user', 'assistant']
++    content: str = Field(..., min_length=1, max_length=2000)
+ 
+ 
+ class ChatRequest(BaseModel):
+-    message: str = Field(..., min_length=1)
++    model_config = ConfigDict(extra="forbid")
++
++    message: str = Field(..., min_length=1, max_length=4000)
++    history: list[ChatTurn] = Field(default_factory=list, max_length=8)
++
++
++class ApprovalRequest(BaseModel):
++    model_config=ConfigDict(extra='forbid')
++    approved_by: str=Field(...,min_length=3,max_length=200)
++    organization: str=Field('',max_length=200)
++    country: str=Field('',max_length=2,pattern=r'^(?:[A-Za-z]{2})?$')
++    language: str=Field('',max_length=10)
+ 
+ 
+ class IngestRequest(BaseModel):
+     reset: bool = True
+ 
+ 
++@lru_cache(maxsize=1)
+ def kb() -> HRKnowledgeBase:
+     return HRKnowledgeBase()
+ 
+ 
+ @app.get("/")
+ async def index():
+-    return FileResponse(Path(__file__).parent / "static" / "index.html")
++    static = Path(__file__).parent / 'static'
++    version = sha256((static / 'app.js').read_bytes()).hexdigest()[:12]
++    html = (static / 'index.html').read_text(encoding='utf-8').replace(
++        '/static/app.js', '/static/app.js?v=' + version)
++    return HTMLResponse(html, headers={'Cache-Control': 'no-store'})
+ 
+ 
+ @app.get("/api/health")
+-async def health():
++def health():
+     return kb().health()
+ 
+ 
+ @app.get("/api/stats")
+-async def stats():
++def stats():
+     return kb().stats()
+ 
+ 
+ @app.post("/api/ingest")
+-async def ingest(request: IngestRequest):
++def ingest(request: IngestRequest):
++    from .rag.jobs import submit
+     try:
+-        return kb().ingest(reset=request.reset)
++        instance=kb()
++        return JSONResponse(status_code=202,content=submit('ingest',lambda:instance.ingest(reset=request.reset)))
++    except (GraphUnavailable,GraphConflict,GraphExtractionError,MaintenanceBusy):
++        raise
+     except Exception as exc:
+         raise HTTPException(status_code=500, detail=str(exc)) from exc
+ 
+ 
++@app.get("/api/graph/nodes")
++def graph_nodes(limit: int = Query(50, ge=1, le=200), offset: int = Query(0, ge=0),
++                label: str | None = None, tag: str | None = None):
++    return kb().list_nodes(limit=limit, offset=offset, label=label, tag=tag)
++
++
+ @app.post("/api/chat")
+-async def chat(request: ChatRequest):
++def chat(request: ChatRequest):
+     try:
++        if request.history:
++            return kb().answer(request.message, history=[turn.model_dump() for turn in request.history])
+         return kb().answer(request.message)
++    except (GraphUnavailable,GraphConflict):
++        raise
++    except LLMUnavailable as exc:
++        return JSONResponse(status_code=exc.status, content={
++            "detail": str(exc), "code": exc.code, "request_id": exc.request_id,
++            "attempts": exc.attempts, "provider_status": exc.provider_status,
++            "provider_errors": exc.provider_errors,
++        }, headers={"Retry-After": str(exc.retry_after)} if exc.status == 503 else None)
+     except Exception as exc:
+-        raise HTTPException(status_code=500, detail=str(exc)) from exc
++        request_id = uuid4().hex
++        logger.error("chat_internal_error request_id=%s error_type=%s", request_id, type(exc).__name__)
++        return JSONResponse(status_code=500, content={"detail": "Không xử lý được yêu cầu. Vui lòng liên hệ quản trị viên.",
++                                                     "code": "internal_error", "request_id": request_id})
++
++
++@app.get("/api/graph/search")
++def graph_search(q: str = Query(..., min_length=1, max_length=4000), limit: int = Query(15, ge=1, le=50)):
++    started = perf_counter()
++    facts = kb().search_graph(q, limit=limit)
++    return {"strategy": "graph", "facts": [asdict(f) for f in facts],
++            "execution_ms": round((perf_counter() - started) * 1000, 2)}
+ 
+ 
+ @app.post("/api/upload")
+ async def upload(file: UploadFile = File(...)):
++    from .rag.jobs import submit
++    from .rag.ingestion import stage_upload
+     try:
+-        content = await file.read()
+-        path = kb().save_upload(file.filename, content)
+-        result = kb().ingest(reset=True)
+-        return {"saved": str(path), "ingest": result}
++        content = await file.read(20*1024*1024+1)
++        if len(content)>20*1024*1024:raise ValueError('File exceeds 20 MB')
++        name=file.filename
++        return JSONResponse(status_code=202,content=submit('upload',lambda:stage_upload(name,content)))
++    except (GraphUnavailable,GraphConflict,GraphExtractionError,MaintenanceBusy):
++        raise
+     except ValueError as exc:
+         raise HTTPException(status_code=400, detail=str(exc)) from exc
+     except Exception as exc:
+         raise HTTPException(status_code=500, detail=str(exc)) from exc
++
++
++@app.get('/api/jobs/{identity}')
++def job_status(identity: str):
++    from .rag.jobs import get_job
++    try:return get_job(identity)
++    except KeyError:raise HTTPException(status_code=404,detail='Unknown job')
++
++
++@app.post('/api/jobs/{identity}/approve')
++def approve_job(identity: str, request: ApprovalRequest):
++    from .rag.jobs import get_job,submit
++    from .rag.ingestion import approve_upload
++    try:
++        job=get_job(identity)
++        if job['status']!='awaiting_approval':raise HTTPException(status_code=409,detail='Upload is not awaiting approval')
++        instance=kb();package=job['result']['package']
++        # A separate queued job performs extraction/publication. The reviewer is
++        # declared by the local operator, not an authenticated corporate identity.
++        def commit():
++            from .rag.ingestion import write_json
++            from .config import settings
++            current=get_job(identity)
++            if current['status']!='awaiting_approval':raise ValueError('Already approved')
++            result=approve_upload(instance,package,request.approved_by,request.organization,request.country,request.language)
++            write_json(settings.data_dir/'jobs'/(identity+'.json'),{**current,'status':'succeeded','result':result})
++            return result
++        return JSONResponse(status_code=202,content=submit('approve_upload',commit))
++    except KeyError:raise HTTPException(status_code=404,detail='Unknown job')
++
++
++@app.get('/api/jobs/{identity}/source')
++def staged_source(identity: str):
++    import json
++    from .rag.jobs import get_job
++    from .config import settings
++    try:
++        job=get_job(identity)
++        if job['status']!='awaiting_approval':raise HTTPException(status_code=409,detail='No pending source')
++        package=Path(job['result']['package']).resolve()
++        if not package.is_relative_to((settings.data_dir/'pending_uploads').resolve()):raise HTTPException(status_code=400,detail='Invalid package')
++        value=json.loads(package.read_text(encoding='utf-8'));source=Path(value['path']).resolve()
++        if source.parent!=package.parent:raise HTTPException(status_code=400,detail='Invalid source')
++        return FileResponse(source,filename=value['source'])
++    except KeyError:raise HTTPException(status_code=404,detail='Unknown job')
+diff --git a/app/rag.py b/app/rag.py
+deleted file mode 100644
+index 013c622..0000000
+--- a/app/rag.py
++++ /dev/null
+@@ -1,695 +0,0 @@
+-import csv
+-import io
+-import json
+-import math
+-import sqlite3
+-from dataclasses import dataclass
+-from datetime import date, datetime, timezone
+-from pathlib import Path
+-from typing import Iterable
+-
+-import xlrd
+-from openai import OpenAI
+-from openpyxl import load_workbook
+-from pypdf import PdfReader
+-
+-from .config import settings
+-
+-
+-SUPPORTED_EXTENSIONS = (".md", ".markdown", ".txt", ".pdf", ".csv", ".xlsx", ".xls")
+-
+-DEFAULT_METADATA = {
+-    "department": "HR",
+-    "effective_from": "",
+-    "version": "1.0",
+-    "approved_by": "HR",
+-    "status": "approved",
+-}
+-
+-SYSTEM_PROMPT = """Bạn là HR Onboarding Assistant của công ty.
+-
+-Nhiệm vụ:
+-- Hỗ trợ nhân viên mới hiểu quy trình onboarding.
+-- Tra cứu nội quy, chính sách nhân sự, nghỉ phép, bảo hiểm, bảo mật, remote/hybrid.
+-- Trả lời bằng tiếng Việt, rõ ràng, thân thiện, có checklist hoặc các bước cụ thể khi hữu ích.
+-
+-Quy tắc quan trọng:
+-- Chỉ trả lời dựa trên phần "Tài liệu nội bộ liên quan".
+-- Nếu tài liệu không có thông tin, nói rõ: "Mình chưa thấy thông tin này trong tài liệu HR hiện có" và gợi ý liên hệ HR.
+-- Không bịa chính sách, số ngày nghỉ, mức phạt, quyền lợi hoặc quy trình phê duyệt.
+-- Khi nêu nguồn, dùng mã nguồn dạng [1], [2] tương ứng với citation được cung cấp.
+-"""
+-
+-
+-@dataclass
+-class LoadedChunk:
+-    content: str
+-    citation: str
+-
+-
+-@dataclass
+-class DocumentContent:
+-    title: str
+-    file_type: str
+-    metadata: dict[str, str]
+-    chunks: list[LoadedChunk]
+-
+-
+-@dataclass
+-class SearchHit:
+-    source: str
+-    title: str
+-    content: str
+-    score: float
+-    file_type: str
+-    citation: str
+-    chunk_index: int
+-    department: str
+-    effective_from: str
+-    version: str
+-    approved_by: str
+-    status: str
+-
+-
+-class HRKnowledgeBase:
+-    def __init__(self) -> None:
+-        settings.validate()
+-        settings.data_dir.mkdir(parents=True, exist_ok=True)
+-        settings.documents_dir.mkdir(parents=True, exist_ok=True)
+-        self.client = OpenAI(base_url=settings.llm_base_url, api_key=settings.api_key)
+-        self.embedding_client = OpenAI(
+-            base_url=settings.embedding_base_url, api_key=settings.api_key
+-        )
+-        self._ensure_schema()
+-
+-    def _connect(self) -> sqlite3.Connection:
+-        conn = sqlite3.connect(settings.index_db)
+-        conn.row_factory = sqlite3.Row
+-        return conn
+-
+-    def _ensure_schema(self) -> None:
+-        with self._connect() as conn:
+-            conn.execute(
+-                """
+-                CREATE TABLE IF NOT EXISTS chunks (
+-                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+-                    source TEXT NOT NULL,
+-                    title TEXT NOT NULL,
+-                    file_type TEXT NOT NULL DEFAULT 'text',
+-                    citation TEXT NOT NULL DEFAULT '',
+-                    chunk_index INTEGER NOT NULL DEFAULT 1,
+-                    content TEXT NOT NULL,
+-                    embedding TEXT NOT NULL,
+-                    department TEXT NOT NULL DEFAULT 'HR',
+-                    effective_from TEXT NOT NULL DEFAULT '',
+-                    version TEXT NOT NULL DEFAULT '1.0',
+-                    approved_by TEXT NOT NULL DEFAULT 'HR',
+-                    status TEXT NOT NULL DEFAULT 'approved',
+-                    updated_at TEXT NOT NULL
+-                )
+-                """
+-            )
+-            columns = {
+-                row["name"] for row in conn.execute("PRAGMA table_info(chunks)").fetchall()
+-            }
+-            migrations = {
+-                "file_type": "ALTER TABLE chunks ADD COLUMN file_type TEXT NOT NULL DEFAULT 'text'",
+-                "citation": "ALTER TABLE chunks ADD COLUMN citation TEXT NOT NULL DEFAULT ''",
+-                "chunk_index": "ALTER TABLE chunks ADD COLUMN chunk_index INTEGER NOT NULL DEFAULT 1",
+-                "department": "ALTER TABLE chunks ADD COLUMN department TEXT NOT NULL DEFAULT 'HR'",
+-                "effective_from": "ALTER TABLE chunks ADD COLUMN effective_from TEXT NOT NULL DEFAULT ''",
+-                "version": "ALTER TABLE chunks ADD COLUMN version TEXT NOT NULL DEFAULT '1.0'",
+-                "approved_by": "ALTER TABLE chunks ADD COLUMN approved_by TEXT NOT NULL DEFAULT 'HR'",
+-                "status": "ALTER TABLE chunks ADD COLUMN status TEXT NOT NULL DEFAULT 'approved'",
+-            }
+-            for column, statement in migrations.items():
+-                if column not in columns:
+-                    conn.execute(statement)
+-
+-            conn.execute("CREATE INDEX IF NOT EXISTS idx_chunks_source ON chunks(source)")
+-            conn.execute("CREATE INDEX IF NOT EXISTS idx_chunks_type ON chunks(file_type)")
+-            conn.execute("CREATE INDEX IF NOT EXISTS idx_chunks_status ON chunks(status)")
+-            conn.execute("CREATE INDEX IF NOT EXISTS idx_chunks_department ON chunks(department)")
+-
+-    def health(self) -> dict:
+-        return {
+-            "status": "healthy",
+-            "retrieval_strategy": "vector",
+-            "vector_store": "sqlite",
+-            "model": settings.llm_model,
+-            "embedding_model": settings.embedding_model,
+-        }
+-
+-    def document_paths(self) -> list[Path]:
+-        paths = [
+-            path
+-            for path in settings.documents_dir.rglob("*")
+-            if path.is_file() and path.suffix.lower() in SUPPORTED_EXTENSIONS
+-        ]
+-        return sorted(paths)
+-
+-    def stats(self) -> dict:
+-        with self._connect() as conn:
+-            chunk_count = conn.execute("SELECT COUNT(*) FROM chunks").fetchone()[0]
+-            approved_count = conn.execute(
+-                "SELECT COUNT(*) FROM chunks WHERE status = 'approved'"
+-            ).fetchone()[0]
+-            sources = conn.execute(
+-                """
+-                SELECT
+-                    source,
+-                    title,
+-                    file_type,
+-                    department,
+-                    effective_from,
+-                    version,
+-                    approved_by,
+-                    status,
+-                    COUNT(*) AS chunks
+-                FROM chunks
+-                GROUP BY
+-                    source,
+-                    title,
+-                    file_type,
+-                    department,
+-                    effective_from,
+-                    version,
+-                    approved_by,
+-                    status
+-                ORDER BY title
+-                """
+-            ).fetchall()
+-        return {
+-            "documents_folder": str(settings.documents_dir),
+-            "document_files": len(self.document_paths()),
+-            "supported_extensions": list(SUPPORTED_EXTENSIONS),
+-            "indexed_chunks": chunk_count,
+-            "approved_chunks": approved_count,
+-            "sources": [dict(row) for row in sources],
+-            "retrieval_strategy": "vector",
+-            "vector_store": "sqlite",
+-            "top_k": settings.top_k,
+-            "min_relevance_score": settings.min_relevance_score,
+-            "llm_model": settings.llm_model,
+-            "embedding_model": settings.embedding_model,
+-        }
+-
+-    def ingest(self, reset: bool = True) -> dict:
+-        paths = self.document_paths()
+-        metadata_manifest = self._load_metadata_manifest()
+-        if reset:
+-            with self._connect() as conn:
+-                conn.execute("DELETE FROM chunks")
+-
+-        total_chunks = 0
+-        indexed_files = []
+-
+-        for path in paths:
+-            relative_source = str(path.relative_to(settings.documents_dir)).replace("\\", "/")
+-            document = self._load_document(path, metadata_manifest)
+-            if not document.chunks:
+-                indexed_files.append(
+-                    {
+-                        "source": str(path),
+-                        "title": document.title,
+-                        "file_type": document.file_type,
+-                        "chunks": 0,
+-                        "metadata": document.metadata,
+-                        "warning": "No readable text found",
+-                    }
+-                )
+-                continue
+-
+-            chunk_texts = [chunk.content for chunk in document.chunks]
+-            embeddings = self._embed(chunk_texts)
+-            now = datetime.now(timezone.utc).isoformat()
+-            rows = [
+-                (
+-                    relative_source,
+-                    document.title,
+-                    document.file_type,
+-                    chunk.citation,
+-                    index,
+-                    chunk.content,
+-                    json.dumps(embedding),
+-                    document.metadata["department"],
+-                    document.metadata["effective_from"],
+-                    document.metadata["version"],
+-                    document.metadata["approved_by"],
+-                    document.metadata["status"],
+-                    now,
+-                )
+-                for index, (chunk, embedding) in enumerate(
+-                    zip(document.chunks, embeddings), start=1
+-                )
+-            ]
+-            with self._connect() as conn:
+-                if not reset:
+-                    conn.execute("DELETE FROM chunks WHERE source = ?", (relative_source,))
+-                conn.executemany(
+-                    """
+-                    INSERT INTO chunks (
+-                        source,
+-                        title,
+-                        file_type,
+-                        citation,
+-                        chunk_index,
+-                        content,
+-                        embedding,
+-                        department,
+-                        effective_from,
+-                        version,
+-                        approved_by,
+-                        status,
+-                        updated_at
+-                    )
+-                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+-                    """,
+-                    rows,
+-                )
+-
+-            total_chunks += len(rows)
+-            indexed_files.append(
+-                {
+-                    "source": str(path),
+-                    "title": document.title,
+-                    "file_type": document.file_type,
+-                    "chunks": len(rows),
+-                    "metadata": document.metadata,
+-                }
+-            )
+-
+-        return {
+-            "retrieval_strategy": "vector",
+-            "vector_store": "sqlite",
+-            "documents": len(paths),
+-            "chunks": total_chunks,
+-            "indexed_files": indexed_files,
+-        }
+-
+-    def search(self, query: str, limit: int | None = None) -> list[SearchHit]:
+-        limit = limit or settings.top_k
+-        query_embedding = self._embed([query])[0]
+-        rows = self._approved_chunks()
+-        scored: list[SearchHit] = []
+-        for row in rows:
+-            embedding = json.loads(row["embedding"])
+-            scored.append(
+-                SearchHit(
+-                    source=row["source"],
+-                    title=row["title"],
+-                    file_type=row["file_type"],
+-                    citation=row["citation"],
+-                    chunk_index=row["chunk_index"],
+-                    content=row["content"],
+-                    department=row["department"],
+-                    effective_from=row["effective_from"],
+-                    version=row["version"],
+-                    approved_by=row["approved_by"],
+-                    status=row["status"],
+-                    score=self._cosine(query_embedding, embedding),
+-                )
+-            )
+-        scored.sort(key=lambda hit: hit.score, reverse=True)
+-        return scored[:limit]
+-
+-    def answer(self, question: str) -> dict:
+-        hits = self.search(question)
+-        relevant_hits = [
+-            hit for hit in hits if hit.score >= settings.min_relevance_score
+-        ]
+-        best_score = hits[0].score if hits else 0.0
+-        if not relevant_hits:
+-            return {
+-                "answer": (
+-                    "Mình chưa thấy thông tin này trong tài liệu HR hiện có. "
+-                    "Bạn nên liên hệ HR để được xác nhận chính sách chính thức."
+-                ),
+-                "sources": [self._source_payload(hit) for hit in hits],
+-                "retrieval": {
+-                    "strategy": "vector",
+-                    "best_score": round(best_score, 4),
+-                    "min_relevance_score": settings.min_relevance_score,
+-                    "used_context": False,
+-                },
+-            }
+-
+-        context = self._context(relevant_hits)
+-        messages = [
+-            {"role": "system", "content": SYSTEM_PROMPT},
+-            {
+-                "role": "user",
+-                "content": (
+-                    "Câu hỏi của nhân viên:\n"
+-                    f"{question}\n\n"
+-                    "Tài liệu nội bộ liên quan:\n"
+-                    f"{context}"
+-                ),
+-            },
+-        ]
+-        response = self.client.chat.completions.create(
+-            model=settings.llm_model,
+-            messages=messages,
+-            temperature=0.2,
+-        )
+-        answer_text = response.choices[0].message.content or ""
+-        return {
+-            "answer": answer_text,
+-            "sources": [self._source_payload(hit) for hit in relevant_hits],
+-            "retrieval": {
+-                "strategy": "vector",
+-                "best_score": round(best_score, 4),
+-                "min_relevance_score": settings.min_relevance_score,
+-                "used_context": True,
+-            },
+-        }
+-
+-    def save_upload(self, filename: str, content: bytes) -> Path:
+-        safe_name = Path(filename).name
+-        if Path(safe_name).suffix.lower() not in SUPPORTED_EXTENSIONS:
+-            supported = ", ".join(SUPPORTED_EXTENSIONS)
+-            raise ValueError(f"Only these files are supported: {supported}")
+-        path = settings.documents_dir / safe_name
+-        path.write_bytes(content)
+-        return path
+-
+-    def _approved_chunks(self) -> list[sqlite3.Row]:
+-        with self._connect() as conn:
+-            return conn.execute(
+-                """
+-                SELECT
+-                    source,
+-                    title,
+-                    file_type,
+-                    citation,
+-                    chunk_index,
+-                    content,
+-                    embedding,
+-                    department,
+-                    effective_from,
+-                    version,
+-                    approved_by,
+-                    status
+-                FROM chunks
+-                WHERE status = 'approved'
+-                """
+-            ).fetchall()
+-
+-    def _embed(self, texts: list[str]) -> list[list[float]]:
+-        if not texts:
+-            return []
+-        response = self.embedding_client.embeddings.create(
+-            model=settings.embedding_model,
+-            input=texts,
+-        )
+-        return [item.embedding for item in response.data]
+-
+-    def _context(self, hits: Iterable[SearchHit]) -> str:
+-        blocks = []
+-        for index, hit in enumerate(hits, start=1):
+-            metadata = self._metadata_line(hit)
+-            blocks.append(
+-                f"[{index}] Source: {hit.title}\n"
+-                f"File: {hit.source}\n"
+-                f"Citation: {hit.citation or f'chunk {hit.chunk_index}'}\n"
+-                f"{metadata}\n"
+-                f"Relevance: {hit.score:.3f}\n"
+-                f"Content:\n{hit.content}"
+-            )
+-        return "\n\n---\n\n".join(blocks)
+-
+-    def _source_payload(self, hit: SearchHit) -> dict:
+-        return {
+-            "source": hit.source,
+-            "title": hit.title,
+-            "file_type": hit.file_type,
+-            "citation": hit.citation,
+-            "chunk_index": hit.chunk_index,
+-            "department": hit.department,
+-            "effective_from": hit.effective_from,
+-            "version": hit.version,
+-            "approved_by": hit.approved_by,
+-            "status": hit.status,
+-            "score": round(hit.score, 4),
+-            "preview": hit.content[:360],
+-        }
+-
+-    def _metadata_line(self, hit: SearchHit) -> str:
+-        parts = [
+-            f"Department: {hit.department}",
+-            f"Version: {hit.version}",
+-            f"Status: {hit.status}",
+-        ]
+-        if hit.effective_from:
+-            parts.append(f"Effective from: {hit.effective_from}")
+-        if hit.approved_by:
+-            parts.append(f"Approved by: {hit.approved_by}")
+-        return "Metadata: " + "; ".join(parts)
+-
+-    def _load_document(
+-        self, path: Path, metadata_manifest: dict[str, dict[str, str]]
+-    ) -> DocumentContent:
+-        suffix = path.suffix.lower()
+-        relative_source = str(path.relative_to(settings.documents_dir)).replace("\\", "/")
+-        metadata = self._metadata_for(relative_source, metadata_manifest)
+-
+-        if suffix in {".md", ".markdown", ".txt"}:
+-            text = self._read_text_file(path)
+-            title = self._title_for(path, text)
+-            chunks = self._chunks_from_text(text, default_citation="document")
+-        elif suffix == ".pdf":
+-            title, chunks = self._read_pdf_chunks(path)
+-        elif suffix == ".csv":
+-            title, chunks = self._read_csv_chunks(path)
+-        elif suffix == ".xlsx":
+-            title, chunks = self._read_xlsx_chunks(path)
+-        elif suffix == ".xls":
+-            title, chunks = self._read_xls_chunks(path)
+-        else:
+-            raise ValueError(f"Unsupported file type: {suffix}")
+-
+-        return DocumentContent(
+-            title=title,
+-            file_type=suffix.lstrip("."),
+-            metadata=metadata,
+-            chunks=chunks,
+-        )
+-
+-    def _load_metadata_manifest(self) -> dict[str, dict[str, str]]:
+-        path = settings.documents_dir / "metadata.json"
+-        if not path.exists():
+-            return {}
+-        try:
+-            raw = json.loads(path.read_text(encoding="utf-8"))
+-        except json.JSONDecodeError as exc:
+-            raise ValueError(f"Invalid metadata manifest: {path}") from exc
+-        if not isinstance(raw, dict):
+-            raise ValueError(f"Metadata manifest must be an object: {path}")
+-        return {
+-            str(source): metadata
+-            for source, metadata in raw.items()
+-            if isinstance(metadata, dict)
+-        }
+-
+-    def _metadata_for(
+-        self, relative_source: str, metadata_manifest: dict[str, dict[str, str]]
+-    ) -> dict[str, str]:
+-        raw = (
+-            metadata_manifest.get(relative_source)
+-            or metadata_manifest.get(Path(relative_source).name)
+-            or {}
+-        )
+-        metadata = DEFAULT_METADATA | {
+-            key: str(value).strip()
+-            for key, value in raw.items()
+-            if key in DEFAULT_METADATA and value is not None
+-        }
+-        metadata["status"] = metadata["status"].lower() or "approved"
+-        return metadata
+-
+-    def _read_text_file(self, path: Path) -> str:
+-        for encoding in ("utf-8-sig", "utf-8", "cp1258", "cp1252"):
+-            try:
+-                return path.read_text(encoding=encoding)
+-            except UnicodeDecodeError:
+-                continue
+-        return path.read_text(encoding="utf-8", errors="replace")
+-
+-    def _read_pdf_chunks(self, path: Path) -> tuple[str, list[LoadedChunk]]:
+-        title = path.stem.replace("_", " ").replace("-", " ").title()
+-        reader = PdfReader(str(path))
+-        chunks = []
+-        for page_number, page in enumerate(reader.pages, start=1):
+-            page_text = page.extract_text() or ""
+-            if page_text.strip():
+-                content = f"# {title}\n\n## Page {page_number}\n{page_text.strip()}"
+-                chunks.extend(
+-                    LoadedChunk(content=chunk, citation=f"page {page_number}")
+-                    for chunk in self._chunk_text(content)
+-                )
+-        return title, chunks
+-
+-    def _read_csv_chunks(self, path: Path) -> tuple[str, list[LoadedChunk]]:
+-        title = path.stem.replace("_", " ").replace("-", " ").title()
+-        raw = self._read_text_file(path)
+-        sample = raw[:4096]
+-        try:
+-            dialect = csv.Sniffer().sniff(sample)
+-        except csv.Error:
+-            dialect = csv.excel
+-
+-        reader = csv.DictReader(io.StringIO(raw), dialect=dialect)
+-        chunks = []
+-        if reader.fieldnames:
+-            headers = [header.strip() for header in reader.fieldnames if header]
+-            for row_number, row in enumerate(reader, start=1):
+-                rendered = self._render_key_values(row.items())
+-                if rendered:
+-                    content = (
+-                        f"# {title}\n"
+-                        f"Columns: {', '.join(headers)}\n"
+-                        f"Row {row_number}: {rendered}"
+-                    )
+-                    chunks.append(LoadedChunk(content=content, citation=f"row {row_number}"))
+-        else:
+-            plain_reader = csv.reader(io.StringIO(raw), dialect=dialect)
+-            for row_number, row in enumerate(plain_reader, start=1):
+-                rendered = " | ".join(cell.strip() for cell in row if cell.strip())
+-                if rendered:
+-                    content = f"# {title}\nRow {row_number}: {rendered}"
+-                    chunks.append(LoadedChunk(content=content, citation=f"row {row_number}"))
+-        return title, chunks
+-
+-    def _read_xlsx_chunks(self, path: Path) -> tuple[str, list[LoadedChunk]]:
+-        workbook = load_workbook(path, read_only=True, data_only=True)
+-        try:
+-            return self._workbook_chunks(
+-                workbook.worksheets,
+-                lambda sheet: sheet.title,
+-                lambda sheet: sheet.iter_rows(values_only=True),
+-                path,
+-            )
+-        finally:
+-            workbook.close()
+-
+-    def _read_xls_chunks(self, path: Path) -> tuple[str, list[LoadedChunk]]:
+-        workbook = xlrd.open_workbook(str(path))
+-        sheets = [workbook.sheet_by_index(index) for index in range(workbook.nsheets)]
+-        return self._workbook_chunks(
+-            sheets,
+-            lambda sheet: sheet.name,
+-            lambda sheet: (
+-                sheet.row_values(row_index) for row_index in range(sheet.nrows)
+-            ),
+-            path,
+-        )
+-
+-    def _workbook_chunks(self, sheets, title_for_sheet, rows_for_sheet, path: Path):
+-        title = path.stem.replace("_", " ").replace("-", " ").title()
+-        chunks = []
+-        for sheet in sheets:
+-            sheet_title = title_for_sheet(sheet)
+-            rows = rows_for_sheet(sheet)
+-            header = None
+-            for row_number, row in enumerate(rows, start=1):
+-                values = [self._format_cell(value) for value in row]
+-                if not any(values):
+-                    continue
+-                if header is None:
+-                    header = [
+-                        value if value else f"Column {index}"
+-                        for index, value in enumerate(values, start=1)
+-                    ]
+-                    continue
+-                rendered = self._render_key_values(zip(header, values))
+-                if rendered:
+-                    content = (
+-                        f"# {title}\n"
+-                        f"## Sheet: {sheet_title}\n"
+-                        f"Columns: {', '.join(header)}\n"
+-                        f"Row {row_number}: {rendered}"
+-                    )
+-                    chunks.append(
+-                        LoadedChunk(
+-                            content=content,
+-                            citation=f"sheet {sheet_title}, row {row_number}",
+-                        )
+-                    )
+-        return title, chunks
+-
+-    def _chunks_from_text(
+-        self, text: str, default_citation: str
+-    ) -> list[LoadedChunk]:
+-        sections: list[tuple[str, str]] = []
+-        current_heading = default_citation
+-        current_lines: list[str] = []
+-
+-        for line in text.splitlines():
+-            stripped = line.strip()
+-            if stripped.startswith("#") and current_lines:
+-                sections.append((current_heading, "\n".join(current_lines).strip()))
+-                current_heading = stripped.lstrip("#").strip() or default_citation
+-                current_lines = [line]
+-            else:
+-                if stripped.startswith("#"):
+-                    current_heading = stripped.lstrip("#").strip() or default_citation
+-                current_lines.append(line)
+-
+-        if current_lines:
+-            sections.append((current_heading, "\n".join(current_lines).strip()))
+-
+-        chunks = []
+-        for heading, section_text in sections:
+-            citation = f"section {heading}" if heading != default_citation else heading
+-            chunks.extend(
+-                LoadedChunk(content=chunk, citation=citation)
+-                for chunk in self._chunk_text(section_text)
+-            )
+-        return chunks
+-
+-    def _render_key_values(self, items) -> str:
+-        pairs = []
+-        for key, value in items:
+-            key_text = str(key).strip()
+-            value_text = self._format_cell(value)
+-            if key_text and value_text:
+-                pairs.append(f"{key_text}: {value_text}")
+-        return "; ".join(pairs)
+-
+-    def _format_cell(self, value) -> str:
+-        if value is None:
+-            return ""
+-        if isinstance(value, datetime):
+-            return value.isoformat(sep=" ", timespec="minutes")
+-        if isinstance(value, date):
+-            return value.isoformat()
+-        return str(value).strip()
+-
+-    def _title_for(self, path: Path, text: str) -> str:
+-        for line in text.splitlines():
+-            stripped = line.strip()
+-            if stripped.startswith("#"):
+-                return stripped.lstrip("#").strip()
+-        return path.stem.replace("_", " ").replace("-", " ").title()
+-
+-    def _chunk_text(self, text: str, max_chars: int = 1200, overlap: int = 160) -> list[str]:
+-        paragraphs = [part.strip() for part in text.split("\n\n") if part.strip()]
+-        chunks: list[str] = []
+-        current = ""
+-        for paragraph in paragraphs:
+-            if current and len(current) + len(paragraph) + 2 > max_chars:
+-                chunks.append(current.strip())
+-                current = current[-overlap:] + "\n\n" + paragraph
+-            else:
+-                current = f"{current}\n\n{paragraph}".strip()
+-        if current:
+-            chunks.append(current.strip())
+-        return chunks
+-
+-    def _cosine(self, left: list[float], right: list[float]) -> float:
+-        dot = sum(a * b for a, b in zip(left, right))
+-        left_norm = math.sqrt(sum(a * a for a in left))
+-        right_norm = math.sqrt(sum(b * b for b in right))
+-        if not left_norm or not right_norm:
+-            return 0.0
+-        return dot / (left_norm * right_norm)
+diff --git a/app/static/app.js b/app/static/app.js
+index 1e471f4..9dbc829 100644
+--- a/app/static/app.js
++++ b/app/static/app.js
+@@ -1,6 +1,10 @@
+ const state = {
+   busy: false,
++  history: [],
++  messages: [],
++  restoring: false,
+ };
++const CHAT_STORAGE_KEY = "hr-assistant-chat-v1";
+ 
+ const el = {
+   messages: document.getElementById("messages"),
+@@ -9,15 +13,45 @@ const el = {
+   status: document.getElementById("status"),
+   docCount: document.getElementById("docCount"),
+   chunkCount: document.getElementById("chunkCount"),
++  nodeCount: document.getElementById("nodeCount"),
++  edgeCount: document.getElementById("edgeCount"),
+   retrievalMode: document.getElementById("retrievalMode"),
+-  vectorStore: document.getElementById("vectorStore"),
++  graphStore: document.getElementById("graphStore"),
+   modelName: document.getElementById("modelName"),
+   ingestBtn: document.getElementById("ingestBtn"),
+   uploadBtn: document.getElementById("uploadBtn"),
+   fileInput: document.getElementById("fileInput"),
++  newChatBtn: document.getElementById("newChatBtn"),
+ };
+ 
+-function addMessage(role, text, sources = []) {
++function saveChat() {
++  try {
++    sessionStorage.setItem(CHAT_STORAGE_KEY, JSON.stringify({ history: state.history, messages: state.messages }));
++  } catch (_) {
++    // Storage may be disabled. In-memory conversation still works.
++  }
++}
++
++function restoreChat() {
++  try {
++    const saved = JSON.parse(sessionStorage.getItem(CHAT_STORAGE_KEY) || "null");
++    if (!saved || !Array.isArray(saved.messages) || !Array.isArray(saved.history)) return false;
++    state.history = saved.history.filter(t => ["user", "assistant"].includes(t.role) && typeof t.content === "string" && t.content.length)
++      .slice(-8).map(t => ({ role: t.role, content: Array.from(t.content).slice(0, 2000).join("") }));
++    state.restoring = true;
++    state.messages = saved.messages.filter(t => ["user", "assistant"].includes(t.role) && typeof t.text === "string").slice(-40);
++    for (const m of state.messages) addMessage(m.role, m.text, m.sources || [], m.retrieval);
++    return state.messages.length > 0;
++  } catch (_) {
++    state.history = [];
++    state.messages = [];
++    return false;
++  } finally {
++    state.restoring = false;
++  }
++}
++
++function addMessage(role, text, sources = [], retrieval = null) {
+   const wrapper = document.createElement("div");
+   wrapper.className = `message ${role}`;
+ 
+@@ -26,6 +60,16 @@ function addMessage(role, text, sources = []) {
+   bubble.textContent = text;
+   wrapper.appendChild(bubble);
+ 
++  if (retrieval && retrieval.strategy === "graph" && retrieval.used_context) {
++    const badge = document.createElement("div");
++    badge.className = "sources";
++    badge.style.fontWeight = "bold";
++    badge.style.color = "#2563eb";
++    const msStr = retrieval.execution_ms ? ` (${retrieval.execution_ms} ms)` : "";
++    badge.textContent = `[Strategy: ${retrieval.strategy.toUpperCase()}${msStr}]`;
++    wrapper.appendChild(badge);
++  }
++
+   if (sources.length) {
+     const sourceBox = document.createElement("div");
+     sourceBox.className = "sources";
+@@ -43,24 +87,39 @@ function addMessage(role, text, sources = []) {
+ 
+   el.messages.appendChild(wrapper);
+   el.messages.scrollTop = el.messages.scrollHeight;
++  if (!state.restoring) {
++    // Persist visible sources only, never raw model output or debug traces.
++    state.messages.push({ role, text, sources: sources.map(s => ({
++      title: s.title, source: s.source, citation: s.citation, version: s.version, score: s.score,
++    })), retrieval: retrieval ? {
++      strategy: retrieval.strategy, used_context: retrieval.used_context, execution_ms: retrieval.execution_ms,
++    } : null });
++    state.messages = state.messages.slice(-40);
++    saveChat();
++  }
+ }
+ 
+ async function refreshStats() {
+   try {
+-    const health = await fetch("/api/health").then((res) => res.json());
++    const health = await readJSON(await fetch("/api/health"));
+     el.status.textContent = health.status;
+     el.status.className = health.status === "healthy" ? "status ok" : "status warn";
+ 
+-    const stats = await fetch("/api/stats").then((res) => res.json());
++    const stats = await readJSON(await fetch("/api/stats"));
+     el.docCount.textContent = stats.document_files;
+     el.chunkCount.textContent = stats.approved_chunks ?? stats.indexed_chunks;
+-    el.retrievalMode.textContent = stats.retrieval_strategy || "vector";
+-    el.vectorStore.textContent = stats.vector_store || "sqlite";
++    if (el.nodeCount) el.nodeCount.textContent = stats.graph_nodes ?? 0;
++    if (el.edgeCount) el.edgeCount.textContent = stats.graph_edges ?? 0;
++    el.retrievalMode.textContent = stats.retrieval_strategy || "graph";
++    el.graphStore.textContent = stats.graph_store || "neo4j";
+     el.modelName.textContent = stats.llm_model;
+ 
+     if (stats.indexed_chunks === 0) {
+       el.status.textContent = "Needs index";
+       el.status.className = "status warn";
++    } else if (stats.graph_requires_reindex) {
++      el.status.textContent = "Graph needs re-index";
++      el.status.className = "status warn";
+     }
+   } catch (error) {
+     el.status.textContent = "Offline";
+@@ -68,6 +127,57 @@ async function refreshStats() {
+   }
+ }
+ 
++async function readJSON(response) {
++  const result = await response.json();
++  if (!response.ok) throw new Error(result.detail || "Yêu cầu thất bại.");
++  return result;
++}
++
++async function waitJob(job, button) {
++  const deadline = Date.now() + 30 * 60 * 1000;
++  while (Date.now() < deadline) {
++    const value = await readJSON(await fetch(`/api/jobs/${job.id}`));
++    if (value.status === "succeeded" || value.status === "awaiting_approval") return value;
++    if (["failed", "interrupted"].includes(value.status)) throw new Error(value.detail || "Xử lý thất bại.");
++    if (button && value.progress) button.textContent = `${value.progress.completed}/${value.progress.total}`;
++    await new Promise(resolve => setTimeout(resolve, 800));
++  }
++  throw new Error("Công việc vẫn có thể đang chạy. Kiểm tra trạng thái trước khi gửi lại.");
++}
++
++function reviewUpload(job) {
++  addMessage("assistant", `${job.result.filename}: ${job.result.chunks} đoạn, đang chờ duyệt. Tài liệu hiện tại chưa bị thay đổi.`);
++  const box = document.createElement("div");
++  box.className = "message assistant";
++  const download = document.createElement("a");
++  download.href = `/api/jobs/${job.id}/source`; download.textContent = "Tải toàn bộ tài liệu để kiểm tra";
++  box.appendChild(download);
++  const preview = document.createElement("pre");
++  preview.textContent = job.result.preview; preview.style.whiteSpace = "pre-wrap";
++  const details = document.createElement("details");
++  const summary = document.createElement("summary"); summary.textContent = "Xem trước (tối đa 5.000 ký tự)";
++  details.append(summary, preview); box.appendChild(details);
++  const reviewer = document.createElement("input"); reviewer.placeholder = "Tên người duyệt (bắt buộc)";
++  const organization = document.createElement("input"); organization.placeholder = "Doanh nghiệp áp dụng";
++  const country = document.createElement("input"); country.placeholder = "Mã quốc gia, ví dụ GB hoặc VN"; country.maxLength = 2;
++  const approve = document.createElement("button"); approve.textContent = "Duyệt và cập nhật tài liệu";
++  approve.onclick = async () => {
++    if (reviewer.value.trim().length < 3) { reviewer.focus(); return; }
++    approve.disabled = true;
++    try {
++      const queued = await readJSON(await fetch(`/api/jobs/${job.id}/approve`, {
++        method: "POST", headers: {"Content-Type": "application/json"},
++        body: JSON.stringify({approved_by: reviewer.value.trim(), organization: organization.value.trim(), country: country.value.trim().toUpperCase()})
++      }));
++      await waitJob(queued, approve);
++      approve.textContent = "Đã duyệt";
++      addMessage("assistant", "Đã cập nhật tài liệu và graph.");
++      await refreshStats();
++    } catch (error) { addMessage("assistant", error.message); approve.disabled = false; }
++  };
++  box.append(reviewer, organization, country, approve); el.messages.appendChild(box);
++}
++
+ async function ingest() {
+   el.ingestBtn.disabled = true;
+   el.ingestBtn.textContent = "Indexing...";
+@@ -78,8 +188,11 @@ async function ingest() {
+       body: JSON.stringify({ reset: true }),
+     });
+     if (!response.ok) throw new Error(await response.text());
+-    const result = await response.json();
+-    addMessage("assistant", `Đã index ${result.documents} tài liệu thành ${result.chunks} đoạn vector.`);
++    const queued = await response.json();
++    const result = (await waitJob(queued, el.ingestBtn)).result;
++    const relationsMsg = result.graph_relations ? ` & ${result.graph_relations} quan hệ Graph` : "";
++    addMessage("assistant", `Đã index ${result.documents} tài liệu thành ${result.chunks} đoạn bằng chứng${relationsMsg}.`);
++    for (const warning of result.warnings || []) addMessage("assistant", warning);
+     await refreshStats();
+   } catch (error) {
+     addMessage("assistant", `Không index được tài liệu: ${error.message}`);
+@@ -102,8 +215,9 @@ async function upload() {
+   try {
+     const response = await fetch("/api/upload", { method: "POST", body: formData });
+     if (!response.ok) throw new Error(await response.text());
+-    const result = await response.json();
+-    addMessage("assistant", `Đã upload và index lại vector knowledge base. Tổng chunks: ${result.ingest.chunks}.`);
++    const queued = await response.json();
++    const result = await waitJob(queued, el.uploadBtn);
++    reviewUpload(result);
+     el.fileInput.value = "";
+     await refreshStats();
+   } catch (error) {
+@@ -118,16 +232,22 @@ async function sendMessage(message) {
+   if (state.busy) return;
+   state.busy = true;
+   el.input.disabled = true;
++
+   addMessage("user", message);
++
+   try {
+-    const response = await fetch("/api/chat", {
+-      method: "POST",
+-      headers: { "Content-Type": "application/json" },
+-      body: JSON.stringify({ message }),
+-    });
+-    if (!response.ok) throw new Error(await response.text());
+-    const result = await response.json();
+-    addMessage("assistant", result.answer, result.sources || []);
++      const response = await fetch("/api/chat", {
++        method: "POST",
++        headers: { "Content-Type": "application/json" },
++        body: JSON.stringify({ message, history: state.history }),
++      });
++      const result = await response.json();
++      if (!response.ok) throw new Error(result.detail || "Không kết nối được dịch vụ trả lời.");
++      addMessage("assistant", result.answer, result.sources || [], result.retrieval);
++      state.history.push({ role: "user", content: Array.from(message).slice(0, 2000).join("") });
++      state.history.push({ role: "assistant", content: Array.from(result.answer).slice(0, 2000).join("") });
++      state.history = state.history.slice(-8);
++      saveChat();
+   } catch (error) {
+     addMessage("assistant", `Mình chưa trả lời được vì lỗi: ${error.message}`);
+   } finally {
+@@ -148,12 +268,20 @@ el.form.addEventListener("submit", (event) => {
+ el.ingestBtn.addEventListener("click", ingest);
+ el.uploadBtn.addEventListener("click", upload);
+ 
+-addMessage(
+-  "assistant",
+-  "Chào bạn. Mình là HR Vector RAG Assistant. Hỏi thử: \"Nhân viên mới ngày đầu cần làm gì?\" hoặc \"Chính sách nghỉ phép thế nào?\""
+-);
+-refreshStats().then(async () => {
+-  if (el.chunkCount.textContent === "0") {
+-    await ingest();
+-  }
++function showWelcome() {
++  addMessage("assistant", "Chào bạn! Mình là trợ lý HR. Bạn muốn tìm hiểu chính sách nào hay đang cần hỗ trợ việc gì?");
++}
++
++el.newChatBtn.addEventListener("click", () => {
++  if (state.busy) return;
++  state.history = [];
++  state.messages = [];
++  el.messages.replaceChildren();
++  try { sessionStorage.removeItem(CHAT_STORAGE_KEY); } catch (_) {}
++  showWelcome();
++  el.input.focus();
+ });
++
++if (!restoreChat()) showWelcome();
++
++refreshStats();
+diff --git a/app/static/index.html b/app/static/index.html
+index 4cc2414..57df1be 100644
+--- a/app/static/index.html
++++ b/app/static/index.html
+@@ -3,7 +3,7 @@
+   <head>
+     <meta charset="utf-8" />
+     <meta name="viewport" content="width=device-width, initial-scale=1" />
+-    <title>HR Vector RAG Assistant</title>
++    <title>HR Graph Assistant</title>
+     <link rel="stylesheet" href="/static/styles.css" />
+   </head>
+   <body>
+@@ -12,7 +12,7 @@
+         <div class="brand">
+           <span class="brand-mark">HR</span>
+           <div>
+-            <h1>HR Vector RAG</h1>
++            <h1>HR Graph</h1>
+             <p>Onboarding & policy lookup</p>
+           </div>
+         </div>
+@@ -22,8 +22,10 @@
+           <dl class="stats">
+             <div><dt>Documents</dt><dd id="docCount">-</dd></div>
+             <div><dt>Chunks</dt><dd id="chunkCount">-</dd></div>
++            <div><dt>Graph Nodes</dt><dd id="nodeCount">-</dd></div>
++            <div><dt>Graph Edges</dt><dd id="edgeCount">-</dd></div>
+             <div><dt>Retrieval</dt><dd id="retrievalMode">-</dd></div>
+-            <div><dt>Vector DB</dt><dd id="vectorStore">-</dd></div>
++            <div><dt>Graph DB</dt><dd id="graphStore">-</dd></div>
+             <div><dt>Model</dt><dd id="modelName">-</dd></div>
+           </dl>
+           <button id="ingestBtn" class="button secondary" type="button">Re-index documents</button>
+@@ -40,10 +42,13 @@
+       <section class="chat">
+         <header class="chat-header">
+           <div>
+-            <h2>HR Vector RAG Assistant</h2>
++            <h2>HR Graph Assistant</h2>
+             <p>Ask about onboarding steps, leave policy, security rules, benefits, or internal HR procedures.</p>
+           </div>
+-          <span id="status" class="status">Checking...</span>
++          <div class="header-right">
++            <button id="newChatBtn" class="button" type="button">Cuộc trò chuyện mới</button>
++            <span id="status" class="status">Checking...</span>
++          </div>
+         </header>
+ 
+         <div id="messages" class="messages"></div>
+diff --git a/data/documents/hr_leave_policy_sample.csv b/data/documents/hr_leave_policy_sample.csv
+deleted file mode 100644
+index 838551b..0000000
+--- a/data/documents/hr_leave_policy_sample.csv
++++ /dev/null
+@@ -1,4 +0,0 @@
+-policy,employee_group,value,notes
+-Annual leave,Full-time,12 days per year,Unused leave follows HR carry-over rules
+-Sick leave,Full-time,Requires medical certificate,Notify direct manager and HR before 09:30
+-Remote work,Office staff,Manager approval required,HR records approved remote days
+diff --git a/data/documents/hr_onboarding_sample.md b/data/documents/hr_onboarding_sample.md
+deleted file mode 100644
+index 171c798..0000000
+--- a/data/documents/hr_onboarding_sample.md
++++ /dev/null
+@@ -1,36 +0,0 @@
+-# HR Onboarding Handbook
+-
+-## Mục tiêu onboarding
+-
+-Onboarding giúp nhân viên mới hiểu công ty, hoàn tất hồ sơ bắt buộc, thiết lập công cụ làm việc và nắm rõ các quy định cơ bản trong 30 ngày đầu.
+-
+-## Checklist ngày đầu tiên
+-
+-- Ký hợp đồng lao động và phụ lục bảo mật thông tin.
+-- Cung cấp căn cước công dân, mã số thuế, thông tin tài khoản ngân hàng.
+-- Nhận email công ty, tài khoản chat nội bộ và quyền truy cập hệ thống.
+-- Gặp HR để được giới thiệu chính sách nội bộ.
+-- Gặp quản lý trực tiếp để thống nhất mục tiêu thử việc.
+-
+-## Chính sách giờ làm
+-
+-Giờ làm tiêu chuẩn là 09:00 đến 18:00 từ thứ Hai đến thứ Sáu, nghỉ trưa 12:00 đến 13:00. Nhân viên cần báo trước cho quản lý nếu đi muộn, về sớm hoặc làm việc từ xa.
+-
+-## Chính sách nghỉ phép
+-
+-Nhân viên chính thức có 12 ngày phép năm. Yêu cầu nghỉ phép cần được gửi trước ít nhất 3 ngày làm việc qua hệ thống HR. Nghỉ khẩn cấp cần thông báo cho quản lý trực tiếp và HR trong ngày.
+-
+-## Thử việc
+-
+-Thời gian thử việc thông thường là 2 tháng. Cuối kỳ thử việc, quản lý trực tiếp đánh giá kết quả dựa trên mục tiêu đã thống nhất, chất lượng công việc, khả năng phối hợp và tuân thủ quy định nội bộ.
+-
+-## Bảo mật thông tin
+-
+-Nhân viên không được chia sẻ dữ liệu khách hàng, tài liệu nội bộ, mã nguồn, thông tin tài chính hoặc thông tin nhân sự ra ngoài công ty khi chưa được phê duyệt. Thiết bị làm việc cần bật khóa màn hình và xác thực hai lớp.
+-
+-## Kênh hỗ trợ
+-
+-- Vấn đề hợp đồng, nghỉ phép, bảo hiểm: liên hệ HR.
+-- Vấn đề laptop, email, tài khoản hệ thống: liên hệ IT Helpdesk.
+-- Vấn đề công việc hằng ngày: liên hệ quản lý trực tiếp.
+-
+diff --git a/data/documents/hr_remote_policy_sample.pdf b/data/documents/hr_remote_policy_sample.pdf
+deleted file mode 100644
+index e27d766..0000000
+--- a/data/documents/hr_remote_policy_sample.pdf
++++ /dev/null
+@@ -1,2 +0,0 @@
+-HR PDF policy sample: Remote work requires manager approval and HR confirmation.
+-
+diff --git a/data/documents/hr_training_matrix_sample.xlsx b/data/documents/hr_training_matrix_sample.xlsx
+deleted file mode 100644
+index f962913..0000000
+Binary files a/data/documents/hr_training_matrix_sample.xlsx and /dev/null differ
+diff --git a/data/documents/metadata.json b/data/documents/metadata.json
+index 28c16c5..c96b5ee 100644
+--- a/data/documents/metadata.json
++++ b/data/documents/metadata.json
+@@ -1,30 +1,2251 @@
+ {
+-  "hr_onboarding_sample.md": {
++  "roles/principal_product_manager.md": {
+     "department": "HR",
+-    "effective_from": "2026-08-01",
++    "effective_from": "",
+     "version": "1.0",
+-    "approved_by": "HR Manager",
+-    "status": "approved"
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "9d3cf57d2d3d67104f6e20661c1336522ec2e810b57c3d7355bc28df4961946d"
+   },
+-  "hr_leave_policy_sample.csv": {
++  "roles/Associate Business Analyst.md": {
+     "department": "HR",
+-    "effective_from": "2026-08-01",
++    "effective_from": "",
+     "version": "1.0",
+-    "approved_by": "HR Manager",
+-    "status": "approved"
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "85977739a73531d4f5911a2465993d0573b63f406d14891aaa589166825e9ebb"
+   },
+-  "hr_remote_policy_sample.pdf": {
++  "guides/security/acceptable_use_policy.md": {
+     "department": "HR",
+-    "effective_from": "2026-08-01",
++    "effective_from": "",
+     "version": "1.0",
+-    "approved_by": "HR Manager",
+-    "status": "approved"
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "1044bb6fc4f81c7e745e700d69038af6f4e9a0730e1350348b3cde04c3afed2e"
+   },
+-  "hr_training_matrix_sample.xlsx": {
++  "roles/head_of_delivery_management.md": {
+     "department": "HR",
+-    "effective_from": "2026-08-01",
++    "effective_from": "",
+     "version": "1.0",
+-    "approved_by": "HR Manager",
+-    "status": "approved"
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "82969e15e5d78291a8b0bf09a08e3391034ea8cebdd7aad8b4c8c1b3c449766b"
++  },
++  "roles/associate_designer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "9e523fc56410fdff44c349317a8665baaef2bfa6b2d5129acf88238aeac3ee4d"
++  },
++  "roles/mid_designer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "1e6c4b0c6336d17c1a717df6f9808106a2473a6ccec368b022f861f19bf27d5a"
++  },
++  "guides/hiring/rationale.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "ca7b3789f1a20b1fbcb5a890cf6fc0f4132be6c0f6e0d5e66add2021b59ffbc8"
++  },
++  "guides/hiring/referral_policy.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "6e5f05fafaa74e4f97240bc2fb1ee36179bcdee783160e74d78ab97b7bf4efd5"
++  },
++  "roles/sfia (legacy)/principal_technologist.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "9a3a7d28cb02ad490c2ee9b51f9fadca16d0827aac91e2fc4e48a13880728a1c"
++  },
++  "benefits/help_to_buy_tech.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "0a61d0941698a7ce6dbfc0c581ea52f3f33f7ece20fac7f6eee8386e93a2ceb6"
++  },
++  "guides/line-management/promotions.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "bfbe3b07b08f66d494bf7cabb3d114fba7002503ea251b536c8930fced93a350"
++  },
++  "guides/equality-diversity-and-inclusion/policy.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "68b008bbced0b162f9d1a030d596834dcc8c353b36d5eb22228c3bfbf13dd3c3"
++  },
++  "guides/line-management/performance.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "193d3f64808f6b91f862ba318970e72c412abb583e9ab29659a5873123fc376a"
++  },
++  "roles/sfia (legacy)/lead_content_designer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "0a6dc53f74c4603d1e19fb99af0f3cfad6b2e5206126b8eaf0cd085306ab4b31"
++  },
++  "roles/associate_delivery_manager.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "e402766c8a833aa7ce292efed50332d342b872aa1fe5ed7253f2748e31f963a5"
++  },
++  "guides/security/bring_your_own_device.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "0eb7a0ce8ea58ed898a520195c432af91a7b44d6bd12c9d3b3282cadb8a7ac72"
++  },
++  "roles/sfia (legacy)/team_assistant.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "2672464fa13fcee1f18e71db286376408f0b7e583611bb81a4546a2f246cd54e"
++  },
++  "roles/sfia (legacy)/lead_user_researcher.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "d70ffbd06f6053769f77d6af1d4c461215acfe71385fd8ca8e94c7a46877eed0"
++  },
++  "roles/associate_product_manager.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "1d45b3b96b4897703d0df3634ebfc0bce84c96866a3a704586fa0fab6d49b1df"
++  },
++  "guides/exit_interviews.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "e9249227c648fe638ae5b6c5462bb99cbf639a9e4b477c5da1464c8110dfe725"
++  },
++  "roles/practice_head_application_platform_support.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "e435e6d355ccdddee532773cd1ef207a641f54dc7ba368cae74ce3f7d782af4f"
++  },
++  "roles/head_of_service_line.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "64d21057d2c2ec2b6a4d52df95f3b41002e033533c90f891f5e8ebc6d2263fc2"
++  },
++  "guides/policy/dealing_code_policy.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "2cd5d86320b0606326bed517f6421c08525a9847f270fd4f82df7f42a91b674a"
++  },
++  "guides/it/software_licenses.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "233bb905106e46e73257b887e4533b72227ac87676389543273db1736d7e633f"
++  },
++  "guides/welfare/expectation_health_check.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "3f8978c129ba5ebd77acfbea453c6e2c5aa37aad725dba5f4e17411e670cbfc5"
++  },
++  "roles/delivery_support_analyst.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "48a8be35bcac38a672c8cb7dfc1e3dc77bc0a6d0f70fea4fa834dcf5a6a97616"
++  },
++  "roles/practice_head_business_analysis_change.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "6c5226f21096845ed5bbee1c363c3fbacb8d5633d8de41a4dd8e7a182bd0fac3"
++  },
++  "roles/principal_data_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "f2cae320e0d617fb7c98cd1d4e91a0c44699b0cb54e74d87f9fc717f4bd2b9eb"
++  },
++  "roles/mid_delivery_manager.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "0353f70414b19dcb81775fad04f9df447b3da71e4f8bf072d0a0908c20cf4735"
++  },
++  "roles/senior_product_manager.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "66d67d0502cdc2ccc3ea925ba7d0b6c278a46df6ae075384e688bc9e3af45a7a"
++  },
++  "guides/security/leavers_laptop.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "09d94b303c2f4493a70ec682878ab34b996815a2bd28f321ed1a3bb029cf34be"
++  },
++  "roles/sfia (legacy)/junior_delivery_manager.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "db2e2d02638cfa60bcc23db757ab1c8e76e27952777f2ed1509afde967cd894c"
++  },
++  "guides/security/document_sharing.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "262b912501f469b90c15c8cb671b7e65643a91130403164e68cb9004f96ac6b0"
++  },
++  "guides/it/Miro.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "89396f7acf08cdee67fe9470e23c718e134e44717f941b58358d3d4cc7a27944"
++  },
++  "roles/sfia (legacy)/academy_software_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "5d87d21ada0dfb7e5556101d30861bad24431527c09c84b60c4046d01ae27af2"
++  },
++  "roles/delivery_director.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "9dc051d8e11b09e231541f4faa5213c1a42f99f0105dc0830da390041547f7ed"
++  },
++  "roles/mid_user_researcher.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "f08d0627e7e54a75563e8e5f6bbf6519043692faa522320b3468ced996c71ed0"
++  },
++  "guides/cloud/azure_sandbox.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "fdc3b982bdf8df70deb459c7f8ed4f4b81d056d069f2cccfa6aeab2d78c8f6af"
++  },
++  "roles/lead_bid_manager.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "1ab6cee54dd2bae0077fdd556cc7127de6c01436fbd4896fb823dfec1cbb2ad8"
++  },
++  "guides/cloud/aws_partner_registration.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "e8079b2c7a6629e51365803df8cec52786bfade65b9575dbc749a5d03daf018f"
++  },
++  "guides/cloud/aws_certification_advice.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "eb594ee7298a6cf0724e21359f6a2f8b9e5f71de77e9b162798d922625caca49"
++  },
++  "guides/chalet_time_policy.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "d1a7f15dfb76463c14b7caada2543e756bf5762662a0c1e8ac504d71f1f53e60"
++  },
++  "guides/hiring/career_fairs.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "3f7a208e02c731862eb44e0bc1be4ce5e82ea47f751b872f7d9f6a28e57893ce"
++  },
++  "guides/hiring/pairing.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "139cf4fda4c96b5070ce8335bac1ba3eac8d1b5281c166d25c4503ba4ae36c03"
++  },
++  "benefits/cycle_to_work_scheme.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "e0afa6bd2cf8402c041b146a884f9207bebad3faa5b731355ebad5e931a884a1"
++  },
++  "guides/it/vpn/README.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "b649cb956091a89532744062172de76d7dbbeaa0dab6a8abff9c39b3a9863200"
++  },
++  "roles/sfia (legacy)/delivery_support_analyst.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "928a004dc0327667605c3b7820f69bb254ff47e2afde19dee5879ed6926c9489"
++  },
++  "roles/lead_content_designer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "b31939bb836d5f729327dc0e07675621d29018ae2c2a4a579221766d3daebe2d"
++  },
++  "roles/senior_software_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "d81992aeb0e0c6e9885db1c32260845826be93d83dc1db3826342fe96d131ad4"
++  },
++  "guides/line-management/probation.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "4cfc47b89168f60ad1153a8305f6080ce5ebd922d995215218fba26f93567a8f"
++  },
++  "company/about.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "f0c7641ea51aeb3647866035943852c39ad6da237a4f66a8c4ff95f9547f9b8e"
++  },
++  "roles/senior_delivery_manager.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "7a984844518e61d5def61e66e5fa68a42eaf8583469b80bdf08e603e3bfe5871"
++  },
++  "guides/security/taking-mt-laptops-abroad.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "a72010e7720a3c5eb1404ea790a70e9079bb58a96276f0e7c3b43ebb0068624b"
++  },
++  "roles/sfia (legacy)/senior_content_designer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "b2a3bd9c3e140cdc190d4e16faac8bf23ba892c9d4a5cee15712609eecc9fdbb"
++  },
++  "roles/sfia (legacy)/ucd_principal.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "90c74033741799d907e92fdbf357d52ce9572d783432bcb3cbdb9d55a6487fc0"
++  },
++  "benefits/income_protection_and_life_insurance.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "ee65c97a5fa3f9a51ee431ac15e87db23bdab2d67e7300ff0878b7e0cfad2053"
++  },
++  "guides/welfare/sick_leave.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "8475c47d2d2a1753f0d2fbac57e6e6f9764cc354ad18614670ef220cc22528e6"
++  },
++  "roles/sfia (legacy)/senior_user_researcher.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "54f68992309c921e34a92b7d8b90498eb35dae5f6512425d8e849db1cefa4b0f"
++  },
++  "roles/senior_data_analyst.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "f9715f0b51e7f72d7ccab0ea84ed3fe2ac9797f0ea34e886f980749335dbddf9"
++  },
++  "roles/mid_business_analyst.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "19339a3d114e3384345f5e731acf0d22a571d3ecca7c45da1bb92ac5dfd8027d"
++  },
++  "guides/equality-diversity-and-inclusion/README.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "b0f2911ec37e2bff17e0a1f5c9ce1310e1c0381f20eee3b23afb0a2aee8490bd"
++  },
++  "roles/head_of_managed_services.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "225d926cd4f15a7c2a8f71395ddacd1775ac221616a973728d389bdff6b85910"
++  },
++  "roles/principal_security_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "dd116a6d4aa17720ff21fd2c0501b7ed2fe4939553ab0c00415628f4e2e05587"
++  },
++  "guides/line-management/121s.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "385902a29f42a7d3cfc57ffa92e29d6f4a665f59dcb84bf0a1d32a0cec6ae851"
++  },
++  "roles/mid_data_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "ee7668b7b750adb31a93380173dc11de82202f794f7e7e17ea759b43a27064e3"
++  },
++  "guides/equality-diversity-and-inclusion/about-open-and-closed-community.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "ab720b68f3f0994f9f4bcf624b8ea12346e400a7478634a8becf42da365d9546"
++  },
++  "roles/lead_software_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "201c33a9793d1da784be19652ebe3f18c0629fcaf6d2bad9140714fb0659a1cb"
++  },
++  "roles/principal_delivery_manager.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "23388cc6d6b015ecce0f627f6eb9fdb3635425f599beb57466fbf500f7748d4c"
++  },
++  "roles/lead_delivery_manager.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "50385e26c2720e68a010d3ca5988db5190b496d1b1e39bcfd52d9b9534f601d4"
++  },
++  "guides/policy/anti_slavery_and_human_trafficking_policy.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "15f922e1f4e7de2f84a98df3a417399d7125b0b13a626879b5df2962eebf6dc4"
++  },
++  "roles/lead_security_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "a7e2ce69187e5eb7deafbbf550fc535a1cddc9f5f44ee01cf959631e10ac4349"
++  },
++  "guides/contributing_to_the_handbook.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "f7b4298cd493512b09a9e1b19a80c6e86fcba201e2eba62433122adfc69d0c49"
++  },
++  "roles/senior_designer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "3de4c44f7fcffbf5d78d90bffaa672cda4e363334e03617b570fa73b193f9e90"
++  },
++  "roles/lead_user_researcher.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "ed52e2060a62556027aa2e3db8e97c8c8f5fd35b95a6010c67f524f2486521d9"
++  },
++  "roles/mid_product_manager.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "e40717ab8ba610356c42f6f26f62ac7024ce949a920bef7c5ca1027eb7ed829a"
++  },
++  "roles/mid_application_support_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "25e08b0ff09e9943638b3e92cdd2baeb2fbaa38f193da48cdaed7e792574f7ae"
++  },
++  "roles/senior_data_scientist.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "8693565b1c61d8f85fd79eb72c20c922be11e297d108dbe31624c655877dcbd0"
++  },
++  "roles/principal_ucp.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "356f514afa54ca2a502e554d1cf8dc592670a8662678829cb47e2d4b1ad09985"
++  },
++  "roles/principal_data_consultant.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "07dd225fa914386f06f25e52b51690186f8948ec0903f38498859f5400f88253"
++  },
++  "roles/senior_content_designer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "ad098e1ecddef899b5d716fcd01be8878ef0a2ab39e64d8aae491f66eb099b21"
++  },
++  "guides/security/device_profiles.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "b76f3bb0f7fd3b4c7bd45777a059aee8f79494f1609e39c2d7ebb4dd96190598"
++  },
++  "roles/senior_application_support_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "c2bed753987688431fe761b3524e09c8c63cd4b99b087202ec54ec0c8e275cc8"
++  },
++  "guides/welfare/leave-and-time-off.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "3d38b5d8a69d1af00fe8d723ee03a3ecff6afd043d9b1e09f90b102c9317c7ea"
++  },
++  "guides/cloud/aws_sandbox.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "732bbfe9b4525091c08bbef53e686d6b1f93ba1c0d0df422df87256064a8ffad"
++  },
++  "roles/finance_business_partner.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "4394e0a47d1b71809d72baf5900d7d88963ad9da565513a6d394c8fd6de53ef9"
++  },
++  "guides/welfare/raising_an_issue.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "1c4028fcff4ef49f85757a4ae15a373e60f39d7549ac6e8b04b26bb2e79d7068"
++  },
++  "benefits/taking_holiday.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "d2b8c3b208738761d8976972df3ca94ba6c3e194c5bb0bd27296bc869b18985b"
++  },
++  "guides/security/access_control.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "4a40f290f61cf592c7b8b88a1ea8596bb23d9b20097b3abb4b4d54720e07217f"
++  },
++  "guides/process/scheduling/hiring_contractors.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "96ec55ba6544e9db8fafb5b9089d9e28eef0791594583e285080089a0f3aae0a"
++  },
++  "roles/associate_software_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "3346390fad8463e79d454cb9ee8c26122d029c29e60ebc3f292ac70d38a4581d"
++  },
++  "roles/lead_designer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "851331d3c9f16f7d1cf036971eac8c12969d67ddb5289e3d62942619f987a764"
++  },
++  "company/welcome_pack.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "1ec9d6a44b3af937eb5c82f910d2673c9790cbc014052185b2c5a3868bc9d383"
++  },
++  "roles/senior_user_researcher.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "0c3c7ef7b4e9de687e7a15e770836acf15de0fd4ad5f19afeb7189224be93b1f"
++  },
++  "guides/security/security_clearance_guidance.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "1749c12400e29932fa5c46d46dc7b7ad49033d86a4cd74d88ee38294874586fa"
++  },
++  "roles/lead_data_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "5575f661474cc7a564193c9f171ce1e144498d852099c95668c794e8419a063c"
++  },
++  "roles/principal_technologist.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "54282e3bf34df113d62a8bd5cf2ba0b611bfc5266860ad7cbc52a8effde7bf49"
++  },
++  "roles/sfia (legacy)/associate_designer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "9d1faab5f48d20b7f1efb52e967266a9a19676ca9af2060e91eef28d055bb2b4"
++  },
++  "guides/line-management/README.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "f55f29e9348b1eec2c38fd19470e461ac65ea19627a37f61b7fb86d21883266a"
++  },
++  "roles/sfia (legacy)/senior_software_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "5d6137ea78accdd24d0bdd5bee0cf7e2e6481028f52b837eff160f487cc16400"
++  },
++  "README.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "2c695b8716482a38cae39440f0e70593c9f2296a7f9184289fcfe9e68b3e492b"
++  },
++  "guides/it/linux_av.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "92e7a75bc964ea1c6cc4a022847514835cc884c1d99b637b15729d198c96bc37"
++  },
++  "guides/office/officehandbook.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "3013330bc53efb4777bebdd44cd3b7a80abb6c2b3960b5a190a2fc935350a71a"
++  },
++  "roles/sfia (legacy)/lead_software_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "354194f339c779b41bc071c6d5e4bd674474b665173b6afe17e47d6be5fc7141"
++  },
++  "roles/sfia (legacy)/lead_designer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "e9bae7ce5848a61d845efec0bb9fe3ec7556a61387d1ac1e38323364f909b07c"
++  },
++  "guides/process/mentoring/supporting_and_mentoring_other_engineers.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "067656eb6d2ef81e39ad1e6841c0c81f4ce89f6b8e7b59b8825837e1fd7f8ffe"
++  },
++  "roles/sfia (legacy)/mid_software_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "f0708bf51aa30c5226b6a62a82f1e145e76e3bd15bb44faca820cf45d27337c0"
++  },
++  "guides/policy/anti_corruption_and_bribery_policy.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "f501d1ca83ccc164e48d39922289a59c3ebb73f20f568eecf3aee8c92b7d1339"
++  },
++  "benefits/flexible_working.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "f830946a4538bdd629d9e8cf29604684e10204221563b1c760b4fe0e58a899b8"
++  },
++  "roles/principal_business_analyst.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "d9b3cbb55ae67af20e9039703e775ba97900c02a396dab48cf6589abcf0c137a"
++  },
++  "roles/sfia (legacy)/senior_delivery_manager.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "b4dbe5ecf8f92f373a1549af1732434a63aee5fb065eaa92893a6c6ec045a953"
++  },
++  "guides/welfare/expectations.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "1d3903fdac17952b2499178a2dfc604173c82a6f93fc9be3a486c2e275311c7f"
++  },
++  "roles/sfia (legacy)/delivery_manager.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "b300eee756d11e9c1f525619a7c093b6c4f9481583b37fc719d29eb5c4f1d634"
++  },
++  "benefits/getting_together.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "5f07f6f11c6d7bffbc4263fcfe69f09b56209be61b9bb02d5568c261abdd05ba"
++  },
++  "roles/mid_software_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "18964fe0f129501343aeaea125275172fea3ec4438f569f1f1e6a99d47095a15"
++  },
++  "roles/lead_business_analyst.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "894395382fd34392389b7c18056577971d3a01d4ad24b6888dabf3a4f58e5074"
++  },
++  "guides/mentorship/mentors/README.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "617f50d3ef69cc204665f28943a6c9a897056f506e2d2ec9c46b58828867245c"
++  },
++  "roles/README.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "f8ce8ffbdedcc4bab4113cf238a708fd9883803826325b3fb9c52ec31d0259f3"
++  },
++  "guides/onboarding.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "7c04f867dbf0843667c6a49a68e45b550fd0a632d21de93a10a3a1706ce3e2c6"
++  },
++  "guides/process/people/capability_procedure.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "657badd2dc07afdb2ecb53fc04f6cab33cae320b85c814b82c4682db7ed7695c"
++  },
++  "guides/equality-diversity-and-inclusion/about-service-team.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "246af0ddbf445839de1d674020645aadb49e803a2887ce8a673d59ea8fe16342"
++  },
++  "guides/learning/README.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "6c0dd319148dd7a327779ce50fd483e948e8e2776b2104e639912fc0b01445a9"
++  },
++  "guides/equality-diversity-and-inclusion/about-di-community.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "4a07b24036fdf4b02d2dae17dff6fbb89c5e172b2544db5bc0770597b235c194"
++  },
++  "guides/it/slack.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "ce39fbbf3c634bd7350b9e8741450057433ae24f58abe4f482a65d6a5fabf6d0"
++  },
++  "guides/Relocation.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "a4f08dcb4c3ebf72af0a18304f64fd717f88614b611c98a48bd23bfd9a5c5ee2"
++  },
++  "roles/sfia (legacy)/associate_software_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "b2e5420e14b6258b6d136ee70cb5bbb5a18cd84b133de3e3f061c25802ebcf78"
++  },
++  "roles/sfia (legacy)/senior_designer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "5d4f2895612197ccdc746f2a65eee6e0127b23b45e7c9b6deb8e3659f8d20532"
++  },
++  "guides/hiring/devops_pairing.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "ce5ee3b87488ea2358eda90a99a67e49db06596e6c5a1a25ab33251b1df2e9aa"
++  },
++  "guides/security/office_visitors.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "96fa58bc5e71065e49c4f8f24a6f3be4a5eb80516389f8b9d3574873892258cd"
++  },
++  "roles/sfia (legacy)/user_researcher.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "62fe3eb87b070b2822d74775ad1f5f0a84597958354b7be09d5c5984c9584243"
++  },
++  "roles/mid_content_designer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "3bc9217df1c74e1cd1481716732c8425744bd1117fe8eb964c81249a2ff0158f"
++  },
++  "benefits/lunchers.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "d74f5a0d97a70fe77bf0ac69668b8cfd9972762cd8b916f34d41110f48f789ee"
++  },
++  "guides/policy/whistleblowing_policy.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "6bb9dfa4f0adfb777f995bcb836eb31f24d94a05ecf8e29ff27818cfded2c38f"
++  },
++  "guides/ai/start_here.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "40f588b928232c93f9f8719b9d0fd7b4ae9e75fd7f665b1f5beb7cd4fc09f1f6"
++  },
++  "guides/welfare/parental_leave.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "eb8f97dff733a6103437aa8fd49be336fbc3c073db23339a88d2cbf0a1a47055"
++  },
++  "guides/welfare/ethical_boundaries.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "b84c908e22263865bcd6462db7a4ed9e1304c7ae20c82483d6e4161984e31d5e"
++  },
++  "benefits/pension_scheme.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "6e678dd50099edcc5fd440e3dc9a262b10f37a8abd260e677eae90069226ff8d"
++  },
++  "roles/sfia (legacy)/designer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "5d5c2effee04bfff324e032f23f3688d32f5affe4482f4bdb59a7a3685df5516"
++  },
++  "roles/senior_data_engineer.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "4b768df196d3729d295d3577702b157b78afac12a5f25e3b7b1e6ae99afbd30c"
++  },
++  "benefits/work_ready.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "3c3929b94e2670be48ddcd4fae20be4d2e609a6564f7f56593ae5c3abff8aee8"
++  },
++  "guides/office/clear_desk_clear_screen.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "2ed6035415f5459ba1ae14f5606b46d11bfb78c37c414a0dab96b0e0c710b853"
++  },
++  "roles/senior_business_analyst.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "220fb5b714a327d6d543e0562eaa45fda8f49c926161aee48339204a87c54824"
++  },
++  "guides/cloud/aws_partner_certs.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "cc424e51036230b3a46a2aca574a004fb8fd22adc8e1923964019b9d766c9920"
++  },
++  "roles/lead_product_manager.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "29301c30f894612caade5b3ba1da3e24406b812213fa863706fd0f39d90a315f"
++  },
++  "guides/compensation/salary_pay_slips.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "11234540de46ac6d3caa0833da9ccfbf935b151d223ee8e740b4f0889987c72a"
++  },
++  "guides/it/Hardware.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "69b850cea728715906619db7a63f2dc0909eeb33d102688ea3e52a8bdd2e24fa"
++  },
++  "guides/welfare/state_of_mind.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "9fff7be3533e14f5056dd3d095cac93b0b86957bb7e819158b1134742594c791"
++  },
++  "guides/cloud/azure_partner_certs.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "7383d20b8587a52141e96b8e920c5a84e8822ae0c2ffea40f092a253b3260bbe"
++  },
++  "guides/welfare/paid_counselling.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "5ea5291352eec6645f7c74fd03d24ec8995d7bcec9945c0ed1c123bd5c79c99a"
++  },
++  "guides/office/kitchen.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "7bda234e7b1b5ff8dc127d1260e89931d775afaa34f16d8400844b4da980612a"
++  },
++  "guides/security/lost_or_stolen.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "a03fe8018cd62760bf29f7e27a98be47da24f30ca5fe79543d34aec10c678ebb"
++  },
++  "guides/security/data_protection.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "e3681a0cd156c3dfdec0a12a983972ee145498aebcc628d7bbd8e7c24dbbc567"
++  },
++  "guides/jury_service.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "3382c77ab1cd0333e7c38da94b0730d144ad1fdfc4695060be3e721ccf1fa395"
++  },
++  "guides/process/scheduling/how_scheduling_works.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "6d0f18acaeaa93635c6aa3627ef8c73f939fb2fb5fb638f3af53bc6e17eacc7d"
++  },
++  "guides/it/laptop_security.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "9630bacca238280e5f2c5087426fe59c8a24a13e0f6d9f8a9f745c4abef97148"
++  },
++  "guides/mentorship/README.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "8bb4f51ee9326adcbe28397a61f0179cef301b2fdf0d8f8bed6b4e20f59b3382"
++  },
++  "guides/mentorship/mentees/README.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "e694df3e179bea7d3c9915ae6b2596e9e4d88cce4f45dddb735600f765cb3411"
++  },
++  "benefits/hybrid_working.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "e3a07de67efbe4348a87f7307f713e44c2e4c5a5ec66e7c0432c8d393ca073bb"
++  },
++  "guides/it/laptop_replacements.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "8423b1340339d0af33d7dc84b5ad0e53ed3de827567066f765903576f8855f14"
++  },
++  "guides/office/dress_code.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "826a42e1c8fae88eae533c6d0771b8db2f25074d4a7e47451b1272446e054575"
++  },
++  "guides/security/confidentiality_agreements.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "342c9150d4cfcc452bdf1b04c6d450a95f105dc2d0a3f6304ffaa094495414c1"
++  },
++  "guides/security/last_day.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "73dd51f39406aa54a545836f0a6fd5a146f1445da8ad2521039e5074df9679e2"
++  },
++  "guides/compensation/expenses.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "e6008ad18394aa4faa1db0e67e5439e2f553979099a205864b6f1114de56db53"
++  },
++  "guides/security/password_policy.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "5a0b7baff81395074fb5807ee2f6829c13b60cd94aecc415c428ba1588aa4bf9"
++  },
++  "guides/compensation/expenses/eyetest.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "ed188af8eb2d7bc6daa7efa5eb8bf92680f20a62a28a9c4a81423e86114b3fcb"
++  },
++  "guides/buddy_guidance.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "0009a7040360aaaf697b0dc5632b1ea5b4bb7381c68c72de0a037228b6be33c0"
++  },
++  "benefits/season_ticket_loan.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "9a6e2aa822d48a18557142fdc68cb08aadd46980348adb65e2e7ffcf7f7fbb51"
++  },
++  "guides/it/docker.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "647154a5ebb16a01f385508e3be83245ca6f3cce37fb7b822aa3c867a6f77305"
++  },
++  "guides/line-management/annual_reviews.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "60f0d2ed178ba56b2d8f24902eec942684c3f952eb8acf4f3b5bd08c2d70fba2"
++  },
++  "guides/compensation/salary_reviews.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "822c01fda0dcb2252c1685364793e99d45960850c923f3f128d4be6f5884066a"
++  },
++  "benefits/Unum_Help_at_hand.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "db826229a98d0cc1b80f752610ca7f9337af9286a2b987eb12d25ed6ff94188d"
++  },
++  "roles/sfia (legacy)/README.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "ad1d825a7608ab8a1829eb421f4bebe9b4743ac16d0ec1cc3a15e5845791c48c"
++  },
++  "guides/welfare/dse_hs_training.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "dcc817f09884eaa60b442d0517ba1ea5a35233eaacc3c4860e386f31b49d2ecd"
++  },
++  "benefits/private_medical_insurance.md": {
++    "department": "HR",
++    "effective_from": "",
++    "version": "1.0",
++    "approved_by": "Restored source availability authorized by project owner; not HR sign-off",
++    "status": "approved",
++    "language": "en",
++    "country": "GB",
++    "policy_type": "historical_company_handbook",
++    "legal_review_status": "not_legally_verified",
++    "organization": "Made Tech",
++    "approval_sha256": "ab3abc7f8fa600302f4bb0d2b5cbe132a41b3793ceeb27796b853299d0166e4c"
+   }
+-}
++}
+\ No newline at end of file
+diff --git a/docker-compose.yml b/docker-compose.yml
+index 1a95e76..214c4d0 100644
+--- a/docker-compose.yml
++++ b/docker-compose.yml
+@@ -1,11 +1,10 @@
+-﻿services:
++services:
+   hr-agent:
+     build: .
+-    container_name: hr-vector-rag-agent
++    container_name: hr-graph-agent
+     env_file:
+       - .env
+     environment:
+-      NEO4J_ENABLED: "true"
+       NEO4J_URI: bolt://neo4j:7687
+       NEO4J_USER: neo4j
+       NEO4J_PASSWORD: hr_agent_neo4j_2026
+@@ -14,8 +13,10 @@
+       - "127.0.0.1:8060:8060"
+     volumes:
+       - ./data:/app/data
++      - ./app:/app/app
+     depends_on:
+-      - neo4j
++      neo4j:
++        condition: service_healthy
+     restart: unless-stopped
+ 
+   neo4j:
+@@ -28,6 +29,11 @@
+       - "127.0.0.1:7688:7687"
+     volumes:
+       - neo4j-data:/data
++    healthcheck:
++      test: ["CMD-SHELL", "wget -q --spider http://localhost:7474 || exit 1"]
++      interval: 5s
++      timeout: 3s
++      retries: 20
+     restart: unless-stopped
+ 
+ volumes:
+diff --git a/requirements.txt b/requirements.txt
+index b21241d..63557ad 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -7,3 +7,4 @@ pydantic==2.11.7
+ pypdf==5.6.0
+ openpyxl==3.1.5
+ xlrd==2.0.1
++neo4j==5.27.0

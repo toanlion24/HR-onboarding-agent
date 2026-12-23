@@ -1,0 +1,17 @@
+{
+  "applied": true,
+  "facts": 6931,
+  "reviewed_changes": {
+    "quarantine_reviewed_tautological_self_loop": 11,
+    "grade_not_amount": 8
+  },
+  "reviewed_annotation_specs": 7,
+  "pending_semantic_review": 737,
+  "document_passages_added": 207,
+  "documents": 173,
+  "backup": "C:\\Users\\Admin\\OneDrive\\Documents\\AIE(KS)\\hr-onboarding-agent\\data\\backups\\before_english_optimization_20261025_073150",
+  "publication": {
+    "revision": 7,
+    "generation": "46dde460545b4f8a9cf2b2b897795df0"
+  }
+}

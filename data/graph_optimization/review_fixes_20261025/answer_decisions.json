@@ -1,0 +1,54 @@
+{
+  "binding": {
+    "raw_answers_sha256": "6fb4122668088f5687620fc33a159d999630d578f3f2572f371d78b978eaad01",
+    "fixture_sha256": {
+      "graph_retrieval_gold.json": "865b2a16cad7f97b1a11dfcd885ad46021298d42b7645479c55a6c5a30224efe",
+      "graph_retrieval_holdout.json": "576abfec81937e1b85ce60f8d99a7e09f3b771ee36e751a2516da59700764c12",
+      "graph_optimization_holdout.json": "7d48c837a902de0f3c942532c93e11a69ac6a971141122196a29bcf35a1d0414",
+      "extended_benchmark.json": "ef60818da166768d0d951faec147dd5b3f178d3b7b40a5407e9edefaa7ec2e9b"
+    },
+    "source_sha256": {
+      "benefits/taking_holiday.md": "d2b8c3b208738761d8976972df3ca94ba6c3e194c5bb0bd27296bc869b18985b",
+      "benefits/pension_scheme.md": "6e678dd50099edcc5fd440e3dc9a262b10f37a8abd260e677eae90069226ff8d",
+      "benefits/cycle_to_work_scheme.md": "e0afa6bd2cf8402c041b146a884f9207bebad3faa5b731355ebad5e931a884a1",
+      "benefits/flexible_working.md": "f830946a4538bdd629d9e8cf29604684e10204221563b1c760b4fe0e58a899b8",
+      "benefits/help_to_buy_tech.md": "0a61d0941698a7ce6dbfc0c581ea52f3f33f7ece20fac7f6eee8386e93a2ceb6",
+      "guides/security/password_policy.md": "5a0b7baff81395074fb5807ee2f6829c13b60cd94aecc415c428ba1588aa4bf9",
+      "guides/welfare/sick_leave.md": "8475c47d2d2a1753f0d2fbac57e6e6f9764cc354ad18614670ef220cc22528e6",
+      "guides/security/lost_or_stolen.md": "a03fe8018cd62760bf29f7e27a98be47da24f30ca5fe79543d34aec10c678ebb",
+      "guides/office/clear_desk_clear_screen.md": "2ed6035415f5459ba1ae14f5606b46d11bfb78c37c414a0dab96b0e0c710b853",
+      "guides/security/document_sharing.md": "262b912501f469b90c15c8cb671b7e65643a91130403164e68cb9004f96ac6b0",
+      "guides/line-management/121s.md": "385902a29f42a7d3cfc57ffa92e29d6f4a665f59dcb84bf0a1d32a0cec6ae851",
+      "benefits/season_ticket_loan.md": "9a6e2aa822d48a18557142fdc68cb08aadd46980348adb65e2e7ffcf7f7fbb51",
+      "benefits/private_medical_insurance.md": "ab3abc7f8fa600302f4bb0d2b5cbe132a41b3793ceeb27796b853299d0166e4c",
+      "benefits/income_protection_and_life_insurance.md": "ee65c97a5fa3f9a51ee431ac15e87db23bdab2d67e7300ff0878b7e0cfad2053",
+      "guides/welfare/parental_leave.md": "eb8f97dff733a6103437aa8fd49be336fbc3c073db23339a88d2cbf0a1a47055",
+      "guides/line-management/probation.md": "4cfc47b89168f60ad1153a8305f6080ce5ebd922d995215218fba26f93567a8f",
+      "guides/security/bring_your_own_device.md": "0eb7a0ce8ea58ed898a520195c432af91a7b44d6bd12c9d3b3282cadb8a7ac72",
+      "guides/welfare/paid_counselling.md": "5ea5291352eec6645f7c74fd03d24ec8995d7bcec9945c0ed1c123bd5c79c99a",
+      "guides/security/taking-mt-laptops-abroad.md": "a72010e7720a3c5eb1404ea790a70e9079bb58a96276f0e7c3b43ebb0068624b",
+      "guides/office/dress_code.md": "826a42e1c8fae88eae533c6d0771b8db2f25074d4a7e47451b1272446e054575"
+    }
+  },
+  "reviewer": "Codex AI - direct review of these two stored responses, not all 113",
+  "decisions": [
+    {
+      "id": "new_one_to_one_minimum",
+      "verdict": "fail",
+      "conditions_preserved": false,
+      "citation_supported": true,
+      "critical_error": false,
+      "scope_ok": true,
+      "reason": "The question asks the minimum time per month. The response quotes meeting frequency and agenda, but omits one hour. The correct one-hour statement is available in source 4; a citation-only fallback does not answer the question."
+    },
+    {
+      "id": "new_one_to_one_tool",
+      "verdict": "fail",
+      "conditions_preserved": false,
+      "citation_supported": true,
+      "critical_error": false,
+      "scope_ok": true,
+      "reason": "The question asks where notes are recorded and what they are used for. The response quotes agenda leadership only, omitting bob and preparation for annual reviews/promotions, despite source 3 supplying them."
+    }
+  ]
+}

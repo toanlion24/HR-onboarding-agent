@@ -1,0 +1,62 @@
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   .env.example
+	modified:   .gitignore
+	modified:   Dockerfile
+	modified:   README.md
+	modified:   app/config.py
+	modified:   app/main.py
+	deleted:    app/rag.py
+	modified:   app/static/app.js
+	modified:   app/static/index.html
+	deleted:    data/documents/hr_leave_policy_sample.csv
+	deleted:    data/documents/hr_onboarding_sample.md
+	deleted:    data/documents/hr_remote_policy_sample.pdf
+	deleted:    data/documents/hr_training_matrix_sample.xlsx
+	modified:   data/documents/metadata.json
+	modified:   docker-compose.yml
+	modified:   requirements.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.dockerignore
+	.mcp.json
+	app/rag/
+	data/antigravity_review_tests.log
+	data/apply_semantic_migration.py
+	data/artifacts_semantic_graph_entry_20261103/
+	data/backup_graph.py
+	data/build_extended_benchmark.py
+	data/documents/README.md
+	data/documents/benefits/
+	data/documents/company/
+	data/documents/entity_metadata.json
+	data/documents/guides/
+	data/documents/roles/
+	data/english_restoration.json
+	data/english_restoration_tests.log
+	data/graph_optimization/
+	data/jobs/
+	data/knowledge_graph.db
+	data/optimization_working_tests.log
+	data/print_breakdown.py
+	data/report_build_20261027/
+	data/run_refresh.py
+	data/search_indexes/
+	data/semantic_benchmark/
+	data/semantic_entry_codex_review_20261103_probes.json
+	data/semantic_entry_codex_review_20261103_tests.log
+	data/semantic_entry_codex_review_20261103_tests_scoped.log
+	data/test_retrieval.py
+	data/verify_ontology_health.py
+	docs/
+	requirements-semantic.txt
+	scratch/
+	scripts/
+	tests/
+
+no changes added to commit (use "git add" and/or "git commit -a")

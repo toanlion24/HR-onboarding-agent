@@ -1,0 +1,262 @@
+{
+  "timestamp": "2026-10-26T04:12:27.630382+00:00",
+  "target_scope": "hr-onboarding-agent",
+  "proposals_file": "data/graph_optimization/isolated_experiment_20261026_v3/edge_patch_proposals.json",
+  "proposals_file_sha256": "ea495df4c40abbd4e540ee20716bcf30f9ef8b8c438efcd173d2c7b9e02a5ef6",
+  "expected_proposals_sha256": "ea495df4c40abbd4e540ee20716bcf30f9ef8b8c438efcd173d2c7b9e02a5ef6",
+  "file_hash_valid": true,
+  "preconditions_valid": true,
+  "already_applied": false,
+  "errors": [],
+  "snapshot": {
+    "scope": "hr-onboarding-agent",
+    "revision": 16,
+    "generation": "a78d332efd4f46abbf79a4994e8a230a",
+    "fingerprint": "b59394489a30a8a530ce84d517a5eea885db93ce8770b78059d4eb39cf032a32"
+  },
+  "actions_summary": {
+    "quarantine": 33,
+    "replace": 5,
+    "split": 1,
+    "retain": 35,
+    "pending": 662,
+    "total_active": 39,
+    "total_proposals": 736
+  },
+  "planned_actions": [
+    {
+      "fact_id": "2f00d8dd948b8354f125955ea7da94ed43d672ae118db8ca20fc98fc189fb478",
+      "action": "quarantine",
+      "binding_sha256": "695012f7171dc59e98d76e351ff31a39b112e6cf787d45fa1a76adcc0085d498",
+      "source_doc": "roles/mid_designer.md"
+    },
+    {
+      "fact_id": "6de35c503b4654671342b9641c11b0ca40ecc5a10dc2fe2233fcb364e6de6d65",
+      "action": "quarantine",
+      "binding_sha256": "ff0233cf4fae21c7c157283e614901409442c9e00942722061d0ba63ed1e636c",
+      "source_doc": "roles/principal_product_manager.md"
+    },
+    {
+      "fact_id": "7be97930454524bb3a6c7bc1ab3be87f88c416464d27681523378230e89e6744",
+      "action": "quarantine",
+      "binding_sha256": "1759ec90c51f7a0623be3d2602a283f6bc4a55d765693d1390a89181ea33b375",
+      "source_doc": "roles/senior_content_designer.md"
+    },
+    {
+      "fact_id": "129f6ecda07486f5109c1d6bf75d102cec5e3353f0182e2e6672043f2554721f",
+      "action": "quarantine",
+      "binding_sha256": "87bba355e7427be036fe2ee9017b7cd052b0ca83f648f7c1eae322f61c516da1",
+      "source_doc": "roles/sfia (legacy)/user_researcher.md"
+    },
+    {
+      "fact_id": "75e5716858a504ac73dbed1f7c3d1a2091c0b643ae11be75244b1d7754d73970",
+      "action": "quarantine",
+      "binding_sha256": "576f4d89387493652a21777f5611340fb0bf831fbe746c6c09e35d0630a9746e",
+      "source_doc": "roles/sfia (legacy)/user_researcher.md"
+    },
+    {
+      "fact_id": "3f0f33d5f8fa3b1dfeff15321cdc0f6cd63373795ce8c028e7d16b7301efd03d",
+      "action": "replace",
+      "binding_sha256": "5847b5b140678ac39e25f97c12283a4e8e7bbf9603b5d7168ce921164f189a74",
+      "source_doc": "benefits/cycle_to_work_scheme.md"
+    },
+    {
+      "fact_id": "5c9a32c58f7b32885a7421f720c15fdf051944b517081b8d00dd6e68a0cfde2a",
+      "action": "replace",
+      "binding_sha256": "21b437b4149d4f5ed13af799fa9004b38d66e2fcc31595bfe6919de403422a07",
+      "source_doc": "benefits/cycle_to_work_scheme.md"
+    },
+    {
+      "fact_id": "9fea1418f5d8fb0fb1c35eb7d5aa96c1a3e5f205faa23d77902ab8ddeb39841c",
+      "action": "quarantine",
+      "binding_sha256": "9394f4f04f7785e24dd14409972f9222a4403dab4923c6a7c683397c60869181",
+      "source_doc": "benefits/help_to_buy_tech.md"
+    },
+    {
+      "fact_id": "a3d04401a786993f8254024a67dafcb7c4eee2379c3774f15e5a562ae322fc41",
+      "action": "quarantine",
+      "binding_sha256": "de36c8c609a4f2deadc817e1d2d44675db1dead9375f2062bb9d7f1424735645",
+      "source_doc": "benefits/help_to_buy_tech.md"
+    },
+    {
+      "fact_id": "e9872586e39e7e7d3c5db92c1d8674b9cf21ab61f86182a2b23132cfcaaafc62",
+      "action": "quarantine",
+      "binding_sha256": "36ecc68dfa519e7142dc01c0981b48b63a1e6f684ec7f0585df569af0f163e10",
+      "source_doc": "benefits/hybrid_working.md"
+    },
+    {
+      "fact_id": "43bed9d55831b663f8e801e63f656d32e26127136dfb58370eb89a4274b90c11",
+      "action": "replace",
+      "binding_sha256": "9f83cccf932e945d723f89c23dc8734c6656c39c2594946cb963e0a4c336d28f",
+      "source_doc": "benefits/pension_scheme.md"
+    },
+    {
+      "fact_id": "8fea2d887776b021d0a0486a478fa9517876fdd34085d6d87383e04af34e931c",
+      "action": "split",
+      "binding_sha256": "402c10d325c533a4e0715e45c5f8c0d3d08b270d02d4fa6213b01ed982ea8156",
+      "source_doc": "benefits/season_ticket_loan.md"
+    },
+    {
+      "fact_id": "0423bbfea94dfec418369d077989d60285a5e9ebbe36760f1c8e3bb80176bbfa",
+      "action": "replace",
+      "binding_sha256": "ef45ee96a18daf4b6f7df791be21d533d48a0021c3b17e72cbe867aa68c23bd0",
+      "source_doc": "benefits/work_ready.md"
+    },
+    {
+      "fact_id": "7d7203495e96899c134d6279841e2e844bdff2c89783b448649b4cb1cb816426",
+      "action": "replace",
+      "binding_sha256": "66b3d2f90d30ea3b8f2319abb3cad02e710d859210c95229c2ec3a38165079c2",
+      "source_doc": "guides/equality-diversity-and-inclusion/policy.md"
+    },
+    {
+      "fact_id": "4b6971c53c77a660d5f93237cd5526249312166ada59c6aa3d09aef5b1deac24",
+      "action": "quarantine",
+      "binding_sha256": "755ff594c39163d502c3141934f3e9e4a23b68e5f5cbd3fdc35143fb9e583c76",
+      "source_doc": "guides/hiring/career_fairs.md"
+    },
+    {
+      "fact_id": "a602e5be8c77860950510bd6b596033022b849aad5cbce187020d25ca6540b3a",
+      "action": "quarantine",
+      "binding_sha256": "150b7210098b0adc06aab4479e1b95f35623caebbde7b139e5478ac9a42f7b5e",
+      "source_doc": "guides/hiring/career_fairs.md"
+    },
+    {
+      "fact_id": "ced33728703e19d162a8485e117b808f1005c90382fbaf7ebbd671b52cf3b67e",
+      "action": "quarantine",
+      "binding_sha256": "7a8e5a46bb06e598cbaa9af72ec1ea1fe2359ac7ff27dbba573af64cd23a1af0",
+      "source_doc": "guides/hiring/career_fairs.md"
+    },
+    {
+      "fact_id": "64b3b7e6b790f28b5032c7130d2dc289b1304dfe83e19cbd4f6fa1e45185acb3",
+      "action": "quarantine",
+      "binding_sha256": "2ec6a7f5e53f48a1cf674f3b047a7d94a91e4935c3dc1f8b0725dfd1e5fda75a",
+      "source_doc": "guides/it/Miro.md"
+    },
+    {
+      "fact_id": "1e4be1a5581d5bd7686be2f34a4bece873da4f955e1be4768b04b7c0dbef8777",
+      "action": "quarantine",
+      "binding_sha256": "1480c16e53dbdeb260cd440a7e79d29d5f89e658dd12d124d580582aba2ad158",
+      "source_doc": "guides/learning/README.md"
+    },
+    {
+      "fact_id": "4d3c92d6ebddfd61e0d1b71d59e985f60394ac4cfd8c3ec664e5df57b80625f1",
+      "action": "quarantine",
+      "binding_sha256": "a6fe51c8d38381c708eeb8bf8459b395ebf0d9baa88eb47f17a1233c6761de40",
+      "source_doc": "guides/learning/README.md"
+    },
+    {
+      "fact_id": "8ebbc70cfc4a8727673ba4b01b16e76380db6b0e442550ff3adfd01ffae8117a",
+      "action": "quarantine",
+      "binding_sha256": "38c548be367411bde6c4a80d2f63890155893ed2e0ff6b09ad6ff9cee7b9b9b4",
+      "source_doc": "guides/learning/README.md"
+    },
+    {
+      "fact_id": "91f7b6e03eb1b95ac51a0641c5d1667b797f53125b3c9ff8bd56e0229faf0df8",
+      "action": "quarantine",
+      "binding_sha256": "208c7c4a6866a1be4df4340f8c275a22d5aa22e803e7afd64a0390c94af03107",
+      "source_doc": "guides/learning/README.md"
+    },
+    {
+      "fact_id": "a8be0ebc40c5a763c734a2c4a46e61159306b37d4eed66637fb76ef9e3fd5d3a",
+      "action": "quarantine",
+      "binding_sha256": "fac0c9e9620cde94dc72f654a8b8d6c5e60dde9cb6170a816855cf302d127f32",
+      "source_doc": "guides/learning/README.md"
+    },
+    {
+      "fact_id": "ca5818e0b55c7343f533ecff2cf4b76cf8e65ac994d075ca46f16dee07b872b7",
+      "action": "quarantine",
+      "binding_sha256": "47bcd71538e106a342ef3ff4b11f6234f19282b9e1b5000989738201e22522db",
+      "source_doc": "guides/learning/README.md"
+    },
+    {
+      "fact_id": "d663c0ee299de0bb2ccd9ba39eb30d1119538c79d2e4d341860bc39d9ffa0128",
+      "action": "quarantine",
+      "binding_sha256": "ef19628660861d8d0426d6f4a5286d364b482921dd211a5489f482998337ca88",
+      "source_doc": "guides/learning/README.md"
+    },
+    {
+      "fact_id": "d965fb53ae8c55e0f2358cb3874e27b1e368801a42a13386381d0cee3591255e",
+      "action": "quarantine",
+      "binding_sha256": "1972aa8f7ecda7dc51ae21c363a250fb04dd448597057f5ae39a1e7e707bd099",
+      "source_doc": "guides/learning/README.md"
+    },
+    {
+      "fact_id": "23fedfc6d867f05695adfdfde21fbcbcc1840a2c6e980bd6c4f22587631f2e59",
+      "action": "quarantine",
+      "binding_sha256": "8cc5e823cd1e00004f10af711d5007020a19e34e26837cf633babe04ff08f0b3",
+      "source_doc": "guides/welfare/ethical_boundaries.md"
+    },
+    {
+      "fact_id": "2e1aae8e7483218604ffb04dcc2379b56a7b87053b86b39d25c16d705024bc2a",
+      "action": "quarantine",
+      "binding_sha256": "cec39eb8bf38be81dde85ec9ffbbe46b04513b561f7803425cf0b750bde37d07",
+      "source_doc": "roles/associate_designer.md"
+    },
+    {
+      "fact_id": "a0d6c2dda7d345c89792db2615225ee75997c20f3b2c72d2fdd64c4567b688b1",
+      "action": "quarantine",
+      "binding_sha256": "e072762fe78b06f430b3e566200eadcf9b33cad58638f42e1b53f312e534604f",
+      "source_doc": "roles/associate_designer.md"
+    },
+    {
+      "fact_id": "6d15b36eb177286dc3eedc7535ee1066757dd549f33f5c26e05e5c1160dd3e29",
+      "action": "quarantine",
+      "binding_sha256": "747006a825d44299469801ecd53c876e396ce6ea1c017256b7deb97722ed104f",
+      "source_doc": "roles/delivery_director.md"
+    },
+    {
+      "fact_id": "4af22e2047f20250d018a811670c3f30d003e5357b20e2d33720081d0dbdee20",
+      "action": "quarantine",
+      "binding_sha256": "e948b7806bb17ba80aad862ed54b5eec4327db7fdb7269f4b212e75effc5dc58",
+      "source_doc": "roles/senior_designer.md"
+    },
+    {
+      "fact_id": "939661ce3a8661dd4b5772b81fced5f1c160602dbf93c06ca192a4d30198ca08",
+      "action": "quarantine",
+      "binding_sha256": "10f648b0fa3060eef3d3c2670f1f417811f0285e472d4be815e80c236a3106c4",
+      "source_doc": "roles/sfia (legacy)/delivery_support_analyst.md"
+    },
+    {
+      "fact_id": "c958cd78a8d7207d5ee9a8b64a5849bfb70460b749f798f8328b71d377a3dc2c",
+      "action": "quarantine",
+      "binding_sha256": "154f4343e478f7c4a4f8e907a0b10d382ddf7c43951ea5a13ebb5129ebf7ebb0",
+      "source_doc": "roles/sfia (legacy)/lead_software_engineer.md"
+    },
+    {
+      "fact_id": "61ef7afe67de0511cb98f1d75ec1cabef950910ff85104e4a3639853273a70fb",
+      "action": "quarantine",
+      "binding_sha256": "41f460b539d39a593b47a811982df7d314dd97ac13e5f5c9d24c8c956ac46a0a",
+      "source_doc": "roles/sfia (legacy)/senior_content_designer.md"
+    },
+    {
+      "fact_id": "26f7e97b9e3ed1d25f0d69b62c993174ac7dc25111e25e3e9dac0210948275ee",
+      "action": "quarantine",
+      "binding_sha256": "57e617b11ace4b1b9bff92e7407323e04b5d673b671f9b8dc88a10906a6314a1",
+      "source_doc": "roles/sfia (legacy)/senior_delivery_manager.md"
+    },
+    {
+      "fact_id": "9d4b29f7b812587609aa7c72826cb6f2c68d7c847b4532d06a1d73ec0e69f67d",
+      "action": "quarantine",
+      "binding_sha256": "0ab5e299b63062e8b6f6f56bea6f115d664ca12d203b406a4b0a27afd2030361",
+      "source_doc": "roles/sfia (legacy)/senior_delivery_manager.md"
+    },
+    {
+      "fact_id": "bbb5275f7706c4a9bac53d08c5260b16d12dfa9412325c6e8c87dde8b2fa769b",
+      "action": "quarantine",
+      "binding_sha256": "90ab886caf2d8e80168b09ce03a4b9b456191d0bd6cb8cdcbf4a9d366803e47d",
+      "source_doc": "roles/sfia (legacy)/senior_designer.md"
+    },
+    {
+      "fact_id": "e48197a3bde3565989561fe3ddd04f184d7657c6a858722f2c6c51dc6a6b9e6f",
+      "action": "quarantine",
+      "binding_sha256": "ff3165d89cbfdce5348243e4ca6d0c517a70e40382237d981d2b79c3a02eb1ca",
+      "source_doc": "roles/sfia (legacy)/senior_software_engineer.md"
+    },
+    {
+      "fact_id": "ac1d8a8781b7b3baac0a3acd8140b0432009a9145fb3c441a1f76d9973993497",
+      "action": "quarantine",
+      "binding_sha256": "2be82d38da1466b062025b475401f3e0c7cb3b63fe18a316fa85129c412f8ece",
+      "source_doc": "roles/sfia (legacy)/ucd_principal.md"
+    }
+  ]
+}

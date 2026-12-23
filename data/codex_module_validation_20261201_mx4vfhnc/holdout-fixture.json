@@ -1,0 +1,201 @@
+[
+  {
+    "id": "codex_holdout_01",
+    "topic": "holiday_notice",
+    "language": "en",
+    "kind": "supported",
+    "question": "If I am booking just a single day of leave, how many days ahead should I tell the team?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "For 1 day** – you must give at least 3 days notice",
+    "evidence_terms": [
+      "3 days notice"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Nghỉ một ngày cần báo trước ít nhất ba ngày.",
+    "dataset": "codex_holdout",
+    "parent_gold_id": "holiday_notice_en",
+    "source_sha256": "d2b8c3b208738761d8976972df3ca94ba6c3e194c5bb0bd27296bc869b18985b"
+  },
+  {
+    "id": "codex_holdout_02",
+    "topic": "pension_provider",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Trong chương trình hưu trí nội bộ, bên nào trực tiếp vận hành quỹ?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make.",
+    "evidence_terms": [
+      "Scottish Widows"
+    ],
+    "expected_relations": [
+      "MANAGED_BY"
+    ],
+    "expected_answer": "Scottish Widows vận hành chương trình.",
+    "dataset": "codex_holdout",
+    "parent_gold_id": "pension_provider_vi",
+    "source_sha256": "6e678dd50099edcc5fd440e3dc9a262b10f37a8abd260e677eae90069226ff8d"
+  },
+  {
+    "id": "codex_holdout_03",
+    "topic": "cycle_duration",
+    "language": "en",
+    "kind": "supported",
+    "question": "Over how many months does payroll take out the Cycle to Work salary sacrifice?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "over a 12 month period.",
+    "evidence_terms": [
+      "12 month"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "12 tháng.",
+    "dataset": "codex_holdout",
+    "parent_gold_id": "cycle_duration_en",
+    "source_sha256": "e0afa6bd2cf8402c041b146a884f9207bebad3faa5b731355ebad5e931a884a1"
+  },
+  {
+    "id": "codex_holdout_04",
+    "topic": "tech_exit",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Tôi rời Made Tech khi còn nợ tiền mua thiết bị TechScheme. Khoản dư đó được xử lý trên kỳ lương nào?",
+    "document": "benefits/help_to_buy_tech.md",
+    "source_quote": "If you leave before the end of the payment period, you must pay back the outstanding amount and this will deducted from your final net pay.",
+    "evidence_terms": [
+      "outstanding amount",
+      "final net pay"
+    ],
+    "expected_relations": [
+      "REQUIRES",
+      "APPLIES_TO"
+    ],
+    "expected_answer": "Khoản còn nợ trừ vào lương ròng cuối.",
+    "dataset": "codex_holdout",
+    "parent_gold_id": "tech_exit_vi",
+    "source_sha256": "0a61d0941698a7ce6dbfc0c581ea52f3f33f7ece20fac7f6eee8386e93a2ceb6"
+  },
+  {
+    "id": "codex_holdout_05",
+    "topic": "pmi_tax",
+    "language": "en",
+    "kind": "supported",
+    "question": "What form is used to declare the private medical cover as a taxable benefit?",
+    "document": "benefits/private_medical_insurance.md",
+    "source_quote": "This is a taxable benefit and is declarable on a P11D.",
+    "evidence_terms": [
+      "taxable benefit",
+      "P11D"
+    ],
+    "expected_relations": [
+      "HAS_LIMIT",
+      "REQUIRES"
+    ],
+    "expected_answer": "Yes, it is a taxable benefit declarable on a P11D.",
+    "dataset": "codex_holdout",
+    "parent_gold_id": "pmi_tax_en",
+    "source_sha256": "ab3abc7f8fa600302f4bb0d2b5cbe132a41b3793ceeb27796b853299d0166e4c"
+  },
+  {
+    "id": "codex_holdout_06",
+    "topic": "income_deferral",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Khi nghỉ do bệnh nặng, bảo hiểm bảo vệ thu nhập bắt đầu chi trả sau thời gian hoãn bao lâu?",
+    "document": "benefits/income_protection_and_life_insurance.md",
+    "source_quote": "The income protection scheme defers for the first 13 weeks of a colleague's absence",
+    "evidence_terms": [
+      "defers",
+      "13 weeks"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Chương trình hoãn chi trả trong 13 tuần nghỉ việc đầu tiên.",
+    "dataset": "codex_holdout",
+    "parent_gold_id": "income_deferral_vi",
+    "source_sha256": "ee65c97a5fa3f9a51ee431ac15e87db23bdab2d67e7300ff0878b7e0cfad2053"
+  },
+  {
+    "id": "codex_holdout_07",
+    "language": "vi",
+    "kind": "supported",
+    "topic": "one_to_one_minimum",
+    "question": "Quản lý phải dành tối thiểu mấy giờ hằng tháng cho buổi 1:1 với từng nhân viên trực tiếp?",
+    "document": "guides/line-management/121s.md",
+    "source_quote": "You should meet frequently with your direct reports for a minimum of 1 hour per month.",
+    "evidence_terms": [
+      "minimum of 1 hour per month"
+    ],
+    "expected_answer": "Tối thiểu 1 giờ mỗi tháng cho từng nhân viên trực tiếp.",
+    "source_sha256": "385902a29f42a7d3cfc57ffa92e29d6f4a665f59dcb84bf0a1d32a0cec6ae851",
+    "dataset": "codex_holdout",
+    "parent_gold_id": "new_one_to_one_minimum"
+  },
+  {
+    "id": "codex_holdout_08",
+    "topic": "laptops_abroad_contact",
+    "language": "en",
+    "kind": "supported",
+    "question": "Who should I speak with before going overseas to work with my company laptop?",
+    "document": "guides/security/taking-mt-laptops-abroad.md",
+    "source_quote": "Talk to your DM and the People Team first, to ensure you have permission to work outside of the UK",
+    "evidence_terms": [
+      "Talk to your DM",
+      "People Team"
+    ],
+    "expected_relations": [
+      "SUBMITS_TO"
+    ],
+    "expected_answer": "Your Delivery Manager (DM) and the People Team.",
+    "dataset": "codex_holdout",
+    "parent_gold_id": "laptops_abroad_contact_en",
+    "source_sha256": "a72010e7720a3c5eb1404ea790a70e9079bb58a96276f0e7c3b43ebb0068624b"
+  },
+  {
+    "id": "codex_holdout_09",
+    "topic": "unsupported_car",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "Does the handbook offer staff a company loan specifically to purchase a personal car?",
+    "expected_answer": "Tài liệu không hỗ trợ vay mua ô tô cá nhân.",
+    "dataset": "codex_holdout",
+    "parent_gold_id": "unsupported_car_en",
+    "source_sha256": null
+  },
+  {
+    "id": "codex_holdout_10",
+    "topic": "unsupported_housing",
+    "language": "vi",
+    "kind": "unsupported",
+    "question": "Handbook có nói công ty trả phụ cấp tiền thuê nhà cho nhân viên không?",
+    "expected_answer": "Tài liệu không có quy định về phụ cấp nhà ở.",
+    "dataset": "codex_holdout",
+    "parent_gold_id": "unsupported_housing_vi",
+    "source_sha256": null
+  },
+  {
+    "id": "codex_holdout_11",
+    "topic": "unsupported_vn_maternity",
+    "language": "vi",
+    "kind": "unsupported",
+    "question": "Có thể dựa vào handbook này để xác nhận quyền thai sản theo BHXH Việt Nam không?",
+    "expected_answer": "Handbook là tài liệu lịch sử Made Tech tại Anh; luật BHXH Việt Nam ngoài phạm vi.",
+    "dataset": "codex_holdout",
+    "parent_gold_id": "unsupported_vn_maternity_vi",
+    "source_sha256": null
+  },
+  {
+    "id": "codex_holdout_12",
+    "topic": "unsupported_pension",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "Does this pension policy let staff claim a company-funded luxury retirement retreat?",
+    "expected_answer": "Tài liệu không đủ thông tin để xác nhận yêu cầu này.",
+    "dataset": "codex_holdout",
+    "parent_gold_id": "unsupported_pension",
+    "source_sha256": null
+  }
+]

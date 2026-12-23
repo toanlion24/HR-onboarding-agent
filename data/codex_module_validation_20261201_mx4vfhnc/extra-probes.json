@@ -1,0 +1,22 @@
+{
+  "EMB-01": {
+    "status": "PASS",
+    "observed": "Input encoder=['query: Điều kiện', 'query: Chi tiết', 'passage: Ngày bắt đầu', 'passage: Ngày kết thúc'], query=(2, 2), passage=(2, 2), empty=(0, 2)",
+    "layer": "unit"
+  },
+  "EMB-02": {
+    "status": "PASS",
+    "observed": "Vector queries=[[0.6000000238418579, 0.800000011920929], [0.0, 1.0]], dtype=float32, norm=[1.0, 1.0]",
+    "layer": "unit"
+  },
+  "EMB-04": {
+    "status": "PASS",
+    "observed": "Hai worker dùng cùng encoder v1; tổng lượt load cả v1/v2=2.",
+    "layer": "unit"
+  },
+  "EMB-03": {
+    "status": "PASS",
+    "observed": "Nguồn gold top-10 qua encoder thật và chỉ mục đóng băng, (rank, score)={'holiday_entitlement_en': (1, 0.848), 'holiday_entitlement_vi': (1, 0.7911)}.",
+    "layer": "integration"
+  }
+}

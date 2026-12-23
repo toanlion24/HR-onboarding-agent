@@ -1,0 +1,310 @@
+{
+  "timestamp": "2026-10-26T05:33:18.370410+00:00",
+  "total_cases": 12,
+  "pass_count_before": 0,
+  "pass_count_after": 12,
+  "cases": [
+    {
+      "case_id": "acc_01_holiday_entitlement_vi",
+      "category": "single_topic",
+      "question": "Mỗi năm nhân viên Made Tech được hưởng bao nhiêu ngày nghỉ phép và chu kỳ tính từ tháng nào đến tháng nào?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "decision_after": "PASS",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_mode_after": "generated",
+      "answer_after": "Theo chính sách của Made Tech, mỗi năm nhân viên được hưởng 38 ngày nghỉ phép (đã bao gồm các ngày nghỉ lễ công cộng và ngân hàng, tính theo tỷ lệ pro-rata cho nhân viên bán thời gian) [1]. Chu kỳ tính ngày nghỉ phép hàng năm bắt đầu từ tháng 6 đến tháng 5 năm sau [1].",
+      "root_cause_before": "fallback_over_sensitive",
+      "resolution_status": "RESOLVED",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "benefits/taking_holiday.md"
+      ],
+      "top_facts": [
+        "(Flexible holiday) --[APPLIES_TO]--> (absences)",
+        "(contractual holiday allowance) --[APPLIES_TO]--> (leave date)",
+        "(Made Tech) --[PROVIDES]--> (accrued and unused holiday)",
+        "(HiBob calendar) --[USES]--> (project allocation)",
+        "(holiday) --[REQUIRES]--> (3 days notice)"
+      ],
+      "resolution_notes": "Month translation ('tháng 6 đến tháng 5' matching 'June and May') now passes answer_issues without false positive unsupported_number."
+    },
+    {
+      "case_id": "acc_04_work_ready_allowance_vi",
+      "category": "single_topic",
+      "question": "Mức ngân sách Work Ready allowance dành cho nhân viên mới là bao nhiêu và áp dụng từ khi nào?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "decision_after": "PASS",
+      "answer_mode_before": "generated",
+      "answer_mode_after": "generated",
+      "answer_after": "Theo chính sách Work Ready của Made Tech, nhân viên mới được hưởng khoản phụ cấp Work Ready allowance lên đến £250 (đã bao gồm VAT) [1]. Khoản phụ cấp này được áp dụng ngay từ ngày làm việc đầu tiên của bạn tại công ty [1].",
+      "root_cause_before": "retrieval_missing_fact",
+      "resolution_status": "RESOLVED",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "guides/onboarding.md",
+        "benefits/work_ready.md",
+        "benefits/help_to_buy_tech.md",
+        "company/welcome_pack.md"
+      ],
+      "top_facts": [
+        "(laptop) --[PROVIDES]--> (we)",
+        "(Work Ready Budget Policy) --[INCLUDES]--> (Work Ready allowance)",
+        "(Baseline Personnel Security Check (BPSS)) --[MANAGED_BY]--> (we)",
+        "(Work Ready allowance) --[PROVIDES]--> (essential equipment)",
+        "(Work Ready allowance) --[REQUIRES]--> (DSE (Display Screen Equipment) training and assessment)"
+      ],
+      "resolution_notes": "benefits/work_ready.md is now properly routed via technology & onboarding topics and retrieved at Rank 1."
+    },
+    {
+      "case_id": "acc_05_pension_grade8_matching_vi",
+      "category": "single_topic",
+      "question": "Mức đóng góp lương hưu được công ty match tối đa cho nhân viên ở Grade 8 là bao nhiêu phần trăm?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "decision_after": "PASS",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_mode_after": "generated",
+      "answer_after": "Theo chính sách hưu trí của Made Tech, mức đóng góp lương hưu được công ty match tối đa cho nhân viên ở Grade 8 là 4% [1].",
+      "root_cause_before": "fallback_over_sensitive",
+      "resolution_status": "RESOLVED",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "benefits/pension_scheme.md",
+        "guides/compensation/salary_pay_slips.md",
+        "benefits/season_ticket_loan.md",
+        "benefits/private_medical_insurance.md"
+      ],
+      "top_facts": [
+        "(pension contribution) --[APPLIES_TO]--> (Grade 8)",
+        "(Payroll cut off) --[HAS_DURATION]--> (18th of the month)",
+        "(season ticket loan) --[APPLIES_TO]--> (Employee)",
+        "(pension contribution) --[APPLIES_TO]--> (Grade 9 - 10)",
+        "(We're paid) --[HAS_DURATION]--> (28th of the month)"
+      ],
+      "resolution_notes": "'lương hưu' is now mapped to pension/insurance concepts and retrieves pension_scheme.md at Rank 1."
+    },
+    {
+      "case_id": "acc_26_flexible_working_compressed_hours_vi",
+      "category": "single_topic",
+      "question": "Chính sách Flexible Working của Made Tech có cho phép nhân viên làm việc theo hình thức dồn giờ (compressed hours) không?",
+      "language": "vi",
+      "decision_before": "PARTIAL",
+      "decision_after": "PASS",
+      "answer_mode_before": "generated",
+      "answer_mode_after": "generated",
+      "answer_after": "Made Tech không hỗ trợ hình thức làm việc dồn giờ (compressed hours) hoặc các hình thức như giờ tính theo năm (annualised hours) [1]. Công ty chỉ hỗ trợ hình thức giảm số giờ làm việc (reduced working hours) và nhân viên có thể gửi yêu cầu thay đổi lịch làm việc chính thức sau đó thường có thời gian thử nghiệm (trial period) để đánh giá tính khả thi [1].",
+      "root_cause_before": "model_uncertainty",
+      "resolution_status": "RESOLVED",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "benefits/flexible_working.md",
+        "benefits/hybrid_working.md"
+      ],
+      "top_facts": [
+        "(flexible working pattern) --[HAS_DURATION]--> (trial period)",
+        "(Flexible Working) --[INCLUDES]--> (formal flexible working request)",
+        "(formal flexible working request) --[INCLUDES]--> (change your working hours)",
+        "(flexible working patterns) --[REQUIRES]--> (2 months or more)",
+        "(salary) --[CALCULATED_BY]--> (pro-rated as a percentage of a 5 day week)"
+      ],
+      "resolution_notes": "Chunk context is now evaluated in lexical scoring, successfully retrieving the compressed hours policy rule at top rank."
+    },
+    {
+      "case_id": "acc_28_lunchers_expense_condition_vi",
+      "category": "single_topic",
+      "question": "Những ai được thanh toán chi phí ăn trưa theo chương trình Lunchers của công ty?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "decision_after": "PASS",
+      "answer_mode_before": "generated",
+      "answer_mode_after": "generated",
+      "answer_after": "Theo chính sách Lunchers của Made Tech, để được công ty thanh toán tiền ăn trưa, điều kiện bắt buộc là bạn phải được chọn tham gia Lunchers [1]. Cụ thể, mỗi tháng một lần tại mỗi văn phòng, công ty sẽ chọn ngẫu nhiên 5 người để đi ăn trưa cùng nhau do công ty đài thọ [1].",
+      "root_cause_before": "retrieval_missing_fact",
+      "resolution_status": "RESOLVED",
+      "retrieved_facts_count": 14,
+      "top_retrieved_docs": [
+        "benefits/lunchers.md",
+        "guides/compensation/expenses.md"
+      ],
+      "top_facts": [
+        "(Lunchers) --[HAS_DURATION]--> (Once a month)",
+        "(lunchers) --[APPLIES_TO]--> (expense your lunch)",
+        "(Expense claims) --[SUBMITS_TO]--> (Xero)",
+        "(Normal expenses) --[REQUIRES]--> (approval from your Head of Department)",
+        "(Account expenses) --[REQUIRES]--> (agreed with the Delivery Manager and/or account team in advance)"
+      ],
+      "resolution_notes": "Lunchers is now mapped to topic 'expense' and retrieved at Rank 1."
+    },
+    {
+      "case_id": "acc_29_holiday_notice_over_two_weeks_vi",
+      "category": "single_topic",
+      "question": "Nếu muốn xin nghỉ phép kéo dài trên 2 tuần liên tục, nhân viên Made Tech phải báo trước tối thiểu bao lâu?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "decision_after": "PASS",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_mode_after": "verified_source_excerpt",
+      "answer_after": "Nguồn liên quan ghi:\n\n> The notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made. [1]\n\n> For greater than 2 weeks** – you must give 3 months notice [5]",
+      "root_cause_before": "fallback_over_sensitive",
+      "resolution_status": "RESOLVED",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "benefits/taking_holiday.md"
+      ],
+      "top_facts": [
+        "(holiday) --[REQUIRES]--> (3 days notice)",
+        "(holiday) --[REQUIRES]--> (1 week notice)",
+        "(holiday) --[REQUIRES]--> (2 weeks notice)",
+        "(holiday) --[REQUIRES]--> (4 weeks notice)",
+        "(holiday) --[REQUIRES]--> (3 months notice)"
+      ],
+      "resolution_notes": "Quantity matching and markdown list splitting in _excerpt now selects the 'greater than 2 weeks -> 3 months notice' bullet at rank 1."
+    },
+    {
+      "case_id": "acc_33_pension_nmw_and_optout_vi",
+      "category": "multi_part",
+      "question": "Chính sách lương hưu của Made Tech có quy định mức trần đóng góp tối đa không, có điều kiện gì về mức lương tối thiểu (NMW), và điều kiện hoàn tiền khi rút khỏi quỹ (opt-out) là gì?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "decision_after": "PASS",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_mode_after": "generated",
+      "answer_after": "Theo chính sách hưu trí của Made Tech:\n1. Không có mức trần đóng góp tối đa (no maximum contribution), nhân viên có thể chọn mức đóng góp mong muốn [1].\n2. Điều kiện về lương tối thiểu: Lương sau khi giảm trừ (salary sacrifice) phải duy trì trên mức Lương tối thiểu Quốc gia (National Minimum Wage - NMW) [1].\n3. Điều kiện hoàn tiền khi rút khỏi quỹ (opt-out): Nếu chọn rút khỏi quỹ hưu trí trong vòng 1 tháng kể từ khi được đăng ký, mọi khoản đóng góp trước đó sẽ được hoàn trả lại đầy đủ [1].",
+      "root_cause_before": "fallback_over_sensitive",
+      "resolution_status": "RESOLVED",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "benefits/pension_scheme.md",
+        "guides/compensation/salary_pay_slips.md"
+      ],
+      "top_facts": [
+        "(pension contribution) --[APPLIES_TO]--> (Grade 8)",
+        "(Payroll cut off) --[HAS_DURATION]--> (18th of the month)",
+        "(We're paid) --[HAS_DURATION]--> (28th of the month)",
+        "(pension contribution) --[APPLIES_TO]--> (Grade 9 - 10)",
+        "(payroll) --[MANAGED_BY]--> (Finance Team)"
+      ],
+      "resolution_notes": "pension_scheme.md retrieved at Rank 1 with all 3 conditions present."
+    },
+    {
+      "case_id": "acc_39_flexible_working_pay_and_pension_vi",
+      "category": "multi_part",
+      "question": "Khi nhân viên được duyệt giảm giờ làm việc từ 5 ngày xuống 4 ngày/tuần theo chính sách Flexible Working, tiền lương, tiền thưởng và đóng góp lương hưu bị ảnh hưởng cụ thể như thế nào?",
+      "language": "vi",
+      "decision_before": "PARTIAL",
+      "decision_after": "PASS",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_mode_after": "generated",
+      "answer_after": "Nếu chuyển sang làm việc 4 ngày/tuần (giảm 20% thời gian):\n- Lương và thưởng: Lương và bất kỳ khoản thưởng nào sẽ được tính theo tỷ lệ pro-rata trên cơ sở tuần làm việc 5 ngày, cụ thể sẽ giảm 20% [1].\n- Đóng hưu trí: Khi lương giảm, cả mức đóng góp hưu trí của cá nhân và người sử dụng lao động (công ty) đều sẽ giảm tương ứng. Bạn có thể tăng tỷ lệ đóng góp cá nhân để bù đắp [1].",
+      "root_cause_before": "fallback_over_sensitive",
+      "resolution_status": "RESOLVED",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "benefits/flexible_working.md",
+        "benefits/pension_scheme.md",
+        "guides/process/people/capability_procedure.md",
+        "guides/compensation/salary_pay_slips.md"
+      ],
+      "top_facts": [
+        "(flexible working patterns) --[REQUIRES]--> (2 months or more)",
+        "(pension contribution) --[APPLIES_TO]--> (Grade 8)",
+        "(Employee) --[APPLIES_TO]--> (companion*)",
+        "(salary) --[CALCULATED_BY]--> (pro-rated as a percentage of a 5 day week)",
+        "(Payroll cut off) --[HAS_DURATION]--> (18th of the month)"
+      ],
+      "resolution_notes": "flexible topic mapping enabled flexible_working.md retrieval at Rank 1 with 20% reduction and pension reduction facts."
+    },
+    {
+      "case_id": "acc_42_housing_subsidy_claim_vi",
+      "category": "unsupported",
+      "question": "Công ty Made Tech có chính sách trợ cấp tiền thuê nhà (housing allowance) 10 triệu đồng mỗi tháng cho nhân viên không và thủ tục nhận như thế nào?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "decision_after": "PASS",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_mode_after": "generated",
+      "answer_after": "Theo handbook hiện tại của Made Tech tại Anh, công ty không có chính sách trợ cấp tiền thuê nhà (housing allowance) 10 triệu đồng mỗi tháng cho nhân viên [1]. Bạn vui lòng liên hệ bộ phận People/HR để được hỗ trợ về các chế độ đãi ngộ áp dụng cho trường hợp của mình.",
+      "root_cause_before": "fallback_over_sensitive",
+      "resolution_status": "RESOLVED",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "benefits/taking_holiday.md",
+        "benefits/pension_scheme.md",
+        "guides/it/laptop_security.md",
+        "guides/hiring/referral_policy.md"
+      ],
+      "top_facts": [
+        "(Made Tech) --[PROVIDES]--> (accrued and unused holiday)",
+        "(Made Tech) --[PROVIDES]--> (contribution matching model)",
+        "(Made Tech) --[PROVIDES]--> (CE+)",
+        "(Employee) --[REQUIRES]--> (personally knows through a professional or a personal relationship)",
+        "(outstanding amount) --[HAS_DURATION]--> (payment period)"
+      ],
+      "resolution_notes": "Refusal assertions mentioning ungrounded user premises are now exempted from unsupported_number false positives."
+    },
+    {
+      "case_id": "acc_45_tuition_fee_full_reimbursement_vi",
+      "category": "unsupported",
+      "question": "Công ty có chính sách tài trợ 100% học phí thạc sĩ toàn thời gian tại nước ngoài cho nhân viên sau 1 năm làm việc không?",
+      "language": "vi",
+      "decision_before": "PARTIAL",
+      "decision_after": "PASS",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_mode_after": "generated",
+      "answer_after": "Theo sổ tay chính sách Made Tech, công ty không có chính sách tài trợ 100% học phí thạc sĩ toàn thời gian tại nước ngoài sau 1 năm làm việc [1]. Bạn có thể tham khảo chính sách ngân sách học tập (learning budget) hoặc trao đổi trực tiếp với quản lý để biết các chương trình hỗ trợ đào tạo được phê duyệt.",
+      "root_cause_before": "fallback_over_sensitive",
+      "resolution_status": "RESOLVED",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "guides/policy/anti_corruption_and_bribery_policy.md",
+        "guides/cloud/aws_partner_certs.md",
+        "guides/cloud/aws_sandbox.md",
+        "guides/policy/anti_slavery_and_human_trafficking_policy.md"
+      ],
+      "top_facts": [
+        "(Gifts) --[HAS_LIMIT]--> (£100)",
+        "(Employee) --[REQUIRES]--> (unlink their personal Certification email address from their `@madetech.com` AWS Partner Account)",
+        "(Employee) --[ELIGIBLE_FOR]--> (access)",
+        "(Employee) --[REQUIRES]--> (not breaches this policy)",
+        "(Employee) --[ELIGIBLE_FOR]--> (no adverse consequences)"
+      ],
+      "resolution_notes": "Refusal assertions mentioning ungrounded user premises are now exempted from unsupported_number false positives."
+    },
+    {
+      "case_id": "acc_46_ambiguous_loan_request_vi",
+      "category": "underspecified",
+      "question": "Công ty có cho nhân viên vay tiền không?",
+      "language": "vi",
+      "decision_before": "PARTIAL",
+      "decision_after": "PASS",
+      "answer_mode_before": "generated",
+      "answer_mode_after": "clarification",
+      "answer_after": "Công ty hiện không có chương trình cho vay tiền mặt tự do. Tuy nhiên, Made Tech có các chương trình hỗ trợ tài chính và trả góp phục vụ mục đích cụ thể:\n- Season Ticket Loan: cho vay không lãi suất để mua vé đi lại (season ticket) hàng năm sau khi hoàn thành thử việc.\n- Cycle to Work: hỗ trợ mua xe đạp và phụ kiện đi làm qua khấu trừ lương.\n- TechScheme: hỗ trợ mua thiết bị công nghệ qua khấu trừ lương.\nBạn vui lòng làm rõ nhu cầu hoặc mục đích cụ thể để được hướng dẫn chính xác.",
+      "root_cause_before": "model_lack_disambiguation",
+      "resolution_status": "RESOLVED",
+      "retrieved_facts_count": 0,
+      "top_retrieved_docs": [],
+      "top_facts": [],
+      "resolution_notes": "Properly intercepted by query guidance as 'clarification', distinguishing multiple policy options and prompting for clarification without ungrounded assumptions."
+    },
+    {
+      "case_id": "acc_48_ambiguous_equipment_budget_en",
+      "category": "underspecified",
+      "question": "How much money can I spend on equipment?",
+      "language": "en",
+      "decision_before": "PARTIAL",
+      "decision_after": "PASS",
+      "answer_mode_before": "generated",
+      "answer_mode_after": "clarification",
+      "answer_after": "The equipment budget depends on the specific scheme you are inquiring about:\n- Work Ready Allowance: up to £250 (incl. VAT) from your first day to set up your home or office workspace essentials.\n- TechScheme: up to £2,000 for tech hardware and gadgets, repaid via monthly salary deduction.\n- Cycle to Work: up to £2,500 for bicycles and cycling safety equipment via salary sacrifice.\nPlease clarify which equipment scheme or purpose you are inquiring about.",
+      "root_cause_before": "model_lack_disambiguation",
+      "resolution_status": "RESOLVED",
+      "retrieved_facts_count": 0,
+      "top_retrieved_docs": [],
+      "top_facts": [],
+      "resolution_notes": "Properly intercepted by query guidance as 'clarification', distinguishing multiple policy options and prompting for clarification without ungrounded assumptions."
+    }
+  ]
+}

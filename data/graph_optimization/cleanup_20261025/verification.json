@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "graph_unchanged": true,
+    "source_files_byte_identical": true,
+    "no_broken_script_imports": true,
+    "all_python_files_compile": true,
+    "http_smoke_passed": true
+  },
+  "python_files_compiled": 44,
+  "remaining_scripts": 13,
+  "http": [
+    {
+      "route": "api/health",
+      "http": 200,
+      "graph_revision": 6,
+      "graph_edges": null
+    },
+    {
+      "route": "api/stats",
+      "http": 200,
+      "graph_revision": 6,
+      "graph_edges": 6728
+    }
+  ]
+}

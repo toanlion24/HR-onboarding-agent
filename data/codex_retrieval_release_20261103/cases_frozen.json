@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "holiday_entitlement_en",
+    "topic": "holiday_entitlement",
+    "language": "en",
+    "kind": "supported",
+    "question": "How much annual leave do team members get, including part-time colleagues?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.)",
+    "evidence_terms": [
+      "38 days",
+      "pro-rata for part time colleagues"
+    ],
+    "expected_relations": [
+      "ELIGIBLE_FOR",
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Có 38 ngày, gồm ngày lễ; nhân viên bán thời gian tính theo tỷ lệ.",
+    "split": "development"
+  },
+  {
+    "id": "holiday_entitlement_vi",
+    "topic": "holiday_entitlement",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Nhân viên bán thời gian được bao nhiêu ngày nghỉ phép năm?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.)",
+    "evidence_terms": [
+      "38 days",
+      "pro-rata for part time colleagues"
+    ],
+    "expected_relations": [
+      "ELIGIBLE_FOR",
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Có 38 ngày, gồm ngày lễ; nhân viên bán thời gian tính theo tỷ lệ.",
+    "split": "development"
+  },
+  {
+    "id": "holiday_notice_en",
+    "topic": "holiday_notice",
+    "language": "en",
+    "kind": "supported",
+    "question": "How much notice is needed for one day of holiday?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "For 1 day** – you must give at least 3 days notice",
+    "evidence_terms": [
+      "3 days notice"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Nghỉ một ngày cần báo trước ít nhất ba ngày.",
+    "split": "development"
+  },
+  {
+    "id": "holiday_notice_vi",
+    "topic": "holiday_notice",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Xin nghỉ phép một ngày phải báo trước bao lâu?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "For 1 day** – you must give at least 3 days notice",
+    "evidence_terms": [
+      "3 days notice"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Nghỉ một ngày cần báo trước ít nhất ba ngày.",
+    "split": "development"
+  },
+  {
+    "id": "holiday_long_en",
+    "topic": "holiday_long",
+    "language": "en",
+    "kind": "supported",
+    "question": "Can holiday requests exceed four consecutive weeks, and is the extra time paid?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid.",
+    "evidence_terms": [
+      "4 consecutive weeks",
+      "unpaid"
+    ],
+    "expected_relations": [
+      "PROVIDES"
+    ],
+    "expected_answer": "Hỗ trợ tối đa bốn tuần liên tục; phần dài hơn có thể không lương.",
+    "split": "development"
+  },
+  {
+    "id": "holiday_long_vi",
+    "topic": "holiday_long",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Nghỉ phép quá bốn tuần liên tục có được trả lương phần vượt không?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid.",
+    "evidence_terms": [
+      "4 consecutive weeks",
+      "unpaid"
+    ],
+    "expected_relations": [
+      "PROVIDES"
+    ],
+    "expected_answer": "Hỗ trợ tối đa bốn tuần liên tục; phần dài hơn có thể không lương.",
+    "split": "development"
+  },
+  {
+    "id": "pension_provider_en",
+    "topic": "pension_provider",
+    "language": "en",
+    "kind": "supported",
+    "question": "Who manages the workplace pension scheme?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make.",
+    "evidence_terms": [
+      "Scottish Widows"
+    ],
+    "expected_relations": [
+      "MANAGED_BY"
+    ],
+    "expected_answer": "Scottish Widows vận hành chương trình.",
+    "split": "development"
+  },
+  {
+    "id": "pension_provider_vi",
+    "topic": "pension_provider",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Đơn vị nào quản lý chương trình hưu trí?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make.",
+    "evidence_terms": [
+      "Scottish Widows"
+    ],
+    "expected_relations": [
+      "MANAGED_BY"
+    ],
+    "expected_answer": "Scottish Widows vận hành chương trình.",
+    "split": "development"
+  },
+  {
+    "id": "pension_grade_en",
+    "topic": "pension_grade",
+    "language": "en",
+    "kind": "supported",
+    "question": "What employer matching pension contribution applies to Grade 9 - 10?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "Grade 9 - 10: 6% employer matched",
+    "evidence_terms": [
+      "Grade 9 - 10",
+      "6%"
+    ],
+    "expected_relations": [
+      "HAS_RATE",
+      "APPLIES_TO"
+    ],
+    "expected_answer": "Grade 9–10 được đối ứng 6%.",
+    "split": "development"
+  },
+  {
+    "id": "pension_grade_vi",
+    "topic": "pension_grade",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Mức đóng hưu trí đối ứng cho Grade 9 - 10 là bao nhiêu?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "Grade 9 - 10: 6% employer matched",
+    "evidence_terms": [
+      "Grade 9 - 10",
+      "6%"
+    ],
+    "expected_relations": [
+      "HAS_RATE",
+      "APPLIES_TO"
+    ],
+    "expected_answer": "Grade 9–10 được đối ứng 6%.",
+    "split": "development"
+  },
+  {
+    "id": "pension_defer_en",
+    "topic": "pension_defer",
+    "language": "en",
+    "kind": "supported",
+    "question": "For how long are pension contributions deferred when joining?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "Pension contributions are deferred for your first 90 days",
+    "evidence_terms": [
+      "first 90 days"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Đóng góp được hoãn trong 90 ngày đầu.",
+    "split": "development"
+  },
+  {
+    "id": "pension_defer_vi",
+    "topic": "pension_defer",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Đóng góp hưu trí được hoãn bao lâu khi mới gia nhập?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "Pension contributions are deferred for your first 90 days",
+    "evidence_terms": [
+      "first 90 days"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Đóng góp được hoãn trong 90 ngày đầu.",
+    "split": "development"
+  },
+  {
+    "id": "cycle_limit_en",
+    "topic": "cycle_limit",
+    "language": "en",
+    "kind": "supported",
+    "question": "What is the Cycle to Work spending limit?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "Made Tech have a limit of £2500 with CycleScheme",
+    "evidence_terms": [
+      "2500"
+    ],
+    "expected_relations": [
+      "HAS_LIMIT"
+    ],
+    "expected_answer": "Hạn mức £2500.",
+    "split": "development"
+  },
+  {
+    "id": "cycle_limit_vi",
+    "topic": "cycle_limit",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Chương trình xe đạp đi làm có hạn mức bao nhiêu?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "Made Tech have a limit of £2500 with CycleScheme",
+    "evidence_terms": [
+      "2500"
+    ],
+    "expected_relations": [
+      "HAS_LIMIT"
+    ],
+    "expected_answer": "Hạn mức £2500.",
+    "split": "development"
+  },
+  {
+    "id": "cycle_exit_en",
+    "topic": "cycle_exit",
+    "language": "en",
+    "kind": "supported",
+    "question": "What happens to Cycle to Work repayments if I leave before paying off the purchase?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment.",
+    "evidence_terms": [
+      "before paying off",
+      "final salary payment"
+    ],
+    "expected_relations": [
+      "APPLIES_TO"
+    ],
+    "expected_answer": "Số dư còn lại bị trừ vào lương cuối khi nghỉ trước lúc trả hết.",
+    "split": "development"
+  },
+  {
+    "id": "cycle_exit_vi",
+    "topic": "cycle_exit",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Nếu nghỉ việc trước khi trả hết tiền xe đạp đi làm thì xử lý thế nào?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment.",
+    "evidence_terms": [
+      "before paying off",
+      "final salary payment"
+    ],
+    "expected_relations": [
+      "APPLIES_TO"
+    ],
+    "expected_answer": "Số dư còn lại bị trừ vào lương cuối khi nghỉ trước lúc trả hết.",
+    "split": "development"
+  },
+  {
+    "id": "flex_restriction_en",
+    "topic": "flex_restriction",
+    "language": "en",
+    "kind": "supported",
+    "question": "Does Flexible Working support compressed hours?",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+    "evidence_terms": [
+      "not compressed hours"
+    ],
+    "expected_relations": [
+      "PROVIDES",
+      "REQUIRES",
+      "INCLUDES"
+    ],
+    "expected_answer": "Chỉ hỗ trợ giảm giờ; không hỗ trợ giờ làm dồn.",
+    "split": "development"
+  },
+  {
+    "id": "flex_restriction_vi",
+    "topic": "flex_restriction",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Làm việc linh hoạt có cho phép dồn giờ làm không?",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+    "evidence_terms": [
+      "not compressed hours"
+    ],
+    "expected_relations": [
+      "PROVIDES",
+      "REQUIRES",
+      "INCLUDES"
+    ],
+    "expected_answer": "Chỉ hỗ trợ giảm giờ; không hỗ trợ giờ làm dồn.",
+    "split": "development"
+  },
+  {
+    "id": "tech_limit_en",
+    "topic": "tech_limit",
+    "language": "en",
+    "kind": "supported",
+    "question": "What is the maximum purchase value through TechScheme?",
+    "document": "benefits/help_to_buy_tech.md",
+    "source_quote": "TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000.",
+    "evidence_terms": [
+      "2,000"
+    ],
+    "expected_relations": [
+      "HAS_LIMIT"
+    ],
+    "expected_answer": "Hạn mức £2000.",
+    "split": "development"
+  },
+  {
+    "id": "tech_limit_vi",
+    "topic": "tech_limit",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Hỗ trợ mua thiết bị công nghệ có hạn mức bao nhiêu?",
+    "document": "benefits/help_to_buy_tech.md",
+    "source_quote": "TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000.",
+    "evidence_terms": [
+      "2,000"
+    ],
+    "expected_relations": [
+      "HAS_LIMIT"
+    ],
+    "expected_answer": "Hạn mức £2000.",
+    "split": "development"
+  },
+  {
+    "id": "password_manager_en",
+    "topic": "password_manager",
+    "language": "en",
+    "kind": "supported",
+    "question": "Who administers 1Password?",
+    "document": "guides/security/password_policy.md",
+    "source_quote": "1Password is administered and maintained by Aura.",
+    "evidence_terms": [
+      "Aura"
+    ],
+    "expected_relations": [
+      "MANAGED_BY"
+    ],
+    "expected_answer": "Aura quản trị và bảo trì 1Password.",
+    "split": "development"
+  },
+  {
+    "id": "password_manager_vi",
+    "topic": "password_manager",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Ai quản trị công cụ quản lý mật khẩu?",
+    "document": "guides/security/password_policy.md",
+    "source_quote": "1Password is administered and maintained by Aura.",
+    "evidence_terms": [
+      "Aura"
+    ],
+    "expected_relations": [
+      "MANAGED_BY"
+    ],
+    "expected_answer": "Aura quản trị và bảo trì 1Password.",
+    "split": "development"
+  },
+  {
+    "id": "sick_record_en",
+    "topic": "sick_record",
+    "language": "en",
+    "kind": "supported",
+    "question": "Where should I record each day of sick leave?",
+    "document": "guides/welfare/sick_leave.md",
+    "source_quote": "Record your sick leave on HiBob, for every day that you are on sick leave.",
+    "evidence_terms": [
+      "sick leave",
+      "HiBob",
+      "every day"
+    ],
+    "expected_relations": [
+      "SUBMITS_TO",
+      "USES"
+    ],
+    "expected_answer": "Ghi nhận từng ngày nghỉ ốm trên HiBob.",
+    "split": "development"
+  },
+  {
+    "id": "sick_record_vi",
+    "topic": "sick_record",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Tôi cần ghi nhận từng ngày nghỉ ốm ở đâu?",
+    "document": "guides/welfare/sick_leave.md",
+    "source_quote": "Record your sick leave on HiBob, for every day that you are on sick leave.",
+    "evidence_terms": [
+      "sick leave",
+      "HiBob",
+      "every day"
+    ],
+    "expected_relations": [
+      "SUBMITS_TO",
+      "USES"
+    ],
+    "expected_answer": "Ghi nhận từng ngày nghỉ ốm trên HiBob.",
+    "split": "development"
+  },
+  {
+    "id": "lost_laptop_en",
+    "topic": "lost_laptop",
+    "language": "en",
+    "kind": "supported",
+    "question": "What should I do first if my Made Tech laptop is lost or stolen?",
+    "document": "guides/security/lost_or_stolen.md",
+    "source_quote": "If your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible.",
+    "evidence_terms": [
+      "contact the Police"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Liên hệ cảnh sát sớm nhất có thể.",
+    "split": "development"
+  },
+  {
+    "id": "lost_laptop_vi",
+    "topic": "lost_laptop",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Máy tính công ty bị mất hoặc bị trộm thì cần làm gì đầu tiên?",
+    "document": "guides/security/lost_or_stolen.md",
+    "source_quote": "If your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible.",
+    "evidence_terms": [
+      "contact the Police"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Liên hệ cảnh sát sớm nhất có thể.",
+    "split": "development"
+  },
+  {
+    "id": "unrelated_en",
+    "topic": "unrelated_en",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "What is the orbital period of Neptune?",
+    "expected_answer": "Tài liệu không đủ thông tin để xác nhận yêu cầu này.",
+    "split": "development"
+  },
+  {
+    "id": "unrelated_vi",
+    "topic": "unrelated_vi",
+    "language": "vi",
+    "kind": "unsupported",
+    "question": "Cách nấu phở bò tại nhà như thế nào?",
+    "expected_answer": "Tài liệu không đủ thông tin để xác nhận yêu cầu này.",
+    "split": "development"
+  },
+  {
+    "id": "unsupported_cycle",
+    "topic": "unsupported_cycle",
+    "language": "vi",
+    "kind": "unsupported",
+    "question": "Cycle to Work có cho mua ô tô điện không?",
+    "expected_answer": "Tài liệu không đủ thông tin để xác nhận yêu cầu này.",
+    "split": "development"
+  },
+  {
+    "id": "unsupported_pension",
+    "topic": "unsupported_pension",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "Does the pension scheme guarantee a 20% annual investment return?",
+    "expected_answer": "Tài liệu không đủ thông tin để xác nhận yêu cầu này.",
+    "split": "development"
+  },
+  {
+    "id": "pension_minimum_en",
+    "topic": "pension_minimum",
+    "language": "en",
+    "kind": "supported",
+    "question": "What is the minimum pension contribution across all grades?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "The minimum contribution in every level is 4% (employer matched).",
+    "evidence_terms": [
+      "minimum contribution",
+      "4%"
+    ],
+    "expected_relations": [
+      "HAS_RATE"
+    ],
+    "expected_answer": "Tối thiểu 4%, có đối ứng.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "pension_minimum_vi",
+    "topic": "pension_minimum",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Mức đóng hưu trí tối thiểu ở mọi cấp bậc là bao nhiêu?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "The minimum contribution in every level is 4% (employer matched).",
+    "evidence_terms": [
+      "minimum contribution",
+      "4%"
+    ],
+    "expected_relations": [
+      "HAS_RATE"
+    ],
+    "expected_answer": "Tối thiểu 4%, có đối ứng.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "pension_cutoff_en",
+    "topic": "pension_cutoff",
+    "language": "en",
+    "kind": "supported",
+    "question": "When is a pension opt-out processed if submitted after the monthly cut-off?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month.",
+    "evidence_terms": [
+      "18th",
+      "same month",
+      "following month"
+    ],
+    "expected_relations": [
+      "HAS_STEP",
+      "REQUIRES",
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Opt out trước ngày 18 xử lý cùng tháng, sau đó sang tháng sau.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "pension_cutoff_vi",
+    "topic": "pension_cutoff",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Yêu cầu rút khỏi chương trình hưu trí sau ngày chốt được xử lý tháng nào?",
+    "document": "benefits/pension_scheme.md",
+    "source_quote": "If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month.",
+    "evidence_terms": [
+      "18th",
+      "same month",
+      "following month"
+    ],
+    "expected_relations": [
+      "HAS_STEP",
+      "REQUIRES",
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Opt out trước ngày 18 xử lý cùng tháng, sau đó sang tháng sau.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "cycle_duration_en",
+    "topic": "cycle_duration",
+    "language": "en",
+    "kind": "supported",
+    "question": "How long does the Cycle to Work salary sacrifice last?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "over a 12 month period.",
+    "evidence_terms": [
+      "12 month"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "12 tháng.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "cycle_duration_vi",
+    "topic": "cycle_duration",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Khoản khấu trừ lương mua xe đạp đi làm kéo dài bao lâu?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "over a 12 month period.",
+    "evidence_terms": [
+      "12 month"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "12 tháng.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "cycle_personal_en",
+    "topic": "cycle_personal",
+    "language": "en",
+    "kind": "supported",
+    "question": "Can I use Cycle to Work to buy a bike for my partner?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "No, the items you select must be for yourself.",
+    "evidence_terms": [
+      "must be for yourself"
+    ],
+    "expected_relations": [
+      "APPLIES_TO",
+      "REQUIRES"
+    ],
+    "expected_answer": "Chỉ cho bản thân, không cho người thân.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "cycle_personal_vi",
+    "topic": "cycle_personal",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Tôi có thể dùng chương trình xe đạp đi làm mua xe cho người thân không?",
+    "document": "benefits/cycle_to_work_scheme.md",
+    "source_quote": "No, the items you select must be for yourself.",
+    "evidence_terms": [
+      "must be for yourself"
+    ],
+    "expected_relations": [
+      "APPLIES_TO",
+      "REQUIRES"
+    ],
+    "expected_answer": "Chỉ cho bản thân, không cho người thân.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "tech_repay_en",
+    "topic": "tech_repay",
+    "language": "en",
+    "kind": "supported",
+    "question": "How many months do I repay purchases made through TechScheme?",
+    "document": "benefits/help_to_buy_tech.md",
+    "source_quote": "You then repay this amount via your salary across 12 months.",
+    "evidence_terms": [
+      "salary",
+      "12 months"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Trả qua lương trong 12 tháng.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "tech_repay_vi",
+    "topic": "tech_repay",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Mua đồ công nghệ qua TechScheme trả góp bằng lương trong bao nhiêu tháng?",
+    "document": "benefits/help_to_buy_tech.md",
+    "source_quote": "You then repay this amount via your salary across 12 months.",
+    "evidence_terms": [
+      "salary",
+      "12 months"
+    ],
+    "expected_relations": [
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Trả qua lương trong 12 tháng.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "tech_exit_en",
+    "topic": "tech_exit",
+    "language": "en",
+    "kind": "supported",
+    "question": "What happens to TechScheme debt when I leave before the payment period ends?",
+    "document": "benefits/help_to_buy_tech.md",
+    "source_quote": "If you leave before the end of the payment period, you must pay back the outstanding amount and this will deducted from your final net pay.",
+    "evidence_terms": [
+      "outstanding amount",
+      "final net pay"
+    ],
+    "expected_relations": [
+      "REQUIRES",
+      "APPLIES_TO"
+    ],
+    "expected_answer": "Khoản còn nợ trừ vào lương ròng cuối.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "tech_exit_vi",
+    "topic": "tech_exit",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Nghỉ việc khi chưa trả hết khoản mua đồ công nghệ thì khoản nợ được thu thế nào?",
+    "document": "benefits/help_to_buy_tech.md",
+    "source_quote": "If you leave before the end of the payment period, you must pay back the outstanding amount and this will deducted from your final net pay.",
+    "evidence_terms": [
+      "outstanding amount",
+      "final net pay"
+    ],
+    "expected_relations": [
+      "REQUIRES",
+      "APPLIES_TO"
+    ],
+    "expected_answer": "Khoản còn nợ trừ vào lương ròng cuối.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "flex_notice_en",
+    "topic": "flex_notice",
+    "language": "en",
+    "kind": "supported",
+    "question": "How much notice should I give to request flexible working patterns?",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns.",
+    "evidence_terms": [
+      "2 months or more"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Lý tưởng báo trước ít nhất hai tháng.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "flex_notice_vi",
+    "topic": "flex_notice",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Đề nghị thay đổi lịch làm việc linh hoạt nên báo trước bao lâu?",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns.",
+    "evidence_terms": [
+      "2 months or more"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Lý tưởng báo trước ít nhất hai tháng.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "flex_pay_en",
+    "topic": "flex_pay",
+    "language": "en",
+    "kind": "supported",
+    "question": "How does working four days instead of five affect salary and bonus under Flexible Working?",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%.",
+    "evidence_terms": [
+      "4 out of 5 days",
+      "20%"
+    ],
+    "expected_relations": [
+      "HAS_LIMIT",
+      "CALCULATED_BY"
+    ],
+    "expected_answer": "Ví dụ làm 4/5 ngày thì lương và thưởng giảm 20%.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "flex_pay_vi",
+    "topic": "flex_pay",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Theo làm việc linh hoạt, làm bốn thay vì năm ngày ảnh hưởng lương thưởng thế nào?",
+    "document": "benefits/flexible_working.md",
+    "source_quote": "For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%.",
+    "evidence_terms": [
+      "4 out of 5 days",
+      "20%"
+    ],
+    "expected_relations": [
+      "HAS_LIMIT",
+      "CALCULATED_BY"
+    ],
+    "expected_answer": "Ví dụ làm 4/5 ngày thì lương và thưởng giảm 20%.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "holiday_booking_en",
+    "topic": "holiday_booking",
+    "language": "en",
+    "kind": "supported",
+    "question": "Which system must I put approved holiday into?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "Ensure that the holiday is placed into HiBob",
+    "evidence_terms": [
+      "holiday",
+      "HiBob"
+    ],
+    "expected_relations": [
+      "USES",
+      "REQUIRES",
+      "HAS_STEP"
+    ],
+    "expected_answer": "Ghi nhận nghỉ phép trong HiBob.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "holiday_booking_vi",
+    "topic": "holiday_booking",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Đăng ký nghỉ phép đã được đồng ý vào hệ thống nào?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "Ensure that the holiday is placed into HiBob",
+    "evidence_terms": [
+      "holiday",
+      "HiBob"
+    ],
+    "expected_relations": [
+      "USES",
+      "REQUIRES",
+      "HAS_STEP"
+    ],
+    "expected_answer": "Ghi nhận nghỉ phép trong HiBob.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "password_reuse_en",
+    "topic": "password_reuse",
+    "language": "en",
+    "kind": "supported",
+    "question": "May I reuse a personal account password on Made Tech systems?",
+    "document": "guides/security/password_policy.md",
+    "source_quote": "Do not use the same password for access to Made Tech systems as for any personal accounts.",
+    "evidence_terms": [
+      "same password",
+      "personal accounts"
+    ],
+    "expected_relations": [
+      "REQUIRES",
+      "USES"
+    ],
+    "expected_answer": "Không dùng lại mật khẩu cá nhân cho hệ thống công ty.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "password_reuse_vi",
+    "topic": "password_reuse",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Có được dùng cùng mật khẩu cá nhân cho hệ thống công ty không?",
+    "document": "guides/security/password_policy.md",
+    "source_quote": "Do not use the same password for access to Made Tech systems as for any personal accounts.",
+    "evidence_terms": [
+      "same password",
+      "personal accounts"
+    ],
+    "expected_relations": [
+      "REQUIRES",
+      "USES"
+    ],
+    "expected_answer": "Không dùng lại mật khẩu cá nhân cho hệ thống công ty.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "sick_threshold_en",
+    "topic": "sick_threshold",
+    "language": "en",
+    "kind": "supported",
+    "question": "What pay may apply after more than ten sick leave days in a rolling year?",
+    "document": "guides/welfare/sick_leave.md",
+    "source_quote": "If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay.",
+    "evidence_terms": [
+      "more than ten days",
+      "12 month",
+      "Statutory Sick Pay"
+    ],
+    "expected_relations": [
+      "ELIGIBLE_FOR",
+      "HAS_LIMIT",
+      "HAS_AMOUNT"
+    ],
+    "expected_answer": "Hơn 10 ngày trong 12 tháng cuốn chiếu có thể trả theo Statutory Sick Pay.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "sick_threshold_vi",
+    "topic": "sick_threshold",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Nghỉ ốm hơn mười ngày trong mười hai tháng cuốn chiếu có thể được trả theo chế độ nào?",
+    "document": "guides/welfare/sick_leave.md",
+    "source_quote": "If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay.",
+    "evidence_terms": [
+      "more than ten days",
+      "12 month",
+      "Statutory Sick Pay"
+    ],
+    "expected_relations": [
+      "ELIGIBLE_FOR",
+      "HAS_LIMIT",
+      "HAS_AMOUNT"
+    ],
+    "expected_answer": "Hơn 10 ngày trong 12 tháng cuốn chiếu có thể trả theo Statutory Sick Pay.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "lost_client_en",
+    "topic": "lost_client",
+    "language": "en",
+    "kind": "supported",
+    "question": "Who should I contact to get a lost client-issued laptop disabled?",
+    "document": "guides/security/lost_or_stolen.md",
+    "source_quote": "You also need to contact your Delivery Manager asap so they can liaise with the Client so the Client can disable the device to ensure it cannot be accessed.",
+    "evidence_terms": [
+      "Delivery Manager",
+      "Client",
+      "disable"
+    ],
+    "expected_relations": [
+      "REQUIRES",
+      "MANAGED_BY"
+    ],
+    "expected_answer": "Liên hệ Delivery Manager để phối hợp khách hàng vô hiệu hóa thiết bị.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "lost_client_vi",
+    "topic": "lost_client",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Mất máy tính khách hàng cấp thì báo ai để vô hiệu hóa thiết bị?",
+    "document": "guides/security/lost_or_stolen.md",
+    "source_quote": "You also need to contact your Delivery Manager asap so they can liaise with the Client so the Client can disable the device to ensure it cannot be accessed.",
+    "evidence_terms": [
+      "Delivery Manager",
+      "Client",
+      "disable"
+    ],
+    "expected_relations": [
+      "REQUIRES",
+      "MANAGED_BY"
+    ],
+    "expected_answer": "Liên hệ Delivery Manager để phối hợp khách hàng vô hiệu hóa thiết bị.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "new_unsupported_1",
+    "topic": "unsupported",
+    "language": "vi",
+    "kind": "unsupported",
+    "question": "Công ty có trả toàn bộ tiền học đại học cho con tôi không?",
+    "expected_answer": "Không đủ thông tin trong tài liệu để xác nhận.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "new_unsupported_2",
+    "topic": "unsupported",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "What is the recipe for sourdough bread?",
+    "expected_answer": "Không đủ thông tin trong tài liệu để xác nhận.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "new_unsupported_3",
+    "topic": "unsupported",
+    "language": "vi",
+    "kind": "unsupported",
+    "question": "Mức thưởng giới thiệu khách hàng là bao nhiêu bitcoin?",
+    "expected_answer": "Không đủ thông tin trong tài liệu để xác nhận.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "new_unsupported_4",
+    "topic": "unsupported",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "Does TechScheme provide a free yacht?",
+    "expected_answer": "Không đủ thông tin trong tài liệu để xác nhận.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "new_unsupported_5",
+    "topic": "unsupported",
+    "language": "vi",
+    "kind": "unsupported",
+    "question": "Chương trình hưu trí có bảo đảm lợi nhuận 30% mỗi năm không?",
+    "expected_answer": "Không đủ thông tin trong tài liệu để xác nhận.",
+    "split": "historical_holdout"
+  },
+  {
+    "id": "new_unsupported_6",
+    "topic": "unsupported",
+    "language": "en",
+    "kind": "unsupported",
+    "question": "How much does Cycle to Work reimburse for flights to Mars?",
+    "expected_answer": "Không đủ thông tin trong tài liệu để xác nhận.",
+    "split": "historical_holdout"
+  }
+]

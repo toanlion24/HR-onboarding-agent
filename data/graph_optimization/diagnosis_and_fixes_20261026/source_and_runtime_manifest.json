@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-10-26T05:05:25.367344+00:00",
+  "purpose": "Diagnosis and Systemic Fixes for Acceptance Test Non-Passing Cases",
+  "graph_state": {
+    "scope": "hr-onboarding-agent",
+    "revision": 17,
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "fingerprint": "57feea083cb4b99462a0c59326ad44b91d63b9936d2691f28ee5d7cac92188cc",
+    "ready": true
+  },
+  "runtime_code_parity": {
+    "container_and_local_code_identical": true,
+    "volume_mount": "./app:/app/app",
+    "verified_files": [
+      "app/rag/service.py",
+      "app/rag/answer_checks.py",
+      "app/rag/graph_search.py"
+    ]
+  },
+  "code_hashes_before": {
+    "app/rag/service.py": "bd0dcf65d5e903849ac72a7a47a279714f572a2a51806eef46bbc99510347815",
+    "app/rag/answer_checks.py": "dcf773cc2a8cfe555490580bc32b35cc3ad58d4524b823a95470f356204dc272",
+    "app/rag/evidence.py": "3a0848017a5fb7a319f1fbfda9505f4c202812ad7dfee419f4ac1832ac4d0d60",
+    "app/rag/graph_search.py": "8c9634475a76b6fd952a42e89492b754239ae7adda054cc5b20b95738eb576f9",
+    "app/rag/aliases.py": "263f4ff0a6b9217705b0b50fcbdbaa19c533804e6db4312a1b294d8706471b47",
+    "app/rag/prompts.py": "784f67f987357c6f088d02875a7fe08ea5587593dc8f7d50960c527cee6cff79",
+    "app/rag/llm_gateway.py": "42b809bd866881943f0d30ffd52e6df853defcbaa878f7f4ba4dffdfed31695d",
+    "app/rag/neo4j_store.py": "397ae1d535cf76921d8fae6790b00eeb3e705ba23d6e4bb9d94cbe2e9ae68433",
+    "app/rag/ontology.py": "7d1061e1e7c081e4ce82ee377aba9e956e9a4b10b1878459458d7e736528f556"
+  },
+  "acceptance_test_hashes": {
+    "questions.json": "93161ea206be64ae02f8dd7e8a142e11be5c0b8763d559e836c0b58227efb028",
+    "gold.json": "c027942f918f5beabf2e017f9593357ddffbd56bd5614201f66bcbd4187198f1",
+    "answers.json": "9cb464161201e3ccc7ee635d59445343072bf7ec0cd98bdbe41707134358ed05",
+    "raw_attempts.jsonl": "b3394f8ce958c0de4923e15638a692fc5653e23552b5c46339a0ffe7ef85caa4",
+    "review_decisions.json": "04fac9470a968ce80aa96dc3ddd864a85fd19ad0fde1e48649fb877ede0a9721",
+    "case_scores.csv": "76ff44a9eec17da65d4acded316f49efa522d40419a36b6a6291611b39c4d578",
+    "frozen_manifest.json": "f0fa596e62895a4b82b67da2a1f1eb44a4c188ea0b42ba7cba0cfdc63f588c92",
+    "verification.json": "ac3ea47a7c226fb351fc7e605bc73010598884d088cc34159ee3cdeabed46f50"
+  },
+  "investigated_cases": [
+    "acc_01_holiday_entitlement_vi",
+    "acc_04_work_ready_allowance_vi",
+    "acc_05_pension_grade8_matching_vi",
+    "acc_26_flexible_working_compressed_hours_vi",
+    "acc_28_lunchers_expense_condition_vi",
+    "acc_29_holiday_notice_over_two_weeks_vi",
+    "acc_33_pension_nmw_and_optout_vi",
+    "acc_39_flexible_working_pay_and_pension_vi",
+    "acc_42_housing_subsidy_claim_vi",
+    "acc_45_tuition_fee_full_reimbursement_vi",
+    "acc_46_ambiguous_loan_request_vi",
+    "acc_48_ambiguous_equipment_budget_en"
+  ]
+}

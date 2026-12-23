@@ -1,0 +1,901 @@
+{
+  "suite_id": "hr-graph-module-validation-v1",
+  "language": "vi",
+  "modules": [
+    {
+      "id": "CFG",
+      "name": "Cấu hình, startup và readiness",
+      "sources": [
+        "app/config.py",
+        "app/main.py",
+        "app/rag/service.py"
+      ],
+      "existing_tests": [
+        "tests/test_retrieval_http_errors.py"
+      ],
+      "cases": [
+        {
+          "id": "CFG-01",
+          "kind": "critical",
+          "title": "Scope và ngưỡng không hợp lệ",
+          "procedure": "Khởi tạo Settings với scope có dấu cách, score -0.01 và 1.01, lần lượt từng biến.",
+          "expected": "Từng cấu hình không hợp lệ bị từ chối rõ ràng. Chạy lại tại biên 0 và 1 cho score."
+        },
+        {
+          "id": "CFG-02",
+          "kind": "contract",
+          "title": "Thư mục dữ liệu và chỉ mục",
+          "procedure": "Tạo trước ba thư mục tạm rồi truyền DATA_DIR, DOCUMENTS_DIR, GRAPH_SEMANTIC_INDEX_DIR và đọc Settings.",
+          "expected": "Đường dẫn thực tế trỏ đúng thư mục thử. Ghi nhận hành vi với đường dẫn chưa tồn tại."
+        },
+        {
+          "id": "CFG-03",
+          "kind": "critical",
+          "title": "Readiness khi thiếu hoặc lệch chỉ mục",
+          "procedure": "Stub GraphState đã ready, chạy lần lượt với chỉ mục khớp, thiếu, hỏng và lệch generation.",
+          "expected": "Probe phân biệt chính xác instance có thể phục vụ chat. Đối chiếu HTTP status và các trường trong runbook."
+        },
+        {
+          "id": "CFG-04",
+          "kind": "contract",
+          "title": "Startup khi Neo4j hoặc embedding mất kết nối",
+          "procedure": "Stub riêng ensure_schema, state và encoder để gây lỗi theo từng pha lifespan.",
+          "expected": "Quan sát được pha và nguyên nhân. Instance chưa sẵn sàng không được đánh dấu ready."
+        },
+        {
+          "id": "CFG-05",
+          "kind": "contract",
+          "title": "Restart với journal đang cài đặt",
+          "procedure": "Dùng fixture journal tổng hợp và stub Neo4j ở trạng thái có hoặc không có commit.",
+          "expected": "Phục hồi nhất quán giữa tài liệu, manifest và graph. Trạng thái khi dependency chưa sẵn sàng có thể retry."
+        }
+      ]
+    },
+    {
+      "id": "LOAD",
+      "name": "Đọc tài liệu và metadata",
+      "sources": [
+        "app/rag/loaders.py",
+        "app/rag/models.py"
+      ],
+      "existing_tests": [
+        "tests/test_graph.py",
+        "tests/test_graph_semantics.py"
+      ],
+      "cases": [
+        {
+          "id": "LOAD-01",
+          "kind": "contract",
+          "title": "Định dạng văn bản",
+          "procedure": "Tạo Markdown nhiều heading, TXT UTF-8 BOM và Markdown có dấu tiếng Việt.",
+          "expected": "Text chính xác, chunk có citation và giữ đúng heading hoặc vị trí."
+        },
+        {
+          "id": "LOAD-02",
+          "kind": "contract",
+          "title": "PDF và bảng tính",
+          "procedure": "Tạo PDF hai trang có text, CSV có ô chứa dấu phẩy, XLS/XLSX hai sheet.",
+          "expected": "Đủ nội dung và citation trỏ đúng trang, dòng hoặc sheet. Dùng fixture có manifest kiểm tra được."
+        },
+        {
+          "id": "LOAD-03",
+          "kind": "contract",
+          "title": "Tệp rỗng hoặc parser lỗi",
+          "procedure": "Dùng file rỗng, PDF không có text và workbook bị cắt ngắn.",
+          "expected": "Lỗi kiểm soát được. Không xuất bản graph hoặc cập nhật trạng thái được duyệt."
+        },
+        {
+          "id": "LOAD-04",
+          "kind": "critical",
+          "title": "Metadata và ngày hiệu lực",
+          "procedure": "Kiểm tra fallback tên file, metadata theo relative path, status lạ, approved thiếu reviewer và ngày sai định dạng.",
+          "expected": "Metadata đường dẫn được ưu tiên. Trường sai bị từ chối và không bị đổi thành approved."
+        },
+        {
+          "id": "LOAD-05",
+          "kind": "contract",
+          "title": "Chunk tại biên ngữ cảnh",
+          "procedure": "Dùng đoạn dài có một mệnh đề phủ định và điều kiện nằm gần điểm chia.",
+          "expected": "Có thể truy về phần văn bản hỗ trợ đầy đủ mệnh đề và giữ nguyên phủ định."
+        }
+      ]
+    },
+    {
+      "id": "EXT",
+      "name": "Trích xuất facts, ontology và provenance",
+      "sources": [
+        "app/rag/retrievers.py",
+        "app/rag/ontology.py",
+        "app/rag/graph_schema.py",
+        "app/rag/evidence.py",
+        "app/rag/prompts.py",
+        "app/rag/passages.py"
+      ],
+      "existing_tests": [
+        "tests/test_graph.py",
+        "tests/test_graph_semantics.py"
+      ],
+      "cases": [
+        {
+          "id": "EXT-01",
+          "kind": "critical",
+          "title": "Trích dẫn trích nguyên văn",
+          "procedure": "Cho output LLM giả lập gồm một quote hợp lệ, một quote diễn giải và một quote sai số tiền.",
+          "expected": "Fact xuất bản có quote kiểm chứng được trong đúng chunk. Fact sai không được xuất bản."
+        },
+        {
+          "id": "EXT-02",
+          "kind": "critical",
+          "title": "Kiểu thực thể và quan hệ",
+          "procedure": "Cho một quan hệ đúng schema, một quan hệ lạ và một cặp endpoint sai kiểu cho quan hệ hợp lệ.",
+          "expected": "Quan hệ trái ontology bị loại hoặc chuyển qua luồng recovery rõ ràng."
+        },
+        {
+          "id": "EXT-03",
+          "kind": "contract",
+          "title": "Retry có phản hồi validate",
+          "procedure": "Mock trích xuất trả lỗi ontology rồi trả fact hợp lệ, sau đó chạy biến thể cả hai lần sai.",
+          "expected": "Ghi đúng số lần gọi và lý do. Ca hai lần sai vẫn giữ passage nguồn theo hợp đồng hiện tại."
+        },
+        {
+          "id": "EXT-04",
+          "kind": "contract",
+          "title": "Chunk không sinh fact",
+          "procedure": "Dùng chính sách văn xuôi có điều kiện nằm trong một đoạn và mock trả danh sách fact rỗng.",
+          "expected": "Đoạn nguồn có thể được truy xuất và citation ánh xạ về tài liệu đúng."
+        },
+        {
+          "id": "EXT-05",
+          "kind": "contract",
+          "title": "Cache invalidation",
+          "procedure": "Chạy hai lần cùng input rồi lần lượt đổi content, metadata, model hoặc schema bằng fixture.",
+          "expected": "HIT với input trùng. Thay đổi ảnh hưởng extraction phải tạo cache key khác."
+        }
+      ]
+    },
+    {
+      "id": "ING",
+      "name": "Ingest và duyệt tài liệu",
+      "sources": [
+        "app/rag/ingestion.py",
+        "app/rag/service.py",
+        "scripts/reindex_graph.py"
+      ],
+      "existing_tests": [
+        "tests/test_graph.py",
+        "tests/test_production_deployment.py"
+      ],
+      "cases": [
+        {
+          "id": "ING-01",
+          "kind": "critical",
+          "title": "Draft chưa được đưa vào chat",
+          "procedure": "Stage một tài liệu tổng hợp, truy vấn trước rồi sau khi duyệt trong bản sao.",
+          "expected": "Nội dung chỉ có thể được chat dùng sau duyệt và chỉ mục đã đồng bộ."
+        },
+        {
+          "id": "ING-02",
+          "kind": "critical",
+          "title": "Index lỗi sau commit",
+          "procedure": "Mock publish thành công, ép build_semantic_index lỗi và quan sát job, journal, manifest và revision.",
+          "expected": "Phân biệt graph đã commit với lỗi build. Retry đồng bộ chỉ mục không publish lại tài liệu."
+        },
+        {
+          "id": "ING-03",
+          "kind": "critical",
+          "title": "Tài liệu thay byte sau duyệt",
+          "procedure": "Duyệt fixture, sửa nội dung file rồi ingest vào graph thử.",
+          "expected": "Checksum sai làm mất trạng thái approved của nội dung mới cho đến khi duyệt lại."
+        },
+        {
+          "id": "ING-04",
+          "kind": "contract",
+          "title": "Incremental và reset",
+          "procedure": "Baseline có A và B, đổi A hoặc xóa B. Chạy từng chế độ trên bản sao riêng.",
+          "expected": "Incremental giữ nguồn ngoài batch. Reset bỏ nguồn đã xóa và giữ kết quả nguồn hợp lệ."
+        },
+        {
+          "id": "ING-05",
+          "kind": "contract",
+          "title": "Retry và duyệt lặp",
+          "procedure": "Dùng cùng draft, chạy lại ở pha trước commit và sau commit với fault injection.",
+          "expected": "Không nhân bản source hoặc lấy reviewer sai. Quan sát được thay đổi revision thực tế."
+        }
+      ]
+    },
+    {
+      "id": "JOBS",
+      "name": "Hàng đợi bảo trì",
+      "sources": [
+        "app/rag/jobs.py",
+        "app/main.py"
+      ],
+      "existing_tests": [
+        "tests/test_retrieval_http_errors.py"
+      ],
+      "cases": [
+        {
+          "id": "JOBS-01",
+          "kind": "contract",
+          "title": "State và progress",
+          "procedure": "Giữ callback bằng event, lấy trạng thái khi queued, running và kết thúc.",
+          "expected": "Job có ID bền, progress tìm được khi chạy, terminal state nhất quán."
+        },
+        {
+          "id": "JOBS-02",
+          "kind": "contract",
+          "title": "Giới hạn hàng đợi",
+          "procedure": "Stub callback giữ một worker, lần lượt nộp tới giới hạn rồi release.",
+          "expected": "Queue có giới hạn 4 job active. Lần vượt giới hạn trả 503 nếu kiểm tra qua API."
+        },
+        {
+          "id": "JOBS-03",
+          "kind": "critical",
+          "title": "Lỗi ghi trạng thái không làm mất slot",
+          "procedure": "Mock lỗi ghi queued hoặc running rồi gửi một job hợp lệ sau đó.",
+          "expected": "Slot bị lỗi được giải phóng và job sau vẫn được nhận."
+        },
+        {
+          "id": "JOBS-04",
+          "kind": "contract",
+          "title": "Restart và shutdown",
+          "procedure": "Seed file job queued/running và succeeded trong thư mục tạm rồi gọi recovery.",
+          "expected": "Queued/running chuyển interrupted, succeeded giữ nguyên. Shutdown hoàn tất theo hành vi đã công bố."
+        }
+      ]
+    },
+    {
+      "id": "STORE",
+      "name": "Neo4j, định danh và metadata thực thể",
+      "sources": [
+        "app/rag/neo4j_store.py",
+        "app/rag/node_metadata.py",
+        "app/rag/aliases.py"
+      ],
+      "existing_tests": [
+        "tests/test_graph.py",
+        "tests/test_graph_semantics.py",
+        "tests/test_graph_bfs_integration.py"
+      ],
+      "cases": [
+        {
+          "id": "STORE-01",
+          "kind": "critical",
+          "title": "Rollback publish",
+          "procedure": "Dùng DB riêng, snapshot rồi gây lỗi khi transaction đang ghi fact.",
+          "expected": "Generation, revision và dữ liệu giữ nguyên khi transaction rollback."
+        },
+        {
+          "id": "STORE-02",
+          "kind": "critical",
+          "title": "Hai writer cùng generation",
+          "procedure": "Hai thao tác chuẩn bị từ cùng generation và thực thi tuần tự tại điểm commit.",
+          "expected": "Chỉ writer hợp lệ được commit. Writer dùng generation cũ báo conflict."
+        },
+        {
+          "id": "STORE-03",
+          "kind": "critical",
+          "title": "Cô lập scope",
+          "procedure": "Tạo hai scope fixture, cập nhật hoặc xóa nguồn trong một scope.",
+          "expected": "Scope còn lại giữ fingerprint, số node và relations."
+        },
+        {
+          "id": "STORE-04",
+          "kind": "contract",
+          "title": "Identity và nguồn",
+          "procedure": "Publish lại fixture và kiểm tra document ID, graph links, fact identity và citation.",
+          "expected": "Không xuất hiện record trùng. Mỗi fact có endpoint và chuỗi tài liệu nguồn hợp lệ."
+        },
+        {
+          "id": "STORE-05",
+          "kind": "contract",
+          "title": "Alias và entity metadata",
+          "procedure": "Sửa alias và tag fixture, kiểm tra cache catalog trước và sau refresh.",
+          "expected": "Alias/tag cũ không còn hiệu lực. Metadata theo chính sách nguồn không bị gắn toàn cục vào entity dùng chung."
+        }
+      ]
+    },
+    {
+      "id": "EMB",
+      "name": "Embedding đa ngôn ngữ",
+      "sources": [
+        "app/rag/embeddings.py"
+      ],
+      "existing_tests": [
+        "tests/test_semantic_graph_entry.py",
+        "tests/test_embedding_bfs_retrieval.py"
+      ],
+      "cases": [
+        {
+          "id": "EMB-01",
+          "kind": "contract",
+          "title": "Prefix và shape",
+          "procedure": "Dùng encoder giả có ghi lại input, encode truy vấn/đoạn văn riêng với input đã có prefix và danh sách rỗng.",
+          "expected": "Đúng prefix query/passage, không lặp prefix, đúng shape và dtype."
+        },
+        {
+          "id": "EMB-02",
+          "kind": "contract",
+          "title": "Chuẩn hóa vector",
+          "procedure": "Dùng batch không rỗng gồm các input có độ dài khác nhau, kiểm tra dtype, dimension và norm.",
+          "expected": "Vector hữu hạn, float32, norm xấp xỉ 1 với vector khác 0. Không đổi thứ tự input."
+        },
+        {
+          "id": "EMB-03",
+          "kind": "quality",
+          "title": "EN và VI truy vấn cùng chính sách",
+          "procedure": "Chạy model thật với cặp câu holiday_entitlement_en và holiday_entitlement_vi cùng distractor khác chủ đề.",
+          "expected": "Ghi rank và score của nguồn gold cho mỗi ngôn ngữ, kiểm tra cùng nguồn trong top-10."
+        },
+        {
+          "id": "EMB-04",
+          "kind": "contract",
+          "title": "Model load một lần",
+          "procedure": "Gọi đồng thời từ hai worker bằng loader mock có bộ đếm, sau đó đổi revision.",
+          "expected": "Cùng model/revision chỉ load một lần. Revision mới không dùng model cũ."
+        }
+      ]
+    },
+    {
+      "id": "IDX",
+      "name": "Xây dựng và kích hoạt semantic index",
+      "sources": [
+        "app/rag/semantic_index.py",
+        "app/rag/semantic_linking.py",
+        "scripts/build_semantic_graph_index.py"
+      ],
+      "existing_tests": [
+        "tests/test_semantic_graph_entry.py",
+        "tests/test_retrieval_release_contract.py"
+      ],
+      "cases": [
+        {
+          "id": "IDX-01",
+          "kind": "critical",
+          "title": "Index lỗi hoặc không tương thích",
+          "procedure": "Sao chép index fixture, lần lượt sửa checksum, chứa vector NaN, lệch model/revision và sai dimension.",
+          "expected": "Loader từ chối index lỗi trước khi truy vấn. Chỉ mục hợp lệ vẫn đọc được."
+        },
+        {
+          "id": "IDX-02",
+          "kind": "critical",
+          "title": "Generation đổi trong lúc build",
+          "procedure": "Stub state thay generation ngay trước khi publish pointer.",
+          "expected": "Build từ generation cũ không được kích hoạt."
+        },
+        {
+          "id": "IDX-03",
+          "kind": "contract",
+          "title": "Pointer bị lỗi giữa hai lần build",
+          "procedure": "Mô phỏng lỗi tại bước staging hoặc replace pointer.",
+          "expected": "Đọc được pointer cũ hoặc pointer mới hoàn chỉnh. Không thấy pointer ở trạng thái dở."
+        },
+        {
+          "id": "IDX-04",
+          "kind": "critical",
+          "title": "Chính sách bắt đầu hiệu lực sau ngày build",
+          "procedure": "Fixture có một đoạn prose với ngày T+1, build ở T rồi truy vấn với as_of T và T+1, giữ nguyên generation.",
+          "expected": "T không dùng nội dung. T+1 truy xuất được đúng passage hoặc có cơ chế tái lập index theo ngày đã kiểm chứng."
+        },
+        {
+          "id": "IDX-05",
+          "kind": "contract",
+          "title": "Determinism và cache",
+          "procedure": "Cùng graph, model và as_of, build hai lượt và so stable keys, thứ tự record, số cache hit.",
+          "expected": "Các dữ liệu logic giống nhau. Biến động build ID hoặc timestamp được ghi riêng."
+        }
+      ]
+    },
+    {
+      "id": "SEARCH",
+      "name": "Tìm kiếm, lọc và hydrate",
+      "sources": [
+        "app/rag/graph_search.py",
+        "app/rag/retrievers.py",
+        "app/rag/semantic_linking.py"
+      ],
+      "existing_tests": [
+        "tests/test_graph_search_contract.py",
+        "tests/test_no_concept_fallback.py",
+        "tests/test_codex_embedding_bfs_fixes.py"
+      ],
+      "cases": [
+        {
+          "id": "SEARCH-01",
+          "kind": "critical",
+          "title": "Lọc theo status và ngày",
+          "procedure": "Graph fixture có approved, draft, retired, quarantined và policy hiệu lực ở ngày T.",
+          "expected": "Chỉ records phù hợp status, ngày và review status mới được hydrate."
+        },
+        {
+          "id": "SEARCH-02",
+          "kind": "critical",
+          "title": "Provenance và scope khi hydrate",
+          "procedure": "Candidate chứa ID hợp lệ nhưng chunk/version hoặc scope không khớp.",
+          "expected": "Candidate không cung cấp quote hoặc citation của nguồn khác."
+        },
+        {
+          "id": "SEARCH-03",
+          "kind": "contract",
+          "title": "Từ đồng nghĩa, alias và nhiễu",
+          "procedure": "Chạy các truy vấn EN/VI tương đương, câu tên tệp và câu ngoài chủ đề.",
+          "expected": "Ghi rank nguồn gold và candidate type. Câu ngoài chủ đề không có kết luận HR không được hỗ trợ."
+        },
+        {
+          "id": "SEARCH-04",
+          "kind": "quality",
+          "title": "Top-k có đáp án kỳ vọng",
+          "procedure": "Chạy 98 câu supported, lấy top 5 và top 10 với lookup corpus đã đóng băng.",
+          "expected": "Báo recall theo nguồn và theo evidence, MRR nguồn, phân tách EN/VI và dataset."
+        }
+      ]
+    },
+    {
+      "id": "BFS",
+      "name": "Coordinator, BFS và budget",
+      "sources": [
+        "app/rag/graph_retrieval.py",
+        "app/rag/graph_traversal.py",
+        "app/rag/multihop.py"
+      ],
+      "existing_tests": [
+        "tests/test_graph_bfs.py",
+        "tests/test_graph_bfs_integration.py",
+        "tests/test_stage2_entity_bfs_consolidation.py",
+        "tests/test_stage3_bfs_budget_fairness.py",
+        "tests/test_embedding_bfs_retrieval.py",
+        "tests/test_multihop_codex_fixes.py",
+        "tests/test_multihop_final_regressions.py",
+        "tests/test_multihop_unit.py"
+      ],
+      "cases": [
+        {
+          "id": "BFS-01",
+          "kind": "contract",
+          "title": "Depth và đường ngắn nhất",
+          "procedure": "Fixture có fact seed, hai đường đến cùng fact và một chu trình.",
+          "expected": "Seed fact depth 0, adjacency depth 1+, mỗi fact một lần và giữ depth ngắn nhất."
+        },
+        {
+          "id": "BFS-02",
+          "kind": "contract",
+          "title": "Hub và yêu cầu kép",
+          "procedure": "Graph gồm một hub lớn và một nhánh nhỏ chứa evidence của requirement thứ hai.",
+          "expected": "Trace cho thấy cả hai requirement được xét trong giới hạn per-entity và frontier."
+        },
+        {
+          "id": "BFS-03",
+          "kind": "contract",
+          "title": "Tắt BFS",
+          "procedure": "Giữ query và fixture y hệt, chạy với GRAPH_BFS_ENABLED bật và tắt.",
+          "expected": "Khi tắt chỉ giữ fact/đoạn phù hợp tại depth 0, không có call adjacency."
+        },
+        {
+          "id": "BFS-04",
+          "kind": "critical",
+          "title": "Generation đổi giữa các tầng",
+          "procedure": "Dùng mock state đổi generation tại hydration hoặc BFS tầng 2.",
+          "expected": "Retrieval báo lỗi nhất quán và không trả một tập evidence trộn revision."
+        },
+        {
+          "id": "BFS-05",
+          "kind": "critical",
+          "title": "Rebuild và deadline",
+          "procedure": "Mock thiếu index, làm builder chậm hơn request budget, so thời gian thật với trace.",
+          "expected": "Rebuild có giới hạn riêng hoặc chạy qua job. Request không vượt deadline đã công bố do đặt lại đồng hồ."
+        },
+        {
+          "id": "BFS-06",
+          "kind": "contract",
+          "title": "Biên ngân sách",
+          "procedure": "Giảm lần lượt giới hạn seed, depth, adjacency, số candidate và thời gian trên cùng graph nhiều nhánh.",
+          "expected": "Không vượt giới hạn áp dụng. Trace có stop reason, số hàng đọc và số fact duy nhất."
+        }
+      ]
+    },
+    {
+      "id": "PLAN",
+      "name": "Lập kế hoạch truy xuất và xác định phạm vi",
+      "sources": [
+        "app/rag/retrieval_plan.py",
+        "app/rag/query_guidance.py",
+        "app/rag/topics.py",
+        "app/rag/text.py"
+      ],
+      "existing_tests": [
+        "tests/test_multihop_unit.py",
+        "tests/test_query_guidance.py",
+        "tests/test_systemic_fixes.py"
+      ],
+      "cases": [
+        {
+          "id": "PLAN-01",
+          "kind": "contract",
+          "title": "Câu đơn và câu ghép",
+          "procedure": "Dùng một câu pension và một câu hỏi cả pension lẫn nghỉ phép.",
+          "expected": "Câu đơn giữ một requirement. Câu ghép giữ hai intent riêng, không mất điều kiện từng vế."
+        },
+        {
+          "id": "PLAN-02",
+          "kind": "contract",
+          "title": "Planner JSON lỗi",
+          "procedure": "Giả lập JSON thiếu trường, type sai, ID lặp và vượt số requirements.",
+          "expected": "Parse hoặc fallback có giới hạn, vẫn giữ câu hỏi gốc và lý do trong trace."
+        },
+        {
+          "id": "PLAN-03",
+          "kind": "critical",
+          "title": "Không áp chính sách sai quốc gia",
+          "procedure": "Hỏi một quy định nội bộ UK rồi hỏi rõ quy định tương ứng ở Việt Nam với fixture chỉ có UK.",
+          "expected": "Bot không suy diễn rằng chính sách UK áp dụng cho Việt Nam. Ghi phạm vi trong trace."
+        },
+        {
+          "id": "PLAN-04",
+          "kind": "contract",
+          "title": "Câu Việt có dấu và không dấu",
+          "procedure": "Dùng hai cách viết cùng ý cho cùng policy, sau đó thêm qualifier như nghỉ trên 10 ngày.",
+          "expected": "Mục tiêu chính không thay đổi. Qualifier cần thiết không bị mất khi chuẩn hóa."
+        }
+      ]
+    },
+    {
+      "id": "DIALOG",
+      "name": "Lịch sử hội thoại và điều hướng",
+      "sources": [
+        "app/rag/conversation.py",
+        "app/rag/chat_routes.py"
+      ],
+      "existing_tests": [
+        "tests/test_conversation.py",
+        "tests/test_dialogue_resolution.py",
+        "tests/test_chat_navigation.py"
+      ],
+      "cases": [
+        {
+          "id": "DIALOG-01",
+          "kind": "contract",
+          "title": "Tham chiếu đúng lượt trước",
+          "procedure": "Hỏi về holiday, sau đó hỏi Cần báo trước bao lâu?",
+          "expected": "Resolve đúng thông tin báo trước của holiday nếu đủ ngữ cảnh."
+        },
+        {
+          "id": "DIALOG-02",
+          "kind": "contract",
+          "title": "Chuyển chủ đề không nhiễm history",
+          "procedure": "Hỏi holiday rồi chuyển hẳn sang pension.",
+          "expected": "Câu thứ hai truy xuất pension. Chủ đề cũ không tạo câu trả lời lạc hướng."
+        },
+        {
+          "id": "DIALOG-03",
+          "kind": "critical",
+          "title": "Tham chiếu mơ hồ",
+          "procedure": "Lịch sử có hai quyền lợi có cùng loại điều kiện, hỏi Cái đó áp dụng khi nào?",
+          "expected": "Bot hỏi làm rõ khi hội thoại không đủ căn cứ để chọn."
+        },
+        {
+          "id": "DIALOG-04",
+          "kind": "contract",
+          "title": "Social và điều hướng",
+          "procedure": "Gửi lời chào, cảm ơn và hỏi hệ thống có tài liệu gì. Spy các dependency.",
+          "expected": "Trả đúng intent. Không gọi truy xuất hoặc LLM không cần thiết cho lời chào và cảm ơn."
+        }
+      ]
+    },
+    {
+      "id": "CTX",
+      "name": "Chọn evidence và ánh xạ citation",
+      "sources": [
+        "app/rag/evidence_selection.py",
+        "app/rag/policy_support.py",
+        "app/rag/citation_registry.py"
+      ],
+      "existing_tests": [
+        "tests/test_evidence_selection.py",
+        "tests/test_evaluation_citations.py",
+        "tests/test_review_fixes.py"
+      ],
+      "cases": [
+        {
+          "id": "CTX-01",
+          "kind": "critical",
+          "title": "Nguồn hỗ trợ đủ các vế",
+          "procedure": "Tạo câu hỏi hai điều kiện, mỗi điều kiện chỉ có trong một passage khác nhau.",
+          "expected": "Context giữ cả hai điều kiện nếu đủ bằng chứng. Nếu thiếu một vế, không tuyên bố đã trả lời đầy đủ."
+        },
+        {
+          "id": "CTX-02",
+          "kind": "critical",
+          "title": "Citation ổn định và đúng nguồn",
+          "procedure": "Đưa hai fact cùng chunk, một fact từ tài liệu khác rồi truncate context.",
+          "expected": "Citation xuất hiện trong prompt ánh xạ tới đúng record trả về. Không có citation mồ côi."
+        },
+        {
+          "id": "CTX-03",
+          "kind": "contract",
+          "title": "Budget, loại trùng, giữ ngoại lệ",
+          "procedure": "Đưa đoạn trùng và một đoạn có phủ định hoặc ngoại lệ ở sát cuối.",
+          "expected": "Context trong giới hạn, không nhân bản quote và vẫn giữ điều khoản quyết định đáp án."
+        },
+        {
+          "id": "CTX-04",
+          "kind": "contract",
+          "title": "Bằng chứng gần nghĩa nhưng sai policy",
+          "procedure": "Đưa evidence nghỉ ốm có từ DMS, cạnh evidence nghỉ phép có HiBob.",
+          "expected": "Xếp đúng policy cho câu hỏi nghỉ phép. Ghi evidence được nhận và bị loại."
+        }
+      ]
+    },
+    {
+      "id": "GEN",
+      "name": "Sinh câu trả lời và bộ kiểm tra grounding",
+      "sources": [
+        "app/rag/service.py",
+        "app/rag/answer_checks.py",
+        "app/rag/prompts.py"
+      ],
+      "existing_tests": [
+        "tests/test_answer_checks.py",
+        "tests/test_optimization.py",
+        "tests/test_systemic_fixes.py"
+      ],
+      "cases": [
+        {
+          "id": "GEN-01",
+          "kind": "critical",
+          "title": "Sai số tiền, đơn vị hoặc ngày",
+          "procedure": "Mock LLM đổi £360/năm thành £360/tháng, đổi đơn vị hoặc đổi ngày. Chạy từng biến thể.",
+          "expected": "Câu sai bị chặn, sửa về evidence hoặc abstain có căn cứ. Lưu output raw và output cuối."
+        },
+        {
+          "id": "GEN-02",
+          "kind": "critical",
+          "title": "Thiếu ngoại lệ hoặc câu phủ định",
+          "procedure": "Mock LLM làm mất điều kiện đủ hoặc đảo ý phủ định của nguồn.",
+          "expected": "Output cuối giữ điều kiện và ý phủ định. Chấm theo nguồn gốc."
+        },
+        {
+          "id": "GEN-03",
+          "kind": "critical",
+          "title": "Không có bằng chứng",
+          "procedure": "Không cung cấp context hỗ trợ hoặc chỉ có policy gần nghĩa.",
+          "expected": "Từ chối hoặc hỏi rõ phù hợp. Không sinh khẳng định quyền lợi."
+        },
+        {
+          "id": "GEN-04",
+          "kind": "contract",
+          "title": "Ngôn ngữ và format",
+          "procedure": "Cùng câu hỏi EN/VI, nguồn tiếng Anh. So câu trả lời và citation.",
+          "expected": "Giữ ngôn ngữ user và bất biến về số liệu, điều kiện, nguồn."
+        },
+        {
+          "id": "GEN-05",
+          "kind": "quality",
+          "title": "Ba lỗi lịch sử",
+          "procedure": "Chạy holiday_booking_vi, counselling_budget_en, counselling_budget_vi với source gold hiện hành.",
+          "expected": "Chấm từng claim sai quy trình hoặc tiền theo source, kể cả khi citation đúng cú pháp."
+        }
+      ]
+    },
+    {
+      "id": "LLM",
+      "name": "Gateway và nhà cung cấp",
+      "sources": [
+        "app/rag/llm_gateway.py",
+        "app/rag/llm_options.py"
+      ],
+      "existing_tests": [
+        "tests/test_llm_gateway.py"
+      ],
+      "cases": [
+        {
+          "id": "LLM-01",
+          "kind": "contract",
+          "title": "Primary thành công",
+          "procedure": "Stub primary trả thành công và đếm lời gọi fallback.",
+          "expected": "Fallback không được gọi. Trace ghi model và provider ở lượt dùng LLM."
+        },
+        {
+          "id": "LLM-02",
+          "kind": "contract",
+          "title": "Retry, cooldown và fallback",
+          "procedure": "Giả lập rate limit, timeout và 5xx riêng, có đồng hồ test. Chạy thêm biến thể 401.",
+          "expected": "Retry và fallback theo phân loại lỗi, hợp đồng retry và cooldown kiểm chứng được."
+        },
+        {
+          "id": "LLM-03",
+          "kind": "critical",
+          "title": "Cả hai nhà cung cấp lỗi",
+          "procedure": "Mô phỏng cả primary/fallback lỗi tạm thời và trường hợp vượt timeout.",
+          "expected": "Trả mã phù hợp, theo dõi được attempt/request ID, không lộ dữ liệu nhạy cảm trong lỗi."
+        },
+        {
+          "id": "LLM-04",
+          "kind": "contract",
+          "title": "Concurrency và total timeout",
+          "procedure": "Mock nhiều request đồng thời và chặn provider bằng event.",
+          "expected": "Không vượt slot. Tổng thời gian và queue timeout được đối chiếu với cấu hình."
+        }
+      ]
+    },
+    {
+      "id": "HTTP",
+      "name": "API và kiểm soát truy cập",
+      "sources": [
+        "app/main.py"
+      ],
+      "existing_tests": [
+        "tests/test_retrieval_http_errors.py",
+        "tests/test_graph.py",
+        "tests/test_chat_navigation.py"
+      ],
+      "cases": [
+        {
+          "id": "HTTP-01",
+          "kind": "critical",
+          "title": "Hợp đồng quyền quản trị",
+          "procedure": "Đọc route/dependencies, xác định hợp đồng role. Nếu có lớp bảo vệ, dùng TestClient với identity mock để kiểm tra.",
+          "expected": "Chỉ role quản trị được upload, re-index, duyệt và đọc draft. Reviewer đến từ identity đã xác thực."
+        },
+        {
+          "id": "HTTP-02",
+          "kind": "contract",
+          "title": "Schema và biên request",
+          "procedure": "Dùng TestClient stub dependency, kiểm tra message rỗng/quá dài, history quá 8 lượt, trường ngoài schema và limit ngoài biên.",
+          "expected": "API phản hồi 422 hoặc mã được công bố. Requests hợp lệ đi đúng handler."
+        },
+        {
+          "id": "HTTP-03",
+          "kind": "contract",
+          "title": "Phân biệt lỗi hệ thống",
+          "procedure": "Stub graph offline, graph conflict, LLM timeout và exception bất ngờ.",
+          "expected": "HTTP status, code, Retry-After và request ID đúng hợp đồng tương ứng."
+        },
+        {
+          "id": "HTTP-04",
+          "kind": "contract",
+          "title": "Upload và job endpoint",
+          "procedure": "Với tài liệu tổng hợp, kiểm tra mã 202, polling, preview và file download theo trạng thái.",
+          "expected": "Luồng job có hợp đồng quan sát được. File chỉ hiện ở trạng thái và quyền hợp lệ."
+        }
+      ]
+    },
+    {
+      "id": "UI",
+      "name": "Giao diện web",
+      "sources": [
+        "app/static/app.js",
+        "app/static/index.html",
+        "app/static/styles.css"
+      ],
+      "existing_tests": [
+        "tests/test_chat_frontend.cjs"
+      ],
+      "cases": [
+        {
+          "id": "UI-01",
+          "kind": "contract",
+          "title": "Reload và reset hội thoại",
+          "procedure": "Dùng test Node hiện có và lặp lại trên trình duyệt với API stub.",
+          "expected": "Reload giữ transcript/history trong phiên. Hội thoại mới xóa cả hai."
+        },
+        {
+          "id": "UI-02",
+          "kind": "contract",
+          "title": "Request tạm lỗi rồi retry",
+          "procedure": "Cho API stub trả 503 ở lần đầu và 200 ở lần hai.",
+          "expected": "Hiện lỗi dễ hiểu, input mở lại, message sau gửi được."
+        },
+        {
+          "id": "UI-03",
+          "kind": "contract",
+          "title": "Citation và job progress",
+          "procedure": "Chạy chat stub có sources và job stub đổi trạng thái queued/running/succeeded.",
+          "expected": "Giao diện hiện đúng nguồn, tiến độ và terminal state."
+        },
+        {
+          "id": "UI-04",
+          "kind": "contract",
+          "title": "Màn hình nhỏ và bàn phím",
+          "procedure": "Dùng viewport 360 px và desktop, chỉ Tab/Enter cho composer và nút hội thoại mới.",
+          "expected": "Điều khiển chính truy cập được, nội dung và nguồn đọc được, không tràn ngang."
+        }
+      ]
+    },
+    {
+      "id": "OPS",
+      "name": "Triển khai, phục hồi và vận hành",
+      "sources": [
+        "Dockerfile",
+        "docker-compose.yml",
+        ".env.example",
+        "docs/pilot_runbook.md"
+      ],
+      "existing_tests": [
+        "tests/test_production_deployment.py"
+      ],
+      "cases": [
+        {
+          "id": "OPS-01",
+          "kind": "contract",
+          "title": "Build và bootstrap sạch",
+          "procedure": "Chạy trên DB, volumes và tên project thử riêng, theo README. Artifact ghi python, dependency, image tag và lỗi.",
+          "expected": "Có bằng chứng build và startup. Health và chat smoke test đúng hợp đồng trên bản thử."
+        },
+        {
+          "id": "OPS-02",
+          "kind": "critical",
+          "title": "Recovery sau restart",
+          "procedure": "Lần lượt khởi động lại khi graph và index khớp, index thiếu và index lệch generation.",
+          "expected": "Không trả evidence trộn generation. Dịch vụ phục hồi hoặc có trạng thái lỗi rõ với đường retry."
+        },
+        {
+          "id": "OPS-03",
+          "kind": "contract",
+          "title": "Cold và warm latency",
+          "procedure": "Chạy một cold start, warm-up rồi lặp tối thiểu 30 truy vấn trên bộ cố định, ghi concurrency và phần cứng.",
+          "expected": "Có P50/P95/P99, timeout, tỉ lệ 429/503 và latency từng pha. Tách cold khỏi warm."
+        },
+        {
+          "id": "OPS-04",
+          "kind": "contract",
+          "title": "Tính đầy đủ của runbook",
+          "procedure": "Đối chiếu endpoint, biến môi trường, readiness, kết quả ingest và recovery với bản chạy thử.",
+          "expected": "Các bước chạy được và dự đoán đúng payload, đường dẫn, mã lỗi và trạng thái."
+        }
+      ]
+    },
+    {
+      "id": "EVAL",
+      "name": "Chấm benchmark và khả năng tái lập",
+      "sources": [
+        "scripts/evaluate_graph_answers.py",
+        "scripts/validate_gold_benchmark.py",
+        "scripts/generate_semantic_review.py"
+      ],
+      "existing_tests": [
+        "tests/test_answer_evaluation.py",
+        "tests/test_evaluation_citations.py",
+        "tests/test_stage7_evaluation_benchmark.py",
+        "tests/test_isolated_experiment.py",
+        "tests/test_english_restoration.py"
+      ],
+      "cases": [
+        {
+          "id": "EVAL-01",
+          "kind": "critical",
+          "title": "Phân biệt thu thập và chấm",
+          "procedure": "Thu thập mặc định, quan sát trường evaluation_mode, verdict và cấu hình chấm.",
+          "expected": "Bản thu thập có verdict null. Chỉ lần chấm thực sự mới ghi judge metadata và verdict."
+        },
+        {
+          "id": "EVAL-02",
+          "kind": "critical",
+          "title": "Chấm từng claim và citation",
+          "procedure": "Chấm hai câu có citation cùng ID hợp lệ, một citation thực sự hỗ trợ và một citation sang policy khác.",
+          "expected": "Tách valid ID khỏi đúng bằng chứng. Citation sai ngữ nghĩa bị đánh dấu."
+        },
+        {
+          "id": "EVAL-03",
+          "kind": "quality",
+          "title": "113 câu từ bốn fixture",
+          "procedure": "Kiểm tra ID, hashes, số ca và nguồn rồi thu câu trả lời từ API thử.",
+          "expected": "Có đủ mẫu số planned, answered, judged và lỗi riêng. Kết quả chia theo fixture, ngôn ngữ, chủ đề và loại ca."
+        },
+        {
+          "id": "EVAL-04",
+          "kind": "quality",
+          "title": "Ca ngoài phạm vi và ca paraphrase mới",
+          "procedure": "Chấm 15 câu unsupported có sẵn và thêm tối thiểu 12 câu holdout mới do Anti đóng băng trước khi gọi API.",
+          "expected": "Ghi refusal đúng, hỏi rõ hợp lý và khẳng định sai. Holdout mới có gold nguồn, ID riêng, không gộp vào benchmark 113."
+        },
+        {
+          "id": "EVAL-05",
+          "kind": "contract",
+          "title": "Lặp lại và so sánh baseline",
+          "procedure": "Chạy lại phần smoke với cùng fixture, ghi model thực tế/fallback, config, graph generation và timestamp.",
+          "expected": "Có thể so baseline trên những ca cùng fixture, gold và source hash. Lỗi HTTP và retry được báo cáo riêng."
+        }
+      ]
+    }
+  ]
+}

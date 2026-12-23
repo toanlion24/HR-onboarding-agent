@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "nodes": 15373,
+    "relationships": 22325
+  },
+  "state": {
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "revision": 17,
+    "schema_version": 3
+  },
+  "fingerprint": "57feea083cb4b99462a0c59326ad44b91d63b9936d2691f28ee5d7cac92188cc"
+}

@@ -1,0 +1,813 @@
+{
+  "hub": {
+    "entity_id": "39b90556de5d2746acd76431867d56981ccebc4fb14bd5469d04257267af6165",
+    "name": "person in this role",
+    "degree": 230
+  },
+  "returned_rows": 21,
+  "elapsed_ms": 346.67,
+  "profile": {
+    "args": {
+      "Order": "row.id ASC",
+      "GlobalMemory": 150432,
+      "planner-impl": "IDP",
+      "Memory": 0,
+      "string-representation": "Cypher 5\n\nPlanner COST\n\nRuntime SLOTTED\n\nRuntime version 5.26.29\n\n+------------------------+----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| Operator               | Id | Details                                                                                              | Estimated Rows | Rows | DB Hits | Memory (Bytes) | Page Cache Hits/Misses | Ordered by |\n+------------------------+----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +ProduceResults        |  0 | row, s_id, s_name, s_kind, s_metadata, t_id, t_name, t_kind, t_metadata, chunk_context, direction    |              0 |   21 |       0 |              0 |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+            |\n| +Projection            |  1 | cache[s.kind] AS s_kind, cache[t.entity_id] AS t_id, cache[t.kind] AS t_kind,                        |              0 |   21 |      21 |                |                    0/0 |            |\n| |                      |    | cache[s.metadata_json] AS s_metadata, cache[s.entity_id] AS s_id,                                    |                |      |         |                |                        |            |\n| |                      |    | cache[t.metadata_json] AS t_metadata, c.content AS chunk_context, cache[t.name] AS t_name,           |                |      |         |                |                        |            |\n| |                      |    | cache[s.name] AS s_name                                                                              |                |      |         |                |                        |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+            |\n| +CacheProperties       |  2 | cache[s.name], cache[s.kind], cache[t.entity_id], cache[s.entity_id], cache[t.kind],                 |              0 |   21 |     168 |                |                    0/0 |            |\n| |                      |    | cache[t.metadata_json], cache[s.metadata_json], cache[t.name]                                        |                |      |         |                |                        |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+            |\n| +Top                   |  3 | `row.id` ASC LIMIT $limit                                                                            |              0 |   21 |       0 |         120160 |                    0/0 | row.id ASC |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Projection            |  4 | row.id AS `row.id`                                                                                   |              0 |  227 |       0 |                |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Projection            |  5 | PropertiesUsingCachedProperties(Variable(f),Set(CachedProperty(Variable(f),Variable(f),PropertyKeyNa |              0 |  227 |    5675 |                |                    0/0 |            |\n| |                      |    | me(version),NODE_TYPE,false,true), CachedProperty(Variable(f),Variable(f),PropertyKeyName(chunk_id), |                |      |         |                |                        |            |\n| |                      |    | NODE_TYPE,false,true), CachedProperty(Variable(f),Variable(f),PropertyKeyName(source_doc),NODE_TYPE, |                |      |         |                |                        |            |\n| |                      |    | false,true))) AS row                                                                                 |                |      |         |                |                        |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Filter                |  6 | (d.status = $status AND cache[f.version] = d.version AND d.scope = $scope) AND coalesce(d.effective_ |              0 |  227 |    1816 |                |                    0/0 |            |\n| |                      |    | from, $autostring_4) <= $as_of AND f.document_id = d.document_id AND (d:Document AND d:HRGraphV2)    |                |      |         |                |                        |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Expand(All)           |  7 | (c)<-[anon_2:CONTAINS]-(d)                                                                           |              0 |  227 |    2995 |                |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Filter                |  8 | (cache[f.chunk_id] = c.chunk_id AND c.status = $status AND c.scope = $scope AND cache[f.source_doc]  |              0 |  227 |    2270 |                |                    0/0 |            |\n| |                      |    | = c.source) AND coalesce(c.effective_from, $autostring_5) <= $as_of AND cache[f.version] = c.version |                |      |         |                |                        |            |\n| |                      |    |  AND (c:Chunk AND c:HRGraphV2)                                                                       |                |      |         |                |                        |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Expand(All)           |  9 | (f)<-[anon_3:SUPPORTS]-(c)                                                                           |              0 |  227 |     908 |                |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Filter                | 10 | s.scope = $scope AND (s:HRGraphV2 AND s:Entity)                                                      |              0 |  227 |     681 |                |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Expand(All)           | 11 | (f)<-[anon_4:SUBJECT_OF]-(s)                                                                         |              0 |  227 |     908 |                |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Filter                | 12 | t.scope = $scope AND (t:HRGraphV2 AND t:Entity)                                                      |              0 |  227 |     681 |                |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Expand(All)           | 13 | (f)-[anon_5:OBJECT]->(t)                                                                             |              0 |  227 |     908 |                |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Filter                | 14 | (f.status = $status AND NOT coalesce(f.evidence, $autostring_6) = $autostring_7 AND NOT cache[f.sour |              0 |  227 |     917 |                |                    0/0 |            |\n| |                      |    | ce_doc] IN $ambiguous AND NOT coalesce(f.review_status, $autostring_2) = $autostring_3 AND NOT coale |                |      |         |                |                        |            |\n| |                      |    | sce(cache[f.chunk_id], $autostring_8) = $autostring_9)                                               |                |      |         |                |                        |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Distinct              | 15 | f, direction                                                                                         |              0 |  230 |       0 |          33456 |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Union                 | 16 |                                                                                                      |              0 |  230 |       0 |                |                    0/0 |            |\n| |\\                     +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| | +Projection          | 17 | f, direction                                                                                         |              0 |    0 |       0 |                |                    0/0 |            |\n| | |                    +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| | +Projection          | 18 | $autostring_1 AS direction                                                                           |              0 |    0 |       0 |                |                    0/0 |            |\n| | |                    +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| | +Filter              | 19 | f.scope = $scope AND (f:HRGraphV2 AND f:Fact)                                                        |              0 |    0 |       0 |                |                    0/0 |            |\n| | |                    +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| | +Expand(All)         | 20 | (e)<-[anon_1:OBJECT]-(f)                                                                             |              0 |    0 |       2 |                |                    0/0 |            |\n| | |                    +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| | +Filter              | 21 | e:Entity                                                                                             |              0 |    1 |       1 |                |                    0/0 |            |\n| | |                    +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| | +NodeUniqueIndexSeek | 22 | UNIQUE e:HRGraphV2(scope, entity_id) WHERE scope = $scope AND entity_id = $entity_id                 |              1 |    1 |       2 |                |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Projection            | 23 | f, direction                                                                                         |              0 |  230 |       0 |                |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Projection            | 24 | $autostring_0 AS direction                                                                           |              0 |  230 |       0 |                |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Filter                | 25 | f.scope = $scope AND (f:HRGraphV2 AND f:Fact)                                                        |              0 |  230 |     690 |                |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Expand(All)           | 26 | (e)-[anon_0:SUBJECT_OF]->(f)                                                                         |              0 |  230 |     232 |                |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +Filter                | 27 | e:Entity                                                                                             |              0 |    1 |       1 |                |                    0/0 |            |\n| |                      +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n| +NodeUniqueIndexSeek   | 28 | UNIQUE e:HRGraphV2(scope, entity_id) WHERE scope = $scope AND entity_id = $entity_id                 |              1 |    1 |       2 |                |                    0/0 |            |\n+------------------------+----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+------------+\n\nTotal database accesses: 18878, total allocated memory: 150432\n",
+      "runtime": "SLOTTED",
+      "runtime-impl": "SLOTTED",
+      "version": "5",
+      "DbHits": 0,
+      "Details": "row, s_id, s_name, s_kind, s_metadata, t_id, t_name, t_kind, t_metadata, chunk_context, direction",
+      "planner-version": "5.26.29",
+      "runtime-version": "5.26.29",
+      "Id": 0,
+      "EstimatedRows": 3.2761922356005547e-26,
+      "planner": "COST",
+      "PageCacheMisses": 0,
+      "Rows": 21,
+      "PageCacheHits": 0
+    },
+    "pageCacheMisses": 0,
+    "children": [
+      {
+        "args": {
+          "Order": "row.id ASC",
+          "Details": "cache[s.kind] AS s_kind, cache[t.entity_id] AS t_id, cache[t.kind] AS t_kind, cache[s.metadata_json] AS s_metadata, cache[s.entity_id] AS s_id, cache[t.metadata_json] AS t_metadata, c.content AS chunk_context, cache[t.name] AS t_name, cache[s.name] AS s_name",
+          "Id": 1,
+          "PageCacheMisses": 0,
+          "EstimatedRows": 3.2761922356005547e-26,
+          "DbHits": 21,
+          "Rows": 21,
+          "PageCacheHits": 0
+        },
+        "pageCacheMisses": 0,
+        "children": [
+          {
+            "args": {
+              "Order": "row.id ASC",
+              "Details": "cache[s.name], cache[s.kind], cache[t.entity_id], cache[s.entity_id], cache[t.kind], cache[t.metadata_json], cache[s.metadata_json], cache[t.name]",
+              "Id": 2,
+              "PageCacheMisses": 0,
+              "EstimatedRows": 3.2761922356005547e-26,
+              "DbHits": 168,
+              "Rows": 21,
+              "PageCacheHits": 0
+            },
+            "pageCacheMisses": 0,
+            "children": [
+              {
+                "args": {
+                  "Order": "row.id ASC",
+                  "Details": "`row.id` ASC LIMIT $limit",
+                  "Memory": 120160,
+                  "Id": 3,
+                  "EstimatedRows": 3.2761922356005547e-26,
+                  "PageCacheMisses": 0,
+                  "DbHits": 0,
+                  "Rows": 21,
+                  "PageCacheHits": 0
+                },
+                "pageCacheMisses": 0,
+                "children": [
+                  {
+                    "args": {
+                      "Details": "row.id AS `row.id`",
+                      "Id": 4,
+                      "PageCacheMisses": 0,
+                      "EstimatedRows": 3.2761922356005547e-26,
+                      "DbHits": 0,
+                      "Rows": 227,
+                      "PageCacheHits": 0
+                    },
+                    "pageCacheMisses": 0,
+                    "children": [
+                      {
+                        "args": {
+                          "Details": "PropertiesUsingCachedProperties(Variable(f),Set(CachedProperty(Variable(f),Variable(f),PropertyKeyName(version),NODE_TYPE,false,true), CachedProperty(Variable(f),Variable(f),PropertyKeyName(chunk_id),NODE_TYPE,false,true), CachedProperty(Variable(f),Variable(f),PropertyKeyName(source_doc),NODE_TYPE,false,true))) AS row",
+                          "Id": 5,
+                          "PageCacheMisses": 0,
+                          "EstimatedRows": 3.2761922356005547e-26,
+                          "DbHits": 5675,
+                          "Rows": 227,
+                          "PageCacheHits": 0
+                        },
+                        "pageCacheMisses": 0,
+                        "children": [
+                          {
+                            "args": {
+                              "Details": "(d.status = $status AND cache[f.version] = d.version AND d.scope = $scope) AND coalesce(d.effective_from, $autostring_4) <= $as_of AND f.document_id = d.document_id AND (d:Document AND d:HRGraphV2)",
+                              "Id": 6,
+                              "PageCacheMisses": 0,
+                              "EstimatedRows": 3.2761922356005547e-26,
+                              "DbHits": 1816,
+                              "Rows": 227,
+                              "PageCacheHits": 0
+                            },
+                            "pageCacheMisses": 0,
+                            "children": [
+                              {
+                                "args": {
+                                  "Details": "(c)<-[anon_2:CONTAINS]-(d)",
+                                  "Id": 7,
+                                  "PageCacheMisses": 0,
+                                  "EstimatedRows": 3.357660215859156e-20,
+                                  "DbHits": 2995,
+                                  "Rows": 227,
+                                  "PageCacheHits": 0
+                                },
+                                "pageCacheMisses": 0,
+                                "children": [
+                                  {
+                                    "args": {
+                                      "Details": "(cache[f.chunk_id] = c.chunk_id AND c.status = $status AND c.scope = $scope AND cache[f.source_doc] = c.source) AND coalesce(c.effective_from, $autostring_5) <= $as_of AND cache[f.version] = c.version AND (c:Chunk AND c:HRGraphV2)",
+                                      "Id": 8,
+                                      "PageCacheMisses": 0,
+                                      "EstimatedRows": 3.369276142193394e-19,
+                                      "DbHits": 2270,
+                                      "Rows": 227,
+                                      "PageCacheHits": 0
+                                    },
+                                    "pageCacheMisses": 0,
+                                    "children": [
+                                      {
+                                        "args": {
+                                          "Details": "(f)<-[anon_3:SUPPORTS]-(c)",
+                                          "Id": 9,
+                                          "PageCacheMisses": 0,
+                                          "EstimatedRows": 1.3812235235717074e-10,
+                                          "DbHits": 908,
+                                          "Rows": 227,
+                                          "PageCacheHits": 0
+                                        },
+                                        "pageCacheMisses": 0,
+                                        "children": [
+                                          {
+                                            "args": {
+                                              "Details": "s.scope = $scope AND (s:HRGraphV2 AND s:Entity)",
+                                              "Id": 10,
+                                              "PageCacheMisses": 0,
+                                              "EstimatedRows": 3.063562145125935e-10,
+                                              "DbHits": 681,
+                                              "Rows": 227,
+                                              "PageCacheHits": 0
+                                            },
+                                            "pageCacheMisses": 0,
+                                            "children": [
+                                              {
+                                                "args": {
+                                                  "Details": "(f)<-[anon_4:SUBJECT_OF]-(s)",
+                                                  "Id": 11,
+                                                  "PageCacheMisses": 0,
+                                                  "EstimatedRows": 1.3983414743771078e-08,
+                                                  "DbHits": 908,
+                                                  "Rows": 227,
+                                                  "PageCacheHits": 0
+                                                },
+                                                "pageCacheMisses": 0,
+                                                "children": [
+                                                  {
+                                                    "args": {
+                                                      "Details": "t.scope = $scope AND (t:HRGraphV2 AND t:Entity)",
+                                                      "Id": 12,
+                                                      "PageCacheMisses": 0,
+                                                      "EstimatedRows": 3.101529863742502e-08,
+                                                      "DbHits": 681,
+                                                      "Rows": 227,
+                                                      "PageCacheHits": 0
+                                                    },
+                                                    "pageCacheMisses": 0,
+                                                    "children": [
+                                                      {
+                                                        "args": {
+                                                          "Details": "(f)-[anon_5:OBJECT]->(t)",
+                                                          "Id": 13,
+                                                          "PageCacheMisses": 0,
+                                                          "EstimatedRows": 1.4156715734950556e-06,
+                                                          "DbHits": 908,
+                                                          "Rows": 227,
+                                                          "PageCacheHits": 0
+                                                        },
+                                                        "pageCacheMisses": 0,
+                                                        "children": [
+                                                          {
+                                                            "args": {
+                                                              "Details": "(f.status = $status AND NOT coalesce(f.evidence, $autostring_6) = $autostring_7 AND NOT cache[f.source_doc] IN $ambiguous AND NOT coalesce(f.review_status, $autostring_2) = $autostring_3 AND NOT coalesce(cache[f.chunk_id], $autostring_8) = $autostring_9)",
+                                                              "Id": 14,
+                                                              "PageCacheMisses": 0,
+                                                              "EstimatedRows": 3.1399681286018597e-06,
+                                                              "DbHits": 917,
+                                                              "Rows": 227,
+                                                              "PageCacheHits": 0
+                                                            },
+                                                            "pageCacheMisses": 0,
+                                                            "children": [
+                                                              {
+                                                                "args": {
+                                                                  "Details": "f, direction",
+                                                                  "Memory": 33456,
+                                                                  "Id": 15,
+                                                                  "EstimatedRows": 0.00846138779917975,
+                                                                  "PageCacheMisses": 0,
+                                                                  "DbHits": 0,
+                                                                  "Rows": 230,
+                                                                  "PageCacheHits": 0
+                                                                },
+                                                                "pageCacheMisses": 0,
+                                                                "children": [
+                                                                  {
+                                                                    "args": {
+                                                                      "Id": 16,
+                                                                      "PageCacheMisses": 0,
+                                                                      "EstimatedRows": 0.008906723999136579,
+                                                                      "DbHits": 0,
+                                                                      "Rows": 230,
+                                                                      "PageCacheHits": 0
+                                                                    },
+                                                                    "pageCacheMisses": 0,
+                                                                    "children": [
+                                                                      {
+                                                                        "args": {
+                                                                          "Details": "f, direction",
+                                                                          "Id": 23,
+                                                                          "PageCacheMisses": 0,
+                                                                          "EstimatedRows": 0.0044533619995682895,
+                                                                          "DbHits": 0,
+                                                                          "Rows": 230,
+                                                                          "PageCacheHits": 0
+                                                                        },
+                                                                        "pageCacheMisses": 0,
+                                                                        "children": [
+                                                                          {
+                                                                            "args": {
+                                                                              "Details": "$autostring_0 AS direction",
+                                                                              "Id": 24,
+                                                                              "PageCacheMisses": 0,
+                                                                              "EstimatedRows": 0.0044533619995682895,
+                                                                              "DbHits": 0,
+                                                                              "Rows": 230,
+                                                                              "PageCacheHits": 0
+                                                                            },
+                                                                            "pageCacheMisses": 0,
+                                                                            "children": [
+                                                                              {
+                                                                                "args": {
+                                                                                  "Details": "f.scope = $scope AND (f:HRGraphV2 AND f:Fact)",
+                                                                                  "Id": 25,
+                                                                                  "PageCacheMisses": 0,
+                                                                                  "EstimatedRows": 0.0044533619995682895,
+                                                                                  "DbHits": 690,
+                                                                                  "Rows": 230,
+                                                                                  "PageCacheHits": 0
+                                                                                },
+                                                                                "pageCacheMisses": 0,
+                                                                                "children": [
+                                                                                  {
+                                                                                    "args": {
+                                                                                      "Details": "(e)-[anon_0:SUBJECT_OF]->(f)",
+                                                                                      "Id": 26,
+                                                                                      "PageCacheMisses": 0,
+                                                                                      "EstimatedRows": 0.19755167802442164,
+                                                                                      "DbHits": 232,
+                                                                                      "Rows": 230,
+                                                                                      "PageCacheHits": 0
+                                                                                    },
+                                                                                    "pageCacheMisses": 0,
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "args": {
+                                                                                          "Details": "e:Entity",
+                                                                                          "Id": 27,
+                                                                                          "PageCacheMisses": 0,
+                                                                                          "EstimatedRows": 0.4381708189683211,
+                                                                                          "DbHits": 1,
+                                                                                          "Rows": 1,
+                                                                                          "PageCacheHits": 0
+                                                                                        },
+                                                                                        "pageCacheMisses": 0,
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "args": {
+                                                                                              "Details": "UNIQUE e:HRGraphV2(scope, entity_id) WHERE scope = $scope AND entity_id = $entity_id",
+                                                                                              "Id": 28,
+                                                                                              "PageCacheMisses": 0,
+                                                                                              "EstimatedRows": 1.0,
+                                                                                              "DbHits": 2,
+                                                                                              "Rows": 1,
+                                                                                              "PageCacheHits": 0
+                                                                                            },
+                                                                                            "pageCacheMisses": 0,
+                                                                                            "dbHits": 2,
+                                                                                            "identifiers": [
+                                                                                              "e"
+                                                                                            ],
+                                                                                            "operatorType": "NodeUniqueIndexSeek@neo4j",
+                                                                                            "rows": 1,
+                                                                                            "pageCacheHitRatio": 0.0,
+                                                                                            "pageCacheHits": 0
+                                                                                          }
+                                                                                        ],
+                                                                                        "dbHits": 1,
+                                                                                        "identifiers": [
+                                                                                          "e"
+                                                                                        ],
+                                                                                        "operatorType": "Filter@neo4j",
+                                                                                        "rows": 1,
+                                                                                        "pageCacheHitRatio": 0.0,
+                                                                                        "pageCacheHits": 0
+                                                                                      }
+                                                                                    ],
+                                                                                    "dbHits": 232,
+                                                                                    "identifiers": [
+                                                                                      "e",
+                                                                                      "anon_0",
+                                                                                      "f"
+                                                                                    ],
+                                                                                    "operatorType": "Expand(All)@neo4j",
+                                                                                    "rows": 230,
+                                                                                    "pageCacheHitRatio": 0.0,
+                                                                                    "pageCacheHits": 0
+                                                                                  }
+                                                                                ],
+                                                                                "dbHits": 690,
+                                                                                "identifiers": [
+                                                                                  "e",
+                                                                                  "anon_0",
+                                                                                  "f"
+                                                                                ],
+                                                                                "operatorType": "Filter@neo4j",
+                                                                                "rows": 230,
+                                                                                "pageCacheHitRatio": 0.0,
+                                                                                "pageCacheHits": 0
+                                                                              }
+                                                                            ],
+                                                                            "dbHits": 0,
+                                                                            "identifiers": [
+                                                                              "e",
+                                                                              "anon_0",
+                                                                              "f",
+                                                                              "direction"
+                                                                            ],
+                                                                            "operatorType": "Projection@neo4j",
+                                                                            "rows": 230,
+                                                                            "pageCacheHitRatio": 0.0,
+                                                                            "pageCacheHits": 0
+                                                                          }
+                                                                        ],
+                                                                        "dbHits": 0,
+                                                                        "identifiers": [
+                                                                          "e",
+                                                                          "f",
+                                                                          "direction",
+                                                                          "anon_0"
+                                                                        ],
+                                                                        "operatorType": "Projection@neo4j",
+                                                                        "rows": 230,
+                                                                        "pageCacheHitRatio": 0.0,
+                                                                        "pageCacheHits": 0
+                                                                      },
+                                                                      {
+                                                                        "args": {
+                                                                          "Details": "f, direction",
+                                                                          "Id": 17,
+                                                                          "PageCacheMisses": 0,
+                                                                          "EstimatedRows": 0.0044533619995682895,
+                                                                          "DbHits": 0,
+                                                                          "Rows": 0,
+                                                                          "PageCacheHits": 0
+                                                                        },
+                                                                        "pageCacheMisses": 0,
+                                                                        "children": [
+                                                                          {
+                                                                            "args": {
+                                                                              "Details": "$autostring_1 AS direction",
+                                                                              "Id": 18,
+                                                                              "PageCacheMisses": 0,
+                                                                              "EstimatedRows": 0.0044533619995682895,
+                                                                              "DbHits": 0,
+                                                                              "Rows": 0,
+                                                                              "PageCacheHits": 0
+                                                                            },
+                                                                            "pageCacheMisses": 0,
+                                                                            "children": [
+                                                                              {
+                                                                                "args": {
+                                                                                  "Details": "f.scope = $scope AND (f:HRGraphV2 AND f:Fact)",
+                                                                                  "Id": 19,
+                                                                                  "PageCacheMisses": 0,
+                                                                                  "EstimatedRows": 0.0044533619995682895,
+                                                                                  "DbHits": 0,
+                                                                                  "Rows": 0,
+                                                                                  "PageCacheHits": 0
+                                                                                },
+                                                                                "pageCacheMisses": 0,
+                                                                                "children": [
+                                                                                  {
+                                                                                    "args": {
+                                                                                      "Details": "(e)<-[anon_1:OBJECT]-(f)",
+                                                                                      "Id": 20,
+                                                                                      "PageCacheMisses": 0,
+                                                                                      "EstimatedRows": 0.19755167802442164,
+                                                                                      "DbHits": 2,
+                                                                                      "Rows": 0,
+                                                                                      "PageCacheHits": 0
+                                                                                    },
+                                                                                    "pageCacheMisses": 0,
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "args": {
+                                                                                          "Details": "e:Entity",
+                                                                                          "Id": 21,
+                                                                                          "PageCacheMisses": 0,
+                                                                                          "EstimatedRows": 0.4381708189683211,
+                                                                                          "DbHits": 1,
+                                                                                          "Rows": 1,
+                                                                                          "PageCacheHits": 0
+                                                                                        },
+                                                                                        "pageCacheMisses": 0,
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "args": {
+                                                                                              "Details": "UNIQUE e:HRGraphV2(scope, entity_id) WHERE scope = $scope AND entity_id = $entity_id",
+                                                                                              "Id": 22,
+                                                                                              "PageCacheMisses": 0,
+                                                                                              "EstimatedRows": 1.0,
+                                                                                              "DbHits": 2,
+                                                                                              "Rows": 1,
+                                                                                              "PageCacheHits": 0
+                                                                                            },
+                                                                                            "pageCacheMisses": 0,
+                                                                                            "dbHits": 2,
+                                                                                            "identifiers": [
+                                                                                              "e"
+                                                                                            ],
+                                                                                            "operatorType": "NodeUniqueIndexSeek@neo4j",
+                                                                                            "rows": 1,
+                                                                                            "pageCacheHitRatio": 0.0,
+                                                                                            "pageCacheHits": 0
+                                                                                          }
+                                                                                        ],
+                                                                                        "dbHits": 1,
+                                                                                        "identifiers": [
+                                                                                          "e"
+                                                                                        ],
+                                                                                        "operatorType": "Filter@neo4j",
+                                                                                        "rows": 1,
+                                                                                        "pageCacheHitRatio": 0.0,
+                                                                                        "pageCacheHits": 0
+                                                                                      }
+                                                                                    ],
+                                                                                    "dbHits": 2,
+                                                                                    "identifiers": [
+                                                                                      "e",
+                                                                                      "anon_1",
+                                                                                      "f"
+                                                                                    ],
+                                                                                    "operatorType": "Expand(All)@neo4j",
+                                                                                    "rows": 0,
+                                                                                    "pageCacheHitRatio": 0.0,
+                                                                                    "pageCacheHits": 0
+                                                                                  }
+                                                                                ],
+                                                                                "dbHits": 0,
+                                                                                "identifiers": [
+                                                                                  "e",
+                                                                                  "anon_1",
+                                                                                  "f"
+                                                                                ],
+                                                                                "operatorType": "Filter@neo4j",
+                                                                                "rows": 0,
+                                                                                "pageCacheHitRatio": 0.0,
+                                                                                "pageCacheHits": 0
+                                                                              }
+                                                                            ],
+                                                                            "dbHits": 0,
+                                                                            "identifiers": [
+                                                                              "e",
+                                                                              "anon_1",
+                                                                              "f",
+                                                                              "direction"
+                                                                            ],
+                                                                            "operatorType": "Projection@neo4j",
+                                                                            "rows": 0,
+                                                                            "pageCacheHitRatio": 0.0,
+                                                                            "pageCacheHits": 0
+                                                                          }
+                                                                        ],
+                                                                        "dbHits": 0,
+                                                                        "identifiers": [
+                                                                          "e",
+                                                                          "f",
+                                                                          "direction",
+                                                                          "anon_1"
+                                                                        ],
+                                                                        "operatorType": "Projection@neo4j",
+                                                                        "rows": 0,
+                                                                        "pageCacheHitRatio": 0.0,
+                                                                        "pageCacheHits": 0
+                                                                      }
+                                                                    ],
+                                                                    "dbHits": 0,
+                                                                    "identifiers": [
+                                                                      "f",
+                                                                      "direction"
+                                                                    ],
+                                                                    "operatorType": "Union@neo4j",
+                                                                    "rows": 230,
+                                                                    "pageCacheHitRatio": 0.0,
+                                                                    "pageCacheHits": 0
+                                                                  }
+                                                                ],
+                                                                "dbHits": 0,
+                                                                "identifiers": [
+                                                                  "f",
+                                                                  "direction"
+                                                                ],
+                                                                "operatorType": "Distinct@neo4j",
+                                                                "rows": 230,
+                                                                "pageCacheHitRatio": 0.0,
+                                                                "pageCacheHits": 0
+                                                              }
+                                                            ],
+                                                            "dbHits": 917,
+                                                            "identifiers": [
+                                                              "f",
+                                                              "direction"
+                                                            ],
+                                                            "operatorType": "Filter@neo4j",
+                                                            "rows": 227,
+                                                            "pageCacheHitRatio": 0.0,
+                                                            "pageCacheHits": 0
+                                                          }
+                                                        ],
+                                                        "dbHits": 908,
+                                                        "identifiers": [
+                                                          "f",
+                                                          "direction",
+                                                          "anon_5",
+                                                          "t"
+                                                        ],
+                                                        "operatorType": "Expand(All)@neo4j",
+                                                        "rows": 227,
+                                                        "pageCacheHitRatio": 0.0,
+                                                        "pageCacheHits": 0
+                                                      }
+                                                    ],
+                                                    "dbHits": 681,
+                                                    "identifiers": [
+                                                      "f",
+                                                      "direction",
+                                                      "anon_5",
+                                                      "t"
+                                                    ],
+                                                    "operatorType": "Filter@neo4j",
+                                                    "rows": 227,
+                                                    "pageCacheHitRatio": 0.0,
+                                                    "pageCacheHits": 0
+                                                  }
+                                                ],
+                                                "dbHits": 908,
+                                                "identifiers": [
+                                                  "s",
+                                                  "t",
+                                                  "f",
+                                                  "anon_5",
+                                                  "anon_4",
+                                                  "direction"
+                                                ],
+                                                "operatorType": "Expand(All)@neo4j",
+                                                "rows": 227,
+                                                "pageCacheHitRatio": 0.0,
+                                                "pageCacheHits": 0
+                                              }
+                                            ],
+                                            "dbHits": 681,
+                                            "identifiers": [
+                                              "s",
+                                              "t",
+                                              "f",
+                                              "anon_5",
+                                              "anon_4",
+                                              "direction"
+                                            ],
+                                            "operatorType": "Filter@neo4j",
+                                            "rows": 227,
+                                            "pageCacheHitRatio": 0.0,
+                                            "pageCacheHits": 0
+                                          }
+                                        ],
+                                        "dbHits": 908,
+                                        "identifiers": [
+                                          "s",
+                                          "t",
+                                          "f",
+                                          "anon_3",
+                                          "anon_5",
+                                          "c",
+                                          "anon_4",
+                                          "direction"
+                                        ],
+                                        "operatorType": "Expand(All)@neo4j",
+                                        "rows": 227,
+                                        "pageCacheHitRatio": 0.0,
+                                        "pageCacheHits": 0
+                                      }
+                                    ],
+                                    "dbHits": 2270,
+                                    "identifiers": [
+                                      "s",
+                                      "t",
+                                      "f",
+                                      "anon_3",
+                                      "anon_5",
+                                      "c",
+                                      "anon_4",
+                                      "direction"
+                                    ],
+                                    "operatorType": "Filter@neo4j",
+                                    "rows": 227,
+                                    "pageCacheHitRatio": 0.0,
+                                    "pageCacheHits": 0
+                                  }
+                                ],
+                                "dbHits": 2995,
+                                "identifiers": [
+                                  "s",
+                                  "anon_2",
+                                  "t",
+                                  "f",
+                                  "anon_3",
+                                  "anon_5",
+                                  "c",
+                                  "d",
+                                  "anon_4",
+                                  "direction"
+                                ],
+                                "operatorType": "Expand(All)@neo4j",
+                                "rows": 227,
+                                "pageCacheHitRatio": 0.0,
+                                "pageCacheHits": 0
+                              }
+                            ],
+                            "dbHits": 1816,
+                            "identifiers": [
+                              "s",
+                              "anon_2",
+                              "t",
+                              "f",
+                              "anon_3",
+                              "anon_5",
+                              "c",
+                              "d",
+                              "anon_4",
+                              "direction"
+                            ],
+                            "operatorType": "Filter@neo4j",
+                            "rows": 227,
+                            "pageCacheHitRatio": 0.0,
+                            "pageCacheHits": 0
+                          }
+                        ],
+                        "dbHits": 5675,
+                        "identifiers": [
+                          "s",
+                          "anon_2",
+                          "t",
+                          "f",
+                          "row",
+                          "anon_3",
+                          "anon_5",
+                          "c",
+                          "d",
+                          "anon_4",
+                          "direction"
+                        ],
+                        "operatorType": "Projection@neo4j",
+                        "rows": 227,
+                        "pageCacheHitRatio": 0.0,
+                        "pageCacheHits": 0
+                      }
+                    ],
+                    "dbHits": 0,
+                    "identifiers": [
+                      "s",
+                      "anon_2",
+                      "t",
+                      "f",
+                      "row",
+                      "anon_3",
+                      "anon_5",
+                      "c",
+                      "`row.id`",
+                      "d",
+                      "anon_4",
+                      "direction"
+                    ],
+                    "operatorType": "Projection@neo4j",
+                    "rows": 227,
+                    "pageCacheHitRatio": 0.0,
+                    "pageCacheHits": 0
+                  }
+                ],
+                "dbHits": 0,
+                "identifiers": [
+                  "s",
+                  "anon_2",
+                  "t",
+                  "f",
+                  "row",
+                  "anon_3",
+                  "anon_5",
+                  "c",
+                  "`row.id`",
+                  "d",
+                  "anon_4",
+                  "direction"
+                ],
+                "operatorType": "Top@neo4j",
+                "rows": 21,
+                "pageCacheHitRatio": 0.0,
+                "pageCacheHits": 0
+              }
+            ],
+            "dbHits": 168,
+            "identifiers": [
+              "s",
+              "anon_2",
+              "t",
+              "f",
+              "row",
+              "anon_3",
+              "anon_5",
+              "c",
+              "`row.id`",
+              "d",
+              "anon_4",
+              "direction"
+            ],
+            "operatorType": "CacheProperties@neo4j",
+            "rows": 21,
+            "pageCacheHitRatio": 0.0,
+            "pageCacheHits": 0
+          }
+        ],
+        "dbHits": 21,
+        "identifiers": [
+          "s",
+          "t",
+          "f",
+          "row",
+          "t_kind",
+          "anon_3",
+          "anon_5",
+          "s_kind",
+          "s_metadata",
+          "t_name",
+          "c",
+          "`row.id`",
+          "d",
+          "t_metadata",
+          "anon_2",
+          "anon_4",
+          "direction",
+          "s_id",
+          "s_name",
+          "t_id",
+          "chunk_context"
+        ],
+        "operatorType": "Projection@neo4j",
+        "rows": 21,
+        "pageCacheHitRatio": 0.0,
+        "pageCacheHits": 0
+      }
+    ],
+    "dbHits": 0,
+    "identifiers": [
+      "s",
+      "t",
+      "f",
+      "row",
+      "t_kind",
+      "anon_3",
+      "anon_5",
+      "s_kind",
+      "s_metadata",
+      "t_name",
+      "c",
+      "`row.id`",
+      "d",
+      "t_metadata",
+      "anon_2",
+      "anon_4",
+      "direction",
+      "s_id",
+      "s_name",
+      "t_id",
+      "chunk_context"
+    ],
+    "operatorType": "ProduceResults@neo4j",
+    "rows": 21,
+    "pageCacheHitRatio": 0.0,
+    "pageCacheHits": 0
+  },
+  "note": "Read-only PROFILE on largest-degree entity; row LIMIT is not a bound on all scanned edges."
+}

@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-10-26T04:42:21.265750+00:00",
+  "purpose": "Final Answer Acceptance Testing (Freeze Manifest)",
+  "graph_state": {
+    "scope": "hr-onboarding-agent",
+    "revision": 17,
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "fingerprint": "57feea083cb4b99462a0c59326ad44b91d63b9936d2691f28ee5d7cac92188cc",
+    "ready": true,
+    "updated_at": "2026-10-26T04:12:38.997498+00:00"
+  },
+  "model_and_runtime_config": {
+    "model": "gemini-3.5-flash-lite",
+    "fallback_model": "openai/gpt-oss-120b",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "llm_request_timeout": 60.0,
+    "llm_total_timeout": 90.0,
+    "llm_queue_timeout": 3.0,
+    "llm_max_retries": 2,
+    "llm_max_concurrency": 2,
+    "search_engine": "graph-neo4j-ranked-v4",
+    "has_api_key": true
+  },
+  "dataset_hashes": {
+    "questions_file": "questions.json",
+    "questions_sha256": "93161ea206be64ae02f8dd7e8a142e11be5c0b8763d559e836c0b58227efb028",
+    "questions_count": 50,
+    "gold_file": "gold.json",
+    "gold_sha256": "c027942f918f5beabf2e017f9593357ddffbd56bd5614201f66bcbd4187198f1",
+    "gold_cases_count": 50,
+    "source_documents_tree_sha256": "31f55fb3a6c64ce03bb2ca169bd700c9978b0afe525f8716d2a71720750961d8"
+  },
+  "code_hashes": {
+    "app/main.py": "06aa7ff1a1c7a2f50ca64b13e3776f17f78bd1e870b62649760cc683de20d70a",
+    "app/config.py": "9b10e658a52ced43c2f148dd8caf751adee956ee9cbae20cfe5d98d91eb9ee65",
+    "app/rag/service.py": "bd0dcf65d5e903849ac72a7a47a279714f572a2a51806eef46bbc99510347815",
+    "app/rag/graph_search.py": "8c9634475a76b6fd952a42e89492b754239ae7adda054cc5b20b95738eb576f9",
+    "app/rag/neo4j_store.py": "397ae1d535cf76921d8fae6790b00eeb3e705ba23d6e4bb9d94cbe2e9ae68433",
+    "app/rag/llm_gateway.py": "42b809bd866881943f0d30ffd52e6df853defcbaa878f7f4ba4dffdfed31695d",
+    "app/rag/answer_checks.py": "dcf773cc2a8cfe555490580bc32b35cc3ad58d4524b823a95470f356204dc272",
+    "app/rag/prompts.py": "784f67f987357c6f088d02875a7fe08ea5587593dc8f7d50960c527cee6cff79",
+    "app/rag/ontology.py": "7d1061e1e7c081e4ce82ee377aba9e956e9a4b10b1878459458d7e736528f556"
+  },
+  "acceptance_criteria_pinned": {
+    "total_cases": 50,
+    "min_pass_threshold": 45,
+    "min_pass_pct": 90.0,
+    "min_special_cases_correct": 9,
+    "max_unresolved_critical_errors": 0,
+    "allow_auto_pass": false,
+    "allow_partial_as_pass": false
+  }
+}

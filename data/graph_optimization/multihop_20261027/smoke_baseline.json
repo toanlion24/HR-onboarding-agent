@@ -1,0 +1,162 @@
+{
+  "mode": "baseline_direct",
+  "timestamp": "2026-10-27T10:38:21.983931",
+  "total_cases": 5,
+  "completed_cases": 5,
+  "results": [
+    {
+      "id": "bench_01",
+      "category": "simple_regression",
+      "question": "Mỗi năm nhân viên được nghỉ bao nhiêu ngày phép năm?",
+      "status": "success",
+      "elapsed_seconds": 11.16,
+      "answer": "Theo handbook Made Tech tại Anh, tất cả thành viên có 38 ngày nghỉ phép khả dụng trong khoảng thời gian từ tháng 6 đến tháng 5 năm sau [6]. Số ngày này đã bao gồm các ngày lễ và nghỉ ngân hàng (public and bank holidays) [6]. Đối với nhân viên làm việc bán thời gian, số ngày nghỉ này được tính theo tỷ lệ tương ứng (pro-rata) [6].",
+      "sources_count": 18,
+      "citations_found": [
+        "6",
+        "6",
+        "6"
+      ],
+      "valid_citations": true,
+      "plan_mode": "baseline_direct",
+      "search_calls": 1,
+      "graph_ms": 7344.15,
+      "llm_ms": 2468.63,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 0,
+        "expected_total": 2,
+        "missing_claims": [
+          "25 ngày phép năm",
+          "không tính ngày lễ ngân hàng"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_02",
+      "category": "simple_regression",
+      "question": "Thời gian báo trước khi nghỉ việc trong giai đoạn thử việc là bao lâu?",
+      "status": "success",
+      "elapsed_seconds": 1.7,
+      "answer": "Theo handbook Made Tech tại Anh, thời gian báo trước trong giai đoạn thử việc thường là một tuần [5].",
+      "sources_count": 18,
+      "citations_found": [
+        "5"
+      ],
+      "valid_citations": true,
+      "plan_mode": "baseline_direct",
+      "search_calls": 1,
+      "graph_ms": 268.69,
+      "llm_ms": 1326.97,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 0,
+        "expected_total": 1,
+        "missing_claims": [
+          "1 tuần (1 week)"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_03",
+      "category": "simple_regression",
+      "question": "Thời gian làm việc tiêu chuẩn trong tuần là bao nhiêu giờ?",
+      "status": "success",
+      "elapsed_seconds": 1.53,
+      "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+      "sources_count": 0,
+      "citations_found": [],
+      "valid_citations": false,
+      "plan_mode": "baseline_direct",
+      "search_calls": 1,
+      "graph_ms": 0.0,
+      "llm_ms": 0.0,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 0,
+        "expected_total": 1,
+        "missing_claims": [
+          "37.5 giờ mỗi tuần"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_04",
+      "category": "simple_regression",
+      "question": "Khi bị ốm nhân viên cần thông báo cho ai và trước mấy giờ?",
+      "status": "success",
+      "elapsed_seconds": 4.17,
+      "answer": "Theo handbook Made Tech tại Anh, vào ngày nghỉ đầu tiên, bạn cần thông báo cho đội ngũ của mình (qua Slack, email, v.v.) hoặc đội ngũ vận hành nếu bạn ở Chalet [1]. Bạn nên thông báo càng sớm càng tốt, chậm nhất là vào đầu giờ làm việc để họ có thể sắp xếp công việc [1].",
+      "sources_count": 10,
+      "citations_found": [
+        "1",
+        "1"
+      ],
+      "valid_citations": true,
+      "plan_mode": "baseline_direct",
+      "search_calls": 1,
+      "graph_ms": 1718.81,
+      "llm_ms": 1932.83,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 1,
+        "expected_total": 2,
+        "missing_claims": [
+          "trước 10 giờ sáng (10am)"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.5
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_05",
+      "category": "simple_regression",
+      "question": "Khi rời khỏi bàn làm việc nhân viên cần làm gì với máy tính?",
+      "status": "success",
+      "elapsed_seconds": 3.27,
+      "answer": "Theo handbook lịch sử của Made Tech tại Anh [1], tài liệu hiện tại không đề cập đến quy định cụ thể về việc nhân viên cần làm gì với máy tính khi rời khỏi bàn làm việc [1]. Mình chưa thấy thông tin này trong tài liệu HR hiện có, bạn vui lòng liên hệ bộ phận HR để được hướng dẫn chi tiết nhé.",
+      "sources_count": 15,
+      "citations_found": [
+        "1",
+        "1"
+      ],
+      "valid_citations": true,
+      "plan_mode": "baseline_direct",
+      "search_calls": 1,
+      "graph_ms": 1250.05,
+      "llm_ms": 1464.58,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 0,
+        "expected_total": 2,
+        "missing_claims": [
+          "khóa màn hình (lock screen)",
+          "dọn bàn làm việc (clear desk)"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    }
+  ]
+}

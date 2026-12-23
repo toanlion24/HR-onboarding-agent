@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-10-25T17:45:20.000000+00:00",
+  "primary_graph_verification": {
+    "scope": "hr-onboarding-agent",
+    "fingerprint_before": "b59394489a30a8a530ce84d517a5eea885db93ce8770b78059d4eb39cf032a32",
+    "fingerprint_after": "b59394489a30a8a530ce84d517a5eea885db93ce8770b78059d4eb39cf032a32",
+    "generation_before": "a78d332efd4f46abbf79a4994e8a230a",
+    "generation_after": "a78d332efd4f46abbf79a4994e8a230a",
+    "revision_before": 16,
+    "revision_after": 16,
+    "node_count_before": 15366,
+    "node_count_after": 15366,
+    "state_unchanged": true
+  },
+  "source_data_verification": {
+    "directory": "data/documents",
+    "total_documents": 183,
+    "source_files_modified_in_session": 0,
+    "integrity_verified": true
+  },
+  "llm_safety_verification": {
+    "external_llm_api_calls": 0,
+    "chat_endpoint_calls": 0,
+    "production_graph_writes": 0,
+    "production_deploy_or_restart": 0
+  },
+  "test_execution": {
+    "total_tests_run": 38,
+    "passed": 38,
+    "failed": 0,
+    "skipped": 0,
+    "suites": [
+      "tests/test_isolated_experiment.py (8 tests: Preconditions, Scope Safety, Hash Mismatch, Isolation, Rollback, Main Graph Verification)",
+      "tests/test_review_fixes.py (9 tests: Date Filters, Fallback & Units, Review Protocol)",
+      "tests/test_answer_checks.py (4 tests: Deterministic Citation, Unsupported Additions)",
+      "tests/test_evaluation_citations.py (1 test: Unicode vs Standard Citations)",
+      "tests/test_chat_navigation.py (5 tests: Navigation & Search Failure Handling)",
+      "tests/test_english_restoration.py (3 tests: Snapshot Integrity & Provenance)",
+      "tests/test_query_guidance.py (5 tests: Intent Parsing & Query Guidance)"
+    ]
+  },
+  "artifact_hashes": {
+    "report.md": "ef0499934f4b14ac84d8c4f6b8b541168a418e046c1f2071a72808ef9531cdf2",
+    "patch_validation.json": "4ab479de99e30c98e23af780868041a5707019164a191ffeb2c0b46c09822080",
+    "applied_patches_log.json": "1367efaf1ae2c4eea00567f3072fe15416162eb9dc35c24d02fcb0f0a75b8807",
+    "condition_retrieval_checks.json": "8b913f2d6be7c7b3fa3b76e28a24624af8dbdaabe0f5b2bb28ba2df6584bdef5",
+    "baseline.json": "589b2107be5767e799f9545e28e723e175475feda9c70b0e86ec55b16f0ba521",
+    "candidate.json": "4c92c95240e631401fc309003dfcecf43cdaaf2551503297643519a190dd8dbf",
+    "comparison.json": "2e44c9d4c79417c20a4d88d62b72a58fc181b1aa75c4a5186ffc34c1063e9254",
+    "edge_patch_proposals.json": "ea495df4c40abbd4e540ee20716bcf30f9ef8b8c438efcd173d2c7b9e02a5ef6",
+    "tests.log": "5246278162264351ca041c02b53b42228c1334af56dcea40e859e782e95020a8"
+  }
+}

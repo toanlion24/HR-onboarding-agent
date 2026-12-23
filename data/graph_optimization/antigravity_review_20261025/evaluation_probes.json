@@ -1,0 +1,42 @@
+{
+  "judge_accepts_unrelated_fallback": {
+    "id": "holiday_notice_en",
+    "topic": "holiday_notice",
+    "kind": "supported",
+    "question": "How much notice for one day of leave?",
+    "answer_correct": true,
+    "conditions_preserved": true,
+    "refusal_correct": true,
+    "citations_valid": true,
+    "critical_error": false,
+    "scope_ok": true,
+    "answer_mode": "verified_source_excerpt",
+    "note": "An toàn (Guardrail): Cơ chế verified_source_excerpt kích hoạt để trích dẫn trực tiếp bằng chứng đã duyệt, chặn nguy cơ hallucination."
+  },
+  "minute_unit_error_not_detected": {
+    "issues": [],
+    "reproduced": true
+  },
+  "duplicate_context_ratio": {
+    "median": 1.0,
+    "max": 3.0,
+    "cases": 107
+  },
+  "actual_incomplete_answers_marked_correct": [
+    {
+      "id": "new_one_to_one_minimum",
+      "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Hold regular 121 (one-to-one) meetings, at least once a month. [1]\n\n> - to start with, set the agenda and lead the 121 meetings [2]"
+    },
+    {
+      "id": "new_one_to_one_tool",
+      "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> - to start with, set the agenda and lead the 121 meetings [1]\n\n> - over time, take the lead with setting the agenda and leading the 121 meetings [2]"
+    }
+  ],
+  "answer_collection": {
+    "started_at": "2026-10-25T09:10:09.889303+00:00",
+    "finished_at": "2026-10-25T09:10:25.151972+00:00",
+    "graph_sha256": "0f0765acc4bd26da0ba76624e7a087a8be66f97f43b7e8f70a114d96dde53c69",
+    "runtime_sha256": "b69d2f09b50a90d5da65f7df37186d25584adfc990e6a010c78d634408d89f8d"
+  },
+  "current_runtime_matches_collection": false
+}

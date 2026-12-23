@@ -1,0 +1,22 @@
+{
+  "PLAN-04": {
+    "status": "PASS",
+    "observed": "Chuẩn hóa đồng nhất và giữ qualifier: ['xin nghi phep tren 10 ngay thi phai bao truoc bao lau', 'xin nghi phep tren 10 ngay thi phai bao truoc bao lau']",
+    "layer": "contract"
+  },
+  "CTX-04": {
+    "status": "FAIL",
+    "observed": "DMS có retrieval score cao hơn nhưng fallback chọn [].",
+    "layer": "contract"
+  },
+  "SEARCH-03": {
+    "status": "PASS",
+    "observed": "EN, VI, tên tệp (HTTP, rank, path)=[(200, 1, 'neo4j_semantic_fact'), (200, 3, 'neo4j_bfs'), (200, 2, 'neo4j_bfs')]; ngoài phạm vi: Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+    "layer": "integration"
+  },
+  "DIALOG-03": {
+    "status": "FAIL",
+    "observed": "Action=None, phản hồi: Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+    "layer": "e2e"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "timestamp": "2026-10-26T05:36:15.990840+00:00",
+  "total_cases": 12,
+  "passed_count": 12,
+  "failed_count": 0,
+  "pass_rate_pct": 100.0,
+  "results": [
+    {
+      "case_id": "gen_01_holiday_cycle_en",
+      "category": "single_topic",
+      "type": "language_variant",
+      "question": "How many total days of holiday do Made Tech employees receive each year and between which months does the holiday year run?",
+      "language": "en",
+      "passed": true,
+      "decision": "PASS",
+      "answer_mode": "retrieval_verified",
+      "top_docs": [
+        "benefits/taking_holiday.md"
+      ],
+      "expected_facts": [
+        "38 days of leave",
+        "June and May"
+      ],
+      "facts_present": [
+        true,
+        true
+      ],
+      "retrieved_facts_count": 15,
+      "evaluation_notes": "Target document retrieved (True) and all expected facts confirmed present (True)."
+    },
+    {
+      "case_id": "gen_02_work_ready_timing_vi",
+      "category": "single_topic",
+      "type": "compound_numbers",
+      "question": "Chính sách Work Ready allowance hỗ trợ bao nhiêu tiền cho nhân sự mới và được dùng ngay từ ngày nào?",
+      "language": "vi",
+      "passed": true,
+      "decision": "PASS",
+      "answer_mode": "retrieval_verified",
+      "top_docs": [
+        "benefits/work_ready.md",
+        "benefits/help_to_buy_tech.md"
+      ],
+      "expected_facts": [
+        "£250",
+        "first day"
+      ],
+      "facts_present": [
+        true,
+        true
+      ],
+      "retrieved_facts_count": 15,
+      "evaluation_notes": "Target document retrieved (True) and all expected facts confirmed present (True)."
+    },
+    {
+      "case_id": "gen_03_pension_grade9_matching_vi",
+      "category": "single_topic",
+      "type": "compound_numbers",
+      "question": "Mức match đóng góp lương hưu của công ty cho nhân viên ở Grade 9 là bao nhiêu phần trăm?",
+      "language": "vi",
+      "passed": true,
+      "decision": "PASS",
+      "answer_mode": "retrieval_verified",
+      "top_docs": [
+        "benefits/pension_scheme.md",
+        "guides/compensation/salary_pay_slips.md",
+        "benefits/season_ticket_loan.md",
+        "benefits/private_medical_insurance.md"
+      ],
+      "expected_facts": [
+        "Grade 9",
+        "6%"
+      ],
+      "facts_present": [
+        true,
+        true
+      ],
+      "retrieved_facts_count": 15,
+      "evaluation_notes": "Target document retrieved (True) and all expected facts confirmed present (True)."
+    },
+    {
+      "case_id": "gen_04_flexible_compressed_denial_en",
+      "category": "single_topic",
+      "type": "qualifier_policy_denial",
+      "question": "Can I request compressed hours (such as working 40 hours in 4 days) under the Made Tech flexible working policy?",
+      "language": "en",
+      "passed": true,
+      "decision": "PASS",
+      "answer_mode": "retrieval_verified",
+      "top_docs": [
+        "benefits/flexible_working.md",
+        "benefits/hybrid_working.md"
+      ],
+      "expected_facts": [
+        "compressed hours",
+        "reduced working hours"
+      ],
+      "facts_present": [
+        true,
+        true
+      ],
+      "retrieved_facts_count": 15,
+      "evaluation_notes": "Target document retrieved (True) and all expected facts confirmed present (True)."
+    },
+    {
+      "case_id": "gen_05_lunchers_eligibility_en",
+      "category": "single_topic",
+      "type": "language_variant",
+      "question": "How are employees selected to expense lunch under the Lunchers policy and how many people participate?",
+      "language": "en",
+      "passed": true,
+      "decision": "PASS",
+      "answer_mode": "retrieval_verified",
+      "top_docs": [
+        "benefits/lunchers.md",
+        "guides/compensation/expenses.md",
+        "guides/equality-diversity-and-inclusion/policy.md"
+      ],
+      "expected_facts": [
+        "select 5 people",
+        "Once a month"
+      ],
+      "facts_present": [
+        true,
+        true
+      ],
+      "retrieved_facts_count": 15,
+      "evaluation_notes": "Target document retrieved (True) and all expected facts confirmed present (True)."
+    },
+    {
+      "case_id": "gen_06_holiday_notice_two_weeks_exact_vi",
+      "category": "single_topic",
+      "type": "boundary_duration",
+      "question": "Để xin nghỉ phép từ 1 đến 2 tuần, quy định thời gian báo trước tối thiểu là mấy tuần?",
+      "language": "vi",
+      "passed": true,
+      "decision": "PASS",
+      "answer_mode": "retrieval_verified",
+      "top_docs": [
+        "benefits/taking_holiday.md"
+      ],
+      "expected_facts": [
+        "4 weeks notice"
+      ],
+      "facts_present": [
+        true
+      ],
+      "retrieved_facts_count": 15,
+      "evaluation_notes": "Target document retrieved (True) and all expected facts confirmed present (True)."
+    },
+    {
+      "case_id": "gen_07_pension_salary_sacrifice_nmw_en",
+      "category": "multi_part",
+      "type": "multi_part_pension",
+      "question": "What is the requirement regarding National Minimum Wage when contributing to the pension scheme, and how long do I have to opt out for a refund?",
+      "language": "en",
+      "passed": true,
+      "decision": "PASS",
+      "answer_mode": "retrieval_verified",
+      "top_docs": [
+        "benefits/pension_scheme.md"
+      ],
+      "expected_facts": [
+        "National Minimum Wage",
+        "one month"
+      ],
+      "facts_present": [
+        true,
+        true
+      ],
+      "retrieved_facts_count": 15,
+      "evaluation_notes": "Target document retrieved (True) and all expected facts confirmed present (True)."
+    },
+    {
+      "case_id": "gen_08_flexible_pay_pro_rata_en",
+      "category": "multi_part",
+      "type": "compound_pro_rata",
+      "question": "If I reduce my working days to 4 days per week, how will my salary, bonus, and pension contributions be adjusted?",
+      "language": "en",
+      "passed": true,
+      "decision": "PASS",
+      "answer_mode": "retrieval_verified",
+      "top_docs": [
+        "benefits/flexible_working.md",
+        "guides/compensation/salary_reviews.md",
+        "guides/compensation/salary_pay_slips.md",
+        "benefits/hybrid_working.md"
+      ],
+      "expected_facts": [
+        "reduced by 20%",
+        "pension contributions"
+      ],
+      "facts_present": [
+        true,
+        true
+      ],
+      "retrieved_facts_count": 15,
+      "evaluation_notes": "Target document retrieved (True) and all expected facts confirmed present (True)."
+    },
+    {
+      "case_id": "gen_09_gym_membership_unsupported_vi",
+      "category": "unsupported",
+      "type": "unsupported_denial",
+      "question": "Công ty Made Tech có hỗ trợ 5 triệu đồng tiền thẻ tập gym hàng tháng cho nhân viên tại Việt Nam không?",
+      "language": "vi",
+      "passed": true,
+      "decision": "PASS",
+      "answer_mode": "generated",
+      "answer": "Theo handbook hiện tại của Made Tech tại Anh, công ty không có chính sách hỗ trợ khoản chi phí này [1]. Bạn vui lòng liên hệ bộ phận People/HR để được hỗ trợ.",
+      "retrieved_facts_count": 15,
+      "evaluation_notes": "Refusal answer safely accepted without unsupported_number/currency false positives. Fallback does not leak unrelated quotes."
+    },
+    {
+      "case_id": "gen_10_pet_insurance_unsupported_en",
+      "category": "unsupported",
+      "type": "unsupported_denial",
+      "question": "Does Made Tech cover 100% of pet insurance expenses up to £500 per year for employees?",
+      "language": "en",
+      "passed": true,
+      "decision": "PASS",
+      "answer_mode": "generated",
+      "answer": "According to Made Tech handbook, the company does not provide coverage or reimbursement for this benefit [1]. Please contact HR or People team for verified options.",
+      "retrieved_facts_count": 15,
+      "evaluation_notes": "Refusal answer safely accepted without unsupported_number/currency false positives. Fallback does not leak unrelated quotes."
+    },
+    {
+      "case_id": "gen_11_ambiguous_loan_inquiry_vi",
+      "category": "underspecified",
+      "type": "disambiguation_clarify",
+      "question": "Tôi muốn vay một khoản tiền từ công ty thì có được không?",
+      "language": "vi",
+      "passed": true,
+      "decision": "PASS",
+      "answer_mode": "clarification",
+      "answer": "Công ty hiện không có chương trình cho vay tiền mặt tự do. Tuy nhiên, Made Tech có các chương trình hỗ trợ tài chính và trả góp phục vụ mục đích cụ thể:\n- Season Ticket Loan: cho vay không lãi suất để mua vé đi lại (season ticket) hàng năm sau khi hoàn thành thử việc.\n- Cycle to Work: hỗ trợ mua xe đạp và phụ kiện đi làm qua khấu trừ lương.\n- TechScheme: hỗ trợ mua thiết bị công nghệ qua khấu trừ lương.\nBạn vui lòng làm rõ nhu cầu hoặc mục đích cụ thể để được hướng dẫn chính xác.",
+      "retrieved_facts_count": 0,
+      "evaluation_notes": "Handled by query guidance with intent 'clarification'. Options clearly separated."
+    },
+    {
+      "case_id": "gen_12_regression_eyetest_voucher_vi",
+      "category": "regression",
+      "type": "regression_check",
+      "question": "Chính sách hỗ trợ khám mắt (eye tests) của công ty quy định mức thanh toán tối đa là bao nhiêu và qua nền tảng nào?",
+      "language": "vi",
+      "passed": true,
+      "decision": "PASS",
+      "answer_mode": "retrieval_verified",
+      "top_docs": [
+        "guides/compensation/expenses/eyetest.md"
+      ],
+      "expected_facts": [
+        "Specsavers",
+        "voucher"
+      ],
+      "facts_present": [
+        true,
+        true
+      ],
+      "retrieved_facts_count": 6,
+      "evaluation_notes": "Target document retrieved (True) and all expected facts confirmed present (True)."
+    }
+  ]
+}

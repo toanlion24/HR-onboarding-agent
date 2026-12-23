@@ -1,0 +1,2063 @@
+{
+  "evaluation": "live_service_AB",
+  "calls": [
+    {
+      "id": "tech_approval",
+      "bfs_enabled": false,
+      "question": "Ai xét duyệt đơn TechScheme và đơn được xét vào lúc nào?",
+      "history": [],
+      "status": "ok",
+      "result": {
+        "answer": "Theo handbook Made Tech tại Anh, đơn TechScheme của bạn sẽ được gửi cho một thành viên của bộ phận nhân sự (people team) để phê duyệt [1]. Đơn đăng ký mới sẽ được xem xét vào mỗi chiều thứ Sáu hàng tuần, vì vậy bạn không phải chờ đợi quá một tuần để nhận được sự phê duyệt từ Made Tech [8].",
+        "sources": [
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(application) --[SUBMITS_TO]--> (people team)",
+            "file_type": "graph",
+            "citation": "[1]",
+            "chunk_index": 3,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "13c8bdd5205b0caba9cec9c5ce0a7f760eecf283ff23606057f0f2e16ffaca7c",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 14.6354,
+            "fact": "(application) --[SUBMITS_TO]--> (people team)",
+            "evidence": "Once you have completed the application it will be sent to a member of the people team to approve your request.",
+            "chunk_context": "### 1. How do I apply?\n\nHead to the TechScheme website which you can access through the Help to buy tech square on Bob Benefits, enter the Employer code (also found in the Tech square on Bob benefits) and complete the application. You will also need your payroll number (labelled Employee ID on your bob profile, or can also be found on your payslip.)\n\nOnce you have completed the application it will be sent to a member of the people team to approve your request. Once approved you will receive your eCertificate which can then be exchanged for your shiny new tech in store or online!",
+            "qualifiers": {},
+            "requirements": [
+              "approval_time",
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(TechScheme) --[HAS_STEP]--> (repay this amount via your salary across 12 months)",
+            "file_type": "graph",
+            "citation": "[2]",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "approved",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "15744b4917b02e92c738c229b99cdb60eb5b3335dad54eaa36f0bf91554c9ee3",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 14.7839,
+            "fact": "(TechScheme) --[HAS_STEP]--> (repay this amount via your salary across 12 months)",
+            "evidence": "You then repay this amount via your salary across 12 months.",
+            "chunk_context": "# Help to buy Tech with TechScheme\n\nWe've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.\n\nTechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!\n\nYou can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out.",
+            "qualifiers": {},
+            "requirements": [
+              "approval_time"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(eCertificate) --[HAS_DURATION]--> (two years)",
+            "file_type": "graph",
+            "citation": "[3]",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "15744b4917b02e92c738c229b99cdb60eb5b3335dad54eaa36f0bf91554c9ee3",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 13.7239,
+            "fact": "(eCertificate) --[HAS_DURATION]--> (two years)",
+            "evidence": "Your voucher is valid for up to two years, so no need to spend it all at once!",
+            "chunk_context": "# Help to buy Tech with TechScheme\n\nWe've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.\n\nTechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!\n\nYou can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out.",
+            "qualifiers": {
+              "duration_type": "up to"
+            },
+            "requirements": [
+              "approval_time"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(TechScheme) --[APPLIES_TO]--> (team)",
+            "file_type": "graph",
+            "citation": "[4]",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "15744b4917b02e92c738c229b99cdb60eb5b3335dad54eaa36f0bf91554c9ee3",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 8.7839,
+            "fact": "(TechScheme) --[APPLIES_TO]--> (team)",
+            "evidence": "TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.",
+            "chunk_context": "# Help to buy Tech with TechScheme\n\nWe've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.\n\nTechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!\n\nYou can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out.",
+            "qualifiers": {},
+            "requirements": [
+              "approval_time",
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(TechScheme) --[PROVIDES]--> (Smart Phones)",
+            "file_type": "graph",
+            "citation": "[5]",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "15744b4917b02e92c738c229b99cdb60eb5b3335dad54eaa36f0bf91554c9ee3",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 8.7954,
+            "fact": "(TechScheme) --[PROVIDES]--> (Smart Phones)",
+            "evidence": "TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000.",
+            "chunk_context": "# Help to buy Tech with TechScheme\n\nWe've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.\n\nTechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!\n\nYou can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out.",
+            "qualifiers": {},
+            "requirements": [
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(Made Tech approval) --[NEXT_STEP]--> (paid for your voucher)",
+            "file_type": "graph",
+            "citation": "[6]",
+            "chunk_index": 4,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "946cd61486473d8a93d124255df7959cbf3c06d3b6d04f5d0268d6ca6ff8e288",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 13.7354,
+            "fact": "(Made Tech approval) --[NEXT_STEP]--> (paid for your voucher)",
+            "evidence": "Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+            "chunk_context": "### 2. I've applied when will I get the eCertificate?\n\nWe will review all new applications every Friday afternoon, so you shouldnt have to wait longer than one week for Made Tech approval. Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+            "qualifiers": {
+              "condition": "Once we have approved"
+            },
+            "requirements": [
+              "approval_time",
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(eCertificate) --[SUBMITS_TO]--> (TechScheme)",
+            "file_type": "graph",
+            "citation": "[7]",
+            "chunk_index": 4,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "946cd61486473d8a93d124255df7959cbf3c06d3b6d04f5d0268d6ca6ff8e288",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 9.6954,
+            "fact": "(eCertificate) --[SUBMITS_TO]--> (TechScheme)",
+            "evidence": "you will then be sent this automatically from TechScheme.",
+            "chunk_context": "### 2. I've applied when will I get the eCertificate?\n\nWe will review all new applications every Friday afternoon, so you shouldnt have to wait longer than one week for Made Tech approval. Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+            "qualifiers": {},
+            "requirements": [
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(new applications) --[HAS_DURATION]--> (one week)",
+            "file_type": "graph",
+            "citation": "[8]",
+            "chunk_index": 4,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "946cd61486473d8a93d124255df7959cbf3c06d3b6d04f5d0268d6ca6ff8e288",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 13.7239,
+            "fact": "(new applications) --[HAS_DURATION]--> (one week)",
+            "evidence": "you shouldnt have to wait longer than one week for Made Tech approval.",
+            "chunk_context": "### 2. I've applied when will I get the eCertificate?\n\nWe will review all new applications every Friday afternoon, so you shouldnt have to wait longer than one week for Made Tech approval. Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+            "qualifiers": {
+              "for": "Made Tech approval",
+              "source_passage": "you shouldnt have to wait longer than one week for Made Tech approval."
+            },
+            "requirements": [
+              "approval_time"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(TechScheme) --[REQUIRES]--> (no credit checks)",
+            "file_type": "graph",
+            "citation": "[9]",
+            "chunk_index": 5,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "3f2e146f3db3834719e3d988bb784223ce4998b296f53fb3555fd3828c779ac2",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 9.6954,
+            "fact": "(TechScheme) --[REQUIRES]--> (no credit checks)",
+            "evidence": "with no credit checks required",
+            "chunk_context": "### 3. What is TechScheme?\n\nTechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple.",
+            "qualifiers": {},
+            "requirements": [
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(TechScheme) --[PROVIDES]--> (latest technology)",
+            "file_type": "graph",
+            "citation": "[10]",
+            "chunk_index": 5,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "3f2e146f3db3834719e3d988bb784223ce4998b296f53fb3555fd3828c779ac2",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 8.7954,
+            "fact": "(TechScheme) --[PROVIDES]--> (latest technology)",
+            "evidence": "TechScheme allows you to buy the latest technology through your payroll.",
+            "chunk_context": "### 3. What is TechScheme?\n\nTechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple.",
+            "qualifiers": {},
+            "requirements": [
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(TechScheme) --[HAS_DURATION]--> (12 months)",
+            "file_type": "graph",
+            "citation": "[11]",
+            "chunk_index": 5,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "3f2e146f3db3834719e3d988bb784223ce4998b296f53fb3555fd3828c779ac2",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 14.7839,
+            "fact": "(TechScheme) --[HAS_DURATION]--> (12 months)",
+            "evidence": "you can pay back the cost over a set period of time (12 months)",
+            "chunk_context": "### 3. What is TechScheme?\n\nTechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple.",
+            "qualifiers": {
+              "period_type": "set"
+            },
+            "requirements": [
+              "approval_time"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(send written confirmation of Your request to cancel) --[SUBMITS_TO]--> (Techscheme)",
+            "file_type": "graph",
+            "citation": "[12]",
+            "chunk_index": 16,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "144e3d5fd7ffbe1e92b85a6576be003d5f648d2b2e968895e1a2de2f854d444f",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 9.6954,
+            "fact": "(send written confirmation of Your request to cancel) --[SUBMITS_TO]--> (Techscheme)",
+            "evidence": "If You wish to cancel the Funding Plan in accordance with “Your Rights” described above You need to send written confirmation of Your request to cancel to Techscheme via email at info@techscheme.co.uk, or by post to Techscheme, PO Box 3809, BATH, BA1 1WX.",
+            "chunk_context": "### 13. How do I request a refund?\n\nYou have a right to withdraw from the benefit and cancel the Funding Plan at any time prior to, and within 14 calendar days of, receipt of an email containing the Redemption Code, such 14 days to begin on the day after receipt of the said Redemption Code (“Cooling Off Period”). If You redeem any of Your Redemption Codes with one of the Authorised Retailers (online or in-store) at any time during the Cooling Off Period You will no longer be able to cancel this Funding Plan.\nIf You wish to cancel the Funding Plan in accordance with “Your Rights” described above You need to send written confirmation of Your request to cancel to Techscheme via email at info@techscheme.co.uk, or by post to Techscheme, PO Box 3809, BATH, BA1 1WX.",
+            "qualifiers": {
+              "via": "email at info@techscheme.co.uk, or by post"
+            },
+            "requirements": [
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(You) --[ELIGIBLE_FOR]--> (withdraw from the benefit)",
+            "file_type": "graph",
+            "citation": "[13]",
+            "chunk_index": 16,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "144e3d5fd7ffbe1e92b85a6576be003d5f648d2b2e968895e1a2de2f854d444f",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 13.7239,
+            "fact": "(You) --[ELIGIBLE_FOR]--> (withdraw from the benefit)",
+            "evidence": "You have a right to withdraw from the benefit and cancel the Funding Plan at any time prior to, and within 14 calendar days of, receipt of an email containing the Redemption Code, such 14 days to begin on the day after receipt of the said Redemption Code (“Cooling Off Period”).",
+            "chunk_context": "### 13. How do I request a refund?\n\nYou have a right to withdraw from the benefit and cancel the Funding Plan at any time prior to, and within 14 calendar days of, receipt of an email containing the Redemption Code, such 14 days to begin on the day after receipt of the said Redemption Code (“Cooling Off Period”). If You redeem any of Your Redemption Codes with one of the Authorised Retailers (online or in-store) at any time during the Cooling Off Period You will no longer be able to cancel this Funding Plan.\nIf You wish to cancel the Funding Plan in accordance with “Your Rights” described above You need to send written confirmation of Your request to cancel to Techscheme via email at info@techscheme.co.uk, or by post to Techscheme, PO Box 3809, BATH, BA1 1WX.",
+            "qualifiers": {
+              "condition": "at any time prior to, and within 14 calendar days of, receipt of an email containing the Redemption Code, such 14 days to begin on the day after receipt of the said Redemption Code (“Cooling Off Period”)"
+            },
+            "requirements": [
+              "approval_time"
+            ]
+          }
+        ],
+        "retrieval": {
+          "strategy": "graph_multihop",
+          "best_score": 14.7839,
+          "used_context": true,
+          "graph_facts": [
+            {
+              "source_node": "application",
+              "relation": "SUBMITS_TO",
+              "target_node": "people team",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(application) --[SUBMITS_TO]--> (people team)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "13c8bdd5205b0caba9cec9c5ce0a7f760eecf283ff23606057f0f2e16ffaca7c",
+              "chunk_index": 3,
+              "citation": "[1]",
+              "evidence": "Once you have completed the application it will be sent to a member of the people team to approve your request.",
+              "qualifiers": {},
+              "score": 14.635356375875116,
+              "source_entity_id": "465e02a5daf37cdc248aa898fef9d8270ee9cce61723bd7b7b1b808e1e39eba2",
+              "target_entity_id": "7f903f5a5949eaa4b82471f672b982153db822230fab1a2bca45dcc02617755c",
+              "source_metadata": {
+                "normalized_name": "application",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "display_name_vi": "Bộ phận nhân sự",
+                "normalized_name": "people team",
+                "schema_version": 1,
+                "tags": [
+                  "people"
+                ]
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 1. How do I apply?\n\nHead to the TechScheme website which you can access through the Help to buy tech square on Bob Benefits, enter the Employer code (also found in the Tech square on Bob benefits) and complete the application. You will also need your payroll number (labelled Employee ID on your bob profile, or can also be found on your payslip.)\n\nOnce you have completed the application it will be sent to a member of the people team to approve your request. Once approved you will receive your eCertificate which can then be exchanged for your shiny new tech in store or online!",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "TechScheme",
+              "relation": "HAS_STEP",
+              "target_node": "repay this amount via your salary across 12 months",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(TechScheme) --[HAS_STEP]--> (repay this amount via your salary across 12 months)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "15744b4917b02e92c738c229b99cdb60eb5b3335dad54eaa36f0bf91554c9ee3",
+              "chunk_index": 1,
+              "citation": "[2]",
+              "evidence": "You then repay this amount via your salary across 12 months.",
+              "qualifiers": {},
+              "score": 14.783942461646042,
+              "source_entity_id": "de68f90a28ff7dd37cf895893bf5dadfaaf28686bdc41040d46f585467fdbe8e",
+              "target_entity_id": "0dd44af306e9181bfbf81f6b29fb30f4fc867bd1ef696acec475b57a98eb9c26",
+              "source_metadata": {
+                "description": "Chương trình mua sắm thiết bị công nghệ TechScheme.",
+                "display_name_vi": "Hỗ trợ mua thiết bị công nghệ",
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": [
+                  "benefits",
+                  "technology"
+                ]
+              },
+              "target_metadata": {
+                "normalized_name": "repay this amount via your salary across 12 months",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Help to buy Tech with TechScheme\n\nWe've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.\n\nTechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!\n\nYou can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out.",
+              "evidence_kind": "semantic",
+              "review_status": "approved"
+            },
+            {
+              "source_node": "eCertificate",
+              "relation": "HAS_DURATION",
+              "target_node": "two years",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(eCertificate) --[HAS_DURATION]--> (two years)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "15744b4917b02e92c738c229b99cdb60eb5b3335dad54eaa36f0bf91554c9ee3",
+              "chunk_index": 1,
+              "citation": "[3]",
+              "evidence": "Your voucher is valid for up to two years, so no need to spend it all at once!",
+              "qualifiers": {
+                "duration_type": "up to"
+              },
+              "score": 13.723942461646043,
+              "source_entity_id": "bd16134a910bd59b9089b1d57ae7d07692e17750c242a9e68f2726fbda2b42c1",
+              "target_entity_id": "41d26b1a8fa2e8163f2c1a044754760e5b067b4d8f20c4207cae3b73a319caeb",
+              "source_metadata": {
+                "normalized_name": "ecertificate",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "two years",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Help to buy Tech with TechScheme\n\nWe've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.\n\nTechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!\n\nYou can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "TechScheme",
+              "relation": "APPLIES_TO",
+              "target_node": "team",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(TechScheme) --[APPLIES_TO]--> (team)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "15744b4917b02e92c738c229b99cdb60eb5b3335dad54eaa36f0bf91554c9ee3",
+              "chunk_index": 1,
+              "citation": "[4]",
+              "evidence": "TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.",
+              "qualifiers": {},
+              "score": 8.783942461646042,
+              "source_entity_id": "de68f90a28ff7dd37cf895893bf5dadfaaf28686bdc41040d46f585467fdbe8e",
+              "target_entity_id": "196533562598176d0c4f17e78b3d46fe01a2f1e402f06f34451ebe5429059f2c",
+              "source_metadata": {
+                "description": "Chương trình mua sắm thiết bị công nghệ TechScheme.",
+                "display_name_vi": "Hỗ trợ mua thiết bị công nghệ",
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": [
+                  "benefits",
+                  "technology"
+                ]
+              },
+              "target_metadata": {
+                "normalized_name": "team",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Help to buy Tech with TechScheme\n\nWe've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.\n\nTechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!\n\nYou can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "TechScheme",
+              "relation": "PROVIDES",
+              "target_node": "Smart Phones",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(TechScheme) --[PROVIDES]--> (Smart Phones)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "15744b4917b02e92c738c229b99cdb60eb5b3335dad54eaa36f0bf91554c9ee3",
+              "chunk_index": 1,
+              "citation": "[5]",
+              "evidence": "TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000.",
+              "qualifiers": {},
+              "score": 8.795356375875116,
+              "source_entity_id": "de68f90a28ff7dd37cf895893bf5dadfaaf28686bdc41040d46f585467fdbe8e",
+              "target_entity_id": "6b607cc4a16b206b8064d9e20b26a404a719189f899da0ca61783e2dca2b8871",
+              "source_metadata": {
+                "description": "Chương trình mua sắm thiết bị công nghệ TechScheme.",
+                "display_name_vi": "Hỗ trợ mua thiết bị công nghệ",
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": [
+                  "benefits",
+                  "technology"
+                ]
+              },
+              "target_metadata": {
+                "normalized_name": "smart phones",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Help to buy Tech with TechScheme\n\nWe've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.\n\nTechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!\n\nYou can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "Made Tech approval",
+              "relation": "NEXT_STEP",
+              "target_node": "paid for your voucher",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(Made Tech approval) --[NEXT_STEP]--> (paid for your voucher)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "946cd61486473d8a93d124255df7959cbf3c06d3b6d04f5d0268d6ca6ff8e288",
+              "chunk_index": 4,
+              "citation": "[6]",
+              "evidence": "Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+              "qualifiers": {
+                "condition": "Once we have approved"
+              },
+              "score": 13.735356375875115,
+              "source_entity_id": "a0312c637ab685e5a247c0902c76b671f24107e9c77d0ca07188fb472c5a96cb",
+              "target_entity_id": "a2a41e78b9c95089a0b2785547b1776a78a8e7df40551f9657442e9726c5bc89",
+              "source_metadata": {
+                "normalized_name": "made tech approval",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "paid for your voucher",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 2. I've applied when will I get the eCertificate?\n\nWe will review all new applications every Friday afternoon, so you shouldnt have to wait longer than one week for Made Tech approval. Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "eCertificate",
+              "relation": "SUBMITS_TO",
+              "target_node": "TechScheme",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(eCertificate) --[SUBMITS_TO]--> (TechScheme)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "946cd61486473d8a93d124255df7959cbf3c06d3b6d04f5d0268d6ca6ff8e288",
+              "chunk_index": 4,
+              "citation": "[7]",
+              "evidence": "you will then be sent this automatically from TechScheme.",
+              "qualifiers": {},
+              "score": 9.695356375875116,
+              "source_entity_id": "bd16134a910bd59b9089b1d57ae7d07692e17750c242a9e68f2726fbda2b42c1",
+              "target_entity_id": "7eb00569d48ed770bf8f54cf62815d7a0804719fc63429d859761de604418e0c",
+              "source_metadata": {
+                "normalized_name": "ecertificate",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 2. I've applied when will I get the eCertificate?\n\nWe will review all new applications every Friday afternoon, so you shouldnt have to wait longer than one week for Made Tech approval. Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "new applications",
+              "relation": "HAS_DURATION",
+              "target_node": "one week",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(new applications) --[HAS_DURATION]--> (one week)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "946cd61486473d8a93d124255df7959cbf3c06d3b6d04f5d0268d6ca6ff8e288",
+              "chunk_index": 4,
+              "citation": "[8]",
+              "evidence": "you shouldnt have to wait longer than one week for Made Tech approval.",
+              "qualifiers": {
+                "for": "Made Tech approval",
+                "source_passage": "you shouldnt have to wait longer than one week for Made Tech approval."
+              },
+              "score": 13.723942461646043,
+              "source_entity_id": "ff6181462c66321d3116e7834a932a28db3cb807842d93f151df0ac088f5b4df",
+              "target_entity_id": "1c4a436fd076d474abb376d20ba888aac78d8c32667695b32d5922ac8b7ae332",
+              "source_metadata": {
+                "normalized_name": "new applications",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "one week",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 2. I've applied when will I get the eCertificate?\n\nWe will review all new applications every Friday afternoon, so you shouldnt have to wait longer than one week for Made Tech approval. Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "TechScheme",
+              "relation": "REQUIRES",
+              "target_node": "no credit checks",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(TechScheme) --[REQUIRES]--> (no credit checks)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "3f2e146f3db3834719e3d988bb784223ce4998b296f53fb3555fd3828c779ac2",
+              "chunk_index": 5,
+              "citation": "[9]",
+              "evidence": "with no credit checks required",
+              "qualifiers": {},
+              "score": 9.695356375875116,
+              "source_entity_id": "de68f90a28ff7dd37cf895893bf5dadfaaf28686bdc41040d46f585467fdbe8e",
+              "target_entity_id": "72e34c9033ff37af76a20951ee1b5c6de80eefe91ea4e5f561c79d5bab86cb47",
+              "source_metadata": {
+                "description": "Chương trình mua sắm thiết bị công nghệ TechScheme.",
+                "display_name_vi": "Hỗ trợ mua thiết bị công nghệ",
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": [
+                  "benefits",
+                  "technology"
+                ]
+              },
+              "target_metadata": {
+                "normalized_name": "no credit checks",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 3. What is TechScheme?\n\nTechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "TechScheme",
+              "relation": "PROVIDES",
+              "target_node": "latest technology",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(TechScheme) --[PROVIDES]--> (latest technology)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "3f2e146f3db3834719e3d988bb784223ce4998b296f53fb3555fd3828c779ac2",
+              "chunk_index": 5,
+              "citation": "[10]",
+              "evidence": "TechScheme allows you to buy the latest technology through your payroll.",
+              "qualifiers": {},
+              "score": 8.795356375875116,
+              "source_entity_id": "de68f90a28ff7dd37cf895893bf5dadfaaf28686bdc41040d46f585467fdbe8e",
+              "target_entity_id": "478ff1997bd3ee1deeacf0e46a113fffb923a4e55c37b74199db5173b859d003",
+              "source_metadata": {
+                "description": "Chương trình mua sắm thiết bị công nghệ TechScheme.",
+                "display_name_vi": "Hỗ trợ mua thiết bị công nghệ",
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": [
+                  "benefits",
+                  "technology"
+                ]
+              },
+              "target_metadata": {
+                "normalized_name": "latest technology",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 3. What is TechScheme?\n\nTechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "TechScheme",
+              "relation": "HAS_DURATION",
+              "target_node": "12 months",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(TechScheme) --[HAS_DURATION]--> (12 months)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "3f2e146f3db3834719e3d988bb784223ce4998b296f53fb3555fd3828c779ac2",
+              "chunk_index": 5,
+              "citation": "[11]",
+              "evidence": "you can pay back the cost over a set period of time (12 months)",
+              "qualifiers": {
+                "period_type": "set"
+              },
+              "score": 14.783942461646042,
+              "source_entity_id": "de68f90a28ff7dd37cf895893bf5dadfaaf28686bdc41040d46f585467fdbe8e",
+              "target_entity_id": "29d34be3cb16772194c000b66dc88ec1382c72ef0cd871decd06da52f1904b4d",
+              "source_metadata": {
+                "description": "Chương trình mua sắm thiết bị công nghệ TechScheme.",
+                "display_name_vi": "Hỗ trợ mua thiết bị công nghệ",
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": [
+                  "benefits",
+                  "technology"
+                ]
+              },
+              "target_metadata": {
+                "normalized_name": "12 months",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 3. What is TechScheme?\n\nTechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "send written confirmation of Your request to cancel",
+              "relation": "SUBMITS_TO",
+              "target_node": "Techscheme",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(send written confirmation of Your request to cancel) --[SUBMITS_TO]--> (Techscheme)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "144e3d5fd7ffbe1e92b85a6576be003d5f648d2b2e968895e1a2de2f854d444f",
+              "chunk_index": 16,
+              "citation": "[12]",
+              "evidence": "If You wish to cancel the Funding Plan in accordance with “Your Rights” described above You need to send written confirmation of Your request to cancel to Techscheme via email at info@techscheme.co.uk, or by post to Techscheme, PO Box 3809, BATH, BA1 1WX.",
+              "qualifiers": {
+                "via": "email at info@techscheme.co.uk, or by post"
+              },
+              "score": 9.695356375875116,
+              "source_entity_id": "c69613edbc4305e28b9a3068aa0af4a857a80323d2cb3d0b1b0afe8758aaeb18",
+              "target_entity_id": "7eb00569d48ed770bf8f54cf62815d7a0804719fc63429d859761de604418e0c",
+              "source_metadata": {
+                "normalized_name": "send written confirmation of your request to cancel",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 13. How do I request a refund?\n\nYou have a right to withdraw from the benefit and cancel the Funding Plan at any time prior to, and within 14 calendar days of, receipt of an email containing the Redemption Code, such 14 days to begin on the day after receipt of the said Redemption Code (“Cooling Off Period”). If You redeem any of Your Redemption Codes with one of the Authorised Retailers (online or in-store) at any time during the Cooling Off Period You will no longer be able to cancel this Funding Plan.\nIf You wish to cancel the Funding Plan in accordance with “Your Rights” described above You need to send written confirmation of Your request to cancel to Techscheme via email at info@techscheme.co.uk, or by post to Techscheme, PO Box 3809, BATH, BA1 1WX.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "You",
+              "relation": "ELIGIBLE_FOR",
+              "target_node": "withdraw from the benefit",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(You) --[ELIGIBLE_FOR]--> (withdraw from the benefit)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "144e3d5fd7ffbe1e92b85a6576be003d5f648d2b2e968895e1a2de2f854d444f",
+              "chunk_index": 16,
+              "citation": "[13]",
+              "evidence": "You have a right to withdraw from the benefit and cancel the Funding Plan at any time prior to, and within 14 calendar days of, receipt of an email containing the Redemption Code, such 14 days to begin on the day after receipt of the said Redemption Code (“Cooling Off Period”).",
+              "qualifiers": {
+                "condition": "at any time prior to, and within 14 calendar days of, receipt of an email containing the Redemption Code, such 14 days to begin on the day after receipt of the said Redemption Code (“Cooling Off Period”)"
+              },
+              "score": 13.723942461646043,
+              "source_entity_id": "8c8b6af9e95334260ca5c2e44febe728ea17e64ed15273eab9f4ae5f2783fd12",
+              "target_entity_id": "21c1f860a1294272cd65888f60caec1c277a6e5e17276b65d54b854140900511",
+              "source_metadata": {
+                "normalized_name": "you",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "withdraw from the benefit",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 13. How do I request a refund?\n\nYou have a right to withdraw from the benefit and cancel the Funding Plan at any time prior to, and within 14 calendar days of, receipt of an email containing the Redemption Code, such 14 days to begin on the day after receipt of the said Redemption Code (“Cooling Off Period”). If You redeem any of Your Redemption Codes with one of the Authorised Retailers (online or in-store) at any time during the Cooling Off Period You will no longer be able to cancel this Funding Plan.\nIf You wish to cancel the Funding Plan in accordance with “Your Rights” described above You need to send written confirmation of Your request to cancel to Techscheme via email at info@techscheme.co.uk, or by post to Techscheme, PO Box 3809, BATH, BA1 1WX.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            }
+          ],
+          "execution_ms": 7542.25,
+          "graph_ms": 2964.83,
+          "answer_mode": "generated",
+          "contextualized_query": "Ai xét duyệt đơn TechScheme và đơn được xét vào lúc nào?",
+          "dialogue_resolution": null,
+          "planner_trace": {
+            "planner_calls": 1,
+            "planner_ms": 2924.85,
+            "status": "planned",
+            "metrics": {
+              "request_id": "c0aaf51aa1f6411e8b478e29e46d770d",
+              "attempts": 1,
+              "llm_ms": 2922.9,
+              "provider": "gemini",
+              "model": "gemini-3.5-flash-lite",
+              "fallback_used": false,
+              "provider_errors": []
+            }
+          },
+          "multihop_trace": {
+            "plan_mode": "decomposed",
+            "coverage_basis": "final_context_topic_facet_candidates_not_entailment",
+            "requirements": [
+              {
+                "id": "approver",
+                "query": "Ai xét duyệt đơn TechScheme",
+                "depends_on": [],
+                "purpose": ""
+              },
+              {
+                "id": "approval_time",
+                "query": "Thời gian xét duyệt đơn TechScheme",
+                "depends_on": [],
+                "purpose": ""
+              }
+            ],
+            "requirement_status": {
+              "approver": "found",
+              "approval_time": "unverified"
+            },
+            "missing_requirements": [
+              "approval_time"
+            ],
+            "queries_executed": [
+              {
+                "type": "search",
+                "call_index": 1,
+                "query": "Ai xét duyệt đơn TechScheme",
+                "results_count": 8,
+                "elapsed_ms": 2855.15
+              },
+              {
+                "type": "search",
+                "call_index": 2,
+                "query": "Thời gian xét duyệt đơn TechScheme",
+                "results_count": 8,
+                "elapsed_ms": 80.71
+              },
+              {
+                "type": "search",
+                "call_index": 3,
+                "query": "technology",
+                "results_count": 0,
+                "elapsed_ms": 28.97
+              }
+            ],
+            "search_calls": 3,
+            "adjacency_calls": 0,
+            "expansion_rounds": 1,
+            "stop_reason": "no_new_evidence_in_expansion",
+            "generation": "0444f6d3edca4be4bc65704191c023bb",
+            "revision": 17,
+            "graph_ms": 2964.83,
+            "coordinator_ms": 2990.61,
+            "evidence_count_by_req": {
+              "approver": 8,
+              "approval_time": 8
+            },
+            "bfs_enabled": false,
+            "depth_definition": "1 business step = 2 physical graph edges (Entity-Fact-Entity)",
+            "traversal_trace": {},
+            "cache_hits": 0,
+            "cache_misses": 0,
+            "retrieved_requirement_status": {
+              "approver": "found",
+              "approval_time": "unverified"
+            }
+          },
+          "registry_trace": {
+            "registered_unique_facts": 13,
+            "final_cited_facts": 13,
+            "valid_citation_ids": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "requirement_coverage": {
+              "approver": 8,
+              "approval_time": 8
+            }
+          },
+          "answer_checks": [],
+          "answer_trace": {
+            "model_called": true,
+            "model_answer_before_checks": "Theo handbook Made Tech tại Anh, đơn TechScheme của bạn sẽ được gửi cho một thành viên của bộ phận nhân sự (people team) để phê duyệt [1]. Đơn đăng ký mới sẽ được xem xét vào mỗi chiều thứ Sáu hàng tuần, vì vậy bạn không phải chờ đợi quá một tuần để nhận được sự phê duyệt từ Made Tech [8].",
+            "gate_reasons": [],
+            "fallback_reason": null,
+            "context": {
+              "included_citation_ids": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "budget_omitted_by_requirement": {},
+              "irrelevant_by_requirement": {},
+              "context_chars": 8095,
+              "max_chars": 20000,
+              "chunks": 5,
+              "total_final_facts": 13
+            },
+            "fallback_selection": null
+          },
+          "request_id": "9d23a999d7ab4a12a936f582d6ae4fef",
+          "attempts": 1,
+          "llm_ms": 1563.47,
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "fallback_used": false,
+          "provider_errors": []
+        }
+      },
+      "elapsed_ms": 7542.4
+    },
+    {
+      "id": "tech_approval",
+      "bfs_enabled": true,
+      "question": "Ai xét duyệt đơn TechScheme và đơn được xét vào lúc nào?",
+      "history": [],
+      "status": "ok",
+      "result": {
+        "answer": "Theo handbook Made Tech tại Anh, đơn TechScheme của bạn sẽ được gửi cho một thành viên trong đội ngũ nhân sự (people team) để phê duyệt yêu cầu [1]. Đơn đăng ký mới sẽ được xem xét vào mỗi chiều thứ Sáu hàng tuần [4].",
+        "sources": [
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(application) --[SUBMITS_TO]--> (people team)",
+            "file_type": "graph",
+            "citation": "[1]",
+            "chunk_index": 3,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "13c8bdd5205b0caba9cec9c5ce0a7f760eecf283ff23606057f0f2e16ffaca7c",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 14.6354,
+            "fact": "(application) --[SUBMITS_TO]--> (people team)",
+            "evidence": "Once you have completed the application it will be sent to a member of the people team to approve your request.",
+            "chunk_context": "### 1. How do I apply?\n\nHead to the TechScheme website which you can access through the Help to buy tech square on Bob Benefits, enter the Employer code (also found in the Tech square on Bob benefits) and complete the application. You will also need your payroll number (labelled Employee ID on your bob profile, or can also be found on your payslip.)\n\nOnce you have completed the application it will be sent to a member of the people team to approve your request. Once approved you will receive your eCertificate which can then be exchanged for your shiny new tech in store or online!",
+            "qualifiers": {},
+            "requirements": [
+              "approval_time",
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(Made Tech approval) --[NEXT_STEP]--> (paid for your voucher)",
+            "file_type": "graph",
+            "citation": "[2]",
+            "chunk_index": 4,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "946cd61486473d8a93d124255df7959cbf3c06d3b6d04f5d0268d6ca6ff8e288",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 13.7354,
+            "fact": "(Made Tech approval) --[NEXT_STEP]--> (paid for your voucher)",
+            "evidence": "Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+            "chunk_context": "### 2. I've applied when will I get the eCertificate?\n\nWe will review all new applications every Friday afternoon, so you shouldnt have to wait longer than one week for Made Tech approval. Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+            "qualifiers": {
+              "condition": "Once we have approved"
+            },
+            "requirements": [
+              "approval_time",
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(eCertificate) --[SUBMITS_TO]--> (TechScheme)",
+            "file_type": "graph",
+            "citation": "[3]",
+            "chunk_index": 4,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "946cd61486473d8a93d124255df7959cbf3c06d3b6d04f5d0268d6ca6ff8e288",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 9.6954,
+            "fact": "(eCertificate) --[SUBMITS_TO]--> (TechScheme)",
+            "evidence": "you will then be sent this automatically from TechScheme.",
+            "chunk_context": "### 2. I've applied when will I get the eCertificate?\n\nWe will review all new applications every Friday afternoon, so you shouldnt have to wait longer than one week for Made Tech approval. Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+            "qualifiers": {},
+            "requirements": [
+              "approval_time",
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(new applications) --[HAS_STEP]--> (review all new applications)",
+            "file_type": "graph",
+            "citation": "[4]",
+            "chunk_index": 4,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "946cd61486473d8a93d124255df7959cbf3c06d3b6d04f5d0268d6ca6ff8e288",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 13.7239,
+            "fact": "(new applications) --[HAS_STEP]--> (review all new applications)",
+            "evidence": "We will review all new applications every Friday afternoon",
+            "chunk_context": "### 2. I've applied when will I get the eCertificate?\n\nWe will review all new applications every Friday afternoon, so you shouldnt have to wait longer than one week for Made Tech approval. Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+            "qualifiers": {
+              "frequency": "every Friday afternoon"
+            },
+            "requirements": [
+              "approval_time"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(TechScheme) --[REQUIRES]--> (no credit checks)",
+            "file_type": "graph",
+            "citation": "[5]",
+            "chunk_index": 5,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "3f2e146f3db3834719e3d988bb784223ce4998b296f53fb3555fd3828c779ac2",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 9.6954,
+            "fact": "(TechScheme) --[REQUIRES]--> (no credit checks)",
+            "evidence": "with no credit checks required",
+            "chunk_context": "### 3. What is TechScheme?\n\nTechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple.",
+            "qualifiers": {},
+            "requirements": [
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(TechScheme) --[PROVIDES]--> (latest technology)",
+            "file_type": "graph",
+            "citation": "[6]",
+            "chunk_index": 5,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "3f2e146f3db3834719e3d988bb784223ce4998b296f53fb3555fd3828c779ac2",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 8.7954,
+            "fact": "(TechScheme) --[PROVIDES]--> (latest technology)",
+            "evidence": "TechScheme allows you to buy the latest technology through your payroll.",
+            "chunk_context": "### 3. What is TechScheme?\n\nTechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple.",
+            "qualifiers": {},
+            "requirements": [
+              "approval_time",
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(TechScheme) --[HAS_DURATION]--> (12 months)",
+            "file_type": "graph",
+            "citation": "[7]",
+            "chunk_index": 5,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "3f2e146f3db3834719e3d988bb784223ce4998b296f53fb3555fd3828c779ac2",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 8.7839,
+            "fact": "(TechScheme) --[HAS_DURATION]--> (12 months)",
+            "evidence": "you can pay back the cost over a set period of time (12 months)",
+            "chunk_context": "### 3. What is TechScheme?\n\nTechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple.",
+            "qualifiers": {
+              "period_type": "set"
+            },
+            "requirements": [
+              "approval_time"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(send written confirmation of Your request to cancel) --[SUBMITS_TO]--> (Techscheme)",
+            "file_type": "graph",
+            "citation": "[8]",
+            "chunk_index": 16,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "144e3d5fd7ffbe1e92b85a6576be003d5f648d2b2e968895e1a2de2f854d444f",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 9.6954,
+            "fact": "(send written confirmation of Your request to cancel) --[SUBMITS_TO]--> (Techscheme)",
+            "evidence": "If You wish to cancel the Funding Plan in accordance with “Your Rights” described above You need to send written confirmation of Your request to cancel to Techscheme via email at info@techscheme.co.uk, or by post to Techscheme, PO Box 3809, BATH, BA1 1WX.",
+            "chunk_context": "### 13. How do I request a refund?\n\nYou have a right to withdraw from the benefit and cancel the Funding Plan at any time prior to, and within 14 calendar days of, receipt of an email containing the Redemption Code, such 14 days to begin on the day after receipt of the said Redemption Code (“Cooling Off Period”). If You redeem any of Your Redemption Codes with one of the Authorised Retailers (online or in-store) at any time during the Cooling Off Period You will no longer be able to cancel this Funding Plan.\nIf You wish to cancel the Funding Plan in accordance with “Your Rights” described above You need to send written confirmation of Your request to cancel to Techscheme via email at info@techscheme.co.uk, or by post to Techscheme, PO Box 3809, BATH, BA1 1WX.",
+            "qualifiers": {
+              "via": "email at info@techscheme.co.uk, or by post"
+            },
+            "requirements": [
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(TechScheme) --[APPLIES_TO]--> (team)",
+            "file_type": "graph",
+            "citation": "[9]",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "15744b4917b02e92c738c229b99cdb60eb5b3335dad54eaa36f0bf91554c9ee3",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 8.7954,
+            "fact": "(TechScheme) --[APPLIES_TO]--> (team)",
+            "evidence": "TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.",
+            "chunk_context": "# Help to buy Tech with TechScheme\n\nWe've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.\n\nTechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!\n\nYou can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out.",
+            "qualifiers": {},
+            "requirements": [
+              "approval_time",
+              "approver"
+            ]
+          },
+          {
+            "source": "benefits/help_to_buy_tech.md",
+            "title": "(TechScheme) --[PROVIDES]--> (Smart Phones)",
+            "file_type": "graph",
+            "citation": "[10]",
+            "chunk_index": 1,
+            "language": "en",
+            "country": "GB",
+            "policy_type": "historical_company_handbook",
+            "legal_review_status": "not_legally_verified",
+            "rule_basis": "",
+            "organization": "Made Tech",
+            "evidence_kind": "semantic",
+            "review_status": "type_checked",
+            "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+            "chunk_id": "15744b4917b02e92c738c229b99cdb60eb5b3335dad54eaa36f0bf91554c9ee3",
+            "department": "HR",
+            "version": "1.0",
+            "status": "approved",
+            "score": 8.7954,
+            "fact": "(TechScheme) --[PROVIDES]--> (Smart Phones)",
+            "evidence": "TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000.",
+            "chunk_context": "# Help to buy Tech with TechScheme\n\nWe've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.\n\nTechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!\n\nYou can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out.",
+            "qualifiers": {},
+            "requirements": [
+              "approval_time",
+              "approver"
+            ]
+          }
+        ],
+        "retrieval": {
+          "strategy": "graph_multihop",
+          "best_score": 14.6354,
+          "used_context": true,
+          "graph_facts": [
+            {
+              "source_node": "application",
+              "relation": "SUBMITS_TO",
+              "target_node": "people team",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(application) --[SUBMITS_TO]--> (people team)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "13c8bdd5205b0caba9cec9c5ce0a7f760eecf283ff23606057f0f2e16ffaca7c",
+              "chunk_index": 3,
+              "citation": "[1]",
+              "evidence": "Once you have completed the application it will be sent to a member of the people team to approve your request.",
+              "qualifiers": {},
+              "score": 14.635356375875116,
+              "source_entity_id": "465e02a5daf37cdc248aa898fef9d8270ee9cce61723bd7b7b1b808e1e39eba2",
+              "target_entity_id": "7f903f5a5949eaa4b82471f672b982153db822230fab1a2bca45dcc02617755c",
+              "source_metadata": {
+                "normalized_name": "application",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "display_name_vi": "Bộ phận nhân sự",
+                "normalized_name": "people team",
+                "schema_version": 1,
+                "tags": [
+                  "people"
+                ]
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 1. How do I apply?\n\nHead to the TechScheme website which you can access through the Help to buy tech square on Bob Benefits, enter the Employer code (also found in the Tech square on Bob benefits) and complete the application. You will also need your payroll number (labelled Employee ID on your bob profile, or can also be found on your payslip.)\n\nOnce you have completed the application it will be sent to a member of the people team to approve your request. Once approved you will receive your eCertificate which can then be exchanged for your shiny new tech in store or online!",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "Made Tech approval",
+              "relation": "NEXT_STEP",
+              "target_node": "paid for your voucher",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(Made Tech approval) --[NEXT_STEP]--> (paid for your voucher)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "946cd61486473d8a93d124255df7959cbf3c06d3b6d04f5d0268d6ca6ff8e288",
+              "chunk_index": 4,
+              "citation": "[2]",
+              "evidence": "Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+              "qualifiers": {
+                "condition": "Once we have approved"
+              },
+              "score": 13.735356375875115,
+              "source_entity_id": "a0312c637ab685e5a247c0902c76b671f24107e9c77d0ca07188fb472c5a96cb",
+              "target_entity_id": "a2a41e78b9c95089a0b2785547b1776a78a8e7df40551f9657442e9726c5bc89",
+              "source_metadata": {
+                "normalized_name": "made tech approval",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "paid for your voucher",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 2. I've applied when will I get the eCertificate?\n\nWe will review all new applications every Friday afternoon, so you shouldnt have to wait longer than one week for Made Tech approval. Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "eCertificate",
+              "relation": "SUBMITS_TO",
+              "target_node": "TechScheme",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(eCertificate) --[SUBMITS_TO]--> (TechScheme)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "946cd61486473d8a93d124255df7959cbf3c06d3b6d04f5d0268d6ca6ff8e288",
+              "chunk_index": 4,
+              "citation": "[3]",
+              "evidence": "you will then be sent this automatically from TechScheme.",
+              "qualifiers": {},
+              "score": 9.695356375875116,
+              "source_entity_id": "bd16134a910bd59b9089b1d57ae7d07692e17750c242a9e68f2726fbda2b42c1",
+              "target_entity_id": "7eb00569d48ed770bf8f54cf62815d7a0804719fc63429d859761de604418e0c",
+              "source_metadata": {
+                "normalized_name": "ecertificate",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 2. I've applied when will I get the eCertificate?\n\nWe will review all new applications every Friday afternoon, so you shouldnt have to wait longer than one week for Made Tech approval. Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "new applications",
+              "relation": "HAS_STEP",
+              "target_node": "review all new applications",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(new applications) --[HAS_STEP]--> (review all new applications)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "946cd61486473d8a93d124255df7959cbf3c06d3b6d04f5d0268d6ca6ff8e288",
+              "chunk_index": 4,
+              "citation": "[4]",
+              "evidence": "We will review all new applications every Friday afternoon",
+              "qualifiers": {
+                "frequency": "every Friday afternoon"
+              },
+              "score": 13.723942461646043,
+              "source_entity_id": "ff6181462c66321d3116e7834a932a28db3cb807842d93f151df0ac088f5b4df",
+              "target_entity_id": "20224659c71a350f520d360366a1702fbc3996cd761ef4b8c01503b7d01827f5",
+              "source_metadata": {
+                "normalized_name": "new applications",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "review all new applications",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 2. I've applied when will I get the eCertificate?\n\nWe will review all new applications every Friday afternoon, so you shouldnt have to wait longer than one week for Made Tech approval. Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "TechScheme",
+              "relation": "REQUIRES",
+              "target_node": "no credit checks",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(TechScheme) --[REQUIRES]--> (no credit checks)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "3f2e146f3db3834719e3d988bb784223ce4998b296f53fb3555fd3828c779ac2",
+              "chunk_index": 5,
+              "citation": "[5]",
+              "evidence": "with no credit checks required",
+              "qualifiers": {},
+              "score": 9.695356375875116,
+              "source_entity_id": "de68f90a28ff7dd37cf895893bf5dadfaaf28686bdc41040d46f585467fdbe8e",
+              "target_entity_id": "72e34c9033ff37af76a20951ee1b5c6de80eefe91ea4e5f561c79d5bab86cb47",
+              "source_metadata": {
+                "description": "Chương trình mua sắm thiết bị công nghệ TechScheme.",
+                "display_name_vi": "Hỗ trợ mua thiết bị công nghệ",
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": [
+                  "benefits",
+                  "technology"
+                ]
+              },
+              "target_metadata": {
+                "normalized_name": "no credit checks",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 3. What is TechScheme?\n\nTechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "TechScheme",
+              "relation": "PROVIDES",
+              "target_node": "latest technology",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(TechScheme) --[PROVIDES]--> (latest technology)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "3f2e146f3db3834719e3d988bb784223ce4998b296f53fb3555fd3828c779ac2",
+              "chunk_index": 5,
+              "citation": "[6]",
+              "evidence": "TechScheme allows you to buy the latest technology through your payroll.",
+              "qualifiers": {},
+              "score": 8.795356375875116,
+              "source_entity_id": "de68f90a28ff7dd37cf895893bf5dadfaaf28686bdc41040d46f585467fdbe8e",
+              "target_entity_id": "478ff1997bd3ee1deeacf0e46a113fffb923a4e55c37b74199db5173b859d003",
+              "source_metadata": {
+                "description": "Chương trình mua sắm thiết bị công nghệ TechScheme.",
+                "display_name_vi": "Hỗ trợ mua thiết bị công nghệ",
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": [
+                  "benefits",
+                  "technology"
+                ]
+              },
+              "target_metadata": {
+                "normalized_name": "latest technology",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 3. What is TechScheme?\n\nTechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "TechScheme",
+              "relation": "HAS_DURATION",
+              "target_node": "12 months",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(TechScheme) --[HAS_DURATION]--> (12 months)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "3f2e146f3db3834719e3d988bb784223ce4998b296f53fb3555fd3828c779ac2",
+              "chunk_index": 5,
+              "citation": "[7]",
+              "evidence": "you can pay back the cost over a set period of time (12 months)",
+              "qualifiers": {
+                "period_type": "set"
+              },
+              "score": 8.783942461646042,
+              "source_entity_id": "de68f90a28ff7dd37cf895893bf5dadfaaf28686bdc41040d46f585467fdbe8e",
+              "target_entity_id": "29d34be3cb16772194c000b66dc88ec1382c72ef0cd871decd06da52f1904b4d",
+              "source_metadata": {
+                "description": "Chương trình mua sắm thiết bị công nghệ TechScheme.",
+                "display_name_vi": "Hỗ trợ mua thiết bị công nghệ",
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": [
+                  "benefits",
+                  "technology"
+                ]
+              },
+              "target_metadata": {
+                "normalized_name": "12 months",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 3. What is TechScheme?\n\nTechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "send written confirmation of Your request to cancel",
+              "relation": "SUBMITS_TO",
+              "target_node": "Techscheme",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(send written confirmation of Your request to cancel) --[SUBMITS_TO]--> (Techscheme)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "144e3d5fd7ffbe1e92b85a6576be003d5f648d2b2e968895e1a2de2f854d444f",
+              "chunk_index": 16,
+              "citation": "[8]",
+              "evidence": "If You wish to cancel the Funding Plan in accordance with “Your Rights” described above You need to send written confirmation of Your request to cancel to Techscheme via email at info@techscheme.co.uk, or by post to Techscheme, PO Box 3809, BATH, BA1 1WX.",
+              "qualifiers": {
+                "via": "email at info@techscheme.co.uk, or by post"
+              },
+              "score": 9.695356375875116,
+              "source_entity_id": "c69613edbc4305e28b9a3068aa0af4a857a80323d2cb3d0b1b0afe8758aaeb18",
+              "target_entity_id": "7eb00569d48ed770bf8f54cf62815d7a0804719fc63429d859761de604418e0c",
+              "source_metadata": {
+                "normalized_name": "send written confirmation of your request to cancel",
+                "schema_version": 1,
+                "tags": []
+              },
+              "target_metadata": {
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "### 13. How do I request a refund?\n\nYou have a right to withdraw from the benefit and cancel the Funding Plan at any time prior to, and within 14 calendar days of, receipt of an email containing the Redemption Code, such 14 days to begin on the day after receipt of the said Redemption Code (“Cooling Off Period”). If You redeem any of Your Redemption Codes with one of the Authorised Retailers (online or in-store) at any time during the Cooling Off Period You will no longer be able to cancel this Funding Plan.\nIf You wish to cancel the Funding Plan in accordance with “Your Rights” described above You need to send written confirmation of Your request to cancel to Techscheme via email at info@techscheme.co.uk, or by post to Techscheme, PO Box 3809, BATH, BA1 1WX.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "TechScheme",
+              "relation": "APPLIES_TO",
+              "target_node": "team",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(TechScheme) --[APPLIES_TO]--> (team)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "15744b4917b02e92c738c229b99cdb60eb5b3335dad54eaa36f0bf91554c9ee3",
+              "chunk_index": 1,
+              "citation": "[9]",
+              "evidence": "TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.",
+              "qualifiers": {},
+              "score": 8.795356375875116,
+              "source_entity_id": "de68f90a28ff7dd37cf895893bf5dadfaaf28686bdc41040d46f585467fdbe8e",
+              "target_entity_id": "196533562598176d0c4f17e78b3d46fe01a2f1e402f06f34451ebe5429059f2c",
+              "source_metadata": {
+                "description": "Chương trình mua sắm thiết bị công nghệ TechScheme.",
+                "display_name_vi": "Hỗ trợ mua thiết bị công nghệ",
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": [
+                  "benefits",
+                  "technology"
+                ]
+              },
+              "target_metadata": {
+                "normalized_name": "team",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Help to buy Tech with TechScheme\n\nWe've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.\n\nTechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!\n\nYou can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            },
+            {
+              "source_node": "TechScheme",
+              "relation": "PROVIDES",
+              "target_node": "Smart Phones",
+              "source_doc": "benefits/help_to_buy_tech.md",
+              "fact": "(TechScheme) --[PROVIDES]--> (Smart Phones)",
+              "department": "HR",
+              "version": "1.0",
+              "status": "approved",
+              "document_id": "2f4fb7009b2f74cdfb3c9609cab0ee50e1dc725fe303e6e8e3a1acdc6282d6ae",
+              "chunk_id": "15744b4917b02e92c738c229b99cdb60eb5b3335dad54eaa36f0bf91554c9ee3",
+              "chunk_index": 1,
+              "citation": "[10]",
+              "evidence": "TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000.",
+              "qualifiers": {},
+              "score": 8.795356375875116,
+              "source_entity_id": "de68f90a28ff7dd37cf895893bf5dadfaaf28686bdc41040d46f585467fdbe8e",
+              "target_entity_id": "6b607cc4a16b206b8064d9e20b26a404a719189f899da0ca61783e2dca2b8871",
+              "source_metadata": {
+                "description": "Chương trình mua sắm thiết bị công nghệ TechScheme.",
+                "display_name_vi": "Hỗ trợ mua thiết bị công nghệ",
+                "normalized_name": "techscheme",
+                "schema_version": 1,
+                "tags": [
+                  "benefits",
+                  "technology"
+                ]
+              },
+              "target_metadata": {
+                "normalized_name": "smart phones",
+                "schema_version": 1,
+                "tags": []
+              },
+              "retrieval_path": "neo4j_document_evidence",
+              "language": "en",
+              "country": "GB",
+              "policy_type": "historical_company_handbook",
+              "legal_review_status": "not_legally_verified",
+              "rule_basis": "",
+              "organization": "Made Tech",
+              "chunk_context": "# Help to buy Tech with TechScheme\n\nWe've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.\n\nTechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!\n\nYou can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out.",
+              "evidence_kind": "semantic",
+              "review_status": "type_checked"
+            }
+          ],
+          "execution_ms": 2757.71,
+          "graph_ms": 184.87,
+          "answer_mode": "generated",
+          "contextualized_query": "Ai xét duyệt đơn TechScheme và đơn được xét vào lúc nào?",
+          "dialogue_resolution": null,
+          "planner_trace": {
+            "planner_calls": 1,
+            "planner_ms": 899.13,
+            "status": "planned",
+            "metrics": {
+              "request_id": "9934c91779ea466f8a7e402c9b5eac23",
+              "attempts": 1,
+              "llm_ms": 898.47,
+              "provider": "gemini",
+              "model": "gemini-3.5-flash-lite",
+              "fallback_used": false,
+              "provider_errors": []
+            }
+          },
+          "multihop_trace": {
+            "plan_mode": "decomposed",
+            "coverage_basis": "final_context_topic_facet_candidates_not_entailment",
+            "requirements": [
+              {
+                "id": "approver",
+                "query": "Ai xét duyệt đơn TechScheme",
+                "depends_on": [],
+                "purpose": ""
+              },
+              {
+                "id": "approval_time",
+                "query": "đơn TechScheme được xét duyệt vào lúc nào",
+                "depends_on": [],
+                "purpose": ""
+              }
+            ],
+            "requirement_status": {
+              "approver": "found",
+              "approval_time": "found"
+            },
+            "missing_requirements": [],
+            "queries_executed": [
+              {
+                "type": "search",
+                "call_index": 1,
+                "query": "Ai xét duyệt đơn TechScheme",
+                "results_count": 8,
+                "elapsed_ms": 94.03
+              },
+              {
+                "type": "search",
+                "call_index": 2,
+                "query": "đơn TechScheme được xét duyệt vào lúc nào",
+                "results_count": 8,
+                "elapsed_ms": 90.84
+              }
+            ],
+            "search_calls": 2,
+            "adjacency_calls": 0,
+            "expansion_rounds": 0,
+            "stop_reason": "all_requirements_covered",
+            "generation": "0444f6d3edca4be4bc65704191c023bb",
+            "revision": 17,
+            "graph_ms": 184.87,
+            "coordinator_ms": 278.42,
+            "evidence_count_by_req": {
+              "approver": 8,
+              "approval_time": 8
+            },
+            "bfs_enabled": true,
+            "depth_definition": "1 business step = 2 physical graph edges (Entity-Fact-Entity)",
+            "traversal_trace": {
+              "approver": {
+                "requirement_id": "approver",
+                "seed_ids": [
+                  "7eb00569d48ed770bf8f54cf62815d7a0804719fc63429d859761de604418e0c",
+                  "35882a2dae0d1b4ab7a53063d298659deee4665b09537cbb117594a668260fe0",
+                  "4cb6f23d8a780685d7fd92de482caedb1952fc3084f5268275f8b281c3672969",
+                  "62c657f794658aad557eeed7ca4281fc0a2f4ab16a1609277da1e6977caa05c2",
+                  "7b30ed50f7479b03b4b6200f979aef6111c91bfba00dd73d80778f192f35d71c",
+                  "807e06560ef393126a694a88243b9e5aa0f4ae226b81e13b0ad27eb3384d8123",
+                  "8c5b02c31166c4471cd89bce0177fafea43a15333a30175fa27ea094494385e2",
+                  "d3407d09ae49f9c0be9797a3fc5696abca18d22eb9b7aba388b516c0963317fc"
+                ],
+                "depth_reached": 0,
+                "depth_definition": "1 business step = 2 physical graph edges (Entity-Fact-Entity)",
+                "visited_entities_count": 0,
+                "candidates_retrieved": 0,
+                "candidates_kept": 0,
+                "candidates_discarded": 0,
+                "truncated": false,
+                "paths": [],
+                "stop_reason": "heuristic_candidate_coverage",
+                "elapsed_ms": 0.0
+              },
+              "approval_time": {
+                "requirement_id": "approval_time",
+                "seed_ids": [
+                  "7eb00569d48ed770bf8f54cf62815d7a0804719fc63429d859761de604418e0c",
+                  "35882a2dae0d1b4ab7a53063d298659deee4665b09537cbb117594a668260fe0",
+                  "4cb6f23d8a780685d7fd92de482caedb1952fc3084f5268275f8b281c3672969",
+                  "62c657f794658aad557eeed7ca4281fc0a2f4ab16a1609277da1e6977caa05c2",
+                  "7b30ed50f7479b03b4b6200f979aef6111c91bfba00dd73d80778f192f35d71c",
+                  "807e06560ef393126a694a88243b9e5aa0f4ae226b81e13b0ad27eb3384d8123",
+                  "8c5b02c31166c4471cd89bce0177fafea43a15333a30175fa27ea094494385e2",
+                  "d3407d09ae49f9c0be9797a3fc5696abca18d22eb9b7aba388b516c0963317fc"
+                ],
+                "depth_reached": 0,
+                "depth_definition": "1 business step = 2 physical graph edges (Entity-Fact-Entity)",
+                "visited_entities_count": 0,
+                "candidates_retrieved": 0,
+                "candidates_kept": 0,
+                "candidates_discarded": 0,
+                "truncated": false,
+                "paths": [],
+                "stop_reason": "heuristic_candidate_coverage",
+                "elapsed_ms": 0.0
+              }
+            },
+            "cache_hits": 0,
+            "cache_misses": 0,
+            "retrieved_requirement_status": {
+              "approver": "found",
+              "approval_time": "found"
+            }
+          },
+          "registry_trace": {
+            "registered_unique_facts": 10,
+            "final_cited_facts": 10,
+            "valid_citation_ids": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "requirement_coverage": {
+              "approver": 8,
+              "approval_time": 8
+            }
+          },
+          "answer_checks": [],
+          "answer_trace": {
+            "model_called": true,
+            "model_answer_before_checks": "Theo handbook Made Tech tại Anh, đơn TechScheme của bạn sẽ được gửi cho một thành viên trong đội ngũ nhân sự (people team) để phê duyệt yêu cầu [1]. Đơn đăng ký mới sẽ được xem xét vào mỗi chiều thứ Sáu hàng tuần [4].",
+            "gate_reasons": [],
+            "fallback_reason": null,
+            "context": {
+              "included_citation_ids": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "budget_omitted_by_requirement": {},
+              "irrelevant_by_requirement": {},
+              "context_chars": 7017,
+              "max_chars": 20000,
+              "chunks": 5,
+              "total_final_facts": 10
+            },
+            "fallback_selection": null
+          },
+          "request_id": "0815b882924a4020991ad77657f7fcc4",
+          "attempts": 1,
+          "llm_ms": 1547.63,
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "fallback_used": false,
+          "provider_errors": []
+        }
+      },
+      "elapsed_ms": 2757.91
+    }
+  ],
+  "started": "2026-11-03T10:18:24.567301+07:00",
+  "graph_before": {
+    "sha256": "00b810df671524ecf2a26ece5dd77fe151c80c82c74fd2fc9bb33da13062f194",
+    "nodes": 15373,
+    "relationships": 22325
+  },
+  "state_before": {
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "schema_version": 3,
+    "updated_at": "2026-10-26T04:12:38.997498+00:00",
+    "ready": true,
+    "scope": "hr-onboarding-agent",
+    "write_lock": 18,
+    "next_fact_id": 10771,
+    "revision": 17
+  },
+  "graph_after": {
+    "sha256": "00b810df671524ecf2a26ece5dd77fe151c80c82c74fd2fc9bb33da13062f194",
+    "nodes": 15373,
+    "relationships": 22325
+  },
+  "graph_unchanged": true,
+  "state_after": {
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "schema_version": 3,
+    "updated_at": "2026-10-26T04:12:38.997498+00:00",
+    "ready": true,
+    "scope": "hr-onboarding-agent",
+    "write_lock": 18,
+    "next_fact_id": 10771,
+    "revision": 17
+  },
+  "completed_calls": 2,
+  "expected_calls": 2,
+  "combined_successes": 2
+}

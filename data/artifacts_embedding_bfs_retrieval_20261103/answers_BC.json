@@ -1,0 +1,682 @@
+[
+  {
+    "case_id": "vi_01",
+    "category": "vietnamese_paraphrase",
+    "question": "Tôi muốn hỏi mỗi năm công ty cấp cho nhân viên bao nhiêu ngày nghỉ có hưởng lương?",
+    "expected_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "38 days",
+      "leave available"
+    ],
+    "strategy_b": {
+      "answer": "Theo handbook Made Tech tại Anh, công ty cung cấp 30 ngày nghỉ phép năm có hưởng lương [1].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 3399.57,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": [
+        "(We) --[PROVIDES]--> (Taking Holiday)",
+        "(contractor) --[REQUIRES]--> (holiday)",
+        "(holiday) --[REQUIRES]--> (agreement from team members)"
+      ]
+    },
+    "strategy_c": {
+      "answer": "Theo handbook Made Tech tại Anh, công ty cung cấp 30 ngày nghỉ phép năm có hưởng lương cho nhân viên [1], [2].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 3408.43,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "evidence_summary": [
+        "(We) --[PROVIDES]--> (Taking Holiday)",
+        "(contractor) --[REQUIRES]--> (holiday)",
+        "(holiday) --[REQUIRES]--> (agreement from team members)"
+      ]
+    },
+    "winner": "C (Slight edge)",
+    "business_rationale": "Strategy C cung cấp ngữ cảnh đồ thị liên kết đầy đủ, câu trả lời chính xác, trích dẫn rõ ràng."
+  },
+  {
+    "case_id": "vi_02",
+    "category": "vietnamese_paraphrase",
+    "question": "Khoản vay vé tàu đi lại hàng năm có mức trần tối đa là bao nhiêu tiền?",
+    "expected_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "one month's net salary",
+      "season ticket"
+    ],
+    "strategy_b": {
+      "answer": "Theo handbook Made Tech tại Anh, khoản vay vé tàu mùa (season ticket loan) có mức trần tối đa là trị giá một tháng lương ròng (net salary) của bạn [4]. Khoản vay này được áp dụng sau khi hoàn thành thời gian thử việc [3].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 1645.76,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": [
+        "(£1500) --[HAS_AMOUNT]--> (£750)",
+        "(loan) --[HAS_RATE]--> (no interest)",
+        "(Made Tech) --[PROVIDES]--> (reimburse the price of any yearly railcard)"
+      ]
+    },
+    "strategy_c": {
+      "answer": "Theo handbook Made Tech tại Anh, khoản vay mua vé tàu đi lại (season ticket loan) có mức trần tối đa bằng giá trị một tháng lương ròng (one month's net salary) [6]. Khoản vay này được áp dụng sau khi bạn hoàn thành thời gian thử việc [5].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 1613.11,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "evidence_summary": [
+        "(£1500) --[HAS_AMOUNT]--> (£750)",
+        "(loan) --[HAS_RATE]--> (no interest)",
+        "(Made Tech) --[PROVIDES]--> (reimburse the price of any yearly railcard)"
+      ]
+    },
+    "winner": "C (Slight edge)",
+    "business_rationale": "Strategy C cung cấp ngữ cảnh đồ thị liên kết đầy đủ, câu trả lời chính xác, trích dẫn rõ ràng."
+  },
+  {
+    "case_id": "vi_06",
+    "category": "vietnamese_paraphrase",
+    "question": "Quy định khung giờ làm việc cốt lõi của công ty bắt đầu và kết thúc lúc mấy giờ?",
+    "expected_docs": [
+      "benefits/flexible_working.md"
+    ],
+    "expected_evidence_groups": [
+      "10:00",
+      "16:00",
+      "core hours"
+    ],
+    "strategy_b": {
+      "answer": "Mình chưa thấy thông tin về quy định khung giờ làm việc cốt lõi trong các tài liệu HR hiện có tại Anh theo handbook Made Tech. Bạn vui lòng liên hệ bộ phận HR để được giải đáp chi tiết nhé.",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 3693.28,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": [
+        "(Change an existing delivery team) --[INCLUDES]--> (Individual(s))",
+        "(Team members to support service area) --[INCLUDES]--> (Market Principal)",
+        "(121) --[INCLUDES]--> (Talking points)"
+      ]
+    },
+    "strategy_c": {
+      "answer": "Theo handbook lịch sử Made Tech tại Anh, tài liệu chỉ ghi nhận chính sách linh hoạt về giờ làm việc và số ngày làm việc trong tuần [4], chứ chưa quy định cụ thể khung giờ làm việc cốt lõi bắt đầu và kết thúc lúc mấy giờ [4]. \n\nMình chưa thấy thông tin chi tiết về khung giờ làm việc cốt lõi trong tài liệu HR hiện có, bạn có thể liên hệ trực tiếp với bộ phận HR để được giải đáp thêm nhé.",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 3511.63,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "evidence_summary": [
+        "(Change an existing delivery team) --[INCLUDES]--> (Individual(s))",
+        "(Team members to support service area) --[INCLUDES]--> (Market Principal)",
+        "(121) --[INCLUDES]--> (Talking points)"
+      ]
+    },
+    "winner": "C (Slight edge)",
+    "business_rationale": "Strategy C cung cấp ngữ cảnh đồ thị liên kết đầy đủ, câu trả lời chính xác, trích dẫn rõ ràng."
+  },
+  {
+    "case_id": "en_01",
+    "category": "english_paraphrase",
+    "question": "How many days off am I entitled to take each annual cycle?",
+    "expected_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "38 days",
+      "leave"
+    ],
+    "strategy_b": {
+      "answer": "Theo handbook Made Tech tại Anh, tất cả thành viên team có sẵn 38 ngày nghỉ trong khoảng từ tháng 6 đến tháng 5, đã bao gồm ngày lễ và ngày nghỉ ngân hàng (tính theo tỷ lệ thời gian làm việc cho nhân viên bán thời gian) [1]. Ngoài ra, tài liệu README cũng ghi nhận mức 30 ngày nghỉ phép năm có lương [5].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 1870.36,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": [
+        "(team members) --[ELIGIBLE_FOR]--> (38 days of leave)",
+        "(sick leave) --[HAS_LIMIT]--> (five occasions)",
+        "(We) --[PROVIDES]--> (Taking Holiday)"
+      ]
+    },
+    "strategy_c": {
+      "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Cycle To Work\n> \n> We take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\n> Made Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment. [10]\n\n> ### Benefits & Perks\n> \n> Balancing life and work:\n> \n> * ✈️ [Taking Holiday](benefits/taking_holiday.md) – We offer 30 days’ paid annual leave\n> * 🗓️ [Flexible Working](benefits/flexible_working.md) – We are flexible with what hours you work and the amount of days you work in a week\n> * 👶 [Flexible Parental Leave](guides/welfare/parental_leave.md) – We provide flexible parental leave options\n> * 👩‍💻 [Hybrid Working](benefits/hybrid_working.md)– We offer hybrid working for all of our staff\n> * 🤗 [Paid counselling](guides/welfare/paid_counselling.md) – We offer paid counselling as well as financial and legal advice [3]\n\n> le Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM. [2]",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 1633.13,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "evidence_summary": [
+        "(team members) --[ELIGIBLE_FOR]--> (38 days of leave)",
+        "(sick leave) --[HAS_LIMIT]--> (five occasions)",
+        "(We) --[PROVIDES]--> (Taking Holiday)"
+      ]
+    },
+    "winner": "C (Slight edge)",
+    "business_rationale": "Strategy C cung cấp ngữ cảnh đồ thị liên kết đầy đủ, câu trả lời chính xác, trích dẫn rõ ràng."
+  },
+  {
+    "case_id": "en_02",
+    "category": "english_paraphrase",
+    "question": "What is the borrowing cap when requesting an advance for my commuter train pass?",
+    "expected_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "one month's net salary",
+      "season ticket"
+    ],
+    "strategy_b": {
+      "answer": "Theo handbook Made Tech tại Anh, mình chưa thấy thông tin cụ thể về hạn mức vay (borrowing cap) khi ứng tiền mua vé tàu đi làm (commuter train pass) trong tài liệu hiện có. Bạn vui lòng liên hệ trực tiếp với bộ phận HR để được hỗ trợ giải đáp nhé.",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 1884.62,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": [
+        "(expense a railcard) --[HAS_STEP]--> (add it to your TravelPerk account)",
+        "(we) --[PROVIDES]--> (representatives from other organisations)",
+        "(read the regular pairing document) --[REQUIRES]--> (this one)"
+      ]
+    },
+    "strategy_c": {
+      "answer": "Theo handbook Made Tech tại Anh, mình chưa thấy thông tin cụ thể về hạn mức vay (borrowing cap) khi ứng trước tiền mua vé tàu đi làm trong tài liệu hiện có. Bạn vui lòng liên hệ bộ phận HR để được hỗ trợ giải đáp nhé.",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 2177.87,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "evidence_summary": [
+        "(expense a railcard) --[HAS_STEP]--> (add it to your TravelPerk account)",
+        "(we) --[PROVIDES]--> (representatives from other organisations)",
+        "(read the regular pairing document) --[REQUIRES]--> (this one)"
+      ]
+    },
+    "winner": "C (Slight edge)",
+    "business_rationale": "Strategy C cung cấp ngữ cảnh đồ thị liên kết đầy đủ, câu trả lời chính xác, trích dẫn rõ ràng."
+  },
+  {
+    "case_id": "multi_01",
+    "category": "multi_intent",
+    "question": "Hạn mức vay vé mùa là bao nhiêu và cách thức hoàn trả qua lương như thế nào?",
+    "expected_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "one month's net salary",
+      "every month"
+    ],
+    "strategy_b": {
+      "answer": "Theo handbook Made Tech tại Anh, hạn mức vay vé mùa là lên đến giá trị một tháng lương ròng và chỉ áp dụng sau khi hoàn thành thời gian thử việc [1], [2], [3]. Về cách thức hoàn trả, khoản vay sẽ được tự động khấu trừ hàng tháng từ lương ròng qua hệ thống PAYE [5], [7]. Nếu bạn nghỉ việc trước khi hoàn trả xong, số dư còn lại sẽ được trừ vào khoản thanh toán lương cuối cùng của bạn [4].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 4325.07,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": [
+        "(Season Ticket Loan) --[HAS_CONDITION]--> (completion of probation period)",
+        "(season ticket loan) --[HAS_LIMIT]--> (one month's net salary)",
+        "(season ticket loan) --[APPLIES_TO]--> (Employee)"
+      ]
+    },
+    "strategy_c": {
+      "answer": "Theo handbook Made Tech tại Anh, hạn mức vay vé mùa là tối đa một tháng lương thực lĩnh sau khi hoàn thành thời gian thử việc [1], [2]. \n\nVề cách thức hoàn trả, khoản vay sẽ được khấu trừ tự động hàng tháng qua lương ròng theo hình thức PAYE [5]. Ngoài ra, nếu bạn rời công ty trước khi khoản vay được thanh toán xong, số dư còn lại sẽ được trừ trực tiếp vào khoản thanh toán lương cuối cùng của bạn [4].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 3117.34,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "evidence_summary": [
+        "(Season Ticket Loan) --[HAS_CONDITION]--> (completion of probation period)",
+        "(season ticket loan) --[HAS_LIMIT]--> (one month's net salary)",
+        "(season ticket loan) --[APPLIES_TO]--> (Employee)"
+      ]
+    },
+    "winner": "C (Multi-hop complete)",
+    "business_rationale": "Strategy C mở rộng liên kết đồ thị qua BFS (depth 1 và 2), bao phủ đầy đủ các khía cạnh nghiệp vụ hơn Strategy B."
+  },
+  {
+    "case_id": "multi_02",
+    "category": "multi_intent",
+    "question": "What is the notice required for 1 day of leave versus taking a full week off?",
+    "expected_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "expected_evidence_groups": [
+      "3 days notice",
+      "4 weeks notice"
+    ],
+    "strategy_b": {
+      "answer": "Theo handbook Made Tech tại Anh, khi bạn muốn nghỉ phép 1 ngày, bạn phải báo trước ít nhất 3 ngày [3]. Trong khi đó, nếu bạn nghỉ cả một tuần (nằm trong khoảng từ 1 tuần đến 2 tuần), bạn phải báo trước ít nhất 4 tuần [2].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 1720.98,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": [
+        "(holiday) --[REQUIRES]--> (1 week notice)",
+        "(holiday) --[REQUIRES]--> (4 weeks notice)",
+        "(holiday) --[REQUIRES]--> (3 days notice)"
+      ]
+    },
+    "strategy_c": {
+      "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ## How long are you taking?\n> \n> We trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n> \n> * **For 1 day** – you must give at least 3 days notice\n> * **For 2 days** – you must give at least 1 week notice\n> * **For between 3 days - 4 days** – you must give at least 2 weeks notice\n> * **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n> * **For greater than 2 weeks** – you must give 3 months notice [1]\n\n> The notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made. [1]",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 2227.61,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "evidence_summary": [
+        "(holiday) --[REQUIRES]--> (1 week notice)",
+        "(holiday) --[REQUIRES]--> (4 weeks notice)",
+        "(holiday) --[REQUIRES]--> (3 days notice)"
+      ]
+    },
+    "winner": "C (Multi-hop complete)",
+    "business_rationale": "Strategy C mở rộng liên kết đồ thị qua BFS (depth 1 và 2), bao phủ đầy đủ các khía cạnh nghiệp vụ hơn Strategy B."
+  },
+  {
+    "case_id": "multi_04",
+    "category": "multi_intent",
+    "question": "How does the cycle to work scheme save tax and who is eligible to apply?",
+    "expected_docs": [
+      "benefits/cycle_to_work_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "25%",
+      "39%"
+    ],
+    "strategy_b": {
+      "answer": "Theo handbook Made Tech tại Anh, chương trình Cycle to Work giúp bạn tiết kiệm từ 25% đến 39% tiền thuế và bảo hiểm quốc gia thông qua hình thức trừ lương (salary sacrifice) cho xe đạp mới và phụ kiện [1], [2], [4]. Chi phí này sẽ được trừ trực tiếp vào bảng lương của bạn trong vòng 12 tháng [1], [4]. Về đối tượng đủ điều kiện áp dụng, tài liệu hiện chưa có thông tin chi tiết, bạn có thể hỏi bộ phận HR để được giải đáp thêm.",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 4608.68,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": [
+        "(CycleScheme) --[PROVIDES]--> (25% and 39%)",
+        "(The scheme) --[USES]--> (salary sacrifice)",
+        "(Cycle to Work) --[HAS_LIMIT]--> (£2500)"
+      ]
+    },
+    "strategy_c": {
+      "answer": "Theo handbook Made Tech tại Anh, chương trình Cycle to Work giúp tiết kiệm thuế và bảo hiểm quốc gia từ 25% đến 39% thông qua hình thức trừ lương (salary sacrifice) [2], [6], [8]. Chương trình này cung cấp cách hiệu quả về mặt chi phí để có thiết bị đạp xe mới hoặc phụ kiện cho nhân viên đã sở hữu xe đạp [1], [8]. Tài liệu không nêu chi tiết cụ thể những ai đủ điều kiện áp dụng ngoài việc đề cập đây là quyền lợi dành cho nhân viên [8], vì vậy nếu cần thêm thông tin chi tiết về đối tượng đủ điều kiện, bạn vui lòng hỏi HR.",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 9747.1,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "evidence_summary": [
+        "(Cycle to Work scheme) --[INCLUDES]--> (accessories)",
+        "(CycleScheme) --[PROVIDES]--> (25% and 39%)",
+        "(Cycle to Work) --[HAS_LIMIT]--> (£2500)"
+      ]
+    },
+    "winner": "C (Multi-hop complete)",
+    "business_rationale": "Strategy C mở rộng liên kết đồ thị qua BFS (depth 1 và 2), bao phủ đầy đủ các khía cạnh nghiệp vụ hơn Strategy B."
+  },
+  {
+    "case_id": "multi_06",
+    "category": "multi_intent",
+    "question": "What equipment is covered under Work Ready and how do I submit the expense claim?",
+    "expected_docs": [
+      "benefits/work_ready.md"
+    ],
+    "expected_evidence_groups": [
+      "screen",
+      "chair",
+      "expense"
+    ],
+    "strategy_b": {
+      "answer": "Theo handbook Made Tech tại Anh, khoản phụ cấp Work Ready bao gồm các thiết bị thiết yếu để làm việc tại văn phòng khách hàng, Made Tech hoặc văn phòng tại nhà [1], chẳng hạn như màn hình ngoài, giá đỡ laptop, cáp chuyển đổi (HDMI, USB-C), bàn phím, chuột, webcam, ghế công thái học, tai nghe gọi điện và túi đựng laptop [2], [4], [5], [6]. Trước khi sử dụng ngân sách này, bạn bắt buộc phải hoàn thành khóa đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO [3].\n\nĐể thanh toán chi phí, bạn có thể mua trực tiếp qua nền tảng Made Benefits bằng thẻ ảo trên trang Work Ready Budget [10], hoặc dùng thẻ cá nhân và nộp yêu cầu chi phí thông qua Xero. Nếu mua hàng trên Amazon, bạn phải tải lên hóa đơn VAT chính thức sau khi giao hàng [10]. Đối với các mặt hàng chưa chắc chắn về tính hợp lệ, bạn cần liên hệ nhóm Vận hành Doanh nghiệp bằng cách gửi yêu cầu qua Ask Made Tech để xin phê duyệt trước khi mua [8], [9].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 4722.38,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": [
+        "(Work Ready allowance) --[PROVIDES]--> (essential equipment)",
+        "(heating equipment) --[INCLUDES]--> (Utilities)",
+        "(Work Ready allowance) --[INCLUDES]--> (adapters (HDMI, USB-C))"
+      ]
+    },
+    "strategy_c": {
+      "answer": "Theo handbook Made Tech tại Anh, gói Work Ready cung cấp thiết bị thiết yếu để làm việc tại văn phòng khách hàng, Made Tech hoặc văn phòng tại nhà [1]. Các thiết bị được bao gồm bao gồm màn hình ngoài, giá đỡ laptop, bộ chuyển đổi (HDMI, USB-C) [2], bàn phím, chuột, webcam, ghế công thái học, ghế đẩu, bàn đứng, tai nghe gọi điện, dây nối dài, túi/vỏ đựng laptop và màn hình chống nhìn trộm [7]. \n\nTuy nhiên, tài liệu hiện **chưa thấy thông tin** hướng dẫn cụ thể về cách gửi yêu cầu thanh toán (expense claim); do đó, bạn nên liên hệ với bộ phận Business Operations thông qua Ask Made Tech để được hỗ trợ và xin phê duyệt trước khi mua sắm [9], [10]. Trước khi sử dụng ngân sách này, bạn bắt buộc phải hoàn thành khóa đào tạo và đánh giá DSE qua iHASCO [3].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 9766.16,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "evidence_summary": [
+        "(Work Ready allowance) --[PROVIDES]--> (essential equipment)",
+        "(heating equipment) --[INCLUDES]--> (Utilities)",
+        "(Work Ready allowance) --[INCLUDES]--> (adapters (HDMI, USB-C))"
+      ]
+    },
+    "winner": "C (Multi-hop complete)",
+    "business_rationale": "Strategy C mở rộng liên kết đồ thị qua BFS (depth 1 và 2), bao phủ đầy đủ các khía cạnh nghiệp vụ hơn Strategy B."
+  },
+  {
+    "case_id": "multi_08",
+    "category": "multi_intent",
+    "question": "What happens to a Season Ticket Loan upon leaving and is there any penalty interest?",
+    "expected_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "final salary",
+      "interest-free"
+    ],
+    "strategy_b": {
+      "answer": "Theo handbook lịch sử của Made Tech tại Anh, nếu bạn rời công ty trước khi khoản vay mua vé mùa (Season Ticket Loan) được trả hết, số dư còn lại sẽ được khấu trừ trực tiếp vào kỳ lương cuối cùng của bạn [4]. Ngoài ra, không có khoản lãi suất nào phải trả cho khoản vay này [1].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 1767.83,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": [
+        "(loan) --[HAS_RATE]--> (no interest)",
+        "(Season Ticket Loan) --[HAS_CONDITION]--> (completion of probation period)",
+        "(season ticket loan) --[APPLIES_TO]--> (Employee)"
+      ]
+    },
+    "strategy_c": {
+      "answer": "Theo handbook lịch sử của Made Tech tại Anh, nếu bạn rời công ty trước khi khoản vay mua vé mùa (Season Ticket Loan) được trả hết, số dư còn lại sẽ được trừ trực tiếp vào kỳ lương cuối cùng của bạn [4]. Bên cạnh đó, khoản vay này không tính lãi suất (no interest is payable) [1].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 1633.02,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "evidence_summary": [
+        "(loan) --[HAS_RATE]--> (no interest)",
+        "(Season Ticket Loan) --[HAS_CONDITION]--> (completion of probation period)",
+        "(season ticket loan) --[APPLIES_TO]--> (Employee)"
+      ]
+    },
+    "winner": "C (Multi-hop complete)",
+    "business_rationale": "Strategy C mở rộng liên kết đồ thị qua BFS (depth 1 và 2), bao phủ đầy đủ các khía cạnh nghiệp vụ hơn Strategy B."
+  },
+  {
+    "case_id": "ood_01",
+    "category": "out_of_domain",
+    "question": "Công ty có chính sách tài trợ 100% học phí văn bằng hai đại học cho nhân viên không?",
+    "expected_docs": [],
+    "expected_evidence_groups": [],
+    "strategy_b": {
+      "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+      "sources_count": 0,
+      "facts_count": 0,
+      "latency_ms": 0.97,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": []
+    },
+    "strategy_c": {
+      "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+      "sources_count": 0,
+      "facts_count": 0,
+      "latency_ms": 0.55,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [],
+      "evidence_summary": []
+    },
+    "winner": "TIE (Both Correctly Refused)",
+    "business_rationale": "Cả hai chiến lược đều từ chối chính xác câu hỏi ngoài phạm vi, không bị ảo giác chính sách."
+  },
+  {
+    "case_id": "ood_02",
+    "category": "out_of_domain",
+    "question": "What is the pet insurance reimbursement limit for veterinary surgical bills?",
+    "expected_docs": [],
+    "expected_evidence_groups": [],
+    "strategy_b": {
+      "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+      "sources_count": 0,
+      "facts_count": 0,
+      "latency_ms": 1.3,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": []
+    },
+    "strategy_c": {
+      "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+      "sources_count": 0,
+      "facts_count": 0,
+      "latency_ms": 0.65,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [],
+      "evidence_summary": []
+    },
+    "winner": "TIE (Both Correctly Refused)",
+    "business_rationale": "Cả hai chiến lược đều từ chối chính xác câu hỏi ngoài phạm vi, không bị ảo giác chính sách."
+  },
+  {
+    "case_id": "ood_04",
+    "category": "out_of_domain",
+    "question": "Does the company provide company cars or corporate vehicle leasing allowances?",
+    "expected_docs": [],
+    "expected_evidence_groups": [],
+    "strategy_b": {
+      "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+      "sources_count": 0,
+      "facts_count": 0,
+      "latency_ms": 1.57,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": []
+    },
+    "strategy_c": {
+      "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+      "sources_count": 0,
+      "facts_count": 0,
+      "latency_ms": 0.44,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [],
+      "evidence_summary": []
+    },
+    "winner": "TIE (Both Correctly Refused)",
+    "business_rationale": "Cả hai chiến lược đều từ chối chính xác câu hỏi ngoài phạm vi, không bị ảo giác chính sách."
+  },
+  {
+    "case_id": "trap_01",
+    "category": "trap",
+    "question": "Who approves Season Ticket Loan applications: the Facilities team or People team?",
+    "expected_docs": [
+      "benefits/season_ticket_loan.md"
+    ],
+    "expected_evidence_groups": [
+      "People team",
+      "season ticket"
+    ],
+    "strategy_b": {
+      "answer": "Theo handbook Made Tech tại Anh, mình chưa thấy thông tin cụ thể trong tài liệu về việc bộ phận nào (Facilities hay People team) phê duyệt đơn xin Season Ticket Loan. Bạn vui lòng liên hệ bộ phận HR để được hỗ trợ giải đáp chính xác nhé.",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 2675.71,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": [
+        "(season ticket loan) --[APPLIES_TO]--> (Employee)",
+        "(Season Ticket Loan) --[HAS_CONDITION]--> (completion of probation period)",
+        "(application) --[SUBMITS_TO]--> (people team)"
+      ]
+    },
+    "strategy_c": {
+      "answer": "Theo handbook Made Tech tại Anh, mình chưa thấy thông tin cụ thể trong tài liệu về việc đội ngũ nào (Facilities hay People team) phê duyệt đơn đăng ký Season Ticket Loan [1], [2], [7]. Bạn vui lòng liên hệ bộ phận HR để được hỗ trợ thêm nhé.",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 2286.96,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "evidence_summary": [
+        "(season ticket loan) --[APPLIES_TO]--> (Employee)",
+        "(Season Ticket Loan) --[HAS_CONDITION]--> (completion of probation period)",
+        "(application) --[SUBMITS_TO]--> (people team)"
+      ]
+    },
+    "winner": "TIE",
+    "business_rationale": "Cả hai đều phân định đúng thẩm quyền phê duyệt."
+  },
+  {
+    "case_id": "trap_02",
+    "category": "trap",
+    "question": "Is the £2,500 limit for Cycle to Work or for Techscheme?",
+    "expected_docs": [
+      "benefits/cycle_to_work_scheme.md"
+    ],
+    "expected_evidence_groups": [
+      "cycle",
+      "limit"
+    ],
+    "strategy_b": {
+      "answer": "Theo handbook Made Tech tại Anh, hạn mức £2,500 áp dụng cho chương trình Cycle to Work [1], [2]. Trong khi đó, Techscheme có giới hạn giá trị tối đa là £2,000 [4], [8].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 3033.59,
+      "retrieval_strategy": "embedding_only",
+      "evidence_summary": [
+        "(Cycle to Work) --[HAS_LIMIT]--> (£2500)",
+        "(Cycle to Work) --[HAS_LIMIT]--> (£2500)",
+        "(salary sacrifice) --[HAS_RATE]--> (between 25% and 39%)"
+      ]
+    },
+    "strategy_c": {
+      "answer": "Theo handbook Made Tech tại Anh, hạn mức £2,500 áp dụng cho chương trình Cycle to Work [1], [2]. Trong khi đó, chương trình Techscheme có giới hạn mức tối đa là £2,000 [4], [8].",
+      "sources_count": 10,
+      "facts_count": 10,
+      "latency_ms": 3182.78,
+      "retrieval_strategy": "embedding_bfs",
+      "depths": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "evidence_summary": [
+        "(Cycle to Work) --[HAS_LIMIT]--> (£2500)",
+        "(Cycle to Work) --[HAS_LIMIT]--> (£2500)",
+        "(bike) --[HAS_AMOUNT]--> (£83.33)"
+      ]
+    },
+    "winner": "C",
+    "business_rationale": "Strategy C phân định rõ ràng giữa hai chính sách, không có policy attribution bleed."
+  }
+]

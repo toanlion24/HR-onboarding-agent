@@ -1,0 +1,954 @@
+{
+  "answer": "Theo handbook Made Tech tại Anh, sau khi bạn ký hợp đồng, công ty sẽ liên hệ để hướng dẫn những việc cần chuẩn bị cho công việc và gửi laptop đến địa chỉ bạn chọn, đồng thời kiểm tra thiết lập làm việc tại nhà [11]. Công ty cũng sẽ tiến hành thủ tục kiểm tra an ninh nhân sự cơ bản (BPSS) để làm việc trong khu vực công [11]. Ngoài ra, tài liệu chưa đề cập thêm các chuẩn bị khác từ phía nhân viên [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]. Nếu bạn cần thêm thông tin chi tiết, vui lòng liên hệ bộ phận HR nhé.",
+  "sources": [
+    {
+      "source": "guides/onboarding.md",
+      "title": "(onboarding) --[PROVIDES]--> (accounts)",
+      "file_type": "graph",
+      "citation": "section On your first day",
+      "chunk_index": 3,
+      "language": "en",
+      "country": "GB",
+      "policy_type": "historical_company_handbook",
+      "legal_review_status": "not_legally_verified",
+      "rule_basis": "",
+      "organization": "Made Tech",
+      "evidence_kind": "semantic",
+      "review_status": "type_checked",
+      "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+      "chunk_id": "3d125b9ac9d819c9b243896ed959b8c5b6ae8542cd0180e69ea5a3f98907e457",
+      "department": "HR",
+      "version": "1.0",
+      "status": "approved",
+      "score": 6.0802,
+      "entities": {
+        "source": {
+          "id": "b5e84de2ee15003cb82bc7f0954e37b9ff865b68a9aa567aecf38203af4811e4",
+          "name": "onboarding",
+          "metadata": {
+            "normalized_name": "onboarding",
+            "schema_version": 1,
+            "tags": []
+          }
+        },
+        "target": {
+          "id": "4925a7085f0a9dbb150b6ea6f63cf23504e82de1946a3de42515f647a7eb64d7",
+          "name": "accounts",
+          "metadata": {
+            "normalized_name": "accounts",
+            "schema_version": 1,
+            "tags": []
+          }
+        }
+      },
+      "evidence": "We will have set up your accounts and new Made Tech email address ahead of time.",
+      "chunk_context": "## On your first day\n\nWe currently run our onboarding remotely which means we can cover all our regions, as well as keeping people safe and well.\n\nWe will have set up your accounts and new Made Tech email address ahead of time.\nYou can use these to join your onboarding morning call. \nYou’ll spend the morning with one of our Community Managers, who will introduce you to the wider team, and talk you through everything you need to know to be successful at Made Tech.\n\nYour onboarding will cover:\n- all the accounts we use at Made Tech (Slack, G Suite, HiBob, etc.)\n- a run through of how to use our tools (timesheets, booking holiday, etc.)\n- an overview of how we do things at Made Tech\n\nThis usually takes up the whole morning, and you’ll be handed over to your team for role specific onboarding, or an introduction to an internal team.",
+      "qualifiers": {}
+    },
+    {
+      "source": "guides/onboarding.md",
+      "title": "(onboarding morning call) --[REQUIRES]--> (accounts)",
+      "file_type": "graph",
+      "citation": "section On your first day",
+      "chunk_index": 3,
+      "language": "en",
+      "country": "GB",
+      "policy_type": "historical_company_handbook",
+      "legal_review_status": "not_legally_verified",
+      "rule_basis": "",
+      "organization": "Made Tech",
+      "evidence_kind": "semantic",
+      "review_status": "type_checked",
+      "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+      "chunk_id": "3d125b9ac9d819c9b243896ed959b8c5b6ae8542cd0180e69ea5a3f98907e457",
+      "department": "HR",
+      "version": "1.0",
+      "status": "approved",
+      "score": 6.0802,
+      "entities": {
+        "source": {
+          "id": "7bc28d750470ab9463b7e370856e133529204a068a7ccd5ba592983364dc1723",
+          "name": "onboarding morning call",
+          "metadata": {
+            "normalized_name": "onboarding morning call",
+            "schema_version": 1,
+            "tags": []
+          }
+        },
+        "target": {
+          "id": "4925a7085f0a9dbb150b6ea6f63cf23504e82de1946a3de42515f647a7eb64d7",
+          "name": "accounts",
+          "metadata": {
+            "normalized_name": "accounts",
+            "schema_version": 1,
+            "tags": []
+          }
+        }
+      },
+      "evidence": "You can use these to join your onboarding morning call.",
+      "chunk_context": "## On your first day\n\nWe currently run our onboarding remotely which means we can cover all our regions, as well as keeping people safe and well.\n\nWe will have set up your accounts and new Made Tech email address ahead of time.\nYou can use these to join your onboarding morning call. \nYou’ll spend the morning with one of our Community Managers, who will introduce you to the wider team, and talk you through everything you need to know to be successful at Made Tech.\n\nYour onboarding will cover:\n- all the accounts we use at Made Tech (Slack, G Suite, HiBob, etc.)\n- a run through of how to use our tools (timesheets, booking holiday, etc.)\n- an overview of how we do things at Made Tech\n\nThis usually takes up the whole morning, and you’ll be handed over to your team for role specific onboarding, or an introduction to an internal team.",
+      "qualifiers": {}
+    },
+    {
+      "source": "guides/onboarding.md",
+      "title": "(onboarding) --[MANAGED_BY]--> (Community Managers)",
+      "file_type": "graph",
+      "citation": "section On your first day",
+      "chunk_index": 3,
+      "language": "en",
+      "country": "GB",
+      "policy_type": "historical_company_handbook",
+      "legal_review_status": "not_legally_verified",
+      "rule_basis": "",
+      "organization": "Made Tech",
+      "evidence_kind": "semantic",
+      "review_status": "type_checked",
+      "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+      "chunk_id": "3d125b9ac9d819c9b243896ed959b8c5b6ae8542cd0180e69ea5a3f98907e457",
+      "department": "HR",
+      "version": "1.0",
+      "status": "approved",
+      "score": 6.0802,
+      "entities": {
+        "source": {
+          "id": "b5e84de2ee15003cb82bc7f0954e37b9ff865b68a9aa567aecf38203af4811e4",
+          "name": "onboarding",
+          "metadata": {
+            "normalized_name": "onboarding",
+            "schema_version": 1,
+            "tags": []
+          }
+        },
+        "target": {
+          "id": "257191950ff3fd37266be3b1b1aa46a41c1a332d7bba3f535c74aaa0d6346597",
+          "name": "Community Managers",
+          "metadata": {
+            "normalized_name": "community managers",
+            "schema_version": 1,
+            "tags": []
+          }
+        }
+      },
+      "evidence": "You’ll spend the morning with one of our Community Managers, who will introduce you to the wider team, and talk you through everything you need to know to be successful at Made Tech.",
+      "chunk_context": "## On your first day\n\nWe currently run our onboarding remotely which means we can cover all our regions, as well as keeping people safe and well.\n\nWe will have set up your accounts and new Made Tech email address ahead of time.\nYou can use these to join your onboarding morning call. \nYou’ll spend the morning with one of our Community Managers, who will introduce you to the wider team, and talk you through everything you need to know to be successful at Made Tech.\n\nYour onboarding will cover:\n- all the accounts we use at Made Tech (Slack, G Suite, HiBob, etc.)\n- a run through of how to use our tools (timesheets, booking holiday, etc.)\n- an overview of how we do things at Made Tech\n\nThis usually takes up the whole morning, and you’ll be handed over to your team for role specific onboarding, or an introduction to an internal team.",
+      "qualifiers": {}
+    },
+    {
+      "source": "guides/onboarding.md",
+      "title": "(group onboarding week) --[INCLUDES]--> (overview sessions)",
+      "file_type": "graph",
+      "citation": "section Group onboarding",
+      "chunk_index": 4,
+      "language": "en",
+      "country": "GB",
+      "policy_type": "historical_company_handbook",
+      "legal_review_status": "not_legally_verified",
+      "rule_basis": "",
+      "organization": "Made Tech",
+      "evidence_kind": "semantic",
+      "review_status": "type_checked",
+      "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+      "chunk_id": "24818a94ee85cc59cecb12027af32b1ea62398a7c9bfa4209ab245ab1e2e651d",
+      "department": "HR",
+      "version": "1.0",
+      "status": "approved",
+      "score": 6.0802,
+      "entities": {
+        "source": {
+          "id": "8c44c64d68461bc9cd99cd79a0c23f80dd973820ae67639aff18ebe38d5c1883",
+          "name": "group onboarding week",
+          "metadata": {
+            "normalized_name": "group onboarding week",
+            "schema_version": 1,
+            "tags": []
+          }
+        },
+        "target": {
+          "id": "bbe250d8946c52e249b3e8e446326ecf187fcb8ea85ca396a0e853dc15fbdd9d",
+          "name": "overview sessions",
+          "metadata": {
+            "normalized_name": "overview sessions",
+            "schema_version": 1,
+            "tags": []
+          }
+        }
+      },
+      "evidence": "In the first week of every month, we run a group onboarding week. This includes overview sessions of all the important things you need to know - plus a chance to meet some of the wider team.",
+      "chunk_context": "## Group onboarding\n\nIn the first week of every month, we run a group onboarding week. This includes overview sessions of all the important things you need to know - plus a chance to meet some of the wider team.\nDuring this week we cover some overviews on:\n\n- People Team \n- Feedback Workshop\n- Commercial \n- Public Sector \n- Marketing \n- Methodology Activity \n- Feedback Role Play Session\n- Finance\n- Operations\n- Propositions and Capabilities\n- Compliance\n- Scheduling\n- User-Centred Design\n- Agile Methodology\n\nIf you join during group onboarding week, we’ll likely start a little earlier than usual to get you set up with accounts before you join the rest of the team.",
+      "qualifiers": {}
+    },
+    {
+      "source": "guides/onboarding.md",
+      "title": "(group onboarding week) --[INCLUDES]--> (People Team)",
+      "file_type": "graph",
+      "citation": "section Group onboarding",
+      "chunk_index": 4,
+      "language": "en",
+      "country": "GB",
+      "policy_type": "historical_company_handbook",
+      "legal_review_status": "not_legally_verified",
+      "rule_basis": "",
+      "organization": "Made Tech",
+      "evidence_kind": "semantic",
+      "review_status": "type_checked",
+      "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+      "chunk_id": "24818a94ee85cc59cecb12027af32b1ea62398a7c9bfa4209ab245ab1e2e651d",
+      "department": "HR",
+      "version": "1.0",
+      "status": "approved",
+      "score": 6.0802,
+      "entities": {
+        "source": {
+          "id": "8c44c64d68461bc9cd99cd79a0c23f80dd973820ae67639aff18ebe38d5c1883",
+          "name": "group onboarding week",
+          "metadata": {
+            "normalized_name": "group onboarding week",
+            "schema_version": 1,
+            "tags": []
+          }
+        },
+        "target": {
+          "id": "7f903f5a5949eaa4b82471f672b982153db822230fab1a2bca45dcc02617755c",
+          "name": "People Team",
+          "metadata": {
+            "display_name_vi": "Bộ phận nhân sự",
+            "normalized_name": "people team",
+            "schema_version": 1,
+            "tags": [
+              "people"
+            ]
+          }
+        }
+      },
+      "evidence": "- People Team",
+      "chunk_context": "## Group onboarding\n\nIn the first week of every month, we run a group onboarding week. This includes overview sessions of all the important things you need to know - plus a chance to meet some of the wider team.\nDuring this week we cover some overviews on:\n\n- People Team \n- Feedback Workshop\n- Commercial \n- Public Sector \n- Marketing \n- Methodology Activity \n- Feedback Role Play Session\n- Finance\n- Operations\n- Propositions and Capabilities\n- Compliance\n- Scheduling\n- User-Centred Design\n- Agile Methodology\n\nIf you join during group onboarding week, we’ll likely start a little earlier than usual to get you set up with accounts before you join the rest of the team.",
+      "qualifiers": {}
+    },
+    {
+      "source": "guides/onboarding.md",
+      "title": "(group onboarding week) --[INCLUDES]--> (Feedback Workshop)",
+      "file_type": "graph",
+      "citation": "section Group onboarding",
+      "chunk_index": 4,
+      "language": "en",
+      "country": "GB",
+      "policy_type": "historical_company_handbook",
+      "legal_review_status": "not_legally_verified",
+      "rule_basis": "",
+      "organization": "Made Tech",
+      "evidence_kind": "semantic",
+      "review_status": "type_checked",
+      "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+      "chunk_id": "24818a94ee85cc59cecb12027af32b1ea62398a7c9bfa4209ab245ab1e2e651d",
+      "department": "HR",
+      "version": "1.0",
+      "status": "approved",
+      "score": 6.0802,
+      "entities": {
+        "source": {
+          "id": "8c44c64d68461bc9cd99cd79a0c23f80dd973820ae67639aff18ebe38d5c1883",
+          "name": "group onboarding week",
+          "metadata": {
+            "normalized_name": "group onboarding week",
+            "schema_version": 1,
+            "tags": []
+          }
+        },
+        "target": {
+          "id": "ca0298fa0b91a1684a4463a2a9ff95d4fa0edaf38ed31e902151e0207a7fb0e7",
+          "name": "Feedback Workshop",
+          "metadata": {
+            "normalized_name": "feedback workshop",
+            "schema_version": 1,
+            "tags": []
+          }
+        }
+      },
+      "evidence": "- Feedback Workshop",
+      "chunk_context": "## Group onboarding\n\nIn the first week of every month, we run a group onboarding week. This includes overview sessions of all the important things you need to know - plus a chance to meet some of the wider team.\nDuring this week we cover some overviews on:\n\n- People Team \n- Feedback Workshop\n- Commercial \n- Public Sector \n- Marketing \n- Methodology Activity \n- Feedback Role Play Session\n- Finance\n- Operations\n- Propositions and Capabilities\n- Compliance\n- Scheduling\n- User-Centred Design\n- Agile Methodology\n\nIf you join during group onboarding week, we’ll likely start a little earlier than usual to get you set up with accounts before you join the rest of the team.",
+      "qualifiers": {}
+    },
+    {
+      "source": "guides/onboarding.md",
+      "title": "(group onboarding week) --[INCLUDES]--> (Commercial)",
+      "file_type": "graph",
+      "citation": "section Group onboarding",
+      "chunk_index": 4,
+      "language": "en",
+      "country": "GB",
+      "policy_type": "historical_company_handbook",
+      "legal_review_status": "not_legally_verified",
+      "rule_basis": "",
+      "organization": "Made Tech",
+      "evidence_kind": "semantic",
+      "review_status": "type_checked",
+      "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+      "chunk_id": "24818a94ee85cc59cecb12027af32b1ea62398a7c9bfa4209ab245ab1e2e651d",
+      "department": "HR",
+      "version": "1.0",
+      "status": "approved",
+      "score": 6.0802,
+      "entities": {
+        "source": {
+          "id": "8c44c64d68461bc9cd99cd79a0c23f80dd973820ae67639aff18ebe38d5c1883",
+          "name": "group onboarding week",
+          "metadata": {
+            "normalized_name": "group onboarding week",
+            "schema_version": 1,
+            "tags": []
+          }
+        },
+        "target": {
+          "id": "31c316e15d410f6f20726b578de1c938d990546e4e94fcbc249d7c7c84a2de21",
+          "name": "Commercial",
+          "metadata": {
+            "normalized_name": "commercial",
+            "schema_version": 1,
+            "tags": []
+          }
+        }
+      },
+      "evidence": "- Commercial",
+      "chunk_context": "## Group onboarding\n\nIn the first week of every month, we run a group onboarding week. This includes overview sessions of all the important things you need to know - plus a chance to meet some of the wider team.\nDuring this week we cover some overviews on:\n\n- People Team \n- Feedback Workshop\n- Commercial \n- Public Sector \n- Marketing \n- Methodology Activity \n- Feedback Role Play Session\n- Finance\n- Operations\n- Propositions and Capabilities\n- Compliance\n- Scheduling\n- User-Centred Design\n- Agile Methodology\n\nIf you join during group onboarding week, we’ll likely start a little earlier than usual to get you set up with accounts before you join the rest of the team.",
+      "qualifiers": {}
+    },
+    {
+      "source": "company/welcome_pack.md",
+      "title": "(on-boarding process) --[INCLUDES]--> (Peer buddy)",
+      "file_type": "graph",
+      "citation": "section Welcome Pack",
+      "chunk_index": 1,
+      "language": "en",
+      "country": "GB",
+      "policy_type": "historical_company_handbook",
+      "legal_review_status": "not_legally_verified",
+      "rule_basis": "",
+      "organization": "Made Tech",
+      "evidence_kind": "semantic",
+      "review_status": "type_checked",
+      "document_id": "eb46d550617e8e8dd397af7efb4d61a4b906d8f45e6e46cf88277dbf1289b019",
+      "chunk_id": "e0ea1b2e8a38f3daf1345e0aa6efad71b16a350d28de24646f000077f3e92797",
+      "department": "HR",
+      "version": "1.0",
+      "status": "approved",
+      "score": 5.3902,
+      "entities": {
+        "source": {
+          "id": "69868be8d76e26b1cdadb24365fcad677f64e12af18bdf0ae16e5bc21ed960b7",
+          "name": "on-boarding process",
+          "metadata": {
+            "normalized_name": "on-boarding process",
+            "schema_version": 1,
+            "tags": []
+          }
+        },
+        "target": {
+          "id": "c5b2b6a5694b70770662cc1581374b3fd4a9be3b611ac13ede34458d445c0e47",
+          "name": "Peer buddy",
+          "metadata": {
+            "normalized_name": "peer buddy",
+            "schema_version": 1,
+            "tags": []
+          }
+        }
+      },
+      "evidence": "As part of our on-boarding process, we'll introduce you to a company buddy who will be available whenever you need them.",
+      "chunk_context": "# Welcome Pack\n\nIf it's your first day today, we'd just like you to know how happy we are to have you with us :)\n\nTo give you an idea of what to expect from your on-boarding, we have written this short guide. It covers the things that we think are important for new starters and we hope it provides a basis for your successful on-boarding.\n\nOver the next few days and weeks we'll introduce:\n\n1. **Company mission, [values](about.md#our-values), business services and EOSs** - We'll talk about our mission and why the business exists. We'll tell you why we think it's important to improve software delivery in every organisation and how you can help us to achieve our mission.\n2. **Peer buddy** — As part of our on-boarding process, we'll introduce you to a company buddy who will be available whenever you need them. If anything crops up (from simple questions to emergencies), feel free to let your buddy know and they will do all they can to help.",
+      "qualifiers": {}
+    },
+    {
+      "source": "company/welcome_pack.md",
+      "title": "(Peer buddy) --[PROVIDES]--> (help)",
+      "file_type": "graph",
+      "citation": "section Welcome Pack",
+      "chunk_index": 1,
+      "language": "en",
+      "country": "GB",
+      "policy_type": "historical_company_handbook",
+      "legal_review_status": "not_legally_verified",
+      "rule_basis": "",
+      "organization": "Made Tech",
+      "evidence_kind": "semantic",
+      "review_status": "type_checked",
+      "document_id": "eb46d550617e8e8dd397af7efb4d61a4b906d8f45e6e46cf88277dbf1289b019",
+      "chunk_id": "e0ea1b2e8a38f3daf1345e0aa6efad71b16a350d28de24646f000077f3e92797",
+      "department": "HR",
+      "version": "1.0",
+      "status": "approved",
+      "score": 5.3902,
+      "entities": {
+        "source": {
+          "id": "c5b2b6a5694b70770662cc1581374b3fd4a9be3b611ac13ede34458d445c0e47",
+          "name": "Peer buddy",
+          "metadata": {
+            "normalized_name": "peer buddy",
+            "schema_version": 1,
+            "tags": []
+          }
+        },
+        "target": {
+          "id": "7e33433140a9eed78ba33f96349bdaf4acc5202a59f8c71dd7dc74f07baa3c00",
+          "name": "help",
+          "metadata": {
+            "normalized_name": "help",
+            "schema_version": 1,
+            "tags": []
+          }
+        }
+      },
+      "evidence": "If anything crops up (from simple questions to emergencies), feel free to let your buddy know and they will do all they can to help.",
+      "chunk_context": "# Welcome Pack\n\nIf it's your first day today, we'd just like you to know how happy we are to have you with us :)\n\nTo give you an idea of what to expect from your on-boarding, we have written this short guide. It covers the things that we think are important for new starters and we hope it provides a basis for your successful on-boarding.\n\nOver the next few days and weeks we'll introduce:\n\n1. **Company mission, [values](about.md#our-values), business services and EOSs** - We'll talk about our mission and why the business exists. We'll tell you why we think it's important to improve software delivery in every organisation and how you can help us to achieve our mission.\n2. **Peer buddy** — As part of our on-boarding process, we'll introduce you to a company buddy who will be available whenever you need them. If anything crops up (from simple questions to emergencies), feel free to let your buddy know and they will do all they can to help.",
+      "qualifiers": {}
+    },
+    {
+      "source": "company/welcome_pack.md",
+      "title": "(Marketplace) --[INCLUDES]--> (showcases)",
+      "file_type": "graph",
+      "citation": "section Welcome Pack",
+      "chunk_index": 2,
+      "language": "en",
+      "country": "GB",
+      "policy_type": "historical_company_handbook",
+      "legal_review_status": "not_legally_verified",
+      "rule_basis": "",
+      "organization": "Made Tech",
+      "evidence_kind": "semantic",
+      "review_status": "type_checked",
+      "document_id": "eb46d550617e8e8dd397af7efb4d61a4b906d8f45e6e46cf88277dbf1289b019",
+      "chunk_id": "14ec11758c5f6e2bda1848de71ea1b4b80af4b6cbbcac31ec0651eca4818fba1",
+      "department": "HR",
+      "version": "1.0",
+      "status": "approved",
+      "score": 5.3902,
+      "entities": {
+        "source": {
+          "id": "8a372a2ef1dfee61ea9def7e54d298a85697c6a36e3c1b06fb44210c55dd663f",
+          "name": "Marketplace",
+          "metadata": {}
+        },
+        "target": {
+          "id": "c114020697ae28f8862c6482cfd2d83e3f5d82588a44003e562ab9f0ad929ee3",
+          "name": "showcases",
+          "metadata": {}
+        }
+      },
+      "evidence": "Every Friday, we run showcases.",
+      "chunk_context": "ble whenever you need them. If anything crops up (from simple questions to emergencies), feel free to let your buddy know and they will do all they can to help.\n\nIt goes without saying that the rest of the team are here too, so there should be plenty of places to turn if you need anything.\n3. [**Role expectations**](../roles/README.md) — All our team members have role expectations and we'll work with you to introduce these to you over the coming weeks.\n4. **Career development 121s** — As part of your on-boarding process and ongoing career development, you'll have a monthly 121 with your Line Manager or one of the company directors. These sessions are an opportunity for us to review your progress, look at areas where we can provide support.\n5. **Marketplace** — Every Friday, we run showcases. Please contribute to these and once you're feeling confident enough, look to facilitate one of them.\n6. **Salary, Pensions & Expenses** — We'll take you through how our finances work, where to go to if you have any questions around salary, pensions, benefits or if you need to submit an expense claim.",
+      "qualifiers": {}
+    },
+    {
+      "source": "guides/onboarding.md",
+      "title": "(laptop) --[PROVIDES]--> (we)",
+      "file_type": "graph",
+      "citation": "section Before your first day",
+      "chunk_index": 2,
+      "language": "en",
+      "country": "GB",
+      "policy_type": "historical_company_handbook",
+      "legal_review_status": "not_legally_verified",
+      "rule_basis": "",
+      "organization": "Made Tech",
+      "evidence_kind": "semantic",
+      "review_status": "type_checked",
+      "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+      "chunk_id": "cbd643eb57042bc5e0de3147a1ec9a191e86d28f7f2e7a2e249da2278b49b8e9",
+      "department": "HR",
+      "version": "1.0",
+      "status": "approved",
+      "score": 6.0802,
+      "entities": {
+        "source": {
+          "id": "a22f206b8c0c3339e18c6f0950be0caabccdfc7ff5f5c4d77e7a033216e42d14",
+          "name": "laptop",
+          "metadata": {}
+        },
+        "target": {
+          "id": "4e289c8dcfb3abf16b5c24954de2666cee354f16a2ba5a9e799d3a59d8c035d5",
+          "name": "we",
+          "metadata": {}
+        }
+      },
+      "evidence": "Once you’ve signed your contract, we’ll contact you about what you need to get ready for work. We’ll send you a laptop to your chosen address, and check that you’re all set up for working from home.",
+      "chunk_context": "## Before your first day\n\nOnce you’ve signed your contract, we’ll contact you about what you need to get ready for work. We’ll send you a laptop to your chosen address, and check that you’re all set up for working from home. \nWe’ll start getting you approved to work in the public sector. This is called a Baseline Personnel Security Check (BPSS). We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.\n\nIt’s normal to have questions or worries - it’s okay to ask us to explain anything!",
+      "qualifiers": {}
+    }
+  ],
+  "retrieval": {
+    "strategy": "graph",
+    "best_score": 6.0802,
+    "used_context": true,
+    "graph_facts": [
+      {
+        "source_node": "onboarding",
+        "relation": "PROVIDES",
+        "target_node": "accounts",
+        "source_doc": "guides/onboarding.md",
+        "fact": "(onboarding) --[PROVIDES]--> (accounts)",
+        "department": "HR",
+        "version": "1.0",
+        "status": "approved",
+        "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+        "chunk_id": "3d125b9ac9d819c9b243896ed959b8c5b6ae8542cd0180e69ea5a3f98907e457",
+        "chunk_index": 3,
+        "citation": "section On your first day",
+        "evidence": "We will have set up your accounts and new Made Tech email address ahead of time.",
+        "qualifiers": {},
+        "score": 6.0802431382180195,
+        "source_entity_id": "b5e84de2ee15003cb82bc7f0954e37b9ff865b68a9aa567aecf38203af4811e4",
+        "target_entity_id": "4925a7085f0a9dbb150b6ea6f63cf23504e82de1946a3de42515f647a7eb64d7",
+        "source_metadata": {
+          "normalized_name": "onboarding",
+          "schema_version": 1,
+          "tags": []
+        },
+        "target_metadata": {
+          "normalized_name": "accounts",
+          "schema_version": 1,
+          "tags": []
+        },
+        "retrieval_path": "neo4j_document_evidence",
+        "language": "en",
+        "country": "GB",
+        "policy_type": "historical_company_handbook",
+        "legal_review_status": "not_legally_verified",
+        "rule_basis": "",
+        "organization": "Made Tech",
+        "chunk_context": "## On your first day\n\nWe currently run our onboarding remotely which means we can cover all our regions, as well as keeping people safe and well.\n\nWe will have set up your accounts and new Made Tech email address ahead of time.\nYou can use these to join your onboarding morning call. \nYou’ll spend the morning with one of our Community Managers, who will introduce you to the wider team, and talk you through everything you need to know to be successful at Made Tech.\n\nYour onboarding will cover:\n- all the accounts we use at Made Tech (Slack, G Suite, HiBob, etc.)\n- a run through of how to use our tools (timesheets, booking holiday, etc.)\n- an overview of how we do things at Made Tech\n\nThis usually takes up the whole morning, and you’ll be handed over to your team for role specific onboarding, or an introduction to an internal team.",
+        "evidence_kind": "semantic",
+        "review_status": "type_checked"
+      },
+      {
+        "source_node": "onboarding morning call",
+        "relation": "REQUIRES",
+        "target_node": "accounts",
+        "source_doc": "guides/onboarding.md",
+        "fact": "(onboarding morning call) --[REQUIRES]--> (accounts)",
+        "department": "HR",
+        "version": "1.0",
+        "status": "approved",
+        "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+        "chunk_id": "3d125b9ac9d819c9b243896ed959b8c5b6ae8542cd0180e69ea5a3f98907e457",
+        "chunk_index": 3,
+        "citation": "section On your first day",
+        "evidence": "You can use these to join your onboarding morning call.",
+        "qualifiers": {},
+        "score": 6.0802431382180195,
+        "source_entity_id": "7bc28d750470ab9463b7e370856e133529204a068a7ccd5ba592983364dc1723",
+        "target_entity_id": "4925a7085f0a9dbb150b6ea6f63cf23504e82de1946a3de42515f647a7eb64d7",
+        "source_metadata": {
+          "normalized_name": "onboarding morning call",
+          "schema_version": 1,
+          "tags": []
+        },
+        "target_metadata": {
+          "normalized_name": "accounts",
+          "schema_version": 1,
+          "tags": []
+        },
+        "retrieval_path": "neo4j_document_evidence",
+        "language": "en",
+        "country": "GB",
+        "policy_type": "historical_company_handbook",
+        "legal_review_status": "not_legally_verified",
+        "rule_basis": "",
+        "organization": "Made Tech",
+        "chunk_context": "## On your first day\n\nWe currently run our onboarding remotely which means we can cover all our regions, as well as keeping people safe and well.\n\nWe will have set up your accounts and new Made Tech email address ahead of time.\nYou can use these to join your onboarding morning call. \nYou’ll spend the morning with one of our Community Managers, who will introduce you to the wider team, and talk you through everything you need to know to be successful at Made Tech.\n\nYour onboarding will cover:\n- all the accounts we use at Made Tech (Slack, G Suite, HiBob, etc.)\n- a run through of how to use our tools (timesheets, booking holiday, etc.)\n- an overview of how we do things at Made Tech\n\nThis usually takes up the whole morning, and you’ll be handed over to your team for role specific onboarding, or an introduction to an internal team.",
+        "evidence_kind": "semantic",
+        "review_status": "type_checked"
+      },
+      {
+        "source_node": "onboarding",
+        "relation": "MANAGED_BY",
+        "target_node": "Community Managers",
+        "source_doc": "guides/onboarding.md",
+        "fact": "(onboarding) --[MANAGED_BY]--> (Community Managers)",
+        "department": "HR",
+        "version": "1.0",
+        "status": "approved",
+        "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+        "chunk_id": "3d125b9ac9d819c9b243896ed959b8c5b6ae8542cd0180e69ea5a3f98907e457",
+        "chunk_index": 3,
+        "citation": "section On your first day",
+        "evidence": "You’ll spend the morning with one of our Community Managers, who will introduce you to the wider team, and talk you through everything you need to know to be successful at Made Tech.",
+        "qualifiers": {},
+        "score": 6.0802431382180195,
+        "source_entity_id": "b5e84de2ee15003cb82bc7f0954e37b9ff865b68a9aa567aecf38203af4811e4",
+        "target_entity_id": "257191950ff3fd37266be3b1b1aa46a41c1a332d7bba3f535c74aaa0d6346597",
+        "source_metadata": {
+          "normalized_name": "onboarding",
+          "schema_version": 1,
+          "tags": []
+        },
+        "target_metadata": {
+          "normalized_name": "community managers",
+          "schema_version": 1,
+          "tags": []
+        },
+        "retrieval_path": "neo4j_document_evidence",
+        "language": "en",
+        "country": "GB",
+        "policy_type": "historical_company_handbook",
+        "legal_review_status": "not_legally_verified",
+        "rule_basis": "",
+        "organization": "Made Tech",
+        "chunk_context": "## On your first day\n\nWe currently run our onboarding remotely which means we can cover all our regions, as well as keeping people safe and well.\n\nWe will have set up your accounts and new Made Tech email address ahead of time.\nYou can use these to join your onboarding morning call. \nYou’ll spend the morning with one of our Community Managers, who will introduce you to the wider team, and talk you through everything you need to know to be successful at Made Tech.\n\nYour onboarding will cover:\n- all the accounts we use at Made Tech (Slack, G Suite, HiBob, etc.)\n- a run through of how to use our tools (timesheets, booking holiday, etc.)\n- an overview of how we do things at Made Tech\n\nThis usually takes up the whole morning, and you’ll be handed over to your team for role specific onboarding, or an introduction to an internal team.",
+        "evidence_kind": "semantic",
+        "review_status": "type_checked"
+      },
+      {
+        "source_node": "group onboarding week",
+        "relation": "INCLUDES",
+        "target_node": "overview sessions",
+        "source_doc": "guides/onboarding.md",
+        "fact": "(group onboarding week) --[INCLUDES]--> (overview sessions)",
+        "department": "HR",
+        "version": "1.0",
+        "status": "approved",
+        "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+        "chunk_id": "24818a94ee85cc59cecb12027af32b1ea62398a7c9bfa4209ab245ab1e2e651d",
+        "chunk_index": 4,
+        "citation": "section Group onboarding",
+        "evidence": "In the first week of every month, we run a group onboarding week. This includes overview sessions of all the important things you need to know - plus a chance to meet some of the wider team.",
+        "qualifiers": {},
+        "score": 6.0802431382180195,
+        "source_entity_id": "8c44c64d68461bc9cd99cd79a0c23f80dd973820ae67639aff18ebe38d5c1883",
+        "target_entity_id": "bbe250d8946c52e249b3e8e446326ecf187fcb8ea85ca396a0e853dc15fbdd9d",
+        "source_metadata": {
+          "normalized_name": "group onboarding week",
+          "schema_version": 1,
+          "tags": []
+        },
+        "target_metadata": {
+          "normalized_name": "overview sessions",
+          "schema_version": 1,
+          "tags": []
+        },
+        "retrieval_path": "neo4j_document_evidence",
+        "language": "en",
+        "country": "GB",
+        "policy_type": "historical_company_handbook",
+        "legal_review_status": "not_legally_verified",
+        "rule_basis": "",
+        "organization": "Made Tech",
+        "chunk_context": "## Group onboarding\n\nIn the first week of every month, we run a group onboarding week. This includes overview sessions of all the important things you need to know - plus a chance to meet some of the wider team.\nDuring this week we cover some overviews on:\n\n- People Team \n- Feedback Workshop\n- Commercial \n- Public Sector \n- Marketing \n- Methodology Activity \n- Feedback Role Play Session\n- Finance\n- Operations\n- Propositions and Capabilities\n- Compliance\n- Scheduling\n- User-Centred Design\n- Agile Methodology\n\nIf you join during group onboarding week, we’ll likely start a little earlier than usual to get you set up with accounts before you join the rest of the team.",
+        "evidence_kind": "semantic",
+        "review_status": "type_checked"
+      },
+      {
+        "source_node": "group onboarding week",
+        "relation": "INCLUDES",
+        "target_node": "People Team",
+        "source_doc": "guides/onboarding.md",
+        "fact": "(group onboarding week) --[INCLUDES]--> (People Team)",
+        "department": "HR",
+        "version": "1.0",
+        "status": "approved",
+        "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+        "chunk_id": "24818a94ee85cc59cecb12027af32b1ea62398a7c9bfa4209ab245ab1e2e651d",
+        "chunk_index": 4,
+        "citation": "section Group onboarding",
+        "evidence": "- People Team",
+        "qualifiers": {},
+        "score": 6.0802431382180195,
+        "source_entity_id": "8c44c64d68461bc9cd99cd79a0c23f80dd973820ae67639aff18ebe38d5c1883",
+        "target_entity_id": "7f903f5a5949eaa4b82471f672b982153db822230fab1a2bca45dcc02617755c",
+        "source_metadata": {
+          "normalized_name": "group onboarding week",
+          "schema_version": 1,
+          "tags": []
+        },
+        "target_metadata": {
+          "display_name_vi": "Bộ phận nhân sự",
+          "normalized_name": "people team",
+          "schema_version": 1,
+          "tags": [
+            "people"
+          ]
+        },
+        "retrieval_path": "neo4j_document_evidence",
+        "language": "en",
+        "country": "GB",
+        "policy_type": "historical_company_handbook",
+        "legal_review_status": "not_legally_verified",
+        "rule_basis": "",
+        "organization": "Made Tech",
+        "chunk_context": "## Group onboarding\n\nIn the first week of every month, we run a group onboarding week. This includes overview sessions of all the important things you need to know - plus a chance to meet some of the wider team.\nDuring this week we cover some overviews on:\n\n- People Team \n- Feedback Workshop\n- Commercial \n- Public Sector \n- Marketing \n- Methodology Activity \n- Feedback Role Play Session\n- Finance\n- Operations\n- Propositions and Capabilities\n- Compliance\n- Scheduling\n- User-Centred Design\n- Agile Methodology\n\nIf you join during group onboarding week, we’ll likely start a little earlier than usual to get you set up with accounts before you join the rest of the team.",
+        "evidence_kind": "semantic",
+        "review_status": "type_checked"
+      },
+      {
+        "source_node": "group onboarding week",
+        "relation": "INCLUDES",
+        "target_node": "Feedback Workshop",
+        "source_doc": "guides/onboarding.md",
+        "fact": "(group onboarding week) --[INCLUDES]--> (Feedback Workshop)",
+        "department": "HR",
+        "version": "1.0",
+        "status": "approved",
+        "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+        "chunk_id": "24818a94ee85cc59cecb12027af32b1ea62398a7c9bfa4209ab245ab1e2e651d",
+        "chunk_index": 4,
+        "citation": "section Group onboarding",
+        "evidence": "- Feedback Workshop",
+        "qualifiers": {},
+        "score": 6.0802431382180195,
+        "source_entity_id": "8c44c64d68461bc9cd99cd79a0c23f80dd973820ae67639aff18ebe38d5c1883",
+        "target_entity_id": "ca0298fa0b91a1684a4463a2a9ff95d4fa0edaf38ed31e902151e0207a7fb0e7",
+        "source_metadata": {
+          "normalized_name": "group onboarding week",
+          "schema_version": 1,
+          "tags": []
+        },
+        "target_metadata": {
+          "normalized_name": "feedback workshop",
+          "schema_version": 1,
+          "tags": []
+        },
+        "retrieval_path": "neo4j_document_evidence",
+        "language": "en",
+        "country": "GB",
+        "policy_type": "historical_company_handbook",
+        "legal_review_status": "not_legally_verified",
+        "rule_basis": "",
+        "organization": "Made Tech",
+        "chunk_context": "## Group onboarding\n\nIn the first week of every month, we run a group onboarding week. This includes overview sessions of all the important things you need to know - plus a chance to meet some of the wider team.\nDuring this week we cover some overviews on:\n\n- People Team \n- Feedback Workshop\n- Commercial \n- Public Sector \n- Marketing \n- Methodology Activity \n- Feedback Role Play Session\n- Finance\n- Operations\n- Propositions and Capabilities\n- Compliance\n- Scheduling\n- User-Centred Design\n- Agile Methodology\n\nIf you join during group onboarding week, we’ll likely start a little earlier than usual to get you set up with accounts before you join the rest of the team.",
+        "evidence_kind": "semantic",
+        "review_status": "type_checked"
+      },
+      {
+        "source_node": "group onboarding week",
+        "relation": "INCLUDES",
+        "target_node": "Commercial",
+        "source_doc": "guides/onboarding.md",
+        "fact": "(group onboarding week) --[INCLUDES]--> (Commercial)",
+        "department": "HR",
+        "version": "1.0",
+        "status": "approved",
+        "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+        "chunk_id": "24818a94ee85cc59cecb12027af32b1ea62398a7c9bfa4209ab245ab1e2e651d",
+        "chunk_index": 4,
+        "citation": "section Group onboarding",
+        "evidence": "- Commercial",
+        "qualifiers": {},
+        "score": 6.0802431382180195,
+        "source_entity_id": "8c44c64d68461bc9cd99cd79a0c23f80dd973820ae67639aff18ebe38d5c1883",
+        "target_entity_id": "31c316e15d410f6f20726b578de1c938d990546e4e94fcbc249d7c7c84a2de21",
+        "source_metadata": {
+          "normalized_name": "group onboarding week",
+          "schema_version": 1,
+          "tags": []
+        },
+        "target_metadata": {
+          "normalized_name": "commercial",
+          "schema_version": 1,
+          "tags": []
+        },
+        "retrieval_path": "neo4j_document_evidence",
+        "language": "en",
+        "country": "GB",
+        "policy_type": "historical_company_handbook",
+        "legal_review_status": "not_legally_verified",
+        "rule_basis": "",
+        "organization": "Made Tech",
+        "chunk_context": "## Group onboarding\n\nIn the first week of every month, we run a group onboarding week. This includes overview sessions of all the important things you need to know - plus a chance to meet some of the wider team.\nDuring this week we cover some overviews on:\n\n- People Team \n- Feedback Workshop\n- Commercial \n- Public Sector \n- Marketing \n- Methodology Activity \n- Feedback Role Play Session\n- Finance\n- Operations\n- Propositions and Capabilities\n- Compliance\n- Scheduling\n- User-Centred Design\n- Agile Methodology\n\nIf you join during group onboarding week, we’ll likely start a little earlier than usual to get you set up with accounts before you join the rest of the team.",
+        "evidence_kind": "semantic",
+        "review_status": "type_checked"
+      },
+      {
+        "source_node": "on-boarding process",
+        "relation": "INCLUDES",
+        "target_node": "Peer buddy",
+        "source_doc": "company/welcome_pack.md",
+        "fact": "(on-boarding process) --[INCLUDES]--> (Peer buddy)",
+        "department": "HR",
+        "version": "1.0",
+        "status": "approved",
+        "document_id": "eb46d550617e8e8dd397af7efb4d61a4b906d8f45e6e46cf88277dbf1289b019",
+        "chunk_id": "e0ea1b2e8a38f3daf1345e0aa6efad71b16a350d28de24646f000077f3e92797",
+        "chunk_index": 1,
+        "citation": "section Welcome Pack",
+        "evidence": "As part of our on-boarding process, we'll introduce you to a company buddy who will be available whenever you need them.",
+        "qualifiers": {},
+        "score": 5.39024313821802,
+        "source_entity_id": "69868be8d76e26b1cdadb24365fcad677f64e12af18bdf0ae16e5bc21ed960b7",
+        "target_entity_id": "c5b2b6a5694b70770662cc1581374b3fd4a9be3b611ac13ede34458d445c0e47",
+        "source_metadata": {
+          "normalized_name": "on-boarding process",
+          "schema_version": 1,
+          "tags": []
+        },
+        "target_metadata": {
+          "normalized_name": "peer buddy",
+          "schema_version": 1,
+          "tags": []
+        },
+        "retrieval_path": "neo4j_document_evidence",
+        "language": "en",
+        "country": "GB",
+        "policy_type": "historical_company_handbook",
+        "legal_review_status": "not_legally_verified",
+        "rule_basis": "",
+        "organization": "Made Tech",
+        "chunk_context": "# Welcome Pack\n\nIf it's your first day today, we'd just like you to know how happy we are to have you with us :)\n\nTo give you an idea of what to expect from your on-boarding, we have written this short guide. It covers the things that we think are important for new starters and we hope it provides a basis for your successful on-boarding.\n\nOver the next few days and weeks we'll introduce:\n\n1. **Company mission, [values](about.md#our-values), business services and EOSs** - We'll talk about our mission and why the business exists. We'll tell you why we think it's important to improve software delivery in every organisation and how you can help us to achieve our mission.\n2. **Peer buddy** — As part of our on-boarding process, we'll introduce you to a company buddy who will be available whenever you need them. If anything crops up (from simple questions to emergencies), feel free to let your buddy know and they will do all they can to help.",
+        "evidence_kind": "semantic",
+        "review_status": "type_checked"
+      },
+      {
+        "source_node": "Peer buddy",
+        "relation": "PROVIDES",
+        "target_node": "help",
+        "source_doc": "company/welcome_pack.md",
+        "fact": "(Peer buddy) --[PROVIDES]--> (help)",
+        "department": "HR",
+        "version": "1.0",
+        "status": "approved",
+        "document_id": "eb46d550617e8e8dd397af7efb4d61a4b906d8f45e6e46cf88277dbf1289b019",
+        "chunk_id": "e0ea1b2e8a38f3daf1345e0aa6efad71b16a350d28de24646f000077f3e92797",
+        "chunk_index": 1,
+        "citation": "section Welcome Pack",
+        "evidence": "If anything crops up (from simple questions to emergencies), feel free to let your buddy know and they will do all they can to help.",
+        "qualifiers": {},
+        "score": 5.39024313821802,
+        "source_entity_id": "c5b2b6a5694b70770662cc1581374b3fd4a9be3b611ac13ede34458d445c0e47",
+        "target_entity_id": "7e33433140a9eed78ba33f96349bdaf4acc5202a59f8c71dd7dc74f07baa3c00",
+        "source_metadata": {
+          "normalized_name": "peer buddy",
+          "schema_version": 1,
+          "tags": []
+        },
+        "target_metadata": {
+          "normalized_name": "help",
+          "schema_version": 1,
+          "tags": []
+        },
+        "retrieval_path": "neo4j_document_evidence",
+        "language": "en",
+        "country": "GB",
+        "policy_type": "historical_company_handbook",
+        "legal_review_status": "not_legally_verified",
+        "rule_basis": "",
+        "organization": "Made Tech",
+        "chunk_context": "# Welcome Pack\n\nIf it's your first day today, we'd just like you to know how happy we are to have you with us :)\n\nTo give you an idea of what to expect from your on-boarding, we have written this short guide. It covers the things that we think are important for new starters and we hope it provides a basis for your successful on-boarding.\n\nOver the next few days and weeks we'll introduce:\n\n1. **Company mission, [values](about.md#our-values), business services and EOSs** - We'll talk about our mission and why the business exists. We'll tell you why we think it's important to improve software delivery in every organisation and how you can help us to achieve our mission.\n2. **Peer buddy** — As part of our on-boarding process, we'll introduce you to a company buddy who will be available whenever you need them. If anything crops up (from simple questions to emergencies), feel free to let your buddy know and they will do all they can to help.",
+        "evidence_kind": "semantic",
+        "review_status": "type_checked"
+      },
+      {
+        "source_node": "Marketplace",
+        "relation": "INCLUDES",
+        "target_node": "showcases",
+        "source_doc": "company/welcome_pack.md",
+        "fact": "(Marketplace) --[INCLUDES]--> (showcases)",
+        "department": "HR",
+        "version": "1.0",
+        "status": "approved",
+        "document_id": "eb46d550617e8e8dd397af7efb4d61a4b906d8f45e6e46cf88277dbf1289b019",
+        "chunk_id": "14ec11758c5f6e2bda1848de71ea1b4b80af4b6cbbcac31ec0651eca4818fba1",
+        "chunk_index": 2,
+        "citation": "section Welcome Pack",
+        "evidence": "Every Friday, we run showcases.",
+        "qualifiers": {},
+        "score": 5.39024313821802,
+        "source_entity_id": "8a372a2ef1dfee61ea9def7e54d298a85697c6a36e3c1b06fb44210c55dd663f",
+        "target_entity_id": "c114020697ae28f8862c6482cfd2d83e3f5d82588a44003e562ab9f0ad929ee3",
+        "source_metadata": {},
+        "target_metadata": {},
+        "retrieval_path": "neo4j_adjacent_source_context",
+        "language": "en",
+        "country": "GB",
+        "policy_type": "historical_company_handbook",
+        "legal_review_status": "not_legally_verified",
+        "rule_basis": "",
+        "organization": "Made Tech",
+        "chunk_context": "ble whenever you need them. If anything crops up (from simple questions to emergencies), feel free to let your buddy know and they will do all they can to help.\n\nIt goes without saying that the rest of the team are here too, so there should be plenty of places to turn if you need anything.\n3. [**Role expectations**](../roles/README.md) — All our team members have role expectations and we'll work with you to introduce these to you over the coming weeks.\n4. **Career development 121s** — As part of your on-boarding process and ongoing career development, you'll have a monthly 121 with your Line Manager or one of the company directors. These sessions are an opportunity for us to review your progress, look at areas where we can provide support.\n5. **Marketplace** — Every Friday, we run showcases. Please contribute to these and once you're feeling confident enough, look to facilitate one of them.\n6. **Salary, Pensions & Expenses** — We'll take you through how our finances work, where to go to if you have any questions around salary, pensions, benefits or if you need to submit an expense claim.",
+        "evidence_kind": "semantic",
+        "review_status": "type_checked"
+      },
+      {
+        "source_node": "laptop",
+        "relation": "PROVIDES",
+        "target_node": "we",
+        "source_doc": "guides/onboarding.md",
+        "fact": "(laptop) --[PROVIDES]--> (we)",
+        "department": "HR",
+        "version": "1.0",
+        "status": "approved",
+        "document_id": "633be717c54ab31a96c44fb6449ecc7c50a2c4c6a068e8433a4f7d6ee504f6b2",
+        "chunk_id": "cbd643eb57042bc5e0de3147a1ec9a191e86d28f7f2e7a2e249da2278b49b8e9",
+        "chunk_index": 2,
+        "citation": "section Before your first day",
+        "evidence": "Once you’ve signed your contract, we’ll contact you about what you need to get ready for work. We’ll send you a laptop to your chosen address, and check that you’re all set up for working from home.",
+        "qualifiers": {},
+        "score": 6.0802431382180195,
+        "source_entity_id": "a22f206b8c0c3339e18c6f0950be0caabccdfc7ff5f5c4d77e7a033216e42d14",
+        "target_entity_id": "4e289c8dcfb3abf16b5c24954de2666cee354f16a2ba5a9e799d3a59d8c035d5",
+        "source_metadata": {},
+        "target_metadata": {},
+        "retrieval_path": "neo4j_adjacent_source_context",
+        "language": "en",
+        "country": "GB",
+        "policy_type": "historical_company_handbook",
+        "legal_review_status": "not_legally_verified",
+        "rule_basis": "",
+        "organization": "Made Tech",
+        "chunk_context": "## Before your first day\n\nOnce you’ve signed your contract, we’ll contact you about what you need to get ready for work. We’ll send you a laptop to your chosen address, and check that you’re all set up for working from home. \nWe’ll start getting you approved to work in the public sector. This is called a Baseline Personnel Security Check (BPSS). We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.\n\nIt’s normal to have questions or worries - it’s okay to ask us to explain anything!",
+        "evidence_kind": "semantic",
+        "review_status": "type_checked"
+      }
+    ],
+    "execution_ms": 2190.53,
+    "graph_ms": 144.21,
+    "answer_mode": "generated",
+    "contextualized_query": "Sau khi vào làm tôi cần chuẩn bị những gì?",
+    "dialogue_resolution": null,
+    "answer_checks": [],
+    "answer_trace": {
+      "model_called": true,
+      "model_answer_before_checks": "Theo handbook Made Tech tại Anh, sau khi bạn ký hợp đồng, công ty sẽ liên hệ để hướng dẫn những việc cần chuẩn bị cho công việc và gửi laptop đến địa chỉ bạn chọn, đồng thời kiểm tra thiết lập làm việc tại nhà [11]. Công ty cũng sẽ tiến hành thủ tục kiểm tra an ninh nhân sự cơ bản (BPSS) để làm việc trong khu vực công [11]. Ngoài ra, tài liệu chưa đề cập thêm các chuẩn bị khác từ phía nhân viên [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]. Nếu bạn cần thêm thông tin chi tiết, vui lòng liên hệ bộ phận HR nhé.",
+      "gate_reasons": [],
+      "fallback_reason": null,
+      "context": {
+        "included_citation_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "budget_omitted_citation_ids": [],
+        "irrelevant_citation_ids": [],
+        "context_chars": 8455,
+        "max_chars": 20000,
+        "chunks": 5,
+        "neighbours": {
+          "added": [
+            {
+              "citation_id": 10,
+              "source": "company/welcome_pack.md",
+              "chunk_id": "14ec11758c5f6e2bda1848de71ea1b4b80af4b6cbbcac31ec0651eca4818fba1"
+            },
+            {
+              "citation_id": 11,
+              "source": "guides/onboarding.md",
+              "chunk_id": "cbd643eb57042bc5e0de3147a1ec9a191e86d28f7f2e7a2e249da2278b49b8e9"
+            }
+          ],
+          "neighbour_limit": 6
+        }
+      },
+      "fallback_selection": null
+    },
+    "request_id": "7079030c0a5c4fb39ace16e3c19ea49b",
+    "attempts": 1,
+    "llm_ms": 1994.5,
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "fallback_used": false,
+    "provider_errors": []
+  }
+}

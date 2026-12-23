@@ -1,0 +1,141 @@
+{
+  "timestamp": "2026-10-26T04:37:01.905124+00:00",
+  "deployment_type": "production_patch_apply",
+  "scope": "hr-onboarding-agent",
+  "pre_deployment_state": {
+    "scope": "hr-onboarding-agent",
+    "revision": 16,
+    "generation": "a78d332efd4f46abbf79a4994e8a230a",
+    "fingerprint": "b59394489a30a8a530ce84d517a5eea885db93ce8770b78059d4eb39cf032a32",
+    "node_counts": {
+      "Document": 173,
+      "Chunk": 1532,
+      "Entity": 6730,
+      "Fact": 6930,
+      "GraphState": 1,
+      "total": 15366
+    },
+    "relationships_count": 22322
+  },
+  "post_deployment_state": {
+    "scope": "hr-onboarding-agent",
+    "revision": 17,
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "fingerprint": "57feea083cb4b99462a0c59326ad44b91d63b9936d2691f28ee5d7cac92188cc",
+    "node_counts": {
+      "Document": 173,
+      "Chunk": 1532,
+      "Entity": 6736,
+      "Fact": 6931,
+      "GraphState": 1,
+      "total": 15373
+    },
+    "node_delta": {
+      "Document": 0,
+      "Chunk": 0,
+      "Entity": 6,
+      "Fact": 1,
+      "GraphState": 0,
+      "total": 7
+    }
+  },
+  "applied_patches_summary": {
+    "total_applied": 39,
+    "quarantine": 33,
+    "replace": 5,
+    "split": 1,
+    "retain_unchanged": 35,
+    "pending_unchanged": 662,
+    "total_queue": 736
+  },
+  "backup_verification": {
+    "backup_file": "data/backups/neo4j_pre_production_20261026_040644.json",
+    "backup_bytes": 19412903,
+    "backup_sha256": "2c3a8057a3051a68d26a194c81874e5c587342e57aaf621459a26645f571bb34",
+    "verified_readable": true,
+    "rollback_procedure_ready": true,
+    "errata_note": "Corrected initial typographical discrepancy where backup_sha256 was recorded with a stale test hash. Actual file on disk and backup_manifest.json consistently record 2c3a8057a3051a68d26a194c81874e5c587342e57aaf621459a26645f571bb34."
+  },
+  "container_and_service": {
+    "container_name": "hr-graph-agent",
+    "image": "hr-onboarding-agent-hr-agent",
+    "restarted": true,
+    "health_endpoint": "http://127.0.0.1:8060/api/health",
+    "health_status": "healthy",
+    "service_graph_revision": 17,
+    "service_graph_scope": "hr-onboarding-agent"
+  },
+  "benchmark_summary": {
+    "total_supported_cases": 98,
+    "evidence_hit15_before": 89,
+    "evidence_hit15_after": 89,
+    "evidence_hit15_pct": 90.82,
+    "doc_hit15_before": 97,
+    "doc_hit15_after": 97,
+    "doc_hit15_pct": 98.98,
+    "missed_hits_count": 0,
+    "rank_improvements_count": 1,
+    "rank_drops_count": 1,
+    "rank_unchanged_count": 96,
+    "quarantined_facts_leakage": 0,
+    "season_ticket_loan_probation_condition_preserved": true
+  },
+  "test_suite_results": {
+    "tests_run": 68,
+    "failures": 0,
+    "errors": 0,
+    "status": "OK",
+    "log_file": "tests.log"
+  },
+  "constraints_compliance": {
+    "source_documents_modified": false,
+    "total_source_documents_count": 183,
+    "external_llm_api_calls_made": 0,
+    "chat_endpoints_invoking_models_called": 0,
+    "neo4j_volume_deleted": false,
+    "full_graph_reindexed": false,
+    "secrets_exposed": false
+  },
+  "artifacts_manifest": {
+    "backup_manifest.json": {
+      "bytes": 2059,
+      "sha256": "4cf343a2dc108a1a1f3921d6544513c7961b56a7e27cbfcc98bca3919081755c"
+    },
+    "rollback_instructions.md": {
+      "bytes": 3293,
+      "sha256": "cc1d973065bd2e774cbd9458adf5f99922771dbac255922a5ed7fb3c73c0fe5d"
+    },
+    "patch_dry_run.json": {
+      "bytes": 11861,
+      "sha256": "2ff5d4c4c61fd37fdcbdadb2e2d8efc18cbbd8049ab429084cc8d85d54e19ef7"
+    },
+    "applied_patches_log.json": {
+      "bytes": 26641,
+      "sha256": "c798f612d3726d9a396304bc7c761a868e4001e6f68a84999ffa77dcc39b9e55"
+    },
+    "graph_diff.json": {
+      "bytes": 14464,
+      "sha256": "2c445ff3405b5333a69eae360c8a1d2d7b0878ac6c129e2e52f6eb77bb6e7033"
+    },
+    "baseline.json": {
+      "bytes": 1723947,
+      "sha256": "c477f78308ce4b0ff3bb4b8c80afd5cbd1b11995cfa1c6746773fcba8c14b1bf"
+    },
+    "candidate.json": {
+      "bytes": 1721941,
+      "sha256": "9ed928341a8a2895a9f0167a1633f9b3d9677efb18bc9df8e4ad83b339cd232e"
+    },
+    "comparison.json": {
+      "bytes": 30887,
+      "sha256": "33386d63fc9291982c1b1824b7a0bd433d646faca4165fef246074fb376ed402"
+    },
+    "deployment_checks.json": {
+      "bytes": 6653,
+      "sha256": "b304d2c989fe2b189de778a6139315eba86f6a99fcb67b8244f219a0a74efe75"
+    },
+    "tests.log": {
+      "bytes": 34002,
+      "sha256": "1b893d681fe0db9cfb95b0a53940fb1f8aea3d988d99b589ee61ccd6d3036cc5"
+    }
+  }
+}

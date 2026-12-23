@@ -1,0 +1,39 @@
+{
+  "regression": {
+    "supported": 26,
+    "fact_evidence_hit15": 24,
+    "chunk_context_hit15": 24,
+    "source_chunk_available": 26,
+    "context_rescues": []
+  },
+  "old_holdout": {
+    "supported": 24,
+    "fact_evidence_hit15": 24,
+    "chunk_context_hit15": 24,
+    "source_chunk_available": 24,
+    "context_rescues": []
+  },
+  "tuned_new_holdout": {
+    "supported": 10,
+    "fact_evidence_hit15": 9,
+    "chunk_context_hit15": 10,
+    "source_chunk_available": 10,
+    "context_rescues": [
+      "new_travel_loan_limit"
+    ]
+  },
+  "extended": {
+    "supported": 38,
+    "fact_evidence_hit15": 32,
+    "chunk_context_hit15": 38,
+    "source_chunk_available": 38,
+    "context_rescues": [
+      "maternity_return_en",
+      "maternity_return_vi",
+      "probation_review_en",
+      "probation_review_vi",
+      "byod_update_en",
+      "laptops_abroad_contact_vi"
+    ]
+  }
+}

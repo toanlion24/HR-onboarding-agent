@@ -1,0 +1,31 @@
+{
+  "B": {
+    "total": 60,
+    "errors": 1,
+    "supported_total": 50,
+    "complete_quote_hits": 46,
+    "supported_quote_recall": 0.92,
+    "unknown_total": 10,
+    "unknown_false_retrievals": 9,
+    "unknown_errors": 1,
+    "citation_identity_violations": 0,
+    "success_p50_ms": 527.69,
+    "success_p95_ms": 860.48,
+    "depth2_selected_cases": 0
+  },
+  "C": {
+    "total": 60,
+    "errors": 1,
+    "supported_total": 50,
+    "complete_quote_hits": 45,
+    "supported_quote_recall": 0.9,
+    "unknown_total": 10,
+    "unknown_false_retrievals": 10,
+    "unknown_errors": 0,
+    "citation_identity_violations": 0,
+    "success_p50_ms": 560.59,
+    "success_p95_ms": 925.64,
+    "depth2_selected_cases": 0
+  },
+  "answer_quality": "NOT EVALUATED: no LLM calls, no claim correctness inferred from retrieval scores"
+}

@@ -1,0 +1,17 @@
+{
+  "LOAD-05": {
+    "status": "PASS",
+    "observed": "2 chunk; nguyên câu phủ định và ngoại lệ cùng xuất hiện trong ít nhất 1 chunk=True.",
+    "layer": "contract"
+  },
+  "PLAN-01": {
+    "status": "PASS",
+    "observed": "Direct=1, compound=['pension', 'leave'], giữ nguyên hai query độc lập.",
+    "layer": "contract"
+  },
+  "IDX-05": {
+    "status": "PASS",
+    "observed": "Records/vectors logic giống nhau=True; số đoạn encode sau hai lần 1/1; build ID khác.",
+    "layer": "contract"
+  }
+}

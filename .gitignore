@@ -6,5 +6,34 @@ __pycache__/
 venv/
 data/hr_agent.sqlite3
 data/*.sqlite3
+data/backups/
+data/graph_optimization/*.sqlite3
 data/uploads/
 
+
+.test-deps/
+.graph-test-deps/
+data/graph_ingest_cache/
+data/graph_ingest_result.json
+data/graph_ingest.log
+data/localization_vi/
+data/localization_*.log
+data/vector_indexes/
+# Keep evaluation artifacts in Git so published reports can be verified.
+data/rag_*.log
+data/rag_index_build*.json
+data/rag_chat_smoke*.json
+
+# Local credentials and generated runtime state
+.env.*
+!.env.example
+*.log
+*.db
+*.db-journal
+data/jobs/
+data/search_indexes/
+
+# Report render previews and downloaded JavaScript packages
+reports/**/_build/*
+!reports/**/_build/build_report.py
+!reports/**/_build/render_report.cjs

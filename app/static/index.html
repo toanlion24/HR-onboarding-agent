@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>HR Vector RAG Assistant</title>
+    <title>HR Graph Assistant</title>
     <link rel="stylesheet" href="/static/styles.css" />
   </head>
   <body>
@@ -12,7 +12,7 @@
         <div class="brand">
           <span class="brand-mark">HR</span>
           <div>
-            <h1>HR Vector RAG</h1>
+            <h1>HR Graph</h1>
             <p>Onboarding & policy lookup</p>
           </div>
         </div>
@@ -22,8 +22,10 @@
           <dl class="stats">
             <div><dt>Documents</dt><dd id="docCount">-</dd></div>
             <div><dt>Chunks</dt><dd id="chunkCount">-</dd></div>
+            <div><dt>Graph Nodes</dt><dd id="nodeCount">-</dd></div>
+            <div><dt>Graph Edges</dt><dd id="edgeCount">-</dd></div>
             <div><dt>Retrieval</dt><dd id="retrievalMode">-</dd></div>
-            <div><dt>Vector DB</dt><dd id="vectorStore">-</dd></div>
+            <div><dt>Graph DB</dt><dd id="graphStore">-</dd></div>
             <div><dt>Model</dt><dd id="modelName">-</dd></div>
           </dl>
           <button id="ingestBtn" class="button secondary" type="button">Re-index documents</button>
@@ -40,10 +42,18 @@
       <section class="chat">
         <header class="chat-header">
           <div>
-            <h2>HR Vector RAG Assistant</h2>
+            <h2>HR Graph Assistant</h2>
             <p>Ask about onboarding steps, leave policy, security rules, benefits, or internal HR procedures.</p>
           </div>
-          <span id="status" class="status">Checking...</span>
+          <div class="header-right">
+            <label for="answerMode">Chế độ</label>
+            <select id="answerMode" class="button" aria-label="Chế độ truy xuất">
+              <option value="graphrag">GraphRAG</option>
+              <option value="rag">RAG thuần</option>
+            </select>
+            <button id="newChatBtn" class="button" type="button">Cuộc trò chuyện mới</button>
+            <span id="status" class="status">Checking...</span>
+          </div>
         </header>
 
         <div id="messages" class="messages"></div>

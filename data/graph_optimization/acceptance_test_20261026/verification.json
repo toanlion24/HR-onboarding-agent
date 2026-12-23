@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-10-26T04:51:06.279915+00:00",
+  "purpose": "Final Project Acceptance Verification Manifest",
+  "verdict": "FAIL",
+  "verdict_vietnamese": "CHƯA ĐẠT",
+  "acceptance_criteria_evaluation": {
+    "total_cases": {
+      "threshold": 50,
+      "actual": 50,
+      "passed": true
+    },
+    "pass_rate": {
+      "threshold_pct": 90.0,
+      "threshold_count": 45,
+      "actual_count": 38,
+      "actual_pct": 76.0,
+      "passed": false
+    },
+    "special_cases_rate": {
+      "threshold_count": 9,
+      "total_special": 10,
+      "actual_count": 6,
+      "passed": false
+    },
+    "critical_errors": {
+      "threshold": 0,
+      "actual": 0,
+      "passed": true
+    }
+  },
+  "breakdown_by_category": {
+    "single_topic": {
+      "total": 30,
+      "pass": 24,
+      "partial": 1,
+      "fail": 5
+    },
+    "multi_part": {
+      "total": 10,
+      "pass": 8,
+      "partial": 1,
+      "fail": 1
+    },
+    "unsupported": {
+      "total": 5,
+      "pass": 3,
+      "partial": 1,
+      "fail": 1
+    },
+    "underspecified": {
+      "total": 5,
+      "pass": 3,
+      "partial": 2,
+      "fail": 0
+    }
+  },
+  "breakdown_by_language": {
+    "vietnamese": {
+      "total": 35,
+      "pass": 24
+    },
+    "english": {
+      "total": 15,
+      "pass": 14
+    }
+  },
+  "root_causes_summary": {
+    "fallback_over_sensitive": 7,
+    "model_uncertainty_or_lack_disambiguation": 3,
+    "retrieval_missing_fact": 2
+  },
+  "system_and_graph_state": {
+    "scope": "hr-onboarding-agent",
+    "revision": 17,
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "fingerprint": "57feea083cb4b99462a0c59326ad44b91d63b9936d2691f28ee5d7cac92188cc",
+    "nodes_count": 15373,
+    "model": "gemini-3.5-flash-lite",
+    "fallback_model": "openai/gpt-oss-120b",
+    "search_engine": "graph-neo4j-ranked-v4"
+  },
+  "artifact_hashes": {
+    "acceptance_plan.md": "006e50f74bf6b5abc6e9576de9d5ba420612fa7b1a6248498fe5f4daa2204e9b",
+    "frozen_manifest.json": "f0fa596e62895a4b82b67da2a1f1eb44a4c188ea0b42ba7cba0cfdc63f588c92",
+    "questions.json": "93161ea206be64ae02f8dd7e8a142e11be5c0b8763d559e836c0b58227efb028",
+    "gold.json": "c027942f918f5beabf2e017f9593357ddffbd56bd5614201f66bcbd4187198f1",
+    "raw_attempts.jsonl": "b3394f8ce958c0de4923e15638a692fc5653e23552b5c46339a0ffe7ef85caa4",
+    "answers.json": "9cb464161201e3ccc7ee635d59445343072bf7ec0cd98bdbe41707134358ed05",
+    "review_decisions.json": "04fac9470a968ce80aa96dc3ddd864a85fd19ad0fde1e48649fb877ede0a9721",
+    "case_scores.csv": "76ff44a9eec17da65d4acded316f49efa522d40419a36b6a6291611b39c4d578",
+    "demo_script.md": "2f163b0edb41800e930c1dd380f243a1cdcec90462f06fe8dad84027411516c2",
+    "report.md": "84da018bfaf70fafcc72b6eee9f7f0d7ebdb151237be22f44629879c98146df7"
+  },
+  "reviewer": "Agent Antigravity (AI direct semantic review)"
+}

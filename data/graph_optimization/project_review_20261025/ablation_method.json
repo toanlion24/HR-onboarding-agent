@@ -1,0 +1,19 @@
+{
+  "production_file": "app/rag/graph_search.py",
+  "line": 278,
+  "original": "unique.append((score,fullest[key],topic))",
+  "replacement": "unique.append((score,row,topic))",
+  "mechanism": "inspect source; replace exactly one expression; patch GraphSearch._search only within isolated evaluation process; restore patch on exit",
+  "production_files_modified": false,
+  "production_server_modified": false,
+  "graph_modified": false,
+  "graph_fingerprint": "a23046417c74a5a35bf067dcb70ef7d9c3ae74691c88e784930784018aec5e10",
+  "fixture_files": [
+    "tests/fixtures/graph_retrieval_gold.json",
+    "tests/fixtures/graph_retrieval_holdout.json"
+  ],
+  "baseline_supported_hit15": 19,
+  "ablation_supported_hit15": 43,
+  "same_fixtures_and_graph": true,
+  "independent_holdout": false
+}

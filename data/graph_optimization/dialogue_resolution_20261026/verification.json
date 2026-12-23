@@ -1,0 +1,16 @@
+{
+  "module": "dialogue_resolution_20261026",
+  "timestamp": "2026-10-26T15:25:00Z",
+  "code_hashes": {
+    "app/rag/conversation.py": "42316795395fde2d6c393fdc634fd85ea73bd7245446be1a07c4e6a8194267c9",
+    "app/rag/service.py": "11ec5d67b8f660800b55ea7a16925f465482bed35fe982fcec2b886ac34b33e4",
+    "app/rag/topics.py": "b9b9680fe7f256be5b06b2393cf8b05d06d7e35f9667aea36c816d549c0ef559",
+    "app/main.py": "4726f324d042d511139f09405f3aa4d4d3b370f01bc221423363982e90802b55",
+    "tests/test_dialogue_resolution.py": "a0ab3bce674cda15446e682fc8cb2f03f61fbab9fbe5a807586c11441b8c2b15"
+  },
+  "artifacts_sha256": {
+    "live_smoke.json": "2cbd5543db914112077daf7d965a3ebf5adf4863759cb4ca6f20460f9bf69a72",
+    "report.md": "95216d933ffed0dde385de776db0a131772a16e8a7032b80a776baf0c221f391",
+    "tests.log": "d0ddb1ebda30ad18a32500f4dcd8d9756cb124a735aa8c65321e526c651ed016"
+  }
+}

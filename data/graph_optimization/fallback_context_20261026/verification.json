@@ -1,0 +1,29 @@
+{
+  "graph_fingerprint": "57feea083cb4b99462a0c59326ad44b91d63b9936d2691f28ee5d7cac92188cc",
+  "graph_revision": 17,
+  "graph_unchanged": true,
+  "source_unchanged": true,
+  "live_llm_calls": 0,
+  "graph_writes": 0,
+  "deployed": false,
+  "tests": {
+    "run": 132,
+    "passed": 86,
+    "skipped": 46,
+    "failed": 0
+  },
+  "changed_code_sha256": {
+    "app/rag/answer_checks.py": "f2c2f0fc8a1704d71b9eb68e056cfae25f1b0aa6cb7c8878941104062682b419",
+    "app/rag/evidence_selection.py": "f7ba7e8e2f84f332ec5a0c153aae57dbe86db6ee5f8568911fe242500b27bb27",
+    "app/rag/service.py": "845539870f486bdd2c13a41d7ca11d013773f58cd49aa7a8bfa0fffacb61979d",
+    "tests/test_evidence_selection.py": "a3621496a218ee0ab3a71bba362c25a586eebfd46fd4e46491e8c57cecf9cae2"
+  },
+  "artifacts": {
+    "after.json": "5f990a506c1f25e18c358b8e42f7e6ffbdf5fbde57a9ef8b206761c65abfecd2",
+    "before.json": "ff77e7db86b74b1245c3da774528aa1348d5c5e4b05c0d0c0264db1535c81d63",
+    "pipeline_replay.json": "15348303eec1eafca1515a9c25941cdf7d880cc18e6c4f67125a19f1042cf1b4",
+    "report.md": "1b6288eb61a3f356c85dd54f2730e68dd26a19a25d526367dbb2dfb63dba6653",
+    "summary.json": "6da60f54228c061b920f53ed3762988a45b9814f26e4f19b8fef91b76ac4f58e",
+    "tests.log": "e40f3715bd8ff64cdbfe21f0aa30656cf5897974fb20a0eaf36294477472a3c3"
+  }
+}

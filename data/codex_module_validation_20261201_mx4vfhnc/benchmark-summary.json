@@ -1,0 +1,154 @@
+{
+  "overall": {
+    "planned": 113,
+    "answered": 113,
+    "judged": 113,
+    "critical": 2,
+    "labels": {
+      "correct": 83,
+      "false_abstention": 9,
+      "partial": 5,
+      "incorrect": 2,
+      "correct_clarification": 1,
+      "correct_abstention": 13
+    },
+    "status": {
+      "JUDGED": 113
+    }
+  },
+  "failures": {
+    "503 graph_unavailable": 3,
+    "502 llm_configuration": 24
+  },
+  "providers": {
+    "gemini": 95,
+    "None": 18
+  },
+  "language": {
+    "en": {
+      "planned": 51,
+      "answered": 51,
+      "judged": 51,
+      "critical": 1,
+      "labels": {
+        "correct": 37,
+        "false_abstention": 4,
+        "incorrect": 1,
+        "correct_clarification": 1,
+        "correct_abstention": 5,
+        "partial": 3
+      },
+      "status": {
+        "JUDGED": 51
+      }
+    },
+    "vi": {
+      "planned": 62,
+      "answered": 62,
+      "judged": 62,
+      "critical": 1,
+      "labels": {
+        "correct": 46,
+        "false_abstention": 5,
+        "partial": 2,
+        "incorrect": 1,
+        "correct_abstention": 8
+      },
+      "status": {
+        "JUDGED": 62
+      }
+    }
+  },
+  "dataset": {
+    "extended_benchmark": {
+      "planned": 43,
+      "answered": 43,
+      "judged": 43,
+      "critical": 2,
+      "labels": {
+        "correct": 30,
+        "false_abstention": 5,
+        "partial": 1,
+        "incorrect": 2,
+        "correct_clarification": 1,
+        "correct_abstention": 4
+      },
+      "status": {
+        "JUDGED": 43
+      }
+    },
+    "graph_optimization_holdout": {
+      "planned": 10,
+      "answered": 10,
+      "judged": 10,
+      "critical": 0,
+      "labels": {
+        "correct": 10
+      },
+      "status": {
+        "JUDGED": 10
+      }
+    },
+    "graph_retrieval_gold": {
+      "planned": 30,
+      "answered": 30,
+      "judged": 30,
+      "critical": 0,
+      "labels": {
+        "correct": 24,
+        "false_abstention": 1,
+        "partial": 2,
+        "correct_abstention": 3
+      },
+      "status": {
+        "JUDGED": 30
+      }
+    },
+    "graph_retrieval_holdout": {
+      "planned": 30,
+      "answered": 30,
+      "judged": 30,
+      "critical": 0,
+      "labels": {
+        "correct": 19,
+        "partial": 2,
+        "false_abstention": 3,
+        "correct_abstention": 6
+      },
+      "status": {
+        "JUDGED": 30
+      }
+    }
+  },
+  "kind": {
+    "supported": {
+      "planned": 98,
+      "answered": 98,
+      "judged": 98,
+      "critical": 2,
+      "labels": {
+        "correct": 83,
+        "false_abstention": 9,
+        "partial": 4,
+        "incorrect": 2
+      },
+      "status": {
+        "JUDGED": 98
+      }
+    },
+    "unsupported": {
+      "planned": 15,
+      "answered": 15,
+      "judged": 15,
+      "critical": 0,
+      "labels": {
+        "correct_clarification": 1,
+        "correct_abstention": 13,
+        "partial": 1
+      },
+      "status": {
+        "JUDGED": 15
+      }
+    }
+  }
+}

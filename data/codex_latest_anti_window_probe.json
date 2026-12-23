@@ -1,0 +1,11 @@
+{
+  "same_fact_two_windows": {
+    "relevant_window_first": [
+      "AB"
+    ],
+    "relevant_window_last": [
+      "BC",
+      "AB"
+    ]
+  }
+}

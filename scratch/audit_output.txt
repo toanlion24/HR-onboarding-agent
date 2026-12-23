@@ -1,0 +1,151 @@
+Loaded 30 cases.
+
+[bench_01] category=simple_regression behavior=answer
+  Q: Mỗi năm nhân viên được nghỉ bao nhiêu ngày phép năm?
+  Refs: ['benefits/annual_leave.md'] (missing: ['benefits/annual_leave.md'])
+  Claims: ['25 ngày phép năm', 'không tính ngày lễ ngân hàng']
+
+[bench_02] category=simple_regression behavior=answer
+  Q: Thời gian báo trước khi nghỉ việc trong giai đoạn thử việc là bao lâu?
+  Refs: ['company/probation.md'] (missing: ['company/probation.md'])
+  Claims: ['1 tuần (1 week)']
+
+[bench_03] category=simple_regression behavior=answer
+  Q: Thời gian làm việc tiêu chuẩn trong tuần là bao nhiêu giờ?
+  Refs: ['guides/working_hours.md'] (missing: ['guides/working_hours.md'])
+  Claims: ['37.5 giờ mỗi tuần']
+
+[bench_04] category=simple_regression behavior=answer
+  Q: Khi bị ốm nhân viên cần thông báo cho ai và trước mấy giờ?
+  Refs: ['benefits/sick_leave.md'] (missing: ['benefits/sick_leave.md'])
+  Claims: ['thông báo cho line manager', 'trước 10 giờ sáng (10am)']
+
+[bench_05] category=simple_regression behavior=answer
+  Q: Khi rời khỏi bàn làm việc nhân viên cần làm gì với máy tính?
+  Refs: ['guides/security.md'] (missing: ['guides/security.md'])
+  Claims: ['khóa màn hình (lock screen)', 'dọn bàn làm việc (clear desk)']
+
+[bench_06] category=simple_regression behavior=answer
+  Q: Hạn mức trợ cấp Work Ready trang bị làm việc là bao nhiêu?
+  Refs: ['benefits/work_ready_allowance.md'] (missing: ['benefits/work_ready_allowance.md'])
+  Claims: ['£200', 'nhận một lần (one-off)']
+
+[bench_07] category=simple_regression behavior=answer
+  Q: Mức đóng hưu trí tối thiểu của nhân viên là bao nhiêu phần trăm?
+  Refs: ['benefits/pension.md'] (missing: ['benefits/pension.md'])
+  Claims: ['5% từ thu nhập đủ điều kiện (qualifying earnings)']
+
+[bench_08] category=simple_regression behavior=answer
+  Q: Chương trình xe đạp đi làm Cyclescheme có hạn mức tối đa là bao nhiêu?
+  Refs: ['benefits/cyclescheme.md'] (missing: ['benefits/cyclescheme.md'])
+  Claims: ['có hạn mức quy định (ví dụ £1,000 hoặc £2,000)']
+
+[bench_09] category=multi_intent_independent behavior=answer
+  Q: Hạn mức vay vé mùa và hạn mức mua xe đạp đi làm là bao nhiêu?
+  Refs: ['benefits/season_ticket.md', 'benefits/cyclescheme.md'] (missing: ['benefits/season_ticket.md', 'benefits/cyclescheme.md'])
+  Claims: ['vay vé mùa tối đa £2,500', 'xe đạp có hạn mức riêng của Cyclescheme']
+
+[bench_10] category=multi_intent_independent behavior=answer
+  Q: Mức đóng quỹ hưu trí của nhân viên và của công ty là bao nhiêu phần trăm?
+  Refs: ['benefits/pension.md'] (missing: ['benefits/pension.md'])
+  Claims: ['nhân viên đóng 5%', 'công ty đóng 3% (hoặc mức tương ứng trong handbook)']
+
+[bench_11] category=multi_intent_independent behavior=answer
+  Q: Ngân sách trang bị làm việc Work Ready và ngân sách học tập hàng năm là bao nhiêu?
+  Refs: ['benefits/work_ready_allowance.md', 'benefits/learning_development.md'] (missing: ['benefits/work_ready_allowance.md', 'benefits/learning_development.md'])
+  Claims: ['Work Ready là £200 một lần', 'ngân sách học tập hàng năm']
+
+[bench_12] category=multi_intent_independent behavior=answer
+  Q: Thời gian báo trước trong thời gian thử việc và sau khi qua thử việc khác nhau thế nào?
+  Refs: ['company/probation.md', 'company/notice_periods.md'] (missing: ['company/probation.md', 'company/notice_periods.md'])
+  Claims: ['trong thử việc báo trước 1 tuần', 'sau thử việc báo trước dài hơn (ví dụ 1 tháng)']
+
+[bench_13] category=multi_intent_independent behavior=answer
+  Q: Thủ tục báo mất laptop và quy định đổi mật khẩu khi có sự cố an ninh?
+  Refs: ['guides/lost_laptop.md', 'guides/passwords.md'] (missing: ['guides/lost_laptop.md', 'guides/passwords.md'])
+  Claims: ['báo ngay cho IT/Security', 'đổi mật khẩu các tài khoản']
+
+[bench_14] category=multi_intent_independent behavior=answer
+  Q: Phép năm có được chuyển sang năm sau không và có tính cả các ngày nghỉ lễ ngân hàng không?
+  Refs: ['benefits/annual_leave.md'] (missing: ['benefits/annual_leave.md'])
+  Claims: ['quy định về carryover (tối đa ngày chuyển sang)', '8 ngày bank holidays riêng']
+
+[bench_15] category=multi_intent_independent behavior=answer
+  Q: Quy định thanh toán tiền ăn trưa khi đi công tác và chi phí tiếp khách cần chứng từ gì?
+  Refs: ['benefits/expenses.md'] (missing: ['benefits/expenses.md'])
+  Claims: ['hạn mức bữa trưa khi công tác', 'phải có hóa đơn/biên nhận (receipt)']
+
+[bench_16] category=multi_intent_independent behavior=answer
+  Q: Thời gian nghỉ thai sản cho mẹ và nghỉ thai sản cho cha kéo dài bao lâu?
+  Refs: ['benefits/maternity.md', 'benefits/paternity.md'] (missing: ['benefits/maternity.md', 'benefits/paternity.md'])
+  Claims: ['nghỉ thai sản maternity', 'nghỉ paternity']
+
+[bench_17] category=multi_hop_dependency behavior=answer
+  Q: Tôi đang trong thời gian thử việc có được vay vé mùa Season Ticket Loan không và sau thử việc ai phê duyệt?
+  Refs: ['company/probation.md', 'benefits/season_ticket.md'] (missing: ['company/probation.md', 'benefits/season_ticket.md'])
+  Claims: ['chưa được vay trong thời gian thử việc / phải hoàn thành thử việc', 'Line Manager hoặc quy trình phê duyệt sau thử việc']
+
+[bench_18] category=multi_hop_dependency behavior=answer
+  Q: Nếu tôi thôi việc trước khi trả góp xong chương trình Techscheme thì số dư nợ còn lại xử lý thế nào?
+  Refs: ['benefits/techscheme.md', 'company/exit.md'] (missing: ['benefits/techscheme.md', 'company/exit.md'])
+  Claims: ['số dư nợ còn lại (outstanding balance)', 'cấn trừ vào đợt lương cuối cùng (final salary)']
+
+[bench_19] category=multi_hop_dependency behavior=answer
+  Q: Nhân viên làm việc bán thời gian thì ngày phép năm được tính toán tỷ lệ như thế nào và dựa trên cơ sở nào?
+  Refs: ['benefits/annual_leave.md', 'guides/working_hours.md'] (missing: ['benefits/annual_leave.md', 'guides/working_hours.md'])
+  Claims: ['tính theo tỷ lệ pro-rata', 'dựa trên mức chuẩn 25 ngày toàn thời gian']
+
+[bench_20] category=multi_hop_dependency behavior=answer
+  Q: Quy trình nộp đơn làm việc linh hoạt sau thử việc: nộp cho ai và thời gian phản hồi?
+  Refs: ['company/flexible_working.md', 'company/probation.md'] (missing: ['company/flexible_working.md', 'company/probation.md'])
+  Claims: ['nộp cho Line Manager', 'thời hạn xem xét theo quy định công ty/luật định']
+
+[bench_21] category=multi_hop_dependency behavior=answer
+  Q: Nghỉ ốm dài ngày trong giai đoạn thử việc có làm kéo dài thời gian thử việc không và ai quyết định?
+  Refs: ['benefits/sick_leave.md', 'company/probation.md'] (missing: ['benefits/sick_leave.md', 'company/probation.md'])
+  Claims: ['có thể gia hạn thời gian thử việc', 'do Line Manager và HR trao đổi quyết định']
+
+[bench_22] category=multi_hop_dependency behavior=answer
+  Q: Mua thêm ngày nghỉ phép thì tiền bị trừ vào lương hàng tháng ra sao và cần ai phê duyệt trước thời điểm nào?
+  Refs: ['benefits/buying_holiday.md', 'benefits/annual_leave.md'] (missing: ['benefits/buying_holiday.md', 'benefits/annual_leave.md'])
+  Claims: ['khấu trừ lương chia đều qua 12 tháng', 'cần Line Manager duyệt trước hạn chót']
+
+[bench_23] category=partial_missing_evidence behavior=partial
+  Q: Mức đóng bảo hiểm xã hội tại Việt Nam và chính sách nghỉ phép của công ty quy định thế nào?
+  Refs: ['benefits/annual_leave.md'] (missing: ['benefits/annual_leave.md'])
+  Claims: ['handbook áp dụng cho Made Tech tại Anh', 'chưa có thông tin về BHXH Việt Nam trong tài liệu', '25 ngày phép năm tại Anh']
+
+[bench_24] category=partial_missing_evidence behavior=partial
+  Q: Công ty có hỗ trợ thẻ tập gym không và chương trình xe đạp đi làm Cyclescheme thế nào?
+  Refs: ['benefits/cyclescheme.md'] (missing: ['benefits/cyclescheme.md'])
+  Claims: ['thông tin về Cyclescheme', 'chưa thấy thông tin về thẻ tập gym trong handbook']
+
+[bench_25] category=partial_missing_evidence behavior=partial
+  Q: Trợ cấp tiền thuê nhà hàng tháng và phụ cấp trang bị thiết bị làm việc Work Ready?
+  Refs: ['benefits/work_ready_allowance.md'] (missing: ['benefits/work_ready_allowance.md'])
+  Claims: ['Work Ready là £200', 'chưa thấy chính sách trợ cấp thuê nhà trong handbook']
+
+[bench_26] category=partial_missing_evidence behavior=partial
+  Q: Chương trình phiếu chăm sóc trẻ em (childcare voucher) và thời gian nghỉ thai sản?
+  Refs: ['benefits/maternity.md'] (missing: ['benefits/maternity.md'])
+  Claims: ['chế độ nghỉ thai sản', 'chưa thấy chương trình childcare voucher trong handbook']
+
+[bench_27] category=negative_conflict_distractor behavior=answer
+  Q: Line Manager là người duyệt nghỉ phép và thử việc, vậy có quyền tự quyết định giải ngân tiền vay vé mùa cho nhân viên không?
+  Refs: ['company/probation.md', 'benefits/season_ticket.md'] (missing: ['company/probation.md', 'benefits/season_ticket.md'])
+  Claims: ['Line Manager xem xét nhưng giải ngân và khoản vay thuộc quy trình People/Finance', 'không tự ý giải ngân cá nhân']
+
+[bench_28] category=negative_conflict_distractor behavior=answer
+  Q: Nhân viên có được dùng laptop công ty để kinh doanh cá nhân ngoài giờ không?
+  Refs: ['guides/security.md', 'company/code_of_conduct.md'] (missing: ['guides/security.md', 'company/code_of_conduct.md'])
+  Claims: ['bị cấm (prohibited) / không được phép', 'máy tính chỉ phục vụ công việc và sử dụng cá nhân hợp lý']
+
+[bench_29] category=negative_conflict_distractor behavior=answer
+  Q: Mức nghỉ phép luật định tại Anh là 28 ngày (gồm bank holidays), công ty cho 25 ngày cộng 8 bank holidays (tổng 33 ngày), có được cộng dồn thành 28 + 33 = 61 ngày không?
+  Refs: ['benefits/annual_leave.md'] (missing: ['benefits/annual_leave.md'])
+  Claims: ['không được tự cộng mức luật định với mức công ty', 'tổng cộng là 33 ngày (25 ngày phép + 8 bank holidays)']
+
+[bench_30] category=negative_conflict_distractor behavior=answer
+  Q: Nhân viên hợp đồng dịch vụ (contractor) có được tham gia chương trình Techscheme và hưởng lương hưu công ty không?
+  Refs: ['benefits/techscheme.md', 'benefits/pension.md'] (missing: ['benefits/techscheme.md', 'benefits/pension.md'])
+  Claims: ['contractor không đủ điều kiện (ineligible)', 'chỉ áp dụng cho nhân viên chính thức (PAYE employees)']

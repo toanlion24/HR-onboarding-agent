@@ -1,0 +1,52 @@
+{
+  "CFG-01": {
+    "status": "PASS",
+    "observed": "Từ chối 3/3 giá trị sai. Biên score: [0.0, 1.0].",
+    "duration_ms": 24.79
+  },
+  "CFG-02": {
+    "status": "PASS",
+    "observed": "Đường dẫn tồn tại đúng=True. Đường dẫn thiếu fallback về data/search_indexes.",
+    "duration_ms": 23.83
+  },
+  "CFG-03": {
+    "status": "FAIL",
+    "observed": "HTTP/status theo thứ tự khớp, thiếu, hỏng, lệch: [(200, 'healthy'), (200, 'degraded'), (200, 'degraded'), (200, 'degraded')]. Thiếu graph_ready, graph_generation và index_generation theo runbook.",
+    "duration_ms": 60.82
+  },
+  "LOAD-04": {
+    "status": "PASS",
+    "observed": "Ưu tiên đường dẫn=['approved', 'draft'], từ chối 3/3 metadata sai.",
+    "duration_ms": 0.12
+  },
+  "JOBS-03": {
+    "status": "FAIL",
+    "observed": "Slot giữ lại sau lỗi ghi queued: 1.",
+    "duration_ms": 2.59
+  },
+  "BFS-05": {
+    "status": "FAIL",
+    "observed": "Request 10 ms mất 51.9 ms; RetrievalUnavailable; builder được chạy ngay trong request.",
+    "duration_ms": 58.04
+  },
+  "GEN-01": {
+    "status": "FAIL",
+    "observed": "Model giả lập: Employees can claim up to £360 per month for counselling [1]. Guard=[]. Output cuối: Employees can claim up to £360 per month for counselling [1].",
+    "duration_ms": 34.36
+  },
+  "HTTP-01": {
+    "status": "FAIL",
+    "observed": "Kiểm tra tĩnh các route quản trị; số dependency: {'/api/ingest': 0, '/api/upload': 0, '/api/jobs/{identity}/approve': 0, '/api/jobs/{identity}/source': 0}. Approved_by là input body.",
+    "duration_ms": 0.06
+  },
+  "HTTP-02": {
+    "status": "PASS",
+    "observed": "[422, 422, 422, 422, 422, 200]",
+    "duration_ms": 68.32
+  },
+  "EVAL-01": {
+    "status": "FAIL",
+    "observed": "Collector khai báo judge_model từ settings ngay cả khi mode mặc định collect_for_codex và verdict=null.",
+    "duration_ms": 14.37
+  }
+}

@@ -1,0 +1,2708 @@
+{
+  "A": [
+    {
+      "case_id": "vi_01",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 7272,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_02",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 4,
+      "context_length": 1607,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_03",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 0.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "vi_04",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 0.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "vi_05",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 7477,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_06",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 6,
+      "context_length": 4020,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_07",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 8,
+      "context_length": 6079,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_08",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5212,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_09",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6130,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_10",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 6,
+      "context_length": 3002,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_11",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5653,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_12",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 0.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "vi_13",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 9,
+      "context_length": 5742,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_14",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 8,
+      "context_length": 5324,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_15",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 3,
+      "context_length": 1628,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_16",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 14175,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_17",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 6,
+      "context_length": 3727,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_18",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 5,
+      "context_length": 2830,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_19",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 6,
+      "context_length": 3779,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_20",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 8492,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_21",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 7761,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_22",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6917,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_23",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6349,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_24",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 5653,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_25",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 8,
+      "context_length": 4448,
+      "context_evidence_recall": 0.25,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_26",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 6,
+      "context_length": 4697,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_27",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 3,
+      "context_length": 1628,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_28",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 0.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "vi_29",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6747,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_30",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6856,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_01",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 2,
+      "context_length": 3766,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_02",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 3,
+      "context_length": 6321,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_03",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 3,
+      "context_length": 3555,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_04",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 1,
+      "context_length": 1818,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_05",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 7234,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_06",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 8744,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_07",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 0.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "en_08",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 3,
+      "context_length": 6987,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_09",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6130,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_10",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 7217,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_11",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 7,
+      "context_length": 8979,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_12",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 3,
+      "context_length": 3964,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_13",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6043,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_14",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 13538,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_15",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6813,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_16",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 0.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "en_17",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 5723,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_18",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 8,
+      "context_length": 5368,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_19",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6337,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_20",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6582,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_01",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 4,
+      "context_length": 1607,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_02",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 11952,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_03",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 7903,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_04",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6442,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_05",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6666,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_06",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 9,
+      "context_length": 5742,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_07",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6582,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_08",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 4,
+      "context_length": 1798,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_09",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 8713,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_10",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 8,
+      "context_length": 5570,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_11",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 7336,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_12",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 4961,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_13",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 0.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "multi_14",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 5,
+      "context_length": 2830,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_15",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 13874,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_01",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_02",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_03",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_04",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_05",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 2,
+      "context_length": 2186,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_06",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 8777,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_07",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5725,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_08",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 3,
+      "context_length": 7124,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_09",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 5,
+      "context_length": 9934,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_10",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_11",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 5,
+      "context_length": 4514,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_12",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_13",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 1,
+      "context_length": 1644,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_14",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_15",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 1,
+      "context_length": 1182,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_01",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 4,
+      "context_length": 1753,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_02",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5893,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_03",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5452,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_04",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6287,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_05",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6300,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_06",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 4,
+      "context_length": 1607,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_07",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 5234,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_08",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 16424,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_09",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 10965,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_10",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6021,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_01",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6813,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_02",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 4,
+      "context_length": 1797,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_03",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6464,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_04",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 6,
+      "context_length": 4697,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_05",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5806,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_06",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6463,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_07",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6464,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_08",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 8,
+      "context_length": 6711,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_09",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6324,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_10",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6588,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    }
+  ],
+  "B": [
+    {
+      "case_id": "vi_01",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 7272,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_02",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 4,
+      "context_length": 1601,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_03",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 0.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "vi_04",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 9,
+      "context_length": 7383,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_05",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6747,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_06",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 6,
+      "context_length": 4020,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_07",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 8,
+      "context_length": 6255,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_08",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6390,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_09",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6130,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_10",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 6,
+      "context_length": 3002,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_11",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5629,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_12",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 9212,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_13",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6009,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_14",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5773,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_15",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 7980,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_16",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 14175,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_17",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 5,
+      "context_length": 1972,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_18",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 5,
+      "context_length": 2699,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_19",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 9,
+      "context_length": 6514,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_20",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 8377,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_21",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 7781,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_22",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6923,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_23",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6641,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_24",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 5653,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_25",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 7,
+      "context_length": 3411,
+      "context_evidence_recall": 0.25,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_26",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 6,
+      "context_length": 4697,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_27",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 8077,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_28",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 8,
+      "context_length": 9157,
+      "context_evidence_recall": 0.75,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_29",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6767,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_30",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6856,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_01",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 14107,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_02",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 6,
+      "context_length": 13893,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_03",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 10771,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_04",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 14035,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_05",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 9501,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_06",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 15286,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_07",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 9,
+      "context_length": 11231,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_08",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 8919,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_09",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6130,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_10",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6569,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_11",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 12309,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_12",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 8,
+      "context_length": 6735,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_13",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6093,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_14",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 19030,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_15",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6904,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_16",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 5,
+      "context_length": 5684,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_17",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 5723,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_18",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 7853,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_19",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6337,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_20",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6582,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_01",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 4,
+      "context_length": 1797,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_02",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 13391,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_03",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 7903,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_04",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6442,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_05",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6915,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_06",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6010,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_07",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6582,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_08",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 5,
+      "context_length": 1973,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_09",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 8713,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_10",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 12268,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_11",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6981,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_12",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 5824,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_13",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 0.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "multi_14",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 7,
+      "context_length": 5474,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_15",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6951,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_01",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_02",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_03",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_04",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_05",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 6,
+      "context_length": 4221,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_06",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 8833,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_07",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5725,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_08",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 3,
+      "context_length": 7124,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_09",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 7,
+      "context_length": 12768,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_10",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_11",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 9,
+      "context_length": 8390,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_12",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_13",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 9,
+      "context_length": 10674,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_14",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_15",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 1,
+      "context_length": 1182,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_01",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 4,
+      "context_length": 1793,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_02",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5893,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_03",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5452,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_04",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5748,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_05",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6614,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_06",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 4,
+      "context_length": 1607,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_07",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 5388,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_08",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 17945,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_09",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 11718,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_10",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6170,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_01",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6904,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_02",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 5,
+      "context_length": 1972,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_03",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6464,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_04",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 6,
+      "context_length": 4696,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_05",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5806,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_06",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6486,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_07",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6464,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_08",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 9093,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_09",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6304,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_10",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6521,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    }
+  ],
+  "C": [
+    {
+      "case_id": "vi_01",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 8662,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_02",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 4,
+      "context_length": 1601,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_03",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 0.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "vi_04",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 8,
+      "context_length": 6885,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_05",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6747,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_06",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 6,
+      "context_length": 4020,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_07",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 8,
+      "context_length": 6255,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_08",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6390,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_09",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6130,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_10",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 6,
+      "context_length": 3002,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_11",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5629,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_12",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 8627,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_13",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5852,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_14",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 9,
+      "context_length": 5580,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_15",
+      "category": "vietnamese_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 8750,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_16",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 14175,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_17",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 3,
+      "context_length": 1582,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_18",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 5,
+      "context_length": 2699,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_19",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 9,
+      "context_length": 5185,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_20",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 8377,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_21",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 7781,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_22",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6915,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_23",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6720,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_24",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 5657,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_25",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 8,
+      "context_length": 5141,
+      "context_evidence_recall": 0.75,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_26",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 6,
+      "context_length": 4697,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_27",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 8077,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_28",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 8,
+      "context_length": 9859,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_29",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6767,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "vi_30",
+      "category": "vietnamese_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6856,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_01",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 12488,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_02",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 6,
+      "context_length": 7021,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_03",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 7577,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_04",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 11182,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_05",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 7345,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_06",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 9,
+      "context_length": 9332,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_07",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 9,
+      "context_length": 6333,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_08",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 9,
+      "context_length": 5814,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_09",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 9,
+      "context_length": 5829,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_10",
+      "category": "english_paraphrase",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 9186,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_11",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 10051,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_12",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 10355,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_13",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 7812,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_14",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 17436,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_15",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 8285,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_16",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 9785,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_17",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 5469,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_18",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6719,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_19",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 8,
+      "context_length": 4881,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "en_20",
+      "category": "english_paraphrase",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 8058,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_01",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 5,
+      "context_length": 3345,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_02",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 9584,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_03",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 8123,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_04",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6446,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_05",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6915,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_06",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5959,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_07",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6582,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_08",
+      "category": "multi_intent",
+      "split": "development",
+      "selected_facts_count": 6,
+      "context_length": 3692,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_09",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 8697,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_10",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6395,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_11",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 5567,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_12",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 4965,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_13",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 0.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "multi_14",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 7,
+      "context_length": 5474,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "multi_15",
+      "category": "multi_intent",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 7101,
+      "context_evidence_recall": 0.6667,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_01",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_02",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_03",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_04",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_05",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 6,
+      "context_length": 4221,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_06",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 8731,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_07",
+      "category": "out_of_domain",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5725,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_08",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 6,
+      "context_length": 10163,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_09",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 7,
+      "context_length": 9093,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_10",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_11",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 4802,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_12",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_13",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 9961,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ood_14",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 0,
+      "context_length": 0,
+      "context_evidence_recall": 1.0,
+      "has_abstention": true
+    },
+    {
+      "case_id": "ood_15",
+      "category": "out_of_domain",
+      "split": "holdout",
+      "selected_facts_count": 2,
+      "context_length": 2068,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_01",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 5,
+      "context_length": 3532,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_02",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6314,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_03",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6387,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_04",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 5705,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_05",
+      "category": "trap",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6204,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_06",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 5,
+      "context_length": 3401,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_07",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 5236,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_08",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 9034,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_09",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 9843,
+      "context_evidence_recall": 0.5,
+      "has_abstention": false
+    },
+    {
+      "case_id": "trap_10",
+      "category": "trap",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 7256,
+      "context_evidence_recall": 0.3333,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_01",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 8309,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_02",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 7,
+      "context_length": 3906,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_03",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 8679,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_04",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 8,
+      "context_length": 7604,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_05",
+      "category": "direct_control",
+      "split": "development",
+      "selected_facts_count": 10,
+      "context_length": 6847,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_06",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6539,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_07",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 7833,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_08",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 9,
+      "context_length": 5196,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_09",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6690,
+      "context_evidence_recall": 0.0,
+      "has_abstention": false
+    },
+    {
+      "case_id": "ctrl_10",
+      "category": "direct_control",
+      "split": "holdout",
+      "selected_facts_count": 10,
+      "context_length": 6521,
+      "context_evidence_recall": 1.0,
+      "has_abstention": false
+    }
+  ]
+}

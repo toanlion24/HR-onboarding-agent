@@ -1,0 +1,33 @@
+{
+  "tests": {
+    "passed": 200,
+    "skipped": 46,
+    "failed": 0,
+    "log": "full_tests.log"
+  },
+  "live_neo4j_fixture_tests": 4,
+  "live_retrieval_calls": 30,
+  "live_model_successes": 14,
+  "live_model_errors": 3,
+  "model_calls_not_attempted": 13,
+  "model_verdicts": {
+    "PASS": 13,
+    "PARTIAL": 1
+  },
+  "graph_unchanged": true,
+  "graph_sha256": "00b810df671524ecf2a26ece5dd77fe151c80c82c74fd2fc9bb33da13062f194",
+  "flags_unchanged": {
+    "multihop_enabled": false,
+    "graph_bfs_enabled": false
+  },
+  "isolated_container_removed": "2daa6608764b8636ca4dcde695a32ca8fd11ee554b0cee33b76327bc3635e471",
+  "source_sha256": {
+    "app/rag/neo4j_store.py": "142bf94cd9d0450f68336adc4b9e5ff7ee60eeb049d5992c2881af7dbe50b156",
+    "app/rag/query_guidance.py": "6947cf242e1fafba5374fe2ce0ca5c9aad6a84445f8135322b5ece81aa356973",
+    "tests/test_graph_bfs_integration.py": "a0daa36ba761bdd69cfabd6e022e74fcb8c5b8cfc70ec16f8c1e32fa65753adc",
+    "tests/test_graph_search_contract.py": "55edb86dea5e081f8420161f848ad0edab0cc2ef900a8e1e06ba497dc25b2701",
+    "tests/test_query_guidance.py": "2bf984f1ab0cbd5c3b25a2a213ccf90c10c2c11d60dfd49f9a78f59596c47738",
+    "scripts/verify_live_schema_search.py": "cfa596ff6ecc81cf2ca702d5235ac976499ff79eae05946941373cdd21af9cf5"
+  },
+  "acceptance": "INTEGRATION_PASS_MODEL_BATCH_INCOMPLETE_RATE_LIMITED"
+}

@@ -1,0 +1,638 @@
+{
+  "mode": "candidate_multihop",
+  "timestamp": "2026-10-27T10:41:39.808678",
+  "total_cases": 20,
+  "completed_cases": 20,
+  "results": [
+    {
+      "id": "bench_01",
+      "category": "simple_regression",
+      "question": "Mỗi năm nhân viên được nghỉ bao nhiêu ngày phép năm?",
+      "status": "success",
+      "elapsed_seconds": 4.96,
+      "answer": "Theo handbook Made Tech tại Anh, tất cả nhân viên có 38 ngày phép nămavailable từ tháng 6 đến tháng 5, đã bao gồm các ngày lễ công quốc và ngân hàng (tính theo tỷ lệ pro-rata cho nhân viên bán thời gian) [7]. Nếu bạn rời Made Tech giữa chừng trong năm, chế độ phép năm theo hợp đồng của bạn sẽ được tính theo tỷ lệ pro-rata cho thời gian làm việc [2]. Hiện chưa có thông tin cụ thể nào khác ngoài các quy định này, vui lòng hỏi HR nếu bạn cần thêm chi tiết.",
+      "sources_count": 8,
+      "citations_found": [
+        "7",
+        "2"
+      ],
+      "valid_citations": true,
+      "plan_mode": "direct",
+      "search_calls": 1,
+      "graph_ms": 2243.99,
+      "llm_ms": 2664.77,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 0,
+        "expected_total": 2,
+        "missing_claims": [
+          "25 ngày phép năm",
+          "không tính ngày lễ ngân hàng"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_02",
+      "category": "simple_regression",
+      "question": "Thời gian báo trước khi nghỉ việc trong giai đoạn thử việc là bao lâu?",
+      "status": "success",
+      "elapsed_seconds": 3.83,
+      "answer": "Theo handbook Made Tech tại Anh, thời gian báo trước khi nghỉ việc trong giai đoạn thử việc (thường kéo dài ba tháng) là ngắn hơn, cụ thể là thường là một tuần [1], [3].",
+      "sources_count": 8,
+      "citations_found": [
+        "1",
+        "3"
+      ],
+      "valid_citations": true,
+      "plan_mode": "direct",
+      "search_calls": 1,
+      "graph_ms": 116.53,
+      "llm_ms": 3674.42,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 1,
+        "expected_total": 1,
+        "missing_claims": [],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 1.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_03",
+      "category": "simple_regression",
+      "question": "Thời gian làm việc tiêu chuẩn trong tuần là bao nhiêu giờ?",
+      "status": "success",
+      "elapsed_seconds": 0.08,
+      "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+      "sources_count": 0,
+      "citations_found": [],
+      "valid_citations": false,
+      "plan_mode": "direct",
+      "search_calls": 1,
+      "graph_ms": 0.0,
+      "llm_ms": 0.0,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 0,
+        "expected_total": 1,
+        "missing_claims": [
+          "37.5 giờ mỗi tuần"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_04",
+      "category": "simple_regression",
+      "question": "Khi bị ốm nhân viên cần thông báo cho ai và trước mấy giờ?",
+      "status": "success",
+      "elapsed_seconds": 5.42,
+      "answer": "Theo handbook Made Tech tại Anh, khi bị ốm nhân viên cần thông báo cho đội ngũ của mình (hoặc đội vận hành nếu bạn ở Chalet) vào ngày nghỉ đầu tiên [1]. Bạn nên thông báo càng sớm càng tốt, chậm nhất là vào thời điểm bắt đầu giờ làm việc để họ có thể sắp xếp công việc [1].",
+      "sources_count": 10,
+      "citations_found": [
+        "1",
+        "1"
+      ],
+      "valid_citations": true,
+      "plan_mode": "decomposed",
+      "search_calls": 2,
+      "graph_ms": 124.7,
+      "llm_ms": 3658.56,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 1,
+        "expected_total": 2,
+        "missing_claims": [
+          "trước 10 giờ sáng (10am)"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.5
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_05",
+      "category": "simple_regression",
+      "question": "Khi rời khỏi bàn làm việc nhân viên cần làm gì với máy tính?",
+      "status": "success",
+      "elapsed_seconds": 1.75,
+      "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> - If clients ask about whether our team are covered by confidentiality agreements, we can let them know that all employees sign **Terms and Conditions of Employment** which include clauses for confidentiality and intellectual property. [1]",
+      "sources_count": 1,
+      "citations_found": [
+        "1"
+      ],
+      "valid_citations": false,
+      "plan_mode": "direct",
+      "search_calls": 1,
+      "graph_ms": 278.37,
+      "llm_ms": 1444.35,
+      "answer_mode": "verified_source_excerpt",
+      "claim_eval": {
+        "expected_covered": 0,
+        "expected_total": 2,
+        "missing_claims": [
+          "khóa màn hình (lock screen)",
+          "dọn bàn làm việc (clear desk)"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_06",
+      "category": "simple_regression",
+      "question": "Hạn mức trợ cấp Work Ready trang bị làm việc là bao nhiêu?",
+      "status": "success",
+      "elapsed_seconds": 3.56,
+      "answer": "Theo handbook Made Tech tại Anh, hạn mức trợ cấp Work Ready trang bị làm việc là £250, có hiệu lực ngay từ ngày đầu tiên làm việc [1]. Trợ cấp này dành riêng cho việc mua sắm thiết bị thiết yếu để làm việc tại văn phòng khách hàng, văn phòng Made Tech hoặc tại nhà [2]. Trước khi sử dụng ngân sách này, nhân viên bắt buộc phải hoàn thành khóa đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO [3].",
+      "sources_count": 7,
+      "citations_found": [
+        "1",
+        "2",
+        "3"
+      ],
+      "valid_citations": true,
+      "plan_mode": "direct",
+      "search_calls": 1,
+      "graph_ms": 202.37,
+      "llm_ms": 3317.93,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 0,
+        "expected_total": 2,
+        "missing_claims": [
+          "£200",
+          "nhận một lần (one-off)"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_07",
+      "category": "simple_regression",
+      "question": "Mức đóng hưu trí tối thiểu của nhân viên là bao nhiêu phần trăm?",
+      "status": "success",
+      "elapsed_seconds": 1.93,
+      "answer": "Theo handbook Made Tech tại Anh, mức đóng hưu trí tối thiểu ở mọi cấp độ là 4% (được công ty đóng góp tương ứng) [1], [2], [3].",
+      "sources_count": 8,
+      "citations_found": [
+        "1",
+        "2",
+        "3"
+      ],
+      "valid_citations": true,
+      "plan_mode": "direct",
+      "search_calls": 1,
+      "graph_ms": 146.91,
+      "llm_ms": 1739.94,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 0,
+        "expected_total": 1,
+        "missing_claims": [
+          "5% từ thu nhập đủ điều kiện (qualifying earnings)"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_08",
+      "category": "simple_regression",
+      "question": "Chương trình xe đạp đi làm Cyclescheme có hạn mức tối đa là bao nhiêu?",
+      "status": "success",
+      "elapsed_seconds": 1.84,
+      "answer": "Theo handbook Made Tech tại Anh, chương trình xe đạp đi làm (Cycle to Work) qua nhà cung cấp CycleScheme có hạn mức tối đa là £2500 [1], [6]. Số tiền này có thể được sử dụng để mua xe đạp và bất kỳ phụ kiện nào bạn cần [3].",
+      "sources_count": 8,
+      "citations_found": [
+        "1",
+        "6",
+        "3"
+      ],
+      "valid_citations": true,
+      "plan_mode": "direct",
+      "search_calls": 1,
+      "graph_ms": 110.88,
+      "llm_ms": 1691.53,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 1,
+        "expected_total": 1,
+        "missing_claims": [],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 1.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_09",
+      "category": "multi_intent_independent",
+      "question": "Hạn mức vay vé mùa và hạn mức mua xe đạp đi làm là bao nhiêu?",
+      "status": "success",
+      "elapsed_seconds": 4.03,
+      "answer": "Theo handbook Made Tech tại Anh, hạn mức vay vé mùa là lên đến giá trị một tháng lương ròng (one month's net salary) sau khi hoàn thành thời gian thử việc [1], [3]. \n\nĐối với chương trình mua xe đạp đi làm (Cycle to Work), hạn mức tối đa mà công ty áp dụng với CycleScheme là £2500 để mua xe đạp và các phụ kiện cần thiết [5], [7], [10].",
+      "sources_count": 12,
+      "citations_found": [
+        "1",
+        "3",
+        "5",
+        "7",
+        "10"
+      ],
+      "valid_citations": true,
+      "plan_mode": "decomposed",
+      "search_calls": 2,
+      "graph_ms": 99.52,
+      "llm_ms": 2296.96,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 2,
+        "expected_total": 2,
+        "missing_claims": [],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 1.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_10",
+      "category": "multi_intent_independent",
+      "question": "Mức đóng quỹ hưu trí của nhân viên và của công ty là bao nhiêu phần trăm?",
+      "status": "success",
+      "elapsed_seconds": 4.53,
+      "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Grade 8: 4% employer matched [1]\n\n> Grade 9 - 10: 6% employer matched [2]\n\n> Grade 11 - 12: 7% employer matched [3]\n\n> you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period. [4]\n\n> Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. [5]",
+      "sources_count": 8,
+      "citations_found": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "valid_citations": false,
+      "plan_mode": "decomposed",
+      "search_calls": 2,
+      "graph_ms": 113.88,
+      "llm_ms": 2274.54,
+      "answer_mode": "verified_source_excerpt",
+      "claim_eval": {
+        "expected_covered": 0,
+        "expected_total": 2,
+        "missing_claims": [
+          "nhân viên đóng 5%",
+          "công ty đóng 3% (hoặc mức tương ứng trong handbook)"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_11",
+      "category": "multi_intent_independent",
+      "question": "Ngân sách trang bị làm việc Work Ready và ngân sách học tập hàng năm là bao nhiêu?",
+      "status": "success",
+      "elapsed_seconds": 3.43,
+      "answer": "Theo handbook Made Tech tại Anh:\n\n- **Ngân sách trang bị làm việc Work Ready:** Bạn có khoản phụ cấp £250 từ ngày đầu tiên làm việc để mua sắm thiết bị thiết yếu [1], [2]. Trước khi sử dụng ngân sách này, bạn phải hoàn thành khóa đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO [3].\n- **Ngân sách học tập hàng năm:** Hiện chưa thấy thông tin trong tài liệu cho phần này, vui lòng hỏi HR để biết thêm chi tiết.",
+      "sources_count": 8,
+      "citations_found": [
+        "1",
+        "2",
+        "3"
+      ],
+      "valid_citations": true,
+      "plan_mode": "decomposed",
+      "search_calls": 3,
+      "graph_ms": 144.97,
+      "llm_ms": 1755.26,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 2,
+        "expected_total": 2,
+        "missing_claims": [],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 1.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_12",
+      "category": "multi_intent_independent",
+      "question": "Thời gian báo trước trong thời gian thử việc và sau khi qua thử việc khác nhau thế nào?",
+      "status": "success",
+      "elapsed_seconds": 3.33,
+      "answer": "Theo handbook Made Tech tại Anh, thời gian báo trước trong thời gian thử việc thường là một tuần [2]. Tuy nhiên, tài liệu chưa cung cấp thông tin cụ thể về thời gian báo trước sau khi qua thử việc; bạn vui lòng liên hệ bộ phận HR để biết thêm chi tiết.",
+      "sources_count": 8,
+      "citations_found": [
+        "2"
+      ],
+      "valid_citations": true,
+      "plan_mode": "decomposed",
+      "search_calls": 2,
+      "graph_ms": 171.65,
+      "llm_ms": 1287.6,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 2,
+        "expected_total": 2,
+        "missing_claims": [],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 1.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_13",
+      "category": "multi_intent_independent",
+      "question": "Thủ tục báo mất laptop và quy định đổi mật khẩu khi có sự cố an ninh?",
+      "status": "success",
+      "elapsed_seconds": 3.32,
+      "answer": "Theo handbook Made Tech tại Anh, thủ tục báo mất laptop và quy định khi có sự cố an ninh được quy định như sau:\n\n- **Thủ tục báo mất thiết bị:** Nếu laptop do khách hàng cấp hoặc laptop Made Tech bị mất hoặc đánh cắp, bạn phải liên hệ với Cảnh sát càng sớm càng tốt và cung cấp các thông tin chi tiết cần thiết [1], [7]. Đối với laptop của công ty hoặc thiết bị cá nhân chứa dữ liệu Made Tech, bạn cần liên hệ ngay với Nhóm Vận hành Doanh nghiệp qua Slack (#ops-it-support) hoặc email (Operations@madetech.com) để vô hiệu hóa/gỡ thiết bị [5], [8]; với laptop của khách hàng, cần liên hệ Delivery Manager [2]. Sau đó, bạn phải gửi email cho bộ phận Compliance kèm theo số vụ án (crime number) [3], [6].\n- **Quy định đổi mật khẩu khi có sự cố an ninh:** Tài liệu hiện chưa cung cấp thông tin chi tiết về quy trình đổi mật khẩu cụ thể khi xảy ra sự cố an ninh; vui lòng liên hệ HR để được hướng dẫn thêm.",
+      "sources_count": 16,
+      "citations_found": [
+        "1",
+        "7",
+        "5",
+        "8",
+        "2",
+        "3",
+        "6"
+      ],
+      "valid_citations": true,
+      "plan_mode": "decomposed",
+      "search_calls": 2,
+      "graph_ms": 547.32,
+      "llm_ms": 1936.5,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 2,
+        "expected_total": 2,
+        "missing_claims": [],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 1.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_14",
+      "category": "multi_intent_independent",
+      "question": "Phép năm có được chuyển sang năm sau không và có tính cả các ngày nghỉ lễ ngân hàng không?",
+      "status": "success",
+      "elapsed_seconds": 2.63,
+      "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Flexible holiday cannot be used for these types of absences. [1]\n\n> If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. [2]\n\n> In some cases this might mean we'll pay you for accrued and unused holiday [3]\n\n> We use the HiBob calendar when working out project allocation and the number of days being billed to clients [4]\n\n> For 1 day** – you must give at least 3 days notice [5]",
+      "sources_count": 8,
+      "citations_found": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "valid_citations": false,
+      "plan_mode": "decomposed",
+      "search_calls": 2,
+      "graph_ms": 111.04,
+      "llm_ms": 1209.96,
+      "answer_mode": "verified_source_excerpt",
+      "claim_eval": {
+        "expected_covered": 0,
+        "expected_total": 2,
+        "missing_claims": [
+          "quy định về carryover (tối đa ngày chuyển sang)",
+          "8 ngày bank holidays riêng"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_15",
+      "category": "multi_intent_independent",
+      "question": "Quy định thanh toán tiền ăn trưa khi đi công tác và chi phí tiếp khách cần chứng từ gì?",
+      "status": "success",
+      "elapsed_seconds": 2.82,
+      "answer": "Theo handbook Made Tech tại Anh, hiện tài liệu chưa có thông tin cụ thể về quy định thanh toán tiền ăn trưa khi đi công tác và chứng từ cần thiết cho chi phí tiếp khách, bạn vui lòng liên hệ bộ phận HR hoặc finance@madetech.com để được giải đáp. Đối với các chi phí tiếp khách (client entertainment), tài liệu nêu rằng cần phải thống nhất trước với Delivery Manager và/hoặc nhóm phụ trách tài khoản [8]. Các yêu cầu bồi hoàn chi phí nói chung cần phải được gửi qua Xero trong vòng 90 ngày [6].",
+      "sources_count": 9,
+      "citations_found": [
+        "8",
+        "6"
+      ],
+      "valid_citations": true,
+      "plan_mode": "decomposed",
+      "search_calls": 2,
+      "graph_ms": 115.13,
+      "llm_ms": 1392.4,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 1,
+        "expected_total": 2,
+        "missing_claims": [
+          "hạn mức bữa trưa khi công tác"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.5
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_16",
+      "category": "multi_intent_independent",
+      "question": "Thời gian nghỉ thai sản cho mẹ và nghỉ thai sản cho cha kéo dài bao lâu?",
+      "status": "success",
+      "elapsed_seconds": 2.66,
+      "answer": "Theo handbook Made Tech tại Anh, thời gian nghỉ thai sản cho mẹ cung cấp 16 tuần hưởng lương đầy đủ và có thể nghỉ tổng cộng lên đến 52 tuần (với điều kiện đã làm việc tại Made Tech ít nhất 26 tuần tại thời điểm trẻ sinh ra) [2], [3]. Đối với cha, thời gian nghỉ thai sản (paternity leave) là 10 tuần hưởng lương đầy đủ [5], cũng yêu cầu điều kiện phải làm việc tại Made Tech ít nhất 26 tuần tại thời điểm sinh con [2].",
+      "sources_count": 8,
+      "citations_found": [
+        "2",
+        "3",
+        "5",
+        "2"
+      ],
+      "valid_citations": true,
+      "plan_mode": "decomposed",
+      "search_calls": 2,
+      "graph_ms": 117.15,
+      "llm_ms": 1486.09,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 2,
+        "expected_total": 2,
+        "missing_claims": [],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 1.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_17",
+      "category": "multi_hop_dependency",
+      "question": "Tôi đang trong thời gian thử việc có được vay vé mùa Season Ticket Loan không và sau thử việc ai phê duyệt?",
+      "status": "success",
+      "elapsed_seconds": 2.17,
+      "answer": "Theo handbook Made Tech tại Anh, nhân viên đang trong thời gian thử việc chưa được vay vé mùa Season Ticket Loan, vì chính sách này chỉ áp dụng khi hoàn thành thời gian thử việc [2]. \n\nĐối với phần thắc mắc về việc ai là người phê duyệt sau khi thử việc, hiện tại tài liệu không có thông tin về người phê duyệt; bạn vui lòng liên hệ bộ phận HR để được giải đáp thêm.",
+      "sources_count": 5,
+      "citations_found": [
+        "2"
+      ],
+      "valid_citations": true,
+      "plan_mode": "decomposed",
+      "search_calls": 2,
+      "graph_ms": 124.18,
+      "llm_ms": 934.86,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 1,
+        "expected_total": 2,
+        "missing_claims": [
+          "Line Manager hoặc quy trình phê duyệt sau thử việc"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.5
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_18",
+      "category": "multi_hop_dependency",
+      "question": "Nếu tôi thôi việc trước khi trả góp xong chương trình Techscheme thì số dư nợ còn lại xử lý thế nào?",
+      "status": "success",
+      "elapsed_seconds": 1.07,
+      "answer": "Theo handbook Made Tech tại Anh, chương trình Techscheme cho phép trả góp qua lương trong vòng 12 tháng [2], [4]. Tuy nhiên, hiện tại tài liệu chưa có thông tin về việc xử lý số dư nợ còn lại nếu bạn thôi việc trước khi trả góp xong, bạn vui lòng liên hệ HR để được giải đáp thêm.",
+      "sources_count": 8,
+      "citations_found": [
+        "2",
+        "4"
+      ],
+      "valid_citations": true,
+      "plan_mode": "direct",
+      "search_calls": 1,
+      "graph_ms": 78.1,
+      "llm_ms": 954.66,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 1,
+        "expected_total": 2,
+        "missing_claims": [
+          "cấn trừ vào đợt lương cuối cùng (final salary)"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.5
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_19",
+      "category": "multi_hop_dependency",
+      "question": "Nhân viên làm việc bán thời gian thì ngày phép năm được tính toán tỷ lệ như thế nào và dựa trên cơ sở nào?",
+      "status": "success",
+      "elapsed_seconds": 2.46,
+      "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. [1]\n\n> Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations. [2]\n\n> All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) [3]\n\n> if you wish to take longer than this the additional time may be unpaid. [4]\n\n> Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns. [5]",
+      "sources_count": 8,
+      "citations_found": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "valid_citations": false,
+      "plan_mode": "direct",
+      "search_calls": 1,
+      "graph_ms": 133.93,
+      "llm_ms": 1189.84,
+      "answer_mode": "verified_source_excerpt",
+      "claim_eval": {
+        "expected_covered": 0,
+        "expected_total": 2,
+        "missing_claims": [
+          "tính theo tỷ lệ pro-rata",
+          "dựa trên mức chuẩn 25 ngày toàn thời gian"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    },
+    {
+      "id": "bench_20",
+      "category": "multi_hop_dependency",
+      "question": "Quy trình nộp đơn làm việc linh hoạt sau thử việc: nộp cho ai và thời gian phản hồi?",
+      "status": "success",
+      "elapsed_seconds": 2.12,
+      "answer": "Theo tài liệu “Flexible Working” của Made Tech (Anh) chỉ nêu rằng **đơn làm việc linh hoạt** là “formal flexible working request” và cần **cung cấp thông báo càng sớm càng tốt – lý tưởng là 2 tháng hoặc hơn** để công ty có thể sắp xếp các cam kết với khách hàng [3].  \n\nTài liệu không ghi rõ **đơn cần nộp cho ai** (ví dụ: quản lý trực tiếp, bộ phận HR) cũng như **thời gian phản hồi** sau khi nộp. Nếu bạn cần chi tiết này, hãy liên hệ trực tiếp với bộ phận HR của công ty.  \n\n*Nguồn:* Flexible Working handbook, Made Tech – GB [3].",
+      "sources_count": 6,
+      "citations_found": [
+        "3",
+        "3"
+      ],
+      "valid_citations": true,
+      "plan_mode": "direct",
+      "search_calls": 1,
+      "graph_ms": 187.5,
+      "llm_ms": 1258.58,
+      "answer_mode": "generated",
+      "claim_eval": {
+        "expected_covered": 0,
+        "expected_total": 2,
+        "missing_claims": [
+          "nộp cho Line Manager",
+          "thời hạn xem xét theo quy định công ty/luật định"
+        ],
+        "forbidden_detected": [],
+        "claim_coverage_rate": 0.0
+      },
+      "behavior_expected": "answer",
+      "behavior_correct": true,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "LOAD-01": {
+    "status": "PASS",
+    "observed": "Markdown/TXT UTF-8 BOM đọc đúng, citation=['section Chính sách thử', 'section Điều kiện', 'section Ngoại lệ', 'document']",
+    "layer": "unit"
+  },
+  "LOAD-03": {
+    "status": "PASS",
+    "observed": "File rỗng và workbook hỏng bị từ chối: ['ValueError', 'BadZipFile'], không có package chờ duyệt.",
+    "layer": "contract"
+  },
+  "JOBS-01": {
+    "status": "PASS",
+    "observed": "Transitions=queued, running, succeeded và progress={'completed': 1, 'total': 2}.",
+    "layer": "contract"
+  },
+  "JOBS-02": {
+    "status": "PASS",
+    "observed": "Một job running và ba job queued; job thứ năm ném MaintenanceBusy.",
+    "layer": "contract"
+  },
+  "JOBS-04": {
+    "status": "PASS",
+    "observed": "{'queued': 'interrupted', 'running': 'interrupted', 'succeeded': 'succeeded'}",
+    "layer": "contract"
+  },
+  "ING-02": {
+    "status": "FAIL",
+    "observed": "Job, trạng thái draft, revision qua hai lượt: [('failed', 'awaiting_approval', 1), ('failed', 'awaiting_approval', 2)].",
+    "layer": "contract"
+  },
+  "ING-05": {
+    "status": "FAIL",
+    "observed": "Retry sau commit gọi publish lần thứ 2.",
+    "layer": "contract"
+  }
+}

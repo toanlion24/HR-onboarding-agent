@@ -1,0 +1,24 @@
+{
+  "retrieval": {
+    "max_business_depth": 2,
+    "max_seed_entities": 8,
+    "max_frontier_entities": 12,
+    "max_candidates_per_entity": 20,
+    "max_total_candidates": 120,
+    "max_adjacency_calls": 4,
+    "max_elapsed_ms": 1500,
+    "semantic_candidate_limit": 20,
+    "semantic_score_threshold": 0.8,
+    "ambiguity_margin": 0.03,
+    "strategy": "embedding_bfs",
+    "context_max_chars": 20000,
+    "depth_penalty_rate": 0.05,
+    "result_limit": 10
+  },
+  "scope": "hr-onboarding-agent",
+  "cold_model_ms": 24668.55,
+  "llm_calls": 0,
+  "evaluation_type": "component, one raw question per requirement",
+  "gold_scope": "historical development/holdout; not a fresh generalization estimate",
+  "source_binding": "contiguous source quote after whitespace/case normalization"
+}

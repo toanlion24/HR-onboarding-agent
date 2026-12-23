@@ -1,0 +1,24 @@
+{
+  "diagnostic_only_import_bypass": true,
+  "approval_condition_still_accepted": true,
+  "amount_question_satisfied_by_condition": true,
+  "compact_condition_loss": {
+    "packed_chars": 509,
+    "evidence_admitted": true,
+    "condition_in_prompt": false,
+    "condition_in_final_fact_context": true
+  },
+  "grader_missing_condition": {
+    "expected_covered": 1,
+    "expected_total": 1,
+    "missing_claims": [],
+    "forbidden_detected": [],
+    "claim_coverage_rate": 1.0
+  },
+  "citation_support_not_wired": {
+    "grader_valid_citations": true,
+    "standalone_support_helper": false,
+    "support_helper_result_in_evaluate_case": false
+  },
+  "legacy_citation_rejected": true
+}

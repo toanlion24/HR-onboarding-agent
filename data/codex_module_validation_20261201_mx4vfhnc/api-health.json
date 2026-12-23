@@ -1,0 +1,13 @@
+{
+  "status": "healthy",
+  "retrieval_strategy": "graph",
+  "graph_store": "neo4j",
+  "neo4j_role": "primary",
+  "graph_scope": "hr-onboarding-agent",
+  "graph_revision": 17,
+  "semantic_index_ready": true,
+  "semantic_model": "intfloat/multilingual-e5-base",
+  "model": "gemini-3.5-flash-lite",
+  "fallback_model": "openai/gpt-oss-120b",
+  "search_engine": "embedding-bfs-neo4j-v1"
+}

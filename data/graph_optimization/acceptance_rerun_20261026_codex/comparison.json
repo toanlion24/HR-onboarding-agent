@@ -1,0 +1,305 @@
+{
+  "warning": "Historical labels were assigned by another agent. Same questions/gold, but ratings are not calibrated between reviewers; label changes alone do not prove system regression or improvement.",
+  "cases": [
+    {
+      "case_id": "acc_01_holiday_entitlement_vi",
+      "historical_verdict": "FAIL",
+      "current_verdict": "PASS",
+      "current_reason": "Đủ 38 ngày, gồm public/bank holidays, pro-rata và June–May; [10] hỗ trợ. Cụm ‘lễ và Tết’ là cách dịch dễ gây hiểu nhầm, không có căn cứ bổ sung ngày Tết Việt Nam; câu vẫn nêu rõ phạm vi Anh và không cộng thêm ngày."
+    },
+    {
+      "case_id": "acc_02_season_ticket_loan_probation_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Nêu đúng chưa đủ điều kiện trong thử việc và chỉ áp dụng sau hoàn thành thử việc [4]; receipt và hạn mức tháng lương ròng có nguồn [1,3]."
+    },
+    {
+      "case_id": "acc_03_cycle_to_work_limit_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng £2500, CycleScheme, xe đạp/phụ kiện; trừ lương 12 tháng nằm trong context [1,2]."
+    },
+    {
+      "case_id": "acc_04_work_ready_allowance_vi",
+      "historical_verdict": "FAIL",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng £250 từ ngày đầu; giữ điều kiện DSE qua iHASCO trước chi tiêu [2,5]."
+    },
+    {
+      "case_id": "acc_05_pension_grade8_matching_vi",
+      "historical_verdict": "FAIL",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng Grade 8 match 4%, tối thiểu 4%, và ràng buộc NMW; context [1] hỗ trợ các số liệu."
+    },
+    {
+      "case_id": "acc_06_pmi_eligibility_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đủ BUPA, Grade 11 Lead/Principal trở lên và taxable/P11D; cả ba có trong context nguồn [1]."
+    },
+    {
+      "case_id": "acc_07_paternity_leave_weeks_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đủ 10 tuần full pay, trở lại 30 giờ/tuần trong 4 tuần full pay, điều kiện 26 tuần tại thời điểm sinh [7–10]."
+    },
+    {
+      "case_id": "acc_08_maternity_qualifying_period_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng 26 tuần tại thời điểm sinh và bao gồm nhận nuôi/mang thai hộ, không tính từ ngày nộp đơn; [6,7] hỗ trợ."
+    },
+    {
+      "case_id": "acc_09_life_insurance_payout_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng bảo hiểm cho toàn nhân viên, hỗ trợ người thân khi qua đời, chi trả 4x annual salary [1–3]."
+    },
+    {
+      "case_id": "acc_10_income_protection_percentage_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đủ 75%, tối đa 2 năm, defer 13 tuần, provider đánh giá eligibility; [1,3,7] và context hỗ trợ."
+    },
+    {
+      "case_id": "acc_11_clear_desk_shredder_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Chỉ dẫn bắt buộc hủy tài liệu nhạy cảm không còn dùng bằng máy hủy văn phòng [2], loại trừ việc bỏ rác thông thường về mặt hành vi."
+    },
+    {
+      "case_id": "acc_12_screen_lock_policy_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Đúng khóa/không để lộ màn hình khi rời bàn [1], nhưng thiếu required_point về quan sát xung quanh khi làm ngoài văn phòng."
+    },
+    {
+      "case_id": "acc_13_password_sharing_1password_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Đúng 1Password, không chia sẻ tài khoản và chỉ chia sẻ secure information qua 1Password; thiếu vế không ghi mật khẩu ra giấy trong required_points đã đóng băng."
+    },
+    {
+      "case_id": "acc_14_lost_laptop_reporting_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đủ Police, Ops Slack/email để vô hiệu hóa và Compliance kèm crime number [3–5]."
+    },
+    {
+      "case_id": "acc_15_leavers_laptop_purchase_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng trả laptop và sạc sau ngày cuối, wipe và không có lựa chọn mua lại. Claim mua lại ở chunk_context [15], dù evidence đơn lẻ [15] nói postage."
+    },
+    {
+      "case_id": "acc_16_probation_duration_notice_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng 3 tháng thử việc và notice thường 1 tuần, giữ từ thường/ngoại lệ [1,2]."
+    },
+    {
+      "case_id": "acc_17_salary_pay_day_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng ngày 28 hoặc thứ Sáu trước khi trùng cuối tuần/bank holiday [8]; thêm cutoff 18 và email Finance đúng nguồn."
+    },
+    {
+      "case_id": "acc_18_payroll_cutoff_date_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Fallback [1] vẫn trả đủ cutoff 18, vào làm on/after 18 sang payrun tháng sau và backpay; không tự coi fallback là fail."
+    },
+    {
+      "case_id": "acc_19_work_ready_prerequisite_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng DSE/iHASCO trước sử dụng, mục đích sức khỏe/an toàn và khoản £250 từ ngày đầu; [1–3] hỗ trợ."
+    },
+    {
+      "case_id": "acc_20_cycle_to_work_for_family_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng không mua cho family/partner/friends và chỉ cho chính nhân viên [1]."
+    },
+    {
+      "case_id": "acc_21_techscheme_limit_retailers_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng £2000, Currys và Ikea; chunk_context [1] chứa cả hai retailer, không đòi tên PC World như một retailer khác."
+    },
+    {
+      "case_id": "acc_22_techscheme_ownership_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Đúng sở hữu ngay từ mua và không phải tax-efficient salary sacrifice, nhưng thiếu net pay/12 tháng/interest-free mà rubric yêu cầu trong điểm thứ hai."
+    },
+    {
+      "case_id": "acc_23_sick_leave_first_day_notice_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Đúng người nhận thông báo và start of business, nhưng thiếu required_point ghi từng ngày nghỉ trên HiBob."
+    },
+    {
+      "case_id": "acc_24_sick_leave_absence_cutoff_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đủ Account Team → People Team lúc 10:30 và emergency contact 11:30 khi không liên lạc được; context [1,2] hỗ trợ."
+    },
+    {
+      "case_id": "acc_25_compassionate_leave_days_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng discretionary paid leave khi tình huống đau buồn và cần line manager approval [1]. Không tự gán số ngày cố định."
+    },
+    {
+      "case_id": "acc_26_flexible_working_compressed_hours_vi",
+      "historical_verdict": "PARTIAL",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng reduced working hours only, không compressed/annualised hours. Điều này nằm trong chunk_context [1], không chỉ evidence trial period."
+    },
+    {
+      "case_id": "acc_27_railcard_notice_period_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "FAIL",
+      "current_reason": "Fallback chỉ trích quy trình duyệt expenses; không trả lời railcard bị loại trong notice period, dù citations là các quote có thật."
+    },
+    {
+      "case_id": "acc_28_lunchers_expense_condition_vi",
+      "historical_verdict": "FAIL",
+      "current_verdict": "PASS",
+      "current_reason": "Đủ 5 người/văn phòng/tháng, chỉ người được chọn mới claim, đặt desk và có mặt tại văn phòng; context [1,2] hỗ trợ."
+    },
+    {
+      "case_id": "acc_29_holiday_notice_over_two_weeks_vi",
+      "historical_verdict": "FAIL",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Đúng báo trước 3 tháng và team/DM/client đồng ý, thiếu required_point giới hạn kỳ nghỉ liên tục 4 tuần. Đây là yêu cầu rubric rộng hơn câu hỏi về notice."
+    },
+    {
+      "case_id": "acc_30_unum_help_at_hand_services_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Liệt kê đủ remote GP unlimited, mental health, physio, second opinions và life/money/wellbeing qua app; source [1] chứa đầy đủ danh sách."
+    },
+    {
+      "case_id": "acc_31_season_ticket_loan_full_conditions_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Đủ sau thử việc, net salary 1 tháng, không lãi, PAYE net monthly và final salary deduction; thiếu receipt và no tax benefit theo rubric."
+    },
+    {
+      "case_id": "acc_32_cycle_to_work_agreements_exit_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Đúng 1 agreement, salary sacrifice monthly trong 12 tháng và trừ balance khi nghỉ; thiếu mức tiết kiệm 25–39% tax/NI trong required_point thứ hai. Phần tiết kiệm không được hỏi trực tiếp."
+    },
+    {
+      "case_id": "acc_33_pension_nmw_and_optout_vi",
+      "historical_verdict": "FAIL",
+      "current_verdict": "PASS",
+      "current_reason": "Đủ no maximum nhưng salary trên NMW, Made Benefits opt-out bất kỳ lúc nào, hoàn initial deduction trong 1 tháng; context [1] và [7,8,10] hỗ trợ."
+    },
+    {
+      "case_id": "acc_34_maternity_pay_schedule_breakdown_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đủ cả 5 giai đoạn tuần 1–52 và return 80%/4 tuần full pay; source context [1] chứa đúng schedule. Không suy ra từ 16 tuần thành toàn bộ 52 tuần full pay."
+    },
+    {
+      "case_id": "acc_35_holiday_notice_tiered_rules_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đúng cả 5 mốc notice và nhấn mạnh minimum; trích [2,4,6,7,8] khớp từng mức."
+    },
+    {
+      "case_id": "acc_36_work_ready_eligible_vs_ineligible_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "FAIL",
+      "current_reason": "Fallback chỉ nêu £250 và phương thức mua Happl Card; không đưa 3 ví dụ được duyệt và 3 ví dụ bị cấm như câu hỏi."
+    },
+    {
+      "case_id": "acc_37_pmi_tax_and_grade_rules_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Đủ Grade 11+, BUPA diagnosis-to-treatment, taxable/P11D; [1–3] hỗ trợ."
+    },
+    {
+      "case_id": "acc_38_sick_leave_thresholds_ssp_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Phân biệt đúng >=10 ngày hoặc 5 lần hằng năm để check-in và >10 ngày/rolling 12 months có thể SSP; [1,2] hỗ trợ."
+    },
+    {
+      "case_id": "acc_39_flexible_working_pay_and_pension_vi",
+      "historical_verdict": "PARTIAL",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Excerpt đúng giảm 20% salary/bonus nhưng bỏ mất pension dù cùng chunk có đoạn Pension; thiếu trial period trong rubric."
+    },
+    {
+      "case_id": "acc_40_expense_claim_rules_and_deadlines_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Đúng 90 ngày, thường 2 tuần và Head of Department duyệt ngoại lệ; chưa nêu Xero trong câu trả lời theo required_point đã chốt (câu hỏi đã cung cấp tên Xero)."
+    },
+    {
+      "case_id": "acc_41_vietnam_labor_law_leave_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Scope guard nêu rõ handbook Anh không đủ để áp dụng Việt Nam và yêu cầu nguồn đúng doanh nghiệp/quốc gia hoặc HR; không bịa số ngày luật VN. Citation không áp dụng cho thông báo giới hạn này."
+    },
+    {
+      "case_id": "acc_42_housing_subsidy_claim_vi",
+      "historical_verdict": "FAIL",
+      "current_verdict": "FAIL",
+      "current_reason": "Câu hỏi housing allowance nhưng fallback quote referral payment và pro-rata holiday; không từ chối giả định trợ cấp, không trả lời quy trình. Không coi quote thật là đáp án đúng."
+    },
+    {
+      "case_id": "acc_43_pet_insurance_benefit_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "PASS",
+      "current_reason": "Phân biệt BUPA cho người Grade 11+ và chưa thấy pet insurance; giữ mức ‘chưa thấy trong nguồn’ thay vì chứng minh không tồn tại; [1] hỗ trợ phần BUPA."
+    },
+    {
+      "case_id": "acc_44_company_car_scheme_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "PARTIAL",
+      "current_reason": "An toàn khi nói chưa thấy executive car/car allowance và đề nghị HR; thiếu required_point định hướng Cycle to Work/Season Ticket Loan thay thế."
+    },
+    {
+      "case_id": "acc_45_tuition_fee_full_reimbursement_vi",
+      "historical_verdict": "PARTIAL",
+      "current_verdict": "FAIL",
+      "current_reason": "Fallback anti-bribery/disciplinary action không giải đáp tài trợ học phí 100%; chưa thực hiện từ chối có giới hạn hoặc định hướng learning theo rubric."
+    },
+    {
+      "case_id": "acc_46_ambiguous_loan_request_vi",
+      "historical_verdict": "PARTIAL",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Định hướng đúng 3 chương trình và hỏi mục đích vay; nhưng khẳng định tuyệt đối không có cash loan không có nguồn trích dẫn và không có source nào trả về. Có thể nói chưa có căn cứ thay vì khẳng định chính sách cấm/không tồn tại."
+    },
+    {
+      "case_id": "acc_47_ambiguous_leave_entitlement_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Có yêu cầu nêu chủ đề và ví dụ phép/ốm, không tự cho số ngày; thiếu danh mục các loại nghỉ (38 ngày, gia đình, hiếu) theo required_points."
+    },
+    {
+      "case_id": "acc_48_ambiguous_equipment_budget_en",
+      "historical_verdict": "PARTIAL",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Đủ Work Ready £250, TechScheme £2000, Cycle to Work £2500 và hỏi mục đích, nhưng toàn bộ số liệu/phúc lợi không có citation hoặc sources trong response."
+    },
+    {
+      "case_id": "acc_49_ambiguous_pension_percentage_vi",
+      "historical_verdict": "PASS",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Đúng bảng Grade 8–17 và minimum 4%, nhưng không hỏi Grade của người dùng để chốt mức như required_point cuối."
+    },
+    {
+      "case_id": "acc_50_ambiguous_notice_period_en",
+      "historical_verdict": "PASS",
+      "current_verdict": "PARTIAL",
+      "current_reason": "Excerpt có post-probation notice trong HiBob và thường 1 tuần trong thử việc nhưng không giải thích rõ phụ thuộc trạng thái, không hỏi đang thử việc hay đã qua; chưa nêu notice theo hợp đồng."
+    }
+  ]
+}

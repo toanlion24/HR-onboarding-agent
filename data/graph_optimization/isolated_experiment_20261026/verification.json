@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-10-25T17:30:30.000000+00:00",
+  "primary_graph_verification": {
+    "scope": "hr-onboarding-agent",
+    "fingerprint_before": "b59394489a30a8a530ce84d517a5eea885db93ce8770b78059d4eb39cf032a32",
+    "fingerprint_after": "b59394489a30a8a530ce84d517a5eea885db93ce8770b78059d4eb39cf032a32",
+    "generation_before": "a78d332efd4f46abbf79a4994e8a230a",
+    "generation_after": "a78d332efd4f46abbf79a4994e8a230a",
+    "revision_before": 16,
+    "revision_after": 16,
+    "node_count_before": 15366,
+    "node_count_after": 15366,
+    "state_unchanged": true
+  },
+  "source_data_verification": {
+    "directory": "data/documents",
+    "total_documents": 183,
+    "source_files_modified_in_session": 0,
+    "integrity_verified": true
+  },
+  "llm_safety_verification": {
+    "external_llm_api_calls": 0,
+    "chat_endpoint_calls": 0,
+    "production_graph_writes": 0,
+    "production_deploy_or_restart": 0
+  },
+  "test_execution": {
+    "total_tests_run": 34,
+    "total_tests_passed": 34,
+    "suites": [
+      "tests/test_isolated_experiment.py (4 tests: scope isolation, precondition hash checking, quarantine exclusion, repair correctness)",
+      "tests/test_review_fixes.py (9 tests: review protocol, date filters, unit formatting)",
+      "tests/test_answer_checks.py (4 tests: semantic check gates, excerpt grounding)",
+      "tests/test_evaluation_citations.py (1 test: citation verification)",
+      "tests/test_chat_navigation.py (5 tests: navigation cues without LLM)",
+      "tests/test_english_restoration.py (3 tests: English source preservation)",
+      "tests/test_query_guidance.py (5 tests: query intent parser)"
+    ]
+  },
+  "artifact_hashes": {
+    "report.md": "2e9e0cb3e4cd84378b65e59382c54d4e38336b39e88bbb3e6168d062c476694e",
+    "edge_patch_proposals.json": "ea495df4c40abbd4e540ee20716bcf30f9ef8b8c438efcd173d2c7b9e02a5ef6",
+    "patch_dry_run.json": "01bdec4f74cc3a2fb1ad61a0c75e61bc4d08b910f52830459f6da1b7f72c8120",
+    "applied_patches_log.json": "315364c16ed95ec60a93f4182cdc32349a2e724ee465e1a419641c997bbfd726",
+    "baseline.json": "4bf45d2679d0f4366936ac49822a7ef1ce2eaa734ef85e96f6ecbef7703adfc2",
+    "candidate.json": "707bf98ffe32604cd27813297b3568e68dae70acf636e9b97411e3e780fdfe5f",
+    "comparison.json": "a4b28a98587899d652bed057a7f6c4aa626cef58011c41d241de3514ee50ff4e",
+    "regression_cases.json": "ce8bf844a6154ee0549e94ad7d9317d2427176b9bb41f5a42c03018734daa68b"
+  }
+}

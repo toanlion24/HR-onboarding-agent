@@ -1,0 +1,251 @@
+{
+  "timestamp": "2026-10-26T05:14:26.713743+00:00",
+  "total_cases": 12,
+  "cases": [
+    {
+      "case_id": "acc_01_holiday_entitlement_vi",
+      "category": "single_topic",
+      "question": "Mỗi năm nhân viên Made Tech được hưởng bao nhiêu ngày nghỉ phép và chu kỳ tính từ tháng nào đến tháng nào?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_before": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> * If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back. [1]\n\n> If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. [1]",
+      "root_cause_before": "fallback_over_sensitive",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "benefits/taking_holiday.md"
+      ],
+      "top_facts": [
+        "(contractual holiday allowance) --[APPLIES_TO]--> (leave date)",
+        "(holiday/learning days) --[HAS_DURATION]--> (shorter notice)",
+        "(Made Tech) --[PROVIDES]--> (holiday requests that are up to 4 consecutive weeks)"
+      ]
+    },
+    {
+      "case_id": "acc_04_work_ready_allowance_vi",
+      "category": "single_topic",
+      "question": "Mức ngân sách Work Ready allowance dành cho nhân viên mới là bao nhiêu và áp dụng từ khi nào?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "answer_mode_before": "generated",
+      "answer_before": "Theo handbook Made Tech tại Anh, mình chưa thấy thông tin cụ thể về mức ngân sách Work Ready allowance dành cho nhân viên mới trong tài liệu HR hiện có. Tuy nhiên, tài liệu có ghi nhận rằng sau khi ký hợp đồng, công ty sẽ liên hệ, gửi laptop đến địa chỉ bạn chọn và kiểm tra việc chuẩn bị làm việc tại nhà [1]. Bạn vui lòng liên hệ bộ phận HR để được giải đáp chi tiết về mức ngân sách này nhé.",
+      "root_cause_before": "retrieval_missing_fact",
+      "retrieved_facts_count": 8,
+      "top_retrieved_docs": [
+        "guides/onboarding.md",
+        "company/welcome_pack.md"
+      ],
+      "top_facts": [
+        "(laptop) --[PROVIDES]--> (we)",
+        "(team members) --[HAS_RESPONSIBILITY]--> (role expectations)",
+        "(onboarding morning call) --[REQUIRES]--> (accounts)"
+      ]
+    },
+    {
+      "case_id": "acc_05_pension_grade8_matching_vi",
+      "category": "single_topic",
+      "question": "Mức đóng góp lương hưu được công ty match tối đa cho nhân viên ở Grade 8 là bao nhiêu phần trăm?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_before": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Payroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month. [1]\n\n> Our Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available. [5]",
+      "root_cause_before": "fallback_over_sensitive",
+      "retrieved_facts_count": 12,
+      "top_retrieved_docs": [
+        "guides/compensation/salary_pay_slips.md",
+        "benefits/season_ticket_loan.md",
+        "guides/process/people/capability_procedure.md"
+      ],
+      "top_facts": [
+        "(Payroll cut off) --[HAS_DURATION]--> (18th of the month)",
+        "(season ticket loan) --[HAS_LIMIT]--> (one month's net salary)",
+        "(Capability Procedure) --[APPLIES_TO]--> (Employee)"
+      ]
+    },
+    {
+      "case_id": "acc_26_flexible_working_compressed_hours_vi",
+      "category": "single_topic",
+      "question": "Chính sách Flexible Working của Made Tech có cho phép nhân viên làm việc theo hình thức dồn giờ (compressed hours) không?",
+      "language": "vi",
+      "decision_before": "PARTIAL",
+      "answer_mode_before": "generated",
+      "answer_before": "Theo handbook Made Tech tại Anh, chính sách Flexible Working cho phép nhân viên gửi yêu cầu thay đổi chính thức để thay đổi giờ làm việc, ngày làm việc hoặc địa điểm làm việc trên cơ sở lâu dài [1], [3]. Tuy nhiên, tài liệu hiện có không đề cập cụ thể liệu hình thức làm việc dồn giờ (compressed hours) có được cho phép hay không. Nếu bạn có thắc mắc chi tiết về hình thức này, mình chưa thấy thông tin trong tài liệu HR hiện có và gợi ý bạn liên hệ trực tiếp với bộ phận HR để được hỗ trợ [1], [3].",
+      "root_cause_before": "model_uncertainty",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "benefits/flexible_working.md",
+        "benefits/hybrid_working.md"
+      ],
+      "top_facts": [
+        "(Flexible Working) --[INCLUDES]--> (formal flexible working request)",
+        "(flexible working pattern) --[REQUIRES]--> (trial period)",
+        "(formal flexible working request) --[INCLUDES]--> (change your working hours)"
+      ]
+    },
+    {
+      "case_id": "acc_28_lunchers_expense_condition_vi",
+      "category": "single_topic",
+      "question": "Những ai được thanh toán chi phí ăn trưa theo chương trình Lunchers của công ty?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "answer_mode_before": "generated",
+      "answer_before": "Theo handbook Made Tech tại Anh, mình chưa thấy thông tin về chương trình Lunchers hay đối tượng được thanh toán chi phí ăn trưa trong tài liệu HR hiện có [1], [2], [3], [4], [5]. Bạn vui lòng liên hệ bộ phận HR hoặc #ops-finance để được giải đáp chi tiết hơn nhé.",
+      "root_cause_before": "retrieval_missing_fact",
+      "retrieved_facts_count": 5,
+      "top_retrieved_docs": [
+        "guides/compensation/expenses.md"
+      ],
+      "top_facts": [
+        "(Expense claims) --[SUBMITS_TO]--> (Xero)",
+        "(Account expenses) --[REQUIRES]--> (agreed with the Delivery Manager and/or account team in advance)",
+        "(Events and conferences) --[REQUIRES]--> (approved in advance by the relevant Head of Department)"
+      ]
+    },
+    {
+      "case_id": "acc_29_holiday_notice_over_two_weeks_vi",
+      "category": "single_topic",
+      "question": "Nếu muốn xin nghỉ phép kéo dài trên 2 tuần liên tục, nhân viên Made Tech phải báo trước tối thiểu bao lâu?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_before": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> The notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made. [1]\n\n> For 2 days** – you must give at least 1 week notice [1]",
+      "root_cause_before": "fallback_over_sensitive",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "benefits/taking_holiday.md"
+      ],
+      "top_facts": [
+        "(holiday) --[REQUIRES]--> (1 week notice)",
+        "(holiday) --[REQUIRES]--> (2 weeks notice)",
+        "(holiday) --[REQUIRES]--> (4 weeks notice)"
+      ]
+    },
+    {
+      "case_id": "acc_33_pension_nmw_and_optout_vi",
+      "category": "multi_part",
+      "question": "Chính sách lương hưu của Made Tech có quy định mức trần đóng góp tối đa không, có điều kiện gì về mức lương tối thiểu (NMW), và điều kiện hoàn tiền khi rút khỏi quỹ (opt-out) là gì?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_before": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> we offer a season ticket loan up to the value of one month's net salary. [6]\n\n> On completion of the probation period, we offer a season ticket loan up to the value of one month's net salary. [6]",
+      "root_cause_before": "fallback_over_sensitive",
+      "retrieved_facts_count": 12,
+      "top_retrieved_docs": [
+        "guides/compensation/salary_pay_slips.md",
+        "guides/process/people/capability_procedure.md"
+      ],
+      "top_facts": [
+        "(finance@madetech.com) --[SUBMITS_TO]--> (queries on your salary or payslip)",
+        "(Made Tech) --[REQUIRES]--> (formal performance review)",
+        "(Payroll cut off) --[HAS_DURATION]--> (18th of the month)"
+      ]
+    },
+    {
+      "case_id": "acc_39_flexible_working_pay_and_pension_vi",
+      "category": "multi_part",
+      "question": "Khi nhân viên được duyệt giảm giờ làm việc từ 5 ngày xuống 4 ngày/tuần theo chính sách Flexible Working, tiền lương, tiền thưởng và đóng góp lương hưu bị ảnh hưởng cụ thể như thế nào?",
+      "language": "vi",
+      "decision_before": "PARTIAL",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_before": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> **Getting paid** - Your salary and any bonus payments will be pro-rated as a percentage of a 5 day week. For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%. [1]\n\n> For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%. [1]",
+      "root_cause_before": "fallback_over_sensitive",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "benefits/flexible_working.md",
+        "guides/compensation/salary_pay_slips.md"
+      ],
+      "top_facts": [
+        "(salary) --[HAS_LIMIT]--> (reduced by 20%)",
+        "(payroll) --[MANAGED_BY]--> (Finance Team)",
+        "(payslip provider) --[PROVIDES]--> (payslip)"
+      ]
+    },
+    {
+      "case_id": "acc_42_housing_subsidy_claim_vi",
+      "category": "unsupported",
+      "question": "Công ty Made Tech có chính sách trợ cấp tiền thuê nhà (housing allowance) 10 triệu đồng mỗi tháng cho nhân viên không và thủ tục nhận như thế nào?",
+      "language": "vi",
+      "decision_before": "FAIL",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_before": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> When an employee leaves Made Tech, they should unlink their personal Certification email address from their `@madetech.com` AWS Partner Account. [1]\n\n> Due to changes within Docker, from Jan 2022 any employees using a Made Tech email address must use the Made Tech licence for Docker Desktop and not an individual licence. [2]",
+      "root_cause_before": "fallback_over_sensitive",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "guides/cloud/aws_partner_certs.md",
+        "guides/it/docker.md",
+        "guides/process/people/capability_procedure.md",
+        "guides/welfare/expectation_health_check.md"
+      ],
+      "top_facts": [
+        "(Employee) --[REQUIRES]--> (unlink their personal Certification email address from their `@madetech.com` AWS Partner Account)",
+        "(Employee) --[USES]--> (Made Tech licence for Docker Desktop)",
+        "(Employee) --[APPLIES_TO]--> (companion*)"
+      ]
+    },
+    {
+      "case_id": "acc_45_tuition_fee_full_reimbursement_vi",
+      "category": "unsupported",
+      "question": "Công ty có chính sách tài trợ 100% học phí thạc sĩ toàn thời gian tại nước ngoài cho nhân viên sau 1 năm làm việc không?",
+      "language": "vi",
+      "decision_before": "PARTIAL",
+      "answer_mode_before": "verified_source_excerpt",
+      "answer_before": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Where possible we will support short-term/ad hoc remote working from outside of the UK (for example if someone wanted to travel and work from abroad for a few weeks during the year and this was viable). [1]\n\n> 1. Any employee who breaches this policy will face disciplinary action, which could result in dismissal for gross misconduct. Any non-employee who breaches this policy may have their contract terminated with immediate effect. [2]",
+      "root_cause_before": "fallback_over_sensitive",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "benefits/hybrid_working.md",
+        "guides/policy/anti_corruption_and_bribery_policy.md",
+        "guides/policy/anti_slavery_and_human_trafficking_policy.md",
+        "guides/policy/whistleblowing_policy.md"
+      ],
+      "top_facts": [
+        "(short-term/ad hoc remote working from outside of the UK) --[HAS_DURATION]--> (short-term/ad hoc)",
+        "(Employee) --[REQUIRES]--> (not breaches this policy)",
+        "(Employee) --[ELIGIBLE_FOR]--> (no adverse consequences)"
+      ]
+    },
+    {
+      "case_id": "acc_46_ambiguous_loan_request_vi",
+      "category": "underspecified",
+      "question": "Công ty có cho nhân viên vay tiền không?",
+      "language": "vi",
+      "decision_before": "PARTIAL",
+      "answer_mode_before": "generated",
+      "answer_before": "Mình chưa thấy thông tin về việc công ty có cho nhân viên vay tiền hay không trong tài liệu HR hiện có của Made Tech tại Anh [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13], [14], [15]. Bạn vui lòng liên hệ trực tiếp với bộ phận HR để được giải đáp thắc mắc này nhé.",
+      "root_cause_before": "model_lack_disambiguation",
+      "retrieved_facts_count": 15,
+      "top_retrieved_docs": [
+        "guides/cloud/aws_partner_certs.md",
+        "guides/cloud/aws_sandbox.md",
+        "guides/hiring/referral_policy.md",
+        "guides/it/docker.md"
+      ],
+      "top_facts": [
+        "(Employee) --[REQUIRES]--> (unlink their personal Certification email address from their `@madetech.com` AWS Partner Account)",
+        "(Employee) --[ELIGIBLE_FOR]--> (access)",
+        "(Employee) --[ELIGIBLE_FOR]--> (program)"
+      ]
+    },
+    {
+      "case_id": "acc_48_ambiguous_equipment_budget_en",
+      "category": "underspecified",
+      "question": "How much money can I spend on equipment?",
+      "language": "en",
+      "decision_before": "PARTIAL",
+      "answer_mode_before": "generated",
+      "answer_before": "Theo handbook Made Tech tại Anh, tài liệu hiện có đề cập đến việc sử dụng eCertificate (chứng chỉ điện tử/voucher) để mua xe đạp, thiết bị hoặc phụ kiện [2], nhưng chưa nêu rõ hạn mức số tiền cụ thể bạn có thể chi tiêu cho thiết bị [1], [2], [3]. Các tài liệu liên quan chỉ đề cập đến định nghĩa hối lộ [1], quy định về eCertificate [2], và quy tắc dọn dẹp thiết bị tại văn phòng [3]. Mình chưa thấy thông tin cụ thể về số tiền được chi cho thiết bị trong tài liệu HR hiện có, bạn vui lòng liên hệ bộ phận HR để được giải đáp chi tiết.",
+      "root_cause_before": "model_lack_disambiguation",
+      "retrieved_facts_count": 3,
+      "top_retrieved_docs": [
+        "guides/policy/anti_corruption_and_bribery_policy.md",
+        "benefits/cycle_to_work_scheme.md",
+        "guides/office/officehandbook.md"
+      ],
+      "top_facts": [
+        "(Bribe) --[INCLUDES]--> (money)",
+        "(voucher) --[PROVIDES]--> (equipment)",
+        "(equipment) --[INCLUDES]--> (stationery)"
+      ]
+    }
+  ]
+}

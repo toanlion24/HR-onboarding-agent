@@ -1,0 +1,47 @@
+{
+  "verified_at": "2026-11-03T14:18:00Z",
+  "pre_change_hash": "0dcc99a4709968a2d9366bfd0aa2a83c8a1914cdc018a2041f635afe15e221f6",
+  "post_change_hash": "0dcc99a4709968a2d9366bfd0aa2a83c8a1914cdc018a2041f635afe15e221f6",
+  "hash_match": true,
+  "state_before": {
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "schema_version": 3,
+    "updated_at": "2026-10-26T04:12:38.997498+00:00",
+    "ready": true,
+    "scope": "hr-onboarding-agent",
+    "write_lock": 18,
+    "next_fact_id": 10771,
+    "revision": 17
+  },
+  "state_after": {
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "schema_version": 3,
+    "updated_at": "2026-10-26T04:12:38.997498+00:00",
+    "ready": true,
+    "scope": "hr-onboarding-agent",
+    "write_lock": 18,
+    "next_fact_id": 10771,
+    "revision": 17
+  },
+  "stats_before": {
+    "indexed_chunks": 1532,
+    "approved_chunks": 1532,
+    "graph_nodes": 6736,
+    "graph_edges": 6931,
+    "graph_legacy_edges": 0,
+    "graph_requires_reindex": false,
+    "graph_revision": 17,
+    "graph_store": "neo4j"
+  },
+  "stats_after": {
+    "indexed_chunks": 1532,
+    "approved_chunks": 1532,
+    "graph_nodes": 6736,
+    "graph_edges": 6931,
+    "graph_legacy_edges": 0,
+    "graph_requires_reindex": false,
+    "graph_revision": 17,
+    "graph_store": "neo4j"
+  },
+  "verdict": "INTEGRITY_VERIFIED_UNCHANGED"
+}

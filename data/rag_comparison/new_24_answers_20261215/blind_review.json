@@ -1,0 +1,1384 @@
+[
+  {
+    "review_id": "review-0001",
+    "question": "Before I join, which organisation sends the online screening form?",
+    "answer": "Theo handbook Made Tech tại Anh [1], trước ngày làm việc đầu tiên của bạn, CBS Screening sẽ là đơn vị gửi biểu mẫu kiểm tra trực tuyến (Baseline Personnel Security Check - BPSS) cho bạn [1].",
+    "sources": [
+      {
+        "source": "guides/onboarding.md",
+        "content": "## Before your first day\n\nOnce you’ve signed your contract, we’ll contact you about what you need to get ready for work. We’ll send you a laptop to your chosen address, and check that you’re all set up for working from home. \nWe’ll start getting you approved to work in the public sector. This is called a Baseline Personnel Security Check (BPSS). We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.\n\nIt’s normal to have questions or worries - it’s okay to ask us to explain anything!",
+        "citation_id": 1
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0002",
+    "question": "Là nhân viên mới, laptop được gửi tới đâu trước ngày vào làm và tôi cần gặp quản lý riêng bao lâu một lần trong thử việc?",
+    "answer": "Theo handbook Made Tech tại Anh [1], mình chưa thấy thông tin về việc laptop được gửi tới đâu trước ngày vào làm và lịch gặp quản lý riêng trong thời gian thử việc. Bạn vui lòng liên hệ bộ phận HR để được hỗ trợ thêm nhé [1].",
+    "sources": [
+      {
+        "source": "guides/security/last_day.md",
+        "content": "On your last day for Made Tech, your access to Made Tech services will stop at 1715. If you need access past that point then please speak to your Line Manager or Delivery Manager before your last day.\n\nBefore that point, please ensure you’ve completed the below closing down tasks:\n\n- If you are the owner of any Google documents, Miro boards or Trello boards which relate to the project, please transfer the ownership to another member of your team.\n- If you have access to Github, check if your teams have access to the information and add them if not. Approve or reassign any changes or anything created so your team has access to them.\n- If you have a Client laptop ensure you have spoken to your Delivery Manager about how to return that.\n- Completed your timesheet up to and including your final day.\n\nAura will be in touch regarding returning your laptop a week before you leave. You'll find information [here](https://github.com/madetech/handbook/blob/main/guides/security/leavers_laptop.md) on how to return your laptop to them.",
+        "citation_id": 1
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0003",
+    "question": "Who is my personally assigned line manager as of today?",
+    "answer": "Mình chưa thấy thông tin về quản lý trực tiếp (line manager) cá nhân cụ thể của bạn tính đến hôm nay trong tài liệu HR hiện có [1]. Theo handbook Made Tech tại Anh, tài liệu hướng dẫn về quản lý tuyến cho biết nếu bạn cần hỗ trợ, bạn có thể hỏi chính line manager của mình, tìm kiếm trên kho kiến thức Ask Made Tech, hỏi bộ phận nhân sự (people partnering team), hoặc hỏi cộng đồng line manager trên kênh Slack **#cop-learning-line-managers** [1]. Bạn vui lòng liên hệ trực tiếp với bộ phận HR để được giải đáp chính xác nhé.",
+    "sources": [
+      {
+        "source": "guides/line-management/README.md",
+        "content": "# Line management at Made Tech\n\nLine managers help others to learn and grow, deliver great results, and progress their careers.\n\nPeople who report to a line manager are called \"direct reports\".\n\nThis guidance isn't complete yet. If you need help, ask:\n- your own line manager\n- you can search our knowledge base - Ask Made Tech, and if you can't find an answer there, feel free to raise a query\n- ask one of the people partnering team\n- the line manager community (**#cop-learning-line-managers** on Slack)",
+        "citation_id": 1
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0004",
+    "question": "May I unlock 1Password using biometrics and use its Chrome extension?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, bạn hoàn toàn có thể sử dụng phương pháp sinh trắc học để mở khóa 1Password và được phép sử dụng extension của 1Password trên trình duyệt Google Chrome [1].",
+    "sources": [
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## 1Password\nMade Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information.\n\nPlease use this as your only password management tool for Made Tech and client passwords.\n\nYour password to access 1Password should conform to the password policy. Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## Password Security\nCracking passwords or a brute force attack are not the only ways in which individuals with bad intentions can get into the Made Tech systems. Social engineering also makes us vulnerable. Attackers will use techniques to gain your trust, or take advantage of inattention or a desire to be helpful to obtain passwords.\n- Be aware of someone using social engineering to gain access to your password / account\n- Do not store passwords on your device outside of 1Password\n- Do not write passwords down\n- Be sure you're entering your password in to a legitimate website\n- Passwords should generally not be shared. When these is need to share a piece of secure information do so via 1Password\n\nIn all cases, report anything you think is amiss!",
+        "citation_id": 2
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0005",
+    "question": "Chính sách flexible working có cho dồn đủ giờ của cả tuần vào ít ngày hơn không?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, công ty chỉ có thể hỗ trợ giảm số giờ làm việc chứ không hỗ trợ hình thức dồn giờ làm việc (compressed hours) hay các khung giờ tương tự khác [2].",
+    "sources": [
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "# Flexible Working\n\nGenerally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\nA formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this.",
+        "citation_id": 1
+      },
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "s.\n\n**Trial period** - If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed.\n\n**Reduced working hours** - We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "# Taking Holiday\n\nWe're building a high-performance organisation that delivers great software products. We recognise that this requires a lot of hard work and that for our team to perform at their highest possible level, they need to live a well-balanced life and take regular time-out for rest, relaxation and rejuvenation.\n\nAll team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) We believe this policy will help us to perform at the highest possible level.\n\nIt is important that you and your colleagues feel that holiday is highly available. That holiday is an easily accessible commodity that enables everyone to get the necessary rest that they need.\n\nMade Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations.",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/welfare/parental_leave.md",
+        "content": "## Other Considerations\n\nWe offer a number of additional company benefits which may be attractive to new parents, including [remote/offsite working](../../benefits/hybrid_working.md), [a generous holiday allowance](../../benefits/taking_holiday.md), [flexible work weeks and flexible working hours](../../benefits/flexible_working.md)",
+        "citation_id": 4
+      },
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "## Some things to consider\n\n**Notice** - Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns. It helps us make sure our client commitments can continue to be met.\n\n**Project and scheduling needs** - As project and scheduling needs change, we'll do our best to accommodate flexible working patterns. But there may be very occasional times when we need to discuss temporary or permanent changes to a flexible working schedule. We'll try to give you as much notice as we can of any possible change.\n\n**Getting paid** - Your salary and any bonus payments will be pro-rated as a percentage of a 5 day week. For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%.\n\n**Pension** - As your salary is reduced, so too will your individual and employer pension contributions. You may like to increase your individual contribution to account for this.\n\n**Trial period** - If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed.",
+        "citation_id": 5
+      },
+      {
+        "source": "README.md",
+        "content": "### Benefits & Perks\n\nBalancing life and work:\n\n* ✈️ [Taking Holiday](benefits/taking_holiday.md) – We offer 30 days’ paid annual leave\n* 🗓️ [Flexible Working](benefits/flexible_working.md) – We are flexible with what hours you work and the amount of days you work in a week\n* 👶 [Flexible Parental Leave](guides/welfare/parental_leave.md) – We provide flexible parental leave options\n* 👩‍💻 [Hybrid Working](benefits/hybrid_working.md)– We offer hybrid working for all of our staff\n* 🤗 [Paid counselling](guides/welfare/paid_counselling.md) – We offer paid counselling as well as financial and legal advice\n\nSome little extras at work:\n\n* 💻 [Work Ready](benefits/work_ready.md) – On top of your Macbook, we provide a budget for other equipment you might need to get set up for work\n* 💡 [Learning](guides/learning/README.md) – We provide a learning budget to help develop your skills\n* 🍽️ [Lunchers](benefits/lunchers.md) – Come into the office, book your desk & be in with a chance of having lunch on us!\n* 🏓 [Getting Together](benefits/getting_together.md) –  We hold regular social events so you can get to know your teammates better\n\nFair compensation and benefits:",
+        "citation_id": 6
+      },
+      {
+        "source": "guides/welfare/leave-and-time-off.md",
+        "content": "## Holiday \nWe have adopted a flexible holiday policy, where each team member is given the flexibility to take whatever holiday they need.  \nPlease see our [flexible holiday page](https://github.com/madetech/handbook/blob/main/benefits/taking_holiday.md)",
+        "citation_id": 7
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "## Additional considerations\n\n* We use the HiBob calendar when working out project allocation and the number of days being billed to clients, so it's important that it is always up-to-date and accurate.\n\n* Time off due to illness and/or injury are handled separately. Flexible holiday cannot be used for these types of absences.\n\n* If a team members performance declines significantly due to abuse of this policy, then we reserve the right to review their use of this policy.\n\n* If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back.",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0006",
+    "question": "What is the company net profit for the fourth quarter of 2026?",
+    "answer": "Mình chưa thấy thông tin này trong tài liệu HR hiện có. Bạn có thể liên hệ HR để xác nhận.",
+    "sources": [],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0007",
+    "question": "Tôi có được mang laptop khách hàng ra ngoài Anh không, và nếu mất laptop khách hàng thì phải báo gấp cho ai để vô hiệu hóa máy?",
+    "answer": "Theo handbook Made Tech tại Anh, bạn không được phép mang laptop của khách hàng ra ngoài Anh [2]. \n\nNếu laptop của khách hàng bị mất hoặc bị đánh cắp, bạn cần liên hệ ngay với Delivery Manager để họ làm việc với khách hàng nhằm vô hiệu hóa thiết bị [1]. Ngoài ra, bạn cần báo cảnh sát, liên hệ Compliance qua email Compliance@madetech.com và thông báo cho bộ phận Operations qua Slack #ops-it-support hoặc email Operations@madetech.com [1].",
+    "sources": [
+      {
+        "source": "guides/security/lost_or_stolen.md",
+        "content": "## Client laptop is lost or stolen\nIf your Client issued laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:\n\n- Office address (London, Manchester or Bristol)\n- Your address\n- Where and when you believe it was stolen or lost.\n\nYou also need to contact your Delivery Manager asap so they can liaise with the Client so the Client can disable the device to ensure it cannot be accessed.\n\nFollowing this, please email Compliance with as much detail as possible including the crime number [Compliance@madetech.com](mailto:compliance@madetech.com). Please also contact Operations so they are aware of the incident, either via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com).",
+        "citation_id": 1
+      },
+      {
+        "source": "benefits/hybrid_working.md",
+        "content": "### Working abroad\nWhere possible we will support short-term/ad hoc remote working from outside of the UK (for example if someone wanted to travel and work from abroad for a few weeks during the year and this was viable).\nWhilst we will always try to support this, in some cases this may not be feasible.\n\nWhen considering this option, you will need to: \n- Discuss with your team (as in some cases, client requirements may not support this)\n- Inform your line manager\n- Let the People team know\n- Ensure you're familiar with our security requirements\n\nSome things to be aware of when thinking about working abroad: \n- Client laptops - you are not able to take a client laptop outside of the UK.\n- VPN - you must use the VPN to access Made Tech systems.\n- Our IT support - We’re only able to provide support during UK working hours. If there is a major issue with the laptop (or other equipment, such as your charger) you would be responsible for ensuring you are able to continue working until you return to the UK.\n\nIf you remain uncertain or you have any additional questions, please reach out to the Compliance team, Ops, or People.",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/security/taking-mt-laptops-abroad.md",
+        "content": "## Taking Made Tech laptops abroad\n\nIf you’re off on holiday we’d suggest that you shouldn’t be taking your laptop with you, however if you’re planning on working anywhere outside of the UK, here are some steps you need to take before you do:\n\n- Talk to your DM and the People Team first, to ensure you have permission to work outside of the UK (some clients will not allow this).\n- Contact Operations via slack #ops-it-support or email [operations@madetech.com](mailto:operations@madetech.com) to let them know. \n- When using your laptop outside of the UK ensure you are using the Made tech VPN. If this is not installed please see [instructions](https://drive.google.com/drive/folders/14w3BXtsrgUqRmJ73QFhGXiCo3ufjvMmI) on how to do that before you go.",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/security/leavers_laptop.md",
+        "content": "owing method to send the laptop and charger to Aura as this both tracks and insures the laptop, and you can arrange to have the parcel collected from your home:\n\n[Special Next Day Delivery](https://www.royalmail.com/sending/uk/special-delivery-guaranteed-1pm)\n\nYou can expense the postage by claiming back via Kantata (formerly Kimble)\n- **Activity** - select **Staff Operations // Postage**\n  \nYou will only have access to Kantata to submit expenses until 5pm on your last day.\nIf you are returning the laptop after this point you will need to email the receipt of the laptop postage to [finance@madetech.com](mailto:finance@madetech.com) and you will be reimbursed.\n\nWe do not offer an option to purchase your laptop.",
+        "citation_id": 4
+      },
+      {
+        "source": "guides/security/lost_or_stolen.md",
+        "content": "## Made Tech laptop is lost or stolen\nIf your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:\n\n- Office address (London, Manchester or Bristol)\n- Your address\n- Where and when you believe it was stolen or lost.\n\nYou also need to contact the Business Operations Team asap so they can disable the device to ensure it cannot be used to access Made Tech data. You can do this via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com).\n\nFollowing this, please email Compliance with as much detail as possible including the crime number. [Compliance@madetech.com](mailto:compliance@madetech.com).",
+        "citation_id": 5
+      },
+      {
+        "source": "guides/security/leavers_laptop.md",
+        "content": "# Returning your laptop if you're leaving\n\nIf you're leaving Made Tech we are going to need your laptop back. Please ensure that you've copied or moved any personal information from the laptop before your last day - the laptop will not be usable \nafter that point and we will not re-open an account to allow you to have access. The laptop will be wiped so all information will be removed.\n\nYou need to send the laptop back to Aura as soon as possible after your last day. Please ensure: \n- That the device is clean (no stickers)\n- That the charger is included\n- There is a note with your name on it so that Aura can identify who it’s from.\n\nIf you are posting the laptop you need to ensure it’s suitably packaged and has plenty of padding to ensure a safe return. Send it with tracking and insurance to the following address:\n\n<pre>\nAura Technology\nThe Pavilion,\nBotleigh Grange Business Park,\nHedge End,\nS030 2AF\n</pre>\n\nWe recommend using the following method to send the laptop and charger to Aura as this both tracks and insures the laptop, and you can arrange to have the parcel collected from your home:",
+        "citation_id": 6
+      },
+      {
+        "source": "guides/it/laptop_replacements.md",
+        "content": "racking and insurance to the following address:\n\n<pre>\nAura Technology\nGrange Business Park, \nThe Pavillion Botleigh, \nHedge End, \nSouthampton, \nSO30 2AF\n</pre>\n\nWe recommend using the following method to send the laptop and charger to Aura as this both tracks and insures the laptop, and you can arrange to have the parcel collected from your home:\n[Special Next Day Delivery](https://www.royalmail.com/sending/uk/special-delivery-guaranteed-1pm)\n\nYou can expense the postage by claiming back via Kantata (formerly Kimble)\n- **Activity** - select **Staff Operations // Postage**\n\nWe do not offer an option to purchase your laptop.",
+        "citation_id": 7
+      },
+      {
+        "source": "guides/security/last_day.md",
+        "content": "On your last day for Made Tech, your access to Made Tech services will stop at 1715. If you need access past that point then please speak to your Line Manager or Delivery Manager before your last day.\n\nBefore that point, please ensure you’ve completed the below closing down tasks:\n\n- If you are the owner of any Google documents, Miro boards or Trello boards which relate to the project, please transfer the ownership to another member of your team.\n- If you have access to Github, check if your teams have access to the information and add them if not. Approve or reassign any changes or anything created so your team has access to them.\n- If you have a Client laptop ensure you have spoken to your Delivery Manager about how to return that.\n- Completed your timesheet up to and including your final day.\n\nAura will be in touch regarding returning your laptop a week before you leave. You'll find information [here](https://github.com/madetech/handbook/blob/main/guides/security/leavers_laptop.md) on how to return your laptop to them.",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0008",
+    "question": "What is my exact remaining holiday balance in HiBob today?",
+    "answer": "Theo handbook Made Tech tại Anh, mình chưa thấy thông tin cụ thể về số dư ngày nghỉ phép chính xác của bạn trong HiBob hiện tại [1], [2]. Bạn vui lòng kiểm tra trực tiếp trên hệ thống HiBob hoặc liên hệ với bộ phận HR để được hỗ trợ chi tiết nhé.",
+    "sources": [
+      {
+        "source": "guides/welfare/sick_leave.md",
+        "content": "le Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM.\n\n* On your return to work, we’ll ask that you complete a return to work form on HiBob to make sure you’re well enough to come back to work, and agree any support we can put in place\n\n* If you accrue ten or more days or five occasions of sick leave annually, then your Line Manager will check in with you to find out how we can best support you. We want to ensure that we aren't putting you under too much pressure, and that you're not unhappy with your current role.\n\n* If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay. \nPlease read our Absence Policy (available on our DMS) for full clarity on what’s available and processes supporting sickness absence.",
+        "citation_id": 1
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "## Additional considerations\n\n* We use the HiBob calendar when working out project allocation and the number of days being billed to clients, so it's important that it is always up-to-date and accurate.\n\n* Time off due to illness and/or injury are handled separately. Flexible holiday cannot be used for these types of absences.\n\n* If a team members performance declines significantly due to abuse of this policy, then we reserve the right to review their use of this policy.\n\n* If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back.",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "### Between Christmas and New Years\n* We only work for clients during the 3 days between Christmas and New Years if they specifically ask for this. Where there is a client requirement we'd look for volunteers to provide this cover. Most team members will not be working during this time.\n* Please note - you will need to book this time off as holiday in HiBob unless it has been agreed that you are working.",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/welfare/sick_leave.md",
+        "content": "mind](state_of_mind.md).\n\n* If you need assistance with your sickness, you can use our [employee assistance programme](paid_counselling.md#employee-assistance).\n\n* On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day.\n\n* Provide regular updates to your team, and an expected return date as soon as you have one.\n\n* If you need to take several days of sick leave, you may need to provide a fit note from a healthcare professional. The number of days meets the current government guidance for employees [government guidance for employees](https://www.gov.uk/government/publications/the-fit-note-a-guide-for-patients-and-employees).\n\n* Record your sick leave on HiBob, for every day that you are on sick leave.\n\n* The Account Team will have to report you as absent without reason to the People Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM.",
+        "citation_id": 4
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "## Who approves holiday?\n\nWe want to ensure teams own their holidays and that includes thinking about the commercial impact of taking them. To that affect we need to make sure you've done the following before booking holiday:\n\n* Ask your team members if it's okay with them\n* Ask your clients if it's okay with them\n* Ensure your responsibilities are covered whilst you're away\n* Ensure the Made Tech person leading your client workstream or your line manager provides their agreement\n* Ensure that the holiday is placed into HiBob",
+        "citation_id": 5
+      },
+      {
+        "source": "benefits/pension_scheme.md",
+        "content": "o the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period.\n\nOur pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.",
+        "citation_id": 6
+      },
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "## Finishing probation\n\nMake a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob.\n\nActioning a probation through Hibob.\nThis is done via your direct reports profile > Actions > Employee Updates > Probation.\n\nYou’ll have the space to add in all feedback gathered from you and your direct report, finishing this recommendation with either a “pass”, “Extend” or “Fail” decision before submitting. \nOnce submitted, this will go straight to your 'Head of’ for approval.\n\nHighlight feedback from the team about them and a short summary of how they demonstrated meeting or exceeding their role expectations and our core values. Be sure to include balanced feedback that also includes areas for development or further focus and growth for your team member based on the feedback provided or that you have observed as line manager.\n\n*Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback*",
+        "citation_id": 7
+      },
+      {
+        "source": "guides/welfare/leave-and-time-off.md",
+        "content": "Here is a list of the time off types in HiBob and some examples of what they should be booked for :",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0009",
+    "question": "Khi làm việc ở nước ngoài, tôi phải kết nối hệ thống Made Tech bằng gì và dùng công cụ nào quản lý mật khẩu công việc, khách hàng?",
+    "answer": "Theo handbook Made Tech tại Anh, khi làm việc bên ngoài nước Anh, bạn cần kết nối hệ thống thông qua Made Tech VPN [2]. Ngoài ra, để quản lý mật khẩu công việc và khách hàng, bạn phải sử dụng công cụ 1Password làm công cụ quản lý mật khẩu duy nhất của mình [8].",
+    "sources": [
+      {
+        "source": "guides/security/device_profiles.md",
+        "content": "Made Tech uses standard builds for the devices issued to team members to facilitate support and maintenance, and help enforce security standards.\n\nAs part of our commitment to secure working practices and maintaining our current Cyber Essential Plus (CE+) Certification, we install separate admin and user device profiles on laptops. This restriction prevents the accidental downloading and installation of malicious software on company devices and protects both Made Tech and our customers.\n\nAn application called ThreatLocker is installed on all Macs. When an application install is required that needs admin privileges, ThreatLocker will either allow you to proceed if the application is pre-approved or present the option to request the level of access needed to install the app. More information is available [here](https://aura.eu.itglue.com/1102831304982679/docs/3345396642005183).\n\nThe situation for Linux users is slightly different. More information is available [here](https://github.com/madetech/handbook/blob/main/guides/it/linux_av.md).",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/security/taking-mt-laptops-abroad.md",
+        "content": "## Taking Made Tech laptops abroad\n\nIf you’re off on holiday we’d suggest that you shouldn’t be taking your laptop with you, however if you’re planning on working anywhere outside of the UK, here are some steps you need to take before you do:\n\n- Talk to your DM and the People Team first, to ensure you have permission to work outside of the UK (some clients will not allow this).\n- Contact Operations via slack #ops-it-support or email [operations@madetech.com](mailto:operations@madetech.com) to let them know. \n- When using your laptop outside of the UK ensure you are using the Made tech VPN. If this is not installed please see [instructions](https://drive.google.com/drive/folders/14w3BXtsrgUqRmJ73QFhGXiCo3ufjvMmI) on how to do that before you go.",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/it/linux_av.md",
+        "content": "## VPN\nYou must have [Made Tech's VPN](vpn/README.md) configured on your system.",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/security/access_control.md",
+        "content": "## Team-level access control\n\nMade Tech access controls reflect that:\n- We trust our team members to act responsibly, and to abide by the Acceptable Use Policy\n- We trust our team members to access appropriate sites when using the internet\n\nIt is the responsibility of teams (delivery teams and business teams) to ensure that team members have the appropriate access to the information and services they need to perform their role. Access to additional tools or licenses can be obtained by contacting it@madetech.com.\n\nOn delivery teams it is the Delivery Lead who should ensure that team members can access the information and services required to work on a client delivery. The Delivery Lead should also ensure that this access is revoked when a team member leaves the team, or a delivery shuts down.\n\nFor business teams, it is the responsibility of the Head of Department to ensure that all team members have the appropriate level of access to tools and services. e.g. for the People Team, it is the responsibility of the Head of People. For the Operations Team it is the Head of Operations.",
+        "citation_id": 4
+      },
+      {
+        "source": "guides/security/security_clearance_guidance.md",
+        "content": "## General Information\nWith an increasing number of Made Tech’s clients requiring security cleared resources to work on their projects, we encourage all client-facing colleagues to consider applying for the appropriate level of security clearance.\n\nThe Made Tech Compliance Team (compliance@madetech.com) manages security clearance activities, and will provide helpful information to you before your clearance application is started. Please note that there are minimum residency and work history requirements that need to be met before your application can be commenced.\n\nAll new joiners whose role may need SC at some point are asked whether they already have SC. There is a possibility that existing SC clearance holders may be able to transfer their existing clearance to Made Tech, depending upon who issued it and how long it has left to run. For further details, you should contact our Compliance Team.\n\nThere are different routes for requesting Security Clearance (SC) and the route taken depends on the project. There is [more information here](https://docs.google.com/document/d/1hVPR5nvnbwzkAcZHogTqKl8HHpACZKwHyXayB3lr0SY/edit) (internal link).",
+        "citation_id": 5
+      },
+      {
+        "source": "guides/it/laptop_security.md",
+        "content": "how Ops do that and what all users need to do on the [Knowledge Base](https://sites.google.com/madetech.com/signpost/home/security) (this an internal only link)\n\nFor any general questions use the #Ops-IT Slack channel where our response is also visible to others which can be really helpful. For requests to action or project specific queries then email [operations@madetech.com](mailto:operations@madetech.com)\n\nIf you need information for a client or bid, email [operations@madetech.com](mailto:operations@madetech.com)\n\nFor any urgent security issues then Slack, email or call anyone in the Ops team.",
+        "citation_id": 6
+      },
+      {
+        "source": "roles/head_of_managed_services.md",
+        "content": "### Your role at Made Tech\n\n* Grow the Managed Services practice at Made Tech; alongside our industry leadership teams, develop trusted relationships with our clients to identify specific growth opportunities and proactively take new ideas to our clients to help them solve their biggest problems\n* Develop the Managed Services propositions; establish Made Tech as an innovator and thought leader in the space, sharing our differentiated approach to improve services across the public sector\n* Lead the Managed Services practice; hire, develop, motivate and coach a team that understands the user/client needs as well as the technology we are supporting across the public sector\n* Deliver a profitable Managed Services business; balance complex client needs with highly performing, suitably leveraged and cost effective teams \n* Shape our service offering; define and deploy the operational processes and approaches that underpin our migration, modernisation, improvement (cost and experience) and managed service activities\n* Provide subject matter expertise; lead the migration and operations offerings on our existing client accounts, guiding the account teams to building strategic plans that del",
+        "citation_id": 7
+      },
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## 1Password\nMade Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information.\n\nPlease use this as your only password management tool for Made Tech and client passwords.\n\nYour password to access 1Password should conform to the password policy. Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0010",
+    "question": "What is the company net profit for the fourth quarter of 2026?",
+    "answer": "Mình chưa thấy thông tin này trong tài liệu HR hiện có. Bạn có thể liên hệ HR để xác nhận.",
+    "sources": [],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0011",
+    "question": "Buổi trao đổi thử việc ở tuần thứ sáu nhằm mục đích gì?",
+    "answer": "Mình chưa thấy thông tin này trong tài liệu HR hiện có. Bạn có thể liên hệ HR để xác nhận.",
+    "sources": [],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0012",
+    "question": "Does flexible working let me compress the full working week into fewer days without reducing hours?",
+    "answer": "Theo handbook Made Tech tại Anh, công ty chỉ có thể hỗ trợ giảm thời gian làm việc chứ không hỗ trợ giờ làm việc nén (compressed hours) hay các hình thức tương tự [1]. Nhìn chung, công ty làm việc từ thứ Hai đến thứ Sáu (40 giờ) và có thể xem xét các yêu cầu làm việc ít hơn 5 ngày mỗi tuần [1], [2].",
+    "sources": [
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "s.\n\n**Trial period** - If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed.\n\n**Reduced working hours** - We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+        "citation_id": 1
+      },
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "# Flexible Working\n\nGenerally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\nA formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this.",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "## Some things to consider\n\n**Notice** - Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns. It helps us make sure our client commitments can continue to be met.\n\n**Project and scheduling needs** - As project and scheduling needs change, we'll do our best to accommodate flexible working patterns. But there may be very occasional times when we need to discuss temporary or permanent changes to a flexible working schedule. We'll try to give you as much notice as we can of any possible change.\n\n**Getting paid** - Your salary and any bonus payments will be pro-rated as a percentage of a 5 day week. For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%.\n\n**Pension** - As your salary is reduced, so too will your individual and employer pension contributions. You may like to increase your individual contribution to account for this.\n\n**Trial period** - If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed.",
+        "citation_id": 3
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "# Taking Holiday\n\nWe're building a high-performance organisation that delivers great software products. We recognise that this requires a lot of hard work and that for our team to perform at their highest possible level, they need to live a well-balanced life and take regular time-out for rest, relaxation and rejuvenation.\n\nAll team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) We believe this policy will help us to perform at the highest possible level.\n\nIt is important that you and your colleagues feel that holiday is highly available. That holiday is an easily accessible commodity that enables everyone to get the necessary rest that they need.\n\nMade Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations.",
+        "citation_id": 4
+      },
+      {
+        "source": "guides/welfare/parental_leave.md",
+        "content": "## Other Considerations\n\nWe offer a number of additional company benefits which may be attractive to new parents, including [remote/offsite working](../../benefits/hybrid_working.md), [a generous holiday allowance](../../benefits/taking_holiday.md), [flexible work weeks and flexible working hours](../../benefits/flexible_working.md)",
+        "citation_id": 5
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "## Additional considerations\n\n* We use the HiBob calendar when working out project allocation and the number of days being billed to clients, so it's important that it is always up-to-date and accurate.\n\n* Time off due to illness and/or injury are handled separately. Flexible holiday cannot be used for these types of absences.\n\n* If a team members performance declines significantly due to abuse of this policy, then we reserve the right to review their use of this policy.\n\n* If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back.",
+        "citation_id": 6
+      },
+      {
+        "source": "README.md",
+        "content": "### Benefits & Perks\n\nBalancing life and work:\n\n* ✈️ [Taking Holiday](benefits/taking_holiday.md) – We offer 30 days’ paid annual leave\n* 🗓️ [Flexible Working](benefits/flexible_working.md) – We are flexible with what hours you work and the amount of days you work in a week\n* 👶 [Flexible Parental Leave](guides/welfare/parental_leave.md) – We provide flexible parental leave options\n* 👩‍💻 [Hybrid Working](benefits/hybrid_working.md)– We offer hybrid working for all of our staff\n* 🤗 [Paid counselling](guides/welfare/paid_counselling.md) – We offer paid counselling as well as financial and legal advice\n\nSome little extras at work:\n\n* 💻 [Work Ready](benefits/work_ready.md) – On top of your Macbook, we provide a budget for other equipment you might need to get set up for work\n* 💡 [Learning](guides/learning/README.md) – We provide a learning budget to help develop your skills\n* 🍽️ [Lunchers](benefits/lunchers.md) – Come into the office, book your desk & be in with a chance of having lunch on us!\n* 🏓 [Getting Together](benefits/getting_together.md) –  We hold regular social events so you can get to know your teammates better\n\nFair compensation and benefits:",
+        "citation_id": 7
+      },
+      {
+        "source": "guides/welfare/leave-and-time-off.md",
+        "content": "## Holiday \nWe have adopted a flexible holiday policy, where each team member is given the flexibility to take whatever holiday they need.  \nPlease see our [flexible holiday page](https://github.com/madetech/handbook/blob/main/benefits/taking_holiday.md)",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0013",
+    "question": "Who is my personally assigned line manager as of today?",
+    "answer": "Theo handbook Made Tech tại Anh, mình chưa thấy thông tin cụ thể về việc ai là line manager cá nhân được phân công cho bạn tính đến ngày hôm nay [1], [2]. Bạn có thể tìm kiếm trên cơ sở tri thức Ask Made Tech, hỏi bộ phận partnering team hoặc tham gia cộng đồng line manager trên Slack (**#cop-learning-line-managers**) để được hỗ trợ thêm [1].",
+    "sources": [
+      {
+        "source": "guides/line-management/README.md",
+        "content": "# Line management at Made Tech\n\nLine managers help others to learn and grow, deliver great results, and progress their careers.\n\nPeople who report to a line manager are called \"direct reports\".\n\nThis guidance isn't complete yet. If you need help, ask:\n- your own line manager\n- you can search our knowledge base - Ask Made Tech, and if you can't find an answer there, feel free to raise a query\n- ask one of the people partnering team\n- the line manager community (**#cop-learning-line-managers** on Slack)",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/line-management/README.md",
+        "content": "## What do I need to do as a line manager?",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/line-management/performance.md",
+        "content": "## Performance management is necessary, what's next?\n\nThe decision has been made to seek direct intervention, which will be your responsibility as line manager. Your next step should be to work with your reportee to form a set of measurable goals that will show they are able to meet the expectations they need to in order to succeed as part of their delivery team.\n\nUnfortunately, giving detailed guidance for this is difficult as it will depend heavily on the situation at hand, the people team and the line manager community of practice will support you as much as possible. Remember the key points:\n - Approach the situation with empathy\n - Clearly identify what we need to do, and how\n - Clearly identify how we will measure success\n - Clearly define the timeframe for meeting expectations\n - Be honest and open about the situation - remember that feedback is information\n\nReview progress as often as possible, ideally every week during this process. Remember that this process can be intense and a source of anxiety, again refer to the people team for support we can offer to everyone involved. Reassure your reportee that we want to see them succeed in their role!",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/line-management/121s.md",
+        "content": "## Line Manager 121 expectations\n\nWe expect you to:\n\n- spend a minimum of 1 hour per month with each direct report\n- record 121s and notes on bob\n- to start with, set the agenda and lead the 121 meetings\n- provide clarity on role expectations and performance\n- help prepare direct reports work towards career progression (or passing probation)\n- share and encourage feedback",
+        "citation_id": 4
+      },
+      {
+        "source": "guides/welfare/sick_leave.md",
+        "content": "le Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM.\n\n* On your return to work, we’ll ask that you complete a return to work form on HiBob to make sure you’re well enough to come back to work, and agree any support we can put in place\n\n* If you accrue ten or more days or five occasions of sick leave annually, then your Line Manager will check in with you to find out how we can best support you. We want to ensure that we aren't putting you under too much pressure, and that you're not unhappy with your current role.\n\n* If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay. \nPlease read our Absence Policy (available on our DMS) for full clarity on what’s available and processes supporting sickness absence.",
+        "citation_id": 5
+      },
+      {
+        "source": "roles/lead_product_manager.md",
+        "content": "## Responsibilities\n\n* You will be expected to work in a self initiated manner, modelling leadership in a collaborative and inclusive manner\n* Collaborate and influence the wider Made Tech team and our clients to deliver high quality work aligned with our customers vision and needs\n* Influence decision making which impacts success. This might include scoping work, prioritisation, deadlines, budgets and evaluating risk\n* Work across more than one assignment for a client at one time \n* Coach, support and people manage other members of the Product Management team. To steer them and their teams towards successful delivery for our clients, enabling them and holding them accountable for producing high quality outputs and deliverables\n* Maintain a broad technical knowledge of product management, user-centred design and technical practices, be able to shape strategy, proposals, statements of work and roadmaps\n* Be a leader in and heavily contribute to Made Tech’s community of practice for Product and contribute to other disciplines \n* Assist in developing and growing the discipline and user-centred practice in line with business needs, hiring and line managing product managers, developing ",
+        "citation_id": 6
+      },
+      {
+        "source": "guides/learning/README.md",
+        "content": "### In House learning programmes\n\nIntro to Line Management\n\nWe deliver an inhouse intro to line management programme for all individuals or are new to line management at Made Tech. We are currently reviewing this course and looking to launch a revised programme by Quarter 3 (Dec-Feb)\n\nTechnical Training: Clean Code 101\n\nWe deliver an in person Clean Code 101 training programme, a bootcamp covering programming concepts which is suitable for all Engineering levels. This programme is delivered throughout the year - more information can be found at https://learn.madetech.com/technology/calendar/\n\nTechnical Training: Recapping TDD and Testing along the spectrum\n\nA 1.5 day in person boot camp aimed to build confidence in 'test driven development' using different tools across different areas of testing. This programme is delivered throughout the year - more information can be found at https://learn.madetech.com/technology/calendar/\n\nWhat is Consulting and How I should do it at Made Tech.",
+        "citation_id": 7
+      },
+      {
+        "source": "roles/senior_delivery_manager.md",
+        "content": "### Performance management\n\n* Demonstrate fast remediation of performance issues, including highlighting issues to the relevant capability lead and requesting support where necessary*\n* Demonstrate encouragement of high performers, to support them towards successful promotions\n* Maintain compliance with all expectations of line management at Made Tech, with support\n* Demonstrate providing regular feedback for team members\n\nNote: not all SDMs will be line managers, but this will not impact assessment of performance",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0014",
+    "question": "Tôi có được mang laptop khách hàng ra ngoài Anh không, và nếu mất laptop khách hàng thì phải báo gấp cho ai để vô hiệu hóa máy?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, tài liệu hiện có chỉ quy định các bước khi mang laptop của công ty ra nước ngoài làm việc [1] và hướng dẫn xử lý khi mất laptop của *khách hàng* [2], nhưng chưa có thông tin cụ thể về việc \"có được mang laptop của khách hàng ra ngoài Anh hay không\". \n\nNếu mất laptop của khách hàng, theo handbook lịch sử của Made Tech tại Anh, bạn cần liên hệ ngay với Cảnh sát và báo gấp cho Delivery Manager (Quản lý Giao hàng) để họ liên hệ với khách hàng nhằm vô hiệu hóa thiết bị [2]. Sau đó, bạn cần email cho bộ phận Compliance (Tuân thủ) kèm số 02 vụ án và thông báo cho bộ phận Operations (Vận hành) qua Slack `#ops-it-support` hoặc email `Operations@madetech.com` [2].",
+    "sources": [
+      {
+        "source": "guides/security/taking-mt-laptops-abroad.md",
+        "content": "## Taking Made Tech laptops abroad\n\nIf you’re off on holiday we’d suggest that you shouldn’t be taking your laptop with you, however if you’re planning on working anywhere outside of the UK, here are some steps you need to take before you do:\n\n- Talk to your DM and the People Team first, to ensure you have permission to work outside of the UK (some clients will not allow this).\n- Contact Operations via slack #ops-it-support or email [operations@madetech.com](mailto:operations@madetech.com) to let them know. \n- When using your laptop outside of the UK ensure you are using the Made tech VPN. If this is not installed please see [instructions](https://drive.google.com/drive/folders/14w3BXtsrgUqRmJ73QFhGXiCo3ufjvMmI) on how to do that before you go.",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/security/lost_or_stolen.md",
+        "content": "## Client laptop is lost or stolen\nIf your Client issued laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:\n\n- Office address (London, Manchester or Bristol)\n- Your address\n- Where and when you believe it was stolen or lost.\n\nYou also need to contact your Delivery Manager asap so they can liaise with the Client so the Client can disable the device to ensure it cannot be accessed.\n\nFollowing this, please email Compliance with as much detail as possible including the crime number [Compliance@madetech.com](mailto:compliance@madetech.com). Please also contact Operations so they are aware of the incident, either via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com).",
+        "citation_id": 2
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0015",
+    "question": "Tôi có thể mở 1Password bằng sinh trắc học và dùng tiện ích Chrome không?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, bạn hoàn toàn có thể sử dụng phương pháp sinh trắc học để truy cập 1Password và dùng tiện ích của 1Password trên trình duyệt Google Chrome [1].",
+    "sources": [
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## 1Password\nMade Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information.\n\nPlease use this as your only password management tool for Made Tech and client passwords.\n\nYour password to access 1Password should conform to the password policy. Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## Password Creation\n- Passwords must be sufficiently strong such as to make cracking or guessing difficult. Where possible, passwords should be randomly generated (you can do this using 1password)\n- Do not use the same password for access to Made Tech systems as for any personal accounts. If you do this, and your Made Tech password is compromised, it will open your personal accounts up to vulnerabilities and vice versa.",
+        "citation_id": 2
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0016",
+    "question": "Can I take a client laptop outside the UK, and who must I contact urgently if that client-issued laptop is lost?",
+    "answer": "Theo handbook Made Tech tại Anh, bạn không được phép mang laptop của khách hàng ra ngoài nước Anh [2]. \n\nNếu laptop do khách hàng cấp bị mất hoặc đánh cắp, bạn cần liên hệ ngay với Cảnh sát, sau đó liên hệ với Delivery Manager để họ phối hợp với khách hàng vô hiệu hóa thiết bị [1]. Tiếp theo, hãy gửi email cho bộ phận Compliance (Compliance@madetech.com) kèm theo số hiệu vụ án (crime number) và thông báo cho bộ phận Operations qua Slack (#ops-it-support) hoặc email (Operations@madetech.com) [1].",
+    "sources": [
+      {
+        "source": "guides/security/lost_or_stolen.md",
+        "content": "## Client laptop is lost or stolen\nIf your Client issued laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:\n\n- Office address (London, Manchester or Bristol)\n- Your address\n- Where and when you believe it was stolen or lost.\n\nYou also need to contact your Delivery Manager asap so they can liaise with the Client so the Client can disable the device to ensure it cannot be accessed.\n\nFollowing this, please email Compliance with as much detail as possible including the crime number [Compliance@madetech.com](mailto:compliance@madetech.com). Please also contact Operations so they are aware of the incident, either via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com).",
+        "citation_id": 1
+      },
+      {
+        "source": "benefits/hybrid_working.md",
+        "content": "### Working abroad\nWhere possible we will support short-term/ad hoc remote working from outside of the UK (for example if someone wanted to travel and work from abroad for a few weeks during the year and this was viable).\nWhilst we will always try to support this, in some cases this may not be feasible.\n\nWhen considering this option, you will need to: \n- Discuss with your team (as in some cases, client requirements may not support this)\n- Inform your line manager\n- Let the People team know\n- Ensure you're familiar with our security requirements\n\nSome things to be aware of when thinking about working abroad: \n- Client laptops - you are not able to take a client laptop outside of the UK.\n- VPN - you must use the VPN to access Made Tech systems.\n- Our IT support - We’re only able to provide support during UK working hours. If there is a major issue with the laptop (or other equipment, such as your charger) you would be responsible for ensuring you are able to continue working until you return to the UK.\n\nIf you remain uncertain or you have any additional questions, please reach out to the Compliance team, Ops, or People.",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/security/leavers_laptop.md",
+        "content": "owing method to send the laptop and charger to Aura as this both tracks and insures the laptop, and you can arrange to have the parcel collected from your home:\n\n[Special Next Day Delivery](https://www.royalmail.com/sending/uk/special-delivery-guaranteed-1pm)\n\nYou can expense the postage by claiming back via Kantata (formerly Kimble)\n- **Activity** - select **Staff Operations // Postage**\n  \nYou will only have access to Kantata to submit expenses until 5pm on your last day.\nIf you are returning the laptop after this point you will need to email the receipt of the laptop postage to [finance@madetech.com](mailto:finance@madetech.com) and you will be reimbursed.\n\nWe do not offer an option to purchase your laptop.",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/security/taking-mt-laptops-abroad.md",
+        "content": "## Taking Made Tech laptops abroad\n\nIf you’re off on holiday we’d suggest that you shouldn’t be taking your laptop with you, however if you’re planning on working anywhere outside of the UK, here are some steps you need to take before you do:\n\n- Talk to your DM and the People Team first, to ensure you have permission to work outside of the UK (some clients will not allow this).\n- Contact Operations via slack #ops-it-support or email [operations@madetech.com](mailto:operations@madetech.com) to let them know. \n- When using your laptop outside of the UK ensure you are using the Made tech VPN. If this is not installed please see [instructions](https://drive.google.com/drive/folders/14w3BXtsrgUqRmJ73QFhGXiCo3ufjvMmI) on how to do that before you go.",
+        "citation_id": 4
+      },
+      {
+        "source": "guides/it/laptop_replacements.md",
+        "content": "racking and insurance to the following address:\n\n<pre>\nAura Technology\nGrange Business Park, \nThe Pavillion Botleigh, \nHedge End, \nSouthampton, \nSO30 2AF\n</pre>\n\nWe recommend using the following method to send the laptop and charger to Aura as this both tracks and insures the laptop, and you can arrange to have the parcel collected from your home:\n[Special Next Day Delivery](https://www.royalmail.com/sending/uk/special-delivery-guaranteed-1pm)\n\nYou can expense the postage by claiming back via Kantata (formerly Kimble)\n- **Activity** - select **Staff Operations // Postage**\n\nWe do not offer an option to purchase your laptop.",
+        "citation_id": 5
+      },
+      {
+        "source": "guides/security/lost_or_stolen.md",
+        "content": "## Made Tech laptop is lost or stolen\nIf your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:\n\n- Office address (London, Manchester or Bristol)\n- Your address\n- Where and when you believe it was stolen or lost.\n\nYou also need to contact the Business Operations Team asap so they can disable the device to ensure it cannot be used to access Made Tech data. You can do this via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com).\n\nFollowing this, please email Compliance with as much detail as possible including the crime number. [Compliance@madetech.com](mailto:compliance@madetech.com).",
+        "citation_id": 6
+      },
+      {
+        "source": "guides/security/last_day.md",
+        "content": "On your last day for Made Tech, your access to Made Tech services will stop at 1715. If you need access past that point then please speak to your Line Manager or Delivery Manager before your last day.\n\nBefore that point, please ensure you’ve completed the below closing down tasks:\n\n- If you are the owner of any Google documents, Miro boards or Trello boards which relate to the project, please transfer the ownership to another member of your team.\n- If you have access to Github, check if your teams have access to the information and add them if not. Approve or reassign any changes or anything created so your team has access to them.\n- If you have a Client laptop ensure you have spoken to your Delivery Manager about how to return that.\n- Completed your timesheet up to and including your final day.\n\nAura will be in touch regarding returning your laptop a week before you leave. You'll find information [here](https://github.com/madetech/handbook/blob/main/guides/security/leavers_laptop.md) on how to return your laptop to them.",
+        "citation_id": 7
+      },
+      {
+        "source": "guides/welfare/raising_an_issue.md",
+        "content": "\\*Companion can include a paid official of a trade union, a lay trade union official that can provide evidence of experience in these matters, or a colleague.\n\nMore information on solving workplace disputes can be found on gov.uk: https://www.gov.uk/solve-workplace-dispute",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0017",
+    "question": "Can I take a client laptop outside the UK, and who must I contact urgently if that client-issued laptop is lost?",
+    "answer": "Mình chưa thấy thông tin này trong tài liệu HR hiện có. Bạn có thể liên hệ HR để xác nhận.",
+    "sources": [
+      {
+        "source": "guides/security/lost_or_stolen.md",
+        "content": "## Client laptop is lost or stolen\nIf your Client issued laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:\n\n- Office address (London, Manchester or Bristol)\n- Your address\n- Where and when you believe it was stolen or lost.\n\nYou also need to contact your Delivery Manager asap so they can liaise with the Client so the Client can disable the device to ensure it cannot be accessed.\n\nFollowing this, please email Compliance with as much detail as possible including the crime number [Compliance@madetech.com](mailto:compliance@madetech.com). Please also contact Operations so they are aware of the incident, either via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com).",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/security/taking-mt-laptops-abroad.md",
+        "content": "## Taking Made Tech laptops abroad\n\nIf you’re off on holiday we’d suggest that you shouldn’t be taking your laptop with you, however if you’re planning on working anywhere outside of the UK, here are some steps you need to take before you do:\n\n- Talk to your DM and the People Team first, to ensure you have permission to work outside of the UK (some clients will not allow this).\n- Contact Operations via slack #ops-it-support or email [operations@madetech.com](mailto:operations@madetech.com) to let them know. \n- When using your laptop outside of the UK ensure you are using the Made tech VPN. If this is not installed please see [instructions](https://drive.google.com/drive/folders/14w3BXtsrgUqRmJ73QFhGXiCo3ufjvMmI) on how to do that before you go.",
+        "citation_id": 2
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0018",
+    "question": "Hôm nay tài khoản HiBob của riêng tôi còn chính xác bao nhiêu ngày phép?",
+    "answer": "Mình chưa thấy thông tin này trong tài liệu HR hiện có. Bạn có thể liên hệ HR để xác nhận.",
+    "sources": [
+      {
+        "source": "guides/welfare/sick_leave.md",
+        "content": "le Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM.\n\n* On your return to work, we’ll ask that you complete a return to work form on HiBob to make sure you’re well enough to come back to work, and agree any support we can put in place\n\n* If you accrue ten or more days or five occasions of sick leave annually, then your Line Manager will check in with you to find out how we can best support you. We want to ensure that we aren't putting you under too much pressure, and that you're not unhappy with your current role.\n\n* If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay. \nPlease read our Absence Policy (available on our DMS) for full clarity on what’s available and processes supporting sickness absence.",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/welfare/sick_leave.md",
+        "content": "mind](state_of_mind.md).\n\n* If you need assistance with your sickness, you can use our [employee assistance programme](paid_counselling.md#employee-assistance).\n\n* On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day.\n\n* Provide regular updates to your team, and an expected return date as soon as you have one.\n\n* If you need to take several days of sick leave, you may need to provide a fit note from a healthcare professional. The number of days meets the current government guidance for employees [government guidance for employees](https://www.gov.uk/government/publications/the-fit-note-a-guide-for-patients-and-employees).\n\n* Record your sick leave on HiBob, for every day that you are on sick leave.\n\n* The Account Team will have to report you as absent without reason to the People Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM.",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "## Additional considerations\n\n* We use the HiBob calendar when working out project allocation and the number of days being billed to clients, so it's important that it is always up-to-date and accurate.\n\n* Time off due to illness and/or injury are handled separately. Flexible holiday cannot be used for these types of absences.\n\n* If a team members performance declines significantly due to abuse of this policy, then we reserve the right to review their use of this policy.\n\n* If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back.",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "## Finishing probation\n\nMake a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob.\n\nActioning a probation through Hibob.\nThis is done via your direct reports profile > Actions > Employee Updates > Probation.\n\nYou’ll have the space to add in all feedback gathered from you and your direct report, finishing this recommendation with either a “pass”, “Extend” or “Fail” decision before submitting. \nOnce submitted, this will go straight to your 'Head of’ for approval.\n\nHighlight feedback from the team about them and a short summary of how they demonstrated meeting or exceeding their role expectations and our core values. Be sure to include balanced feedback that also includes areas for development or further focus and growth for your team member based on the feedback provided or that you have observed as line manager.\n\n*Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback*",
+        "citation_id": 4
+      },
+      {
+        "source": "benefits/pension_scheme.md",
+        "content": "o the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period.\n\nOur pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.",
+        "citation_id": 5
+      },
+      {
+        "source": "guides/cloud/azure_sandbox.md",
+        "content": "## Sandbox account",
+        "citation_id": 6
+      },
+      {
+        "source": "README.md",
+        "content": "### Benefits & Perks\n\nBalancing life and work:\n\n* ✈️ [Taking Holiday](benefits/taking_holiday.md) – We offer 30 days’ paid annual leave\n* 🗓️ [Flexible Working](benefits/flexible_working.md) – We are flexible with what hours you work and the amount of days you work in a week\n* 👶 [Flexible Parental Leave](guides/welfare/parental_leave.md) – We provide flexible parental leave options\n* 👩‍💻 [Hybrid Working](benefits/hybrid_working.md)– We offer hybrid working for all of our staff\n* 🤗 [Paid counselling](guides/welfare/paid_counselling.md) – We offer paid counselling as well as financial and legal advice\n\nSome little extras at work:\n\n* 💻 [Work Ready](benefits/work_ready.md) – On top of your Macbook, we provide a budget for other equipment you might need to get set up for work\n* 💡 [Learning](guides/learning/README.md) – We provide a learning budget to help develop your skills\n* 🍽️ [Lunchers](benefits/lunchers.md) – Come into the office, book your desk & be in with a chance of having lunch on us!\n* 🏓 [Getting Together](benefits/getting_together.md) –  We hold regular social events so you can get to know your teammates better\n\nFair compensation and benefits:",
+        "citation_id": 7
+      },
+      {
+        "source": "company/welcome_pack.md",
+        "content": "## Getting Started Checklist\n\nOur on-boarding checklist will be in your Hibob profile on your first day. Below are a few things this will cover.",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0019",
+    "question": "Tôi có thể mở 1Password bằng sinh trắc học và dùng tiện ích Chrome không?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, bạn hoàn toàn có thể sử dụng phương pháp sinh trắc học để truy cập 1Password và tiện ích mở rộng 1Password trên Google Chrome [1].",
+    "sources": [
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## 1Password\nMade Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information.\n\nPlease use this as your only password management tool for Made Tech and client passwords.\n\nYour password to access 1Password should conform to the password policy. Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "citation_id": 1
+      },
+      {
+        "source": "company/welcome_pack.md",
+        "content": "#### Everyone\n\n* [ ] Google Mail (with 2FA)\n* [ ] Github (with 2FA)\n* [ ] Slack (with 2FA)\n* [ ] 1Password (with 2FA)\n* [ ] Trello (with 2FA unless using Google Auth to login to Trello)\n* [ ] HiBob\n\nAcademy Engineers: you can skip these two for now, but you will probably need them once you graduate.\n\n* [ ] Xero\n* [ ] Kimble",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/it/software_licenses.md",
+        "content": "## Standard Software\nIf you need access to existing software email [it@madetech.com](mailto:it@madetech.com) (except where indicated). This is not an exhaustive list (we're still working on that).\n\n- Google Workspace\n- [Slack](https://github.com/madetech/handbook/blob/main/guides/it/slack.md)\n- Trello\n- [Miro](https://github.com/madetech/handbook/blob/main/guides/it/Miro.md)\n- Salesforce / Kimble (slack #ops-kimble-support)\n- 1Password\n- Learnably\n- HiBob (slack #team-people)\n- GitHub\n- Microsoft Teams\n- Workable (slack #team-people)\n- Xero (slack #ops-finance)",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/cloud/aws_sandbox.md",
+        "content": "### CLI Usage\n\n1. Add the following config to your `~/.aws/config` file.\n    ```\n    [profile mt-playground]\n    sso_start_url=https://madetech.awsapps.com/start\n    sso_region=eu-west-2\n    sso_account_id=261219435789\n    sso_role_name=SandboxUser\n    output=json\n    ```\n \n 2. Test with `aws sso login --profile mt-playground`\n 3. This pops open a browser where you need to login to create a session.\n 4. Once completed to avoid having to use the profile flag again run `export AWS_PROFILE=mt-playground`. You can set this in your .zshrc file to avoid having to run this command in each new terminal session.\n 5. Run any CLI based command in the same way e.g `terraform apply`",
+        "citation_id": 4
+      },
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## Password Security\nCracking passwords or a brute force attack are not the only ways in which individuals with bad intentions can get into the Made Tech systems. Social engineering also makes us vulnerable. Attackers will use techniques to gain your trust, or take advantage of inattention or a desire to be helpful to obtain passwords.\n- Be aware of someone using social engineering to gain access to your password / account\n- Do not store passwords on your device outside of 1Password\n- Do not write passwords down\n- Be sure you're entering your password in to a legitimate website\n- Passwords should generally not be shared. When these is need to share a piece of secure information do so via 1Password\n\nIn all cases, report anything you think is amiss!",
+        "citation_id": 5
+      },
+      {
+        "source": "company/welcome_pack.md",
+        "content": "#### Everyone\n\n* [ ] Meet your buddy\n* [ ] Attend first career development 121 to introduce role expectations\n* [ ] Read the [Acceptable Use Policy](../guides/security/acceptable_use_policy.md) & [Bring Your Own Device Policy](../guides/security/bring_your_own_device.md)\n* [ ] Ensure your own devices used for [work are secure](../guides/security/bring_your_own_device.md)\n* [ ] Set up Slack account with picture, name(s), name pronunciation guide and [pronouns](https://www.mypronouns.org/)",
+        "citation_id": 6
+      },
+      {
+        "source": "roles/lead_security_engineer.md",
+        "content": "r CI/CD tools and practices\n* Up-to-date understanding of, and ensuring compliance to, security standards and regulations including GDS Technology Code of Practice, NCSC Cyber Principles, ISO27001, SoC, NIST, PCI, and GDPR\n* Up-to-date understanding of testing the security of software and infrastructure using appropriate security tools including automated cloud-based tooling\n* Up-to-date understanding of network security (e.g. OSI, TCP/IP), web application security (e.g. OWASP) and cryptographic controls (e.g. PKI, TLS)\n* Up-to-date understanding of identity management and authentication/authorisation products and patterns\n* Evidence of self-development – we value keen learners\n* Empathy and people skills",
+        "citation_id": 7
+      },
+      {
+        "source": "benefits/Unum_Help_at_hand.md",
+        "content": "# Unum Help@hand\n\nThis benefit is available for all team members, providing you with fast, direct access to medical experts through one easy to use app. \nThe service provides the following:\n\n- Access to remote GPs: An unlimited number of video consultations with UK based doctors.\n- Mental Health support: Access to therapists (typically delivered by video consultation). \n- Physiotherapy: Consultation and treatment with a network of physiotherapists. \n- Medical second opinions: Access to UK based private consultants.\n- Life, money, and wellbeing support: Advice on a range of life and work issues (see our [employee assistance section.](https://github.com/madetech/handbook/blob/main/guides/welfare/paid_counselling.md#employee-assistance))\n- Access to a wellbeing calendar: Packed with resources, awareness dates, and support tools.\n\nTo get started, download the app and log in using the details found in your invitation email.",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0020",
+    "question": "Là nhân viên mới, laptop được gửi tới đâu trước ngày vào làm và tôi cần gặp quản lý riêng bao lâu một lần trong thử việc?",
+    "answer": "Mình chưa thấy thông tin này trong tài liệu HR hiện có. Bạn có thể liên hệ HR để xác nhận.",
+    "sources": [
+      {
+        "source": "guides/security/last_day.md",
+        "content": "On your last day for Made Tech, your access to Made Tech services will stop at 1715. If you need access past that point then please speak to your Line Manager or Delivery Manager before your last day.\n\nBefore that point, please ensure you’ve completed the below closing down tasks:\n\n- If you are the owner of any Google documents, Miro boards or Trello boards which relate to the project, please transfer the ownership to another member of your team.\n- If you have access to Github, check if your teams have access to the information and add them if not. Approve or reassign any changes or anything created so your team has access to them.\n- If you have a Client laptop ensure you have spoken to your Delivery Manager about how to return that.\n- Completed your timesheet up to and including your final day.\n\nAura will be in touch regarding returning your laptop a week before you leave. You'll find information [here](https://github.com/madetech/handbook/blob/main/guides/security/leavers_laptop.md) on how to return your laptop to them.",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/security/leavers_laptop.md",
+        "content": "owing method to send the laptop and charger to Aura as this both tracks and insures the laptop, and you can arrange to have the parcel collected from your home:\n\n[Special Next Day Delivery](https://www.royalmail.com/sending/uk/special-delivery-guaranteed-1pm)\n\nYou can expense the postage by claiming back via Kantata (formerly Kimble)\n- **Activity** - select **Staff Operations // Postage**\n  \nYou will only have access to Kantata to submit expenses until 5pm on your last day.\nIf you are returning the laptop after this point you will need to email the receipt of the laptop postage to [finance@madetech.com](mailto:finance@madetech.com) and you will be reimbursed.\n\nWe do not offer an option to purchase your laptop.",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/it/laptop_replacements.md",
+        "content": "# Laptop replacements\n\nThe laptop renewal period is 3 or 4 years, depending on your role and the age of the laptop, not the amount of time an individual has had it. Renewal is entirely optional - if you want to keep your current laptop that’s fine.\n\n- Aura will contact you to let you know the laptop is eligible for renewal. You’ll be offered a new machine in line with our agreed [laptop specifications for your role.](https://github.com/madetech/handbook/blob/main/guides/it/Hardware.md)\n\n- Aura will then arrange to send you a new laptop.\n\n- Once you've finished transferring any information from your old laptop you need to send it back to Aura. Please ensure: \n- That the device is clean (no stickers)\n- That the charger is included\n- There is a note with your name on it so that Aura can identify who it’s from.\n\nIf you are posting the laptop you need to ensure it’s suitably packaged and has plenty of padding to ensure a safe return. Send it with tracking and insurance to the following address:\n\n<pre>\nAura Technology\nGrange Business Park, \nThe Pavillion Botleigh, \nHedge End, \nSouthampton, \nSO30 2AF\n</pre>",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/security/leavers_laptop.md",
+        "content": "# Returning your laptop if you're leaving\n\nIf you're leaving Made Tech we are going to need your laptop back. Please ensure that you've copied or moved any personal information from the laptop before your last day - the laptop will not be usable \nafter that point and we will not re-open an account to allow you to have access. The laptop will be wiped so all information will be removed.\n\nYou need to send the laptop back to Aura as soon as possible after your last day. Please ensure: \n- That the device is clean (no stickers)\n- That the charger is included\n- There is a note with your name on it so that Aura can identify who it’s from.\n\nIf you are posting the laptop you need to ensure it’s suitably packaged and has plenty of padding to ensure a safe return. Send it with tracking and insurance to the following address:\n\n<pre>\nAura Technology\nThe Pavilion,\nBotleigh Grange Business Park,\nHedge End,\nS030 2AF\n</pre>\n\nWe recommend using the following method to send the laptop and charger to Aura as this both tracks and insures the laptop, and you can arrange to have the parcel collected from your home:",
+        "citation_id": 4
+      },
+      {
+        "source": "guides/security/taking-mt-laptops-abroad.md",
+        "content": "## Taking Made Tech laptops abroad\n\nIf you’re off on holiday we’d suggest that you shouldn’t be taking your laptop with you, however if you’re planning on working anywhere outside of the UK, here are some steps you need to take before you do:\n\n- Talk to your DM and the People Team first, to ensure you have permission to work outside of the UK (some clients will not allow this).\n- Contact Operations via slack #ops-it-support or email [operations@madetech.com](mailto:operations@madetech.com) to let them know. \n- When using your laptop outside of the UK ensure you are using the Made tech VPN. If this is not installed please see [instructions](https://drive.google.com/drive/folders/14w3BXtsrgUqRmJ73QFhGXiCo3ufjvMmI) on how to do that before you go.",
+        "citation_id": 5
+      },
+      {
+        "source": "benefits/hybrid_working.md",
+        "content": "### Working abroad\nWhere possible we will support short-term/ad hoc remote working from outside of the UK (for example if someone wanted to travel and work from abroad for a few weeks during the year and this was viable).\nWhilst we will always try to support this, in some cases this may not be feasible.\n\nWhen considering this option, you will need to: \n- Discuss with your team (as in some cases, client requirements may not support this)\n- Inform your line manager\n- Let the People team know\n- Ensure you're familiar with our security requirements\n\nSome things to be aware of when thinking about working abroad: \n- Client laptops - you are not able to take a client laptop outside of the UK.\n- VPN - you must use the VPN to access Made Tech systems.\n- Our IT support - We’re only able to provide support during UK working hours. If there is a major issue with the laptop (or other equipment, such as your charger) you would be responsible for ensuring you are able to continue working until you return to the UK.\n\nIf you remain uncertain or you have any additional questions, please reach out to the Compliance team, Ops, or People.",
+        "citation_id": 6
+      },
+      {
+        "source": "benefits/work_ready.md",
+        "content": "# Work Ready\n\n**Work Ready Budget Policy**\nFrom your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to.\n\n** Mandatory prerequisites**\nBefore utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup.\n\n**Eligible items (work-related only)**\nThis budget is for equipment that directly facilitates your work/daily tasks. Examples include:\nVisual/tech: External monitors, laptop stands, adapters (HDMI, USB-C).\nPeripherals: Keyboards, mice, webcams.\nErgonomics: Ergonomic chairs, stools, standing desks.\nAudio/Power: Headsets for calls, extension leads.\nProtection: Laptop bags/sleeves, privacy screens.",
+        "citation_id": 7
+      },
+      {
+        "source": "README.md",
+        "content": "### Benefits & Perks\n\nBalancing life and work:\n\n* ✈️ [Taking Holiday](benefits/taking_holiday.md) – We offer 30 days’ paid annual leave\n* 🗓️ [Flexible Working](benefits/flexible_working.md) – We are flexible with what hours you work and the amount of days you work in a week\n* 👶 [Flexible Parental Leave](guides/welfare/parental_leave.md) – We provide flexible parental leave options\n* 👩‍💻 [Hybrid Working](benefits/hybrid_working.md)– We offer hybrid working for all of our staff\n* 🤗 [Paid counselling](guides/welfare/paid_counselling.md) – We offer paid counselling as well as financial and legal advice\n\nSome little extras at work:\n\n* 💻 [Work Ready](benefits/work_ready.md) – On top of your Macbook, we provide a budget for other equipment you might need to get set up for work\n* 💡 [Learning](guides/learning/README.md) – We provide a learning budget to help develop your skills\n* 🍽️ [Lunchers](benefits/lunchers.md) – Come into the office, book your desk & be in with a chance of having lunch on us!\n* 🏓 [Getting Together](benefits/getting_together.md) –  We hold regular social events so you can get to know your teammates better\n\nFair compensation and benefits:",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0021",
+    "question": "If I reduce my hours to part-time, what happens to pension contributions and annual leave entitlement?",
+    "answer": "Theo tài liệu lịch sử của Made Tech tại Anh, mình chưa thấy thông tin cụ thể về việc giảm giờ làm xuống bán thời gian ảnh hưởng như thế nào đến đóng góp quỹ hưu trí (pension contributions) và quyền lợi nghỉ phép năm (annual leave entitlement) [1], [2]. Các tài liệu hiện tại chỉ đề cập đến việc giảm giờ làm trong 4 tuần để quay lại làm việc toàn thời gian sau khi nghỉ thai sản hoặc nghỉ hộ sản [1], [2]. Bạn vui lòng liên hệ bộ phận HR để được giải đáp chi tiết hơn nhé.",
+    "sources": [
+      {
+        "source": "guides/welfare/parental_leave.md",
+        "content": "## Maternity and adoption leave\n\nWe provide 16 weeks maternity/adoption leave at full pay. [If you’re eligible](https://www.gov.uk/employers-maternity-pay-leave), you’ll get statutory pay for a further 39 weeks. You can take up to a total of 52 weeks.\n\nFor adoption leave, only one parent can take this type of leave. The other parent will need to take paternity leave or shared parental leave.\n\nThe breakdown of pay is:\n- Weeks 1–16: Full Pay (90% SMP + Made Tech Top-Up)\n- Weeks 17–22: 90% Pay (SMP + Made Tech Top-Up)\n- Weeks 23–39: Statutory Maternity Pay (SMP) only\n- Weeks 40–51: Made Tech equivalent of SMP\n- Week 52: Unpaid\n- Return to work on reduced hours (80%) for 4 weeks on full pay to phase back into full-time work\n\nSee the detailed government guidelines: [www.gov.uk/employers-maternity-pay-leave](https://www.gov.uk/employers-maternity-pay-leave) and [https://www.gov.uk/employers-adoption-pay-leave](https://www.gov.uk/employers-adoption-pay-leave).\n\nThe rules around SPL are fairly complex. See the government guidelines: [https://www.gov.uk/shared-parental-leave-and-pay](https://www.gov.uk/shared-parental-leave-and-pay).",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/welfare/parental_leave.md",
+        "content": "## Paternity leave\nWe provide 10 weeks paternity leave at full pay and the option of shared parental leave.\n\nThe breakdown of pay is:\n- Weeks 1–10: Full Pay \n- Return to work on reduced hours (30 hours) for 4 weeks on full pay to phase back into full-time work\n\nSee the government guidelines: [www.gov.uk/paternity-pay-leave](https://www.gov.uk/paternity-pay-leave).",
+        "citation_id": 2
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0022",
+    "question": "Lợi nhuận ròng của công ty trong quý bốn năm 2026 là bao nhiêu?",
+    "answer": "Mình chưa thấy thông tin này trong tài liệu HR hiện có. Bạn có thể liên hệ HR để xác nhận.",
+    "sources": [],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0023",
+    "question": "Khi làm việc ở nước ngoài, tôi phải kết nối hệ thống Made Tech bằng gì và dùng công cụ nào quản lý mật khẩu công việc, khách hàng?",
+    "answer": "Theo handbook Made Tech tại Anh, khi làm việc bên ngoài Vương quốc Anh, bạn cần sử dụng Made Tech VPN [1]. \n\nTuy nhiên, các tài liệu được cung cấp hiện chưa có thông tin về công cụ cụ thể dùng để quản lý mật khẩu công việc và khách hàng; bạn vui lòng liên hệ bộ phận HR để được hỗ trợ thêm nhé [1], [2].",
+    "sources": [
+      {
+        "source": "guides/security/taking-mt-laptops-abroad.md",
+        "content": "## Taking Made Tech laptops abroad\n\nIf you’re off on holiday we’d suggest that you shouldn’t be taking your laptop with you, however if you’re planning on working anywhere outside of the UK, here are some steps you need to take before you do:\n\n- Talk to your DM and the People Team first, to ensure you have permission to work outside of the UK (some clients will not allow this).\n- Contact Operations via slack #ops-it-support or email [operations@madetech.com](mailto:operations@madetech.com) to let them know. \n- When using your laptop outside of the UK ensure you are using the Made tech VPN. If this is not installed please see [instructions](https://drive.google.com/drive/folders/14w3BXtsrgUqRmJ73QFhGXiCo3ufjvMmI) on how to do that before you go.",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/security/device_profiles.md",
+        "content": "Made Tech uses standard builds for the devices issued to team members to facilitate support and maintenance, and help enforce security standards.\n\nAs part of our commitment to secure working practices and maintaining our current Cyber Essential Plus (CE+) Certification, we install separate admin and user device profiles on laptops. This restriction prevents the accidental downloading and installation of malicious software on company devices and protects both Made Tech and our customers.\n\nAn application called ThreatLocker is installed on all Macs. When an application install is required that needs admin privileges, ThreatLocker will either allow you to proceed if the application is pre-approved or present the option to request the level of access needed to install the app. More information is available [here](https://aura.eu.itglue.com/1102831304982679/docs/3345396642005183).\n\nThe situation for Linux users is slightly different. More information is available [here](https://github.com/madetech/handbook/blob/main/guides/it/linux_av.md).",
+        "citation_id": 2
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0024",
+    "question": "Trước khi gia nhập, đơn vị nào gửi biểu mẫu kiểm tra lý lịch trực tuyến?",
+    "answer": "Mình chưa thấy thông tin này trong tài liệu HR hiện có. Bạn có thể liên hệ HR để xác nhận.",
+    "sources": [],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0025",
+    "question": "What is the purpose of the week-six probation discussion?",
+    "answer": "Theo handbook Made Tech tại Anh [1], tài liệu hiện tại không đề cập cụ thể về mục đích riêng của buổi thảo luận thử việc vào tuần thứ sáu, mà chỉ hướng dẫn họp 1-1 hàng tuần để lấy phản hồi, thiết lập mục tiêu thăng tiến, xác định điểm cần phát triển và trao đổi về tiến độ hoàn thành công việc [1]. Mình chưa thấy thông tin chi tiết về tuần thứ sáu trong tài liệu HR hiện có, bạn vui lòng liên hệ HR để được giải đáp thêm nhé.",
+    "sources": [
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "## What happens during probation?\n\nIn the first week, explain probation to your direct report. Talk about what it is, and how to pass it.\n\nEach week, meet them one-to-one.\nGet feedback from their team, and reflect on it together. You should clarify the need for constructive feedback here - it's important to set progression goals and this helps identify areas for development.\nEnsure clarity on role expectations and core values.\nTalk often about whether they're on-track to pass.\nBe honest and upfront about concerns or skills gaps and support your direct report by providing clarity on what those are, and discuss finding opportunities for them to demonstrate progress.\n\nBefore the end of the probation period you must have confidence that the team member meets their role expectations and is aligned with our core values. Demonstrating both of these generally means that they are a great addition to our team and will help drive the company goals forward. Absence of either of those needs to be looked into more closely.",
+        "citation_id": 1
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0026",
+    "question": "Trước khi gia nhập, đơn vị nào gửi biểu mẫu kiểm tra lý lịch trực tuyến?",
+    "answer": "Theo handbook Made Tech tại Anh, trước ngày làm việc đầu tiên, công ty sẽ sắp xếp để CBS Screening gửi cho bạn một biểu mẫu kiểm tra lý lịch trực tuyến (Baseline Personnel Security Check - BPSS) [1].",
+    "sources": [
+      {
+        "source": "guides/onboarding.md",
+        "content": "## Before your first day\n\nOnce you’ve signed your contract, we’ll contact you about what you need to get ready for work. We’ll send you a laptop to your chosen address, and check that you’re all set up for working from home. \nWe’ll start getting you approved to work in the public sector. This is called a Baseline Personnel Security Check (BPSS). We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.\n\nIt’s normal to have questions or worries - it’s okay to ask us to explain anything!",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/cloud/aws_partner_registration.md",
+        "content": "## Registration",
+        "citation_id": 2
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0027",
+    "question": "Lợi nhuận ròng của công ty trong quý bốn năm 2026 là bao nhiêu?",
+    "answer": "Mình chưa thấy thông tin này trong tài liệu HR hiện có. Bạn có thể liên hệ HR để xác nhận.",
+    "sources": [],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0028",
+    "question": "Buổi trao đổi thử việc ở tuần thứ sáu nhằm mục đích gì?",
+    "answer": "Mình chưa thấy thông tin này trong tài liệu HR hiện có. Bạn có thể liên hệ HR để xác nhận.",
+    "sources": [],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0029",
+    "question": "Nếu chuyển sang bán thời gian và giảm lương, đóng góp lương hưu và phép năm thay đổi như thế nào?",
+    "answer": "Theo handbook Made Tech tại Anh, khi bạn chuyển sang làm việc bán thời gian và giảm lương, các khoản đóng góp quỹ hưu trí cá nhân và của người sử dụng lao động cũng sẽ giảm theo mức lương đã giảm [3]. Bạn có thể cân nhắc tăng mức đóng góp cá nhân của mình để bù đắp cho khoản giảm này [3]. \n\nTuy nhiên, tài liệu hiện tại chưa cung cấp thông tin cụ thể về việc phép năm sẽ thay đổi như thế nào khi chuyển sang bán thời gian [3]; bạn vui lòng liên hệ bộ phận HR để được giải đáp chi tiết hơn.",
+    "sources": [
+      {
+        "source": "benefits/pension_scheme.md",
+        "content": "the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.\n\n- You can opt out at any point by updating the pension section on Made Benefits. If you select to opt-out at the start of your employment, any initial deduction will be refunded if this is made within one month of the initial deduction. If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month. \nAny deductions made will usually stay in the pension until you're eligible to access your money, financial advice can be obtained to assist you transferring your pension to another provider.\n- There are also [Government guidelines](https://www.gov.uk/workplace-pensions/if-you-want-to-leave-your-workplace-pension-scheme) on opt-out\n\nYou can read more about Workplace pensions on [gov.uk](https://www.gov.uk/workplace-pensions/about-workplace-pensions)\n\nYou can read more about Pensions and some third party advice on [MoneySavingExpert](http://www.moneysavingexpert.com/savings/discount-pensions)",
+        "citation_id": 1
+      },
+      {
+        "source": "benefits/pension_scheme.md",
+        "content": "place-pensions)\n\nYou can read more about Pensions and some third party advice on [MoneySavingExpert](http://www.moneysavingexpert.com/savings/discount-pensions)\n\nFor any general pensions queries please enquire via Ask Made Tech.",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "## Some things to consider\n\n**Notice** - Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns. It helps us make sure our client commitments can continue to be met.\n\n**Project and scheduling needs** - As project and scheduling needs change, we'll do our best to accommodate flexible working patterns. But there may be very occasional times when we need to discuss temporary or permanent changes to a flexible working schedule. We'll try to give you as much notice as we can of any possible change.\n\n**Getting paid** - Your salary and any bonus payments will be pro-rated as a percentage of a 5 day week. For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%.\n\n**Pension** - As your salary is reduced, so too will your individual and employer pension contributions. You may like to increase your individual contribution to account for this.\n\n**Trial period** - If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed.",
+        "citation_id": 3
+      },
+      {
+        "source": "README.md",
+        "content": "#### People\n\n* [Equality, Diversity & Inclusion](guides/equality-diversity-and-inclusion/README.md)\n* [Salary & Pay Slips](guides/compensation/salary_pay_slips.md)\n* [Salary Reviews](guides/compensation/salary_reviews.md)\n* [Expenses](guides/compensation/expenses.md)\n* [Exit Interviews](guides/exit_interviews.md)",
+        "citation_id": 4
+      },
+      {
+        "source": "guides/process/people/capability_procedure.md",
+        "content": "eriod, a final written warning will be issued stating another timescale in which the issue must be addressed and the consequences if the issue is not addressed.\n\n\\*Companion can include a paid official of a trade union, a lay trade union official that can provide evidence of experience in these matters, or a colleague. In certain circumstances we may also allow representatives from other organisations if particularly relevant to the grievance such as Citizens Advice Bureau.",
+        "citation_id": 5
+      },
+      {
+        "source": "README.md",
+        "content": "[Getting Together](benefits/getting_together.md) –  We hold regular social events so you can get to know your teammates better\n\nFair compensation and benefits:\n\n* 💷 [Transparent Salary Bands](roles/README.md) – We publish salary bands so you know you're being fairly compensated\n* 👌 [Annual Salary Reviews](guides/compensation/salary_reviews.md) – We review your salary once a year\n* ⛷️ [Pension Scheme](benefits/pension_scheme.md) – We provide a pension scheme which we contribute to, to help you plan for your future\n* 🚄 [Season Ticket Loan](benefits/season_ticket_loan.md) – We provide loans to help you pay for your travel\n* 🚲 [Cycle To Work Scheme](benefits/cycle_to_work_scheme.md) – We offer the cycle to work scheme to help pay for your bicycle\n* 🚕 [Expenses Paid](guides/compensation/expenses.md) – We’re happy to cover a range of work-related expenses in line with our expenses policy\n* 💻 [Help To Buy Tech](benefits/help_to_buy_tech.md) – Shop the latest gadgets,technology and now Ikea!\n* 🏦 [Income Protection & Life Assurance](benefits/income_protection_and_life_insurance.md) - Financial support provision when you or your family might need it most",
+        "citation_id": 6
+      },
+      {
+        "source": "README.md",
+        "content": "### Benefits & Perks\n\nBalancing life and work:\n\n* ✈️ [Taking Holiday](benefits/taking_holiday.md) – We offer 30 days’ paid annual leave\n* 🗓️ [Flexible Working](benefits/flexible_working.md) – We are flexible with what hours you work and the amount of days you work in a week\n* 👶 [Flexible Parental Leave](guides/welfare/parental_leave.md) – We provide flexible parental leave options\n* 👩‍💻 [Hybrid Working](benefits/hybrid_working.md)– We offer hybrid working for all of our staff\n* 🤗 [Paid counselling](guides/welfare/paid_counselling.md) – We offer paid counselling as well as financial and legal advice\n\nSome little extras at work:\n\n* 💻 [Work Ready](benefits/work_ready.md) – On top of your Macbook, we provide a budget for other equipment you might need to get set up for work\n* 💡 [Learning](guides/learning/README.md) – We provide a learning budget to help develop your skills\n* 🍽️ [Lunchers](benefits/lunchers.md) – Come into the office, book your desk & be in with a chance of having lunch on us!\n* 🏓 [Getting Together](benefits/getting_together.md) –  We hold regular social events so you can get to know your teammates better\n\nFair compensation and benefits:",
+        "citation_id": 7
+      },
+      {
+        "source": "benefits/pension_scheme.md",
+        "content": "o the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period.\n\nOur pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0030",
+    "question": "Before I join, which organisation sends the online screening form?",
+    "answer": "Theo handbook Made Tech tại Anh, tổ chức gửi biểu mẫu sàng lọc trực tuyến (online screening form) cho bạn trước ngày làm việc đầu tiên là CBS Screening [1].",
+    "sources": [
+      {
+        "source": "guides/onboarding.md",
+        "content": "## Before your first day\n\nOnce you’ve signed your contract, we’ll contact you about what you need to get ready for work. We’ll send you a laptop to your chosen address, and check that you’re all set up for working from home. \nWe’ll start getting you approved to work in the public sector. This is called a Baseline Personnel Security Check (BPSS). We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.\n\nIt’s normal to have questions or worries - it’s okay to ask us to explain anything!",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/process/scheduling/hiring_contractors.md",
+        "content": "th you to fill this out. \n   * [from May 2021- the Scheduling team will complete an IR35 assessment to define whether the role falls inside or outside of IR35].\n\n2. The Talent team will add selected recruitment agencies to the vacancy who will upload them to [Workable](https://made-tech.workable.com/backend) (our internal applicant tracking system) and tag the Hiring Manager for evaluation feedback on the system. \n3. The Hiring Manager can then directly deliver feedback and arrange interviews directly through the system. \n4. Once you have identified a candidate to offer, please inform the Talent team so they can relay feedback correctly and negotiate the offer where necessary. \n5. When we have an accepted offer and start date, the People team will complete the administration and contract, the Scheduling team will be kept informed. \n   * [from May - When a contractor begins work, they must complete an IR35 re-assessment to confirm the in-practice IR35 status of the role.]",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/cloud/aws_partner_registration.md",
+        "content": "## Registration",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/welfare/dse_hs_training.md",
+        "content": "# DSE & Health & Safety Training\n\nMade Tech has a legal duty to ensure the health, safety and welfare of everyone whilst at work. \nWe want to make sure everyone can work productively and safely and understand where people might need other adjustments to do so. \nOur health, safety and well-being at work are important to how we deliver services to our communities and how we are treated at work so Made Tech asks that you complete DSE (display screen equipment) and H&S (health & safety) training.\n\nYou will receive an email link from IHASCO to complete the two training sessions. Each course will take approx 45 mins (including the assessment), \nbut you don’t have to do it all at once; you can start a course and return to it. \nHowever, we ask that you complete it within 30 days of starting at Made Tech.\n\nMore information can be found [here](https://docs.google.com/document/d/1m5nvVRHLcSWrP4xbf-GKYf-NTxQN11RZ8K_MC9_kgHE/edit) (internal link)",
+        "citation_id": 4
+      },
+      {
+        "source": "benefits/pension_scheme.md",
+        "content": "# Pension Scheme\n\nWe have introduced a much-improved pension offering for all employees (as of May 2022). The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make.\n\nThe pension contribution available to you is aligned to your grade:\n- Grade 8: 4% employer matched\n- Grade 9 - 10: 6% employer matched\n- Grade 11 - 12: 7% employer matched\n- Grade 13 - 15: 8% employer matched\n- Grade 16 - 17: 9% employer matched\n\nThe minimum contribution in every level is 4% (employer matched).\nThere is no maximum contribution, however your salary must remain above the national minimum wage thresholds set by HMRC.\nIf you’d like to adjust your contributions, please [submit a request via Made Benefits](https://madetech.happl.com/).\n\nPension contributions are deferred for your first 90 days, if you want to opt in early add the date into the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period.",
+        "citation_id": 5
+      },
+      {
+        "source": "guides/policy/dealing_code_policy.md",
+        "content": "arly stages of a significant transaction but the existence of such transaction does not yet constitute Inside Information).\n\n6. **Notification of transactions**\n\n6.1. You must notify the Company and the FCA in writing of every Notifiable Transaction in Company Securities conducted for your account as follows:\n    >(A) Notifications to the Company must be made using the template in Schedule 3 and sent to the Company Secretary, or designated director, by you or as soon as practicable and in any event within one business day of the transaction date. You should ensure that your investment managers (whether discretionary or not) notify you of any Notifiable Transactions conducted on your behalf promptly so as to allow you to notify the Company within this time frame.\n    >\n    >(E) Notifications to the FCA must be made within two working days of the transaction date electronically using the PDMR Notification Form on the FCA’s website <https://marketoversight.fca.org.uk/electronicsubmissionsystem/MaPo_PDMR_Introduction>. If you would like, the Company Secretary can assist you with this notification, provided that it is asked for within one working day of the transaction date.\n    \n   6.2",
+        "citation_id": 6
+      },
+      {
+        "source": "guides/onboarding.md",
+        "content": "## On your first day\n\nWe currently run our onboarding remotely which means we can cover all our regions, as well as keeping people safe and well.\n\nWe will have set up your accounts and new Made Tech email address ahead of time.\nYou can use these to join your onboarding morning call. \nYou’ll spend the morning with one of our Community Managers, who will introduce you to the wider team, and talk you through everything you need to know to be successful at Made Tech.\n\nYour onboarding will cover:\n- all the accounts we use at Made Tech (Slack, G Suite, HiBob, etc.)\n- a run through of how to use our tools (timesheets, booking holiday, etc.)\n- an overview of how we do things at Made Tech\n\nThis usually takes up the whole morning, and you’ll be handed over to your team for role specific onboarding, or an introduction to an internal team.",
+        "citation_id": 7
+      },
+      {
+        "source": "benefits/Unum_Help_at_hand.md",
+        "content": "# Unum Help@hand\n\nThis benefit is available for all team members, providing you with fast, direct access to medical experts through one easy to use app. \nThe service provides the following:\n\n- Access to remote GPs: An unlimited number of video consultations with UK based doctors.\n- Mental Health support: Access to therapists (typically delivered by video consultation). \n- Physiotherapy: Consultation and treatment with a network of physiotherapists. \n- Medical second opinions: Access to UK based private consultants.\n- Life, money, and wellbeing support: Advice on a range of life and work issues (see our [employee assistance section.](https://github.com/madetech/handbook/blob/main/guides/welfare/paid_counselling.md#employee-assistance))\n- Access to a wellbeing calendar: Packed with resources, awareness dates, and support tools.\n\nTo get started, download the app and log in using the details found in your invitation email.",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0031",
+    "question": "When working abroad, how must I connect to Made Tech systems and which password manager should hold work and client passwords?",
+    "answer": "Theo handbook lịch sử Made Tech tại Anh, khi làm việc bên ngoài Vương quốc Anh, bạn phải sử dụng VPN của Made Tech [5]. Ngoài ra, bạn phải sử dụng 1Password làm công cụ quản lý mật khẩu duy nhất cho cả mật khẩu của Made Tech và mật khẩu khách hàng [8].",
+    "sources": [
+      {
+        "source": "guides/security/bring_your_own_device.md",
+        "content": "### How you manage passwords/passphrases\nYour password/passphrase must conform to the Made Tech Password Policy. You should also use a password manager and 2FA.",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/security/device_profiles.md",
+        "content": "Made Tech uses standard builds for the devices issued to team members to facilitate support and maintenance, and help enforce security standards.\n\nAs part of our commitment to secure working practices and maintaining our current Cyber Essential Plus (CE+) Certification, we install separate admin and user device profiles on laptops. This restriction prevents the accidental downloading and installation of malicious software on company devices and protects both Made Tech and our customers.\n\nAn application called ThreatLocker is installed on all Macs. When an application install is required that needs admin privileges, ThreatLocker will either allow you to proceed if the application is pre-approved or present the option to request the level of access needed to install the app. More information is available [here](https://aura.eu.itglue.com/1102831304982679/docs/3345396642005183).\n\nThe situation for Linux users is slightly different. More information is available [here](https://github.com/madetech/handbook/blob/main/guides/it/linux_av.md).",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## Password Creation\n- Passwords must be sufficiently strong such as to make cracking or guessing difficult. Where possible, passwords should be randomly generated (you can do this using 1password)\n- Do not use the same password for access to Made Tech systems as for any personal accounts. If you do this, and your Made Tech password is compromised, it will open your personal accounts up to vulnerabilities and vice versa.",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/it/linux_av.md",
+        "content": "## VPN\nYou must have [Made Tech's VPN](vpn/README.md) configured on your system.",
+        "citation_id": 4
+      },
+      {
+        "source": "guides/security/taking-mt-laptops-abroad.md",
+        "content": "## Taking Made Tech laptops abroad\n\nIf you’re off on holiday we’d suggest that you shouldn’t be taking your laptop with you, however if you’re planning on working anywhere outside of the UK, here are some steps you need to take before you do:\n\n- Talk to your DM and the People Team first, to ensure you have permission to work outside of the UK (some clients will not allow this).\n- Contact Operations via slack #ops-it-support or email [operations@madetech.com](mailto:operations@madetech.com) to let them know. \n- When using your laptop outside of the UK ensure you are using the Made tech VPN. If this is not installed please see [instructions](https://drive.google.com/drive/folders/14w3BXtsrgUqRmJ73QFhGXiCo3ufjvMmI) on how to do that before you go.",
+        "citation_id": 5
+      },
+      {
+        "source": "guides/security/last_day.md",
+        "content": "On your last day for Made Tech, your access to Made Tech services will stop at 1715. If you need access past that point then please speak to your Line Manager or Delivery Manager before your last day.\n\nBefore that point, please ensure you’ve completed the below closing down tasks:\n\n- If you are the owner of any Google documents, Miro boards or Trello boards which relate to the project, please transfer the ownership to another member of your team.\n- If you have access to Github, check if your teams have access to the information and add them if not. Approve or reassign any changes or anything created so your team has access to them.\n- If you have a Client laptop ensure you have spoken to your Delivery Manager about how to return that.\n- Completed your timesheet up to and including your final day.\n\nAura will be in touch regarding returning your laptop a week before you leave. You'll find information [here](https://github.com/madetech/handbook/blob/main/guides/security/leavers_laptop.md) on how to return your laptop to them.",
+        "citation_id": 6
+      },
+      {
+        "source": "guides/security/security_clearance_guidance.md",
+        "content": "## General Information\nWith an increasing number of Made Tech’s clients requiring security cleared resources to work on their projects, we encourage all client-facing colleagues to consider applying for the appropriate level of security clearance.\n\nThe Made Tech Compliance Team (compliance@madetech.com) manages security clearance activities, and will provide helpful information to you before your clearance application is started. Please note that there are minimum residency and work history requirements that need to be met before your application can be commenced.\n\nAll new joiners whose role may need SC at some point are asked whether they already have SC. There is a possibility that existing SC clearance holders may be able to transfer their existing clearance to Made Tech, depending upon who issued it and how long it has left to run. For further details, you should contact our Compliance Team.\n\nThere are different routes for requesting Security Clearance (SC) and the route taken depends on the project. There is [more information here](https://docs.google.com/document/d/1hVPR5nvnbwzkAcZHogTqKl8HHpACZKwHyXayB3lr0SY/edit) (internal link).",
+        "citation_id": 7
+      },
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## 1Password\nMade Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information.\n\nPlease use this as your only password management tool for Made Tech and client passwords.\n\nYour password to access 1Password should conform to the password policy. Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0032",
+    "question": "As a new starter, how is my laptop delivered before joining, and how often should I have one-to-ones during probation?",
+    "answer": "Theo handbook Made Tech tại Anh, mọi nhân viên mới sẽ được cấp một laptop phù hợp với vị trí công việc, trong đó nhân viên mới sẽ tự động nhận được máy MacBook [6]. Tuy nhiên, các tài liệu được cung cấp không đề cập đến thông tin cụ thể về quy trình hay thời điểm giao laptop trước khi bạn gia nhập công ty [6]. \n\nVề các cuộc họp một-một (1-to-1) trong thời gian thử việc, bạn sẽ có các buổi gặp mặt này **mỗi tuần một lần** [2]. \n\nNếu bạn cần thêm thông tin chi tiết về việc giao nhận thiết bị trước ngày đầu tiên, vui lòng liên hệ trực tiếp với bộ phận HR.",
+    "sources": [
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "## One-to-one (121) meetings during probation\n\nRead our [general guidance for 121 meetings](./121s.md).\n\nIn probation, focus more on:\n\n- Giving and receiving feedback\n- Reflecting on feedback together\n- Whether they're on-track to pass\n\nFeedback can be difficult to get. If it's not clear whether they are on-track four weeks in, ask their team for feedback directly.",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "## What happens during probation?\n\nIn the first week, explain probation to your direct report. Talk about what it is, and how to pass it.\n\nEach week, meet them one-to-one.\nGet feedback from their team, and reflect on it together. You should clarify the need for constructive feedback here - it's important to set progression goals and this helps identify areas for development.\nEnsure clarity on role expectations and core values.\nTalk often about whether they're on-track to pass.\nBe honest and upfront about concerns or skills gaps and support your direct report by providing clarity on what those are, and discuss finding opportunities for them to demonstrate progress.\n\nBefore the end of the probation period you must have confidence that the team member meets their role expectations and is aligned with our core values. Demonstrating both of these generally means that they are a great addition to our team and will help drive the company goals forward. Absence of either of those needs to be looked into more closely.",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "# Probation at Made Tech\n\nWhen someone joins Made Tech, they're \"on probation\" for three months.\nThis means their notice period is shorter - usually one week.\n\nAt the end of probation, people either pass or fail. Most people pass.\nRarely, you'll extend probation, or pass someone early.\n\nThis guidance is written for line managers, but may be useful for people on probation too.\n\n- [What happens during probation?](#what-happens-during-probation)\n- [Explaining how to pass probation](#explaining-how-to-pass-probation)\n- [One-to-one meetings during probation](#one-to-one-121-meetings-during-probation)\n- [Finishing probation](#finishing-probation)",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/buddy_guidance.md",
+        "content": "## Buddies \n- proactively and frequently check in with a new starter to see how they are doing. In the first 3 months you may check in 2-3 times per month. After that time you can work out what suits you both, i.e. monthly catchup/remote lunch\n- offer their help and answer all questions (or direct to the right person) \n- explain how things work here and where to find stuff\n- are available to the new team member for any guidance and often just a chat\n- are friendly and helpful humans who are here to welcome all our new team members",
+        "citation_id": 4
+      },
+      {
+        "source": "company/welcome_pack.md",
+        "content": "# Welcome Pack\n\nIf it's your first day today, we'd just like you to know how happy we are to have you with us :)\n\nTo give you an idea of what to expect from your on-boarding, we have written this short guide. It covers the things that we think are important for new starters and we hope it provides a basis for your successful on-boarding.\n\nOver the next few days and weeks we'll introduce:\n\n1. **Company mission, [values](about.md#our-values), business services and EOSs** - We'll talk about our mission and why the business exists. We'll tell you why we think it's important to improve software delivery in every organisation and how you can help us to achieve our mission.\n2. **Peer buddy** — As part of our on-boarding process, we'll introduce you to a company buddy who will be available whenever you need them. If anything crops up (from simple questions to emergencies), feel free to let your buddy know and they will do all they can to help.",
+        "citation_id": 5
+      },
+      {
+        "source": "guides/it/Hardware.md",
+        "content": "### Laptops\nEveryone at Made Tech will be given a laptop aligned to the role they do. The current standard laptop specs for new purchases are:\n\n**Technology, Software Division, Strategy & Design, and Managed Services Engineers**\n- MacBook Pro (14inch standard display)\n- Apple M5 with 10-core CPU, 10-core GPU, 10-core Neural Engine\n- 32GB unified memory\n- 512GB - 1TB SSD storage\n\nOR\n\n- ThinkPad X1 Carbon Gen 11 or 12 (14 inch display)\n- Core i7-1355U Processor (E-cores up to 3.70 GHz P-cores up to 5.00 GHz)\n- 16GB or 32GB of RAM\n- 512GB SSD\n- Windows or Linux\n\n(Gen, processor, memory and overall spec can vary on the ThinkPads - we'll talk to you individually about options.)\n\nIf you're a new starter you will automatically get a MacBook. If you would like to use Linux we'll happily swap you over a couple of months into your new role.\nThis is because we are unable to support the setup of Linux machines for new starters.\n\n**All other roles**\n- Air M5 (13 inch)\n- Apple M5 chip with 10‐core CPU, 8‐core GPU\n- 16GB unified memory\n- 512GB SSD storage",
+        "citation_id": 6
+      },
+      {
+        "source": "guides/it/software_licenses.md",
+        "content": "## Requesting access to software\nIf you need something that isn't installed please don't just go and buy it or use a free trial - we probably already have a licence and can get you set up. In some cases we may ask you to use our standard tools rather than a personal preference as we're looking to avoid duplication in having many tools performing similar or the same job. We also need to demonstrate that we have the correct measures in place to protect our data, our clients' data, and their customers' data. The tools we use are a key part of that.\n\nThis is not intended to place barriers in the way of teams having access to the tools they need to function, we just have to know what we're using and who is using it.\n\nIf you would like to request new software that Made Tech doesn't currently use as standard, or if a client is requesting use of a specific tool, please use [this form](https://docs.google.com/forms/d/14yjYQttTsW38g0gUCTo5gqeUcLd1fFyk8O2pL5PyOr8/edit) to do that. This will go to the Operations Team to review and they'll come back to you directly to clarify anything and talk about set up, onboarding etc.",
+        "citation_id": 7
+      },
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "## Explaining how to pass probation\n\nTalk about what good looks like for your direct report's role. [The handbook role pages](../../roles/README.md) may help with this.\nIt's good to spend the first two weeks talking about this.\n\nExplain that feedback is useful evidence on how they're performing.\n\nTell them to ask their team for feedback. You can talk to their team directly to help get more feedback, if needed.",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0033",
+    "question": "What is my exact remaining holiday balance in HiBob today?",
+    "answer": "Theo handbook Made Tech tại Anh, mình chưa thấy thông tin cụ thể về số dư ngày nghỉ còn lại của bạn trong HiBob [1], [2], [3]. Bạn vui lòng liên hệ trực tiếp với bộ phận HR để được hỗ trợ kiểm tra chính xác.",
+    "sources": [
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "### Between Christmas and New Years\n* We only work for clients during the 3 days between Christmas and New Years if they specifically ask for this. Where there is a client requirement we'd look for volunteers to provide this cover. Most team members will not be working during this time.\n* Please note - you will need to book this time off as holiday in HiBob unless it has been agreed that you are working.",
+        "citation_id": 1
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "## Who approves holiday?\n\nWe want to ensure teams own their holidays and that includes thinking about the commercial impact of taking them. To that affect we need to make sure you've done the following before booking holiday:\n\n* Ask your team members if it's okay with them\n* Ask your clients if it's okay with them\n* Ensure your responsibilities are covered whilst you're away\n* Ensure the Made Tech person leading your client workstream or your line manager provides their agreement\n* Ensure that the holiday is placed into HiBob",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "## Additional considerations\n\n* We use the HiBob calendar when working out project allocation and the number of days being billed to clients, so it's important that it is always up-to-date and accurate.\n\n* Time off due to illness and/or injury are handled separately. Flexible holiday cannot be used for these types of absences.\n\n* If a team members performance declines significantly due to abuse of this policy, then we reserve the right to review their use of this policy.\n\n* If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back.",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/welfare/sick_leave.md",
+        "content": "le Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM.\n\n* On your return to work, we’ll ask that you complete a return to work form on HiBob to make sure you’re well enough to come back to work, and agree any support we can put in place\n\n* If you accrue ten or more days or five occasions of sick leave annually, then your Line Manager will check in with you to find out how we can best support you. We want to ensure that we aren't putting you under too much pressure, and that you're not unhappy with your current role.\n\n* If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay. \nPlease read our Absence Policy (available on our DMS) for full clarity on what’s available and processes supporting sickness absence.",
+        "citation_id": 4
+      },
+      {
+        "source": "guides/welfare/sick_leave.md",
+        "content": "mind](state_of_mind.md).\n\n* If you need assistance with your sickness, you can use our [employee assistance programme](paid_counselling.md#employee-assistance).\n\n* On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day.\n\n* Provide regular updates to your team, and an expected return date as soon as you have one.\n\n* If you need to take several days of sick leave, you may need to provide a fit note from a healthcare professional. The number of days meets the current government guidance for employees [government guidance for employees](https://www.gov.uk/government/publications/the-fit-note-a-guide-for-patients-and-employees).\n\n* Record your sick leave on HiBob, for every day that you are on sick leave.\n\n* The Account Team will have to report you as absent without reason to the People Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM.",
+        "citation_id": 5
+      },
+      {
+        "source": "guides/welfare/leave-and-time-off.md",
+        "content": "## Medical Leave \nMedical leave should be used when you need some time off for a medical appointment or medical procedure, where you are not able to flex your time to make up any hours.  When you book this leave in HiBob, please select the reason for your medical leave so that we can make sure we put any support in place for you. Your line manager will need to approve this leave.",
+        "citation_id": 6
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0034",
+    "question": "Nếu chuyển sang bán thời gian và giảm lương, đóng góp lương hưu và phép năm thay đổi như thế nào?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, chúng tôi chưa thấy thông tin cụ thể trong tài liệu hiện có về việc đóng góp lương hưu và phép năm thay đổi như thế nào khi chuyển sang làm việc bán thời gian và giảm lương [1], [2], [3], [4]. Tài liệu chỉ ghi nhận công ty có chính sách làm việc linh hoạt về số giờ và số ngày làm việc trong tuần [2]. \n\nBạn vui lòng liên hệ bộ phận HR để được giải đáp chi tiết về trường hợp này.",
+    "sources": [
+      {
+        "source": "guides/compensation/salary_reviews.md",
+        "content": "# Salary Reviews\n\nSalaries are reviewed in line with our pay review policy - once, each business financial year. They may be adjusted taking into consideration business performance, individual performance and market rates. We reserve the right not to increase salary at review. An increase one year does not set any precedent or influence any future reviews.\n\nThe other path to a salary adjustment is via our Internal mobility process (promotions or lateral moves) within the financial year.",
+        "citation_id": 1
+      },
+      {
+        "source": "README.md",
+        "content": "### Benefits & Perks\n\nBalancing life and work:\n\n* ✈️ [Taking Holiday](benefits/taking_holiday.md) – We offer 30 days’ paid annual leave\n* 🗓️ [Flexible Working](benefits/flexible_working.md) – We are flexible with what hours you work and the amount of days you work in a week\n* 👶 [Flexible Parental Leave](guides/welfare/parental_leave.md) – We provide flexible parental leave options\n* 👩‍💻 [Hybrid Working](benefits/hybrid_working.md)– We offer hybrid working for all of our staff\n* 🤗 [Paid counselling](guides/welfare/paid_counselling.md) – We offer paid counselling as well as financial and legal advice\n\nSome little extras at work:\n\n* 💻 [Work Ready](benefits/work_ready.md) – On top of your Macbook, we provide a budget for other equipment you might need to get set up for work\n* 💡 [Learning](guides/learning/README.md) – We provide a learning budget to help develop your skills\n* 🍽️ [Lunchers](benefits/lunchers.md) – Come into the office, book your desk & be in with a chance of having lunch on us!\n* 🏓 [Getting Together](benefits/getting_together.md) –  We hold regular social events so you can get to know your teammates better\n\nFair compensation and benefits:",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/compensation/salary_pay_slips.md",
+        "content": "# Salary & Pay Slips\n\nWe're paid on the 28th of the month, or the Friday before if the 28th falls on a weekend or during a bank holiday.\n\nPayroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month. For example if you started on the 23rd January, your first pay day would be the 28th February and you would recieve pay from 23rd Jan - 28th Feb in that first pay check.\n\nOur Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available.\n\nIf you've got any queries on your salary or payslip, please send these to finance@madetech.com",
+        "citation_id": 3
+      },
+      {
+        "source": "benefits/cycle_to_work_scheme.md",
+        "content": "# Cycle To Work\n\nWe take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\nMade Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment.",
+        "citation_id": 4
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0035",
+    "question": "Tính đến hôm nay, ai là quản lý trực tiếp được chỉ định cho riêng tôi?",
+    "answer": "Mình chưa thấy thông tin về việc ai là quản lý trực tiếp được chỉ định cho riêng bạn trong tài liệu HR hiện có của Made Tech tại Anh [1], [2], [3]. Bạn vui lòng liên hệ bộ phận People team (Nhân sự) để được hỗ trợ giải đáp nhé.",
+    "sources": [
+      {
+        "source": "guides/welfare/sick_leave.md",
+        "content": "# Sick Leave\n\nWe recognise that it requires a lot of hard work to perform at the highest possible level and our mental and physical wellbeing is an important foundation for this.\n\nBeyond taking sick leave when you have a cold or flu we appreciate that you may need to take a day when you feel burned out or when you're impacted by  depression. Your Line Manager and the People team are here to help explore all your options when it comes to taking any type of leave and support you with your specific wellbeing needs so you can focus on getting better.\n\nWhen people get sick we ask that they follow these guidelines:\n\n* If you're sick and need to take time off to get well you will be supported by your Line Manager.\n\n* We can provide support if you need help with your [state of mind](state_of_mind.md).\n\n* If you need assistance with your sickness, you can use our [employee assistance programme](paid_counselling.md#employee-assistance).",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/line-management/performance.md",
+        "content": "## Performance management is necessary, what's next?\n\nThe decision has been made to seek direct intervention, which will be your responsibility as line manager. Your next step should be to work with your reportee to form a set of measurable goals that will show they are able to meet the expectations they need to in order to succeed as part of their delivery team.\n\nUnfortunately, giving detailed guidance for this is difficult as it will depend heavily on the situation at hand, the people team and the line manager community of practice will support you as much as possible. Remember the key points:\n - Approach the situation with empathy\n - Clearly identify what we need to do, and how\n - Clearly identify how we will measure success\n - Clearly define the timeframe for meeting expectations\n - Be honest and open about the situation - remember that feedback is information\n\nReview progress as often as possible, ideally every week during this process. Remember that this process can be intense and a source of anxiety, again refer to the people team for support we can offer to everyone involved. Reassure your reportee that we want to see them succeed in their role!",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/line-management/121s.md",
+        "content": "## Line Manager 121 expectations\n\nWe expect you to:\n\n- spend a minimum of 1 hour per month with each direct report\n- record 121s and notes on bob\n- to start with, set the agenda and lead the 121 meetings\n- provide clarity on role expectations and performance\n- help prepare direct reports work towards career progression (or passing probation)\n- share and encourage feedback",
+        "citation_id": 3
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0036",
+    "question": "When working abroad, how must I connect to Made Tech systems and which password manager should hold work and client passwords?",
+    "answer": "Theo handbook Made Tech tại Anh [1], khi làm việc ngoài Vương quốc Anh, bạn phải đảm bảo sử dụng Made Tech VPN [1]. \n\nTuy nhiên, trong tài liệu hiện có, mình chưa thấy thông tin cụ thể về việc trình quản lý mật khẩu (password manager) nào phải được dùng để lưu trữ mật khẩu công việc và khách hàng [3]; tài liệu chỉ nêu chung rằng bạn nên sử dụng một password manager và xác thực 2 yếu tố (2FA) tuân theo chính sách mật khẩu của công ty [3]. Bạn vui lòng liên hệ bộ phận HR hoặc IT để được hướng dẫn chi tiết hơn nhé.",
+    "sources": [
+      {
+        "source": "guides/security/taking-mt-laptops-abroad.md",
+        "content": "## Taking Made Tech laptops abroad\n\nIf you’re off on holiday we’d suggest that you shouldn’t be taking your laptop with you, however if you’re planning on working anywhere outside of the UK, here are some steps you need to take before you do:\n\n- Talk to your DM and the People Team first, to ensure you have permission to work outside of the UK (some clients will not allow this).\n- Contact Operations via slack #ops-it-support or email [operations@madetech.com](mailto:operations@madetech.com) to let them know. \n- When using your laptop outside of the UK ensure you are using the Made tech VPN. If this is not installed please see [instructions](https://drive.google.com/drive/folders/14w3BXtsrgUqRmJ73QFhGXiCo3ufjvMmI) on how to do that before you go.",
+        "citation_id": 1
+      },
+      {
+        "source": "benefits/hybrid_working.md",
+        "content": "### Exceptional Circumstances\nThere may be circumstances where our team members may not be able to attend sites or our offices or may need additional support to be able to do so. We encourage you to reach out to your Line Manager and/or your People Partner to discuss how we can best support you. \nYou can find more information about hybrid working within our Hybrid Working Policy, and the supporting policies such as TOIL, Project Assignments and Reasonable Adjustments Passport - which you view with your Made Tech account.",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/security/bring_your_own_device.md",
+        "content": "### How you manage passwords/passphrases\nYour password/passphrase must conform to the Made Tech Password Policy. You should also use a password manager and 2FA.",
+        "citation_id": 3
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0037",
+    "question": "Does flexible working let me compress the full working week into fewer days without reducing hours?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, công ty linh hoạt về số giờ và số ngày làm việc trong tuần [1]. Tuy nhiên, tài liệu hiện có cho biết thông thường nhân viên làm việc từ Thứ Hai đến Thứ Sáu (tổng cộng 40 giờ), và mọi người có thể cần làm ít hơn 5 ngày một tuần vì nhiều lý do khác nhau [2]. Mình chưa thấy thông tin chi tiết trong tài liệu liệu có cho phép dồn tổng số giờ làm việc trong tuần vào ít ngày hơn mà không giảm tổng số giờ hay không; bạn vui lòng liên hệ bộ phận HR để được giải đáp cụ thể nhé.",
+    "sources": [
+      {
+        "source": "README.md",
+        "content": "### Benefits & Perks\n\nBalancing life and work:\n\n* ✈️ [Taking Holiday](benefits/taking_holiday.md) – We offer 30 days’ paid annual leave\n* 🗓️ [Flexible Working](benefits/flexible_working.md) – We are flexible with what hours you work and the amount of days you work in a week\n* 👶 [Flexible Parental Leave](guides/welfare/parental_leave.md) – We provide flexible parental leave options\n* 👩‍💻 [Hybrid Working](benefits/hybrid_working.md)– We offer hybrid working for all of our staff\n* 🤗 [Paid counselling](guides/welfare/paid_counselling.md) – We offer paid counselling as well as financial and legal advice\n\nSome little extras at work:\n\n* 💻 [Work Ready](benefits/work_ready.md) – On top of your Macbook, we provide a budget for other equipment you might need to get set up for work\n* 💡 [Learning](guides/learning/README.md) – We provide a learning budget to help develop your skills\n* 🍽️ [Lunchers](benefits/lunchers.md) – Come into the office, book your desk & be in with a chance of having lunch on us!\n* 🏓 [Getting Together](benefits/getting_together.md) –  We hold regular social events so you can get to know your teammates better\n\nFair compensation and benefits:",
+        "citation_id": 1
+      },
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "# Flexible Working\n\nGenerally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\nA formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this.",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "# Taking Holiday\n\nWe're building a high-performance organisation that delivers great software products. We recognise that this requires a lot of hard work and that for our team to perform at their highest possible level, they need to live a well-balanced life and take regular time-out for rest, relaxation and rejuvenation.\n\nAll team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) We believe this policy will help us to perform at the highest possible level.\n\nIt is important that you and your colleagues feel that holiday is highly available. That holiday is an easily accessible commodity that enables everyone to get the necessary rest that they need.\n\nMade Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations.",
+        "citation_id": 3
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0038",
+    "question": "Chính sách flexible working có cho dồn đủ giờ của cả tuần vào ít ngày hơn không?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, công ty áp dụng thời gian làm việc từ thứ Hai đến thứ Sáu (40 giờ mỗi tuần) và tin tưởng nhân viên tự quản lý thời gian để hoàn thành cam kết với nhóm và khách hàng [1]. Đồng thời, công ty có sự linh hoạt về số giờ và số ngày làm việc trong tuần [2], cũng như hỗ trợ quy trình chính thức để thay đổi thỏa thuận làm việc (bao gồm cả số giờ hoặc số ngày làm việc) một cách lâu dài [1]. \n\nTuy nhiên, tài liệu hiện chưa có thông tin chi tiết về việc có được phép dồn đủ số giờ của cả tuần vào ít ngày hơn hay không [1, 2]. Bạn có thể liên hệ trực tiếp với bộ phận HR để được giải đáp cụ thể hơn nhé.",
+    "sources": [
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "# Flexible Working\n\nGenerally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\nA formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this.",
+        "citation_id": 1
+      },
+      {
+        "source": "README.md",
+        "content": "### Benefits & Perks\n\nBalancing life and work:\n\n* ✈️ [Taking Holiday](benefits/taking_holiday.md) – We offer 30 days’ paid annual leave\n* 🗓️ [Flexible Working](benefits/flexible_working.md) – We are flexible with what hours you work and the amount of days you work in a week\n* 👶 [Flexible Parental Leave](guides/welfare/parental_leave.md) – We provide flexible parental leave options\n* 👩‍💻 [Hybrid Working](benefits/hybrid_working.md)– We offer hybrid working for all of our staff\n* 🤗 [Paid counselling](guides/welfare/paid_counselling.md) – We offer paid counselling as well as financial and legal advice\n\nSome little extras at work:\n\n* 💻 [Work Ready](benefits/work_ready.md) – On top of your Macbook, we provide a budget for other equipment you might need to get set up for work\n* 💡 [Learning](guides/learning/README.md) – We provide a learning budget to help develop your skills\n* 🍽️ [Lunchers](benefits/lunchers.md) – Come into the office, book your desk & be in with a chance of having lunch on us!\n* 🏓 [Getting Together](benefits/getting_together.md) –  We hold regular social events so you can get to know your teammates better\n\nFair compensation and benefits:",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "# Taking Holiday\n\nWe're building a high-performance organisation that delivers great software products. We recognise that this requires a lot of hard work and that for our team to perform at their highest possible level, they need to live a well-balanced life and take regular time-out for rest, relaxation and rejuvenation.\n\nAll team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) We believe this policy will help us to perform at the highest possible level.\n\nIt is important that you and your colleagues feel that holiday is highly available. That holiday is an easily accessible commodity that enables everyone to get the necessary rest that they need.\n\nMade Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations.",
+        "citation_id": 3
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0039",
+    "question": "If I reduce my hours to part-time, what happens to pension contributions and annual leave entitlement?",
+    "answer": "Mình chưa thấy thông tin này trong tài liệu HR hiện có. Bạn có thể liên hệ HR để xác nhận.",
+    "sources": [
+      {
+        "source": "benefits/pension_scheme.md",
+        "content": "the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.\n\n- You can opt out at any point by updating the pension section on Made Benefits. If you select to opt-out at the start of your employment, any initial deduction will be refunded if this is made within one month of the initial deduction. If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month. \nAny deductions made will usually stay in the pension until you're eligible to access your money, financial advice can be obtained to assist you transferring your pension to another provider.\n- There are also [Government guidelines](https://www.gov.uk/workplace-pensions/if-you-want-to-leave-your-workplace-pension-scheme) on opt-out\n\nYou can read more about Workplace pensions on [gov.uk](https://www.gov.uk/workplace-pensions/about-workplace-pensions)\n\nYou can read more about Pensions and some third party advice on [MoneySavingExpert](http://www.moneysavingexpert.com/savings/discount-pensions)",
+        "citation_id": 1
+      },
+      {
+        "source": "benefits/pension_scheme.md",
+        "content": "place-pensions)\n\nYou can read more about Pensions and some third party advice on [MoneySavingExpert](http://www.moneysavingexpert.com/savings/discount-pensions)\n\nFor any general pensions queries please enquire via Ask Made Tech.",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/welfare/parental_leave.md",
+        "content": "## Paternity leave\nWe provide 10 weeks paternity leave at full pay and the option of shared parental leave.\n\nThe breakdown of pay is:\n- Weeks 1–10: Full Pay \n- Return to work on reduced hours (30 hours) for 4 weeks on full pay to phase back into full-time work\n\nSee the government guidelines: [www.gov.uk/paternity-pay-leave](https://www.gov.uk/paternity-pay-leave).",
+        "citation_id": 3
+      },
+      {
+        "source": "benefits/pension_scheme.md",
+        "content": "o the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period.\n\nOur pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.",
+        "citation_id": 4
+      },
+      {
+        "source": "benefits/help_to_buy_tech.md",
+        "content": "### 10. What happens if I leave before the end of the payment period?\n\nIf you leave before the end of the payment period, you must pay back the outstanding amount and this will deducted from your final net pay.",
+        "citation_id": 5
+      },
+      {
+        "source": "guides/process/people/capability_procedure.md",
+        "content": "eriod, a final written warning will be issued stating another timescale in which the issue must be addressed and the consequences if the issue is not addressed.\n\n\\*Companion can include a paid official of a trade union, a lay trade union official that can provide evidence of experience in these matters, or a colleague. In certain circumstances we may also allow representatives from other organisations if particularly relevant to the grievance such as Citizens Advice Bureau.",
+        "citation_id": 6
+      },
+      {
+        "source": "guides/hiring/referral_policy.md",
+        "content": "ase contact People Ops via our Ask Made Tech portal should you have any questions regarding the deductions – which will be automatically made in your pay cycle.\n\nThank you to all of our Made Tech teammates for taking the time to consider their networks, social and professional as potential resources for referred candidates.\n\nWe may change our referral programme over time. We also reserve the right to remove certain rewards if they prove ineffective or inefficient. We’ll communicate any change in a clear and timely manner. Employees who referred candidates before a reward incentive was removed or changed will still receive the appropriate reward.\n\nWe’d like to remind our employees that we are an equal opportunity employer and do not discriminate against protected characteristics. We guarantee that all candidates will be given the same consideration and will pass through our established procedure.",
+        "citation_id": 7
+      },
+      {
+        "source": "benefits/help_to_buy_tech.md",
+        "content": "### 4. How much will the product(s) cost me?\n\nYour net pay will be reduced by a monthly amount equivalent to the total cost of the product(s) that you've chosen. This will be spread evenly over the selected period of time.\n\nIf you request your product before the 18th of the month your deductions will begin the same month, however if you request your voucher on or after the 18th your deductions will begin the following month.",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0040",
+    "question": "What is the purpose of the week-six probation discussion?",
+    "answer": "Theo handbook Made Tech tại Anh, buổi thảo luận vào tuần thứ sáu là thời điểm để đánh giá giữa kỳ, thảo luận về quá trình làm việc vừa qua, nhìn nhận và ôn lại các phản hồi cũng như ví dụ về công việc đã trao đổi, đồng thời xác định những điểm cần tập trung cho 6 tuần tiếp theo [1].",
+    "sources": [
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "### Week 6\n\nThis is a great time for a half way review. Discuss how their time has gone so far, reflect and review on feedback and work examples you have already discussed and identify what you want to focus on for the following 6 weeks.\nFeedback is easier to receive if you give colleagues a heads up and a chance to better observe you. Send out a probation feedback request to the team leads, peers and other stakeholders they work with via Small Improvements asking to observe the team member for the following 4 - 6 week. A template 'Probation Feedback' is available to use.",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "### Week 10 - 12\n\nPlease see 'Finishing probation' below.",
+        "citation_id": 2
+      },
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "### Week 10\n\nIt's time to review the feedback you have received over the past few weeks. If you are missing feedback then this is a good time to nudge colleagues.\nReviewing the feedback during week 10 will allow a further 2 weeks (week 12 is your probation review) to reflect and work through anything that is unclear or outstanding.",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "## One-to-one (121) meetings during probation\n\nRead our [general guidance for 121 meetings](./121s.md).\n\nIn probation, focus more on:\n\n- Giving and receiving feedback\n- Reflecting on feedback together\n- Whether they're on-track to pass\n\nFeedback can be difficult to get. If it's not clear whether they are on-track four weeks in, ask their team for feedback directly.",
+        "citation_id": 4
+      },
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "## What happens during probation?\n\nIn the first week, explain probation to your direct report. Talk about what it is, and how to pass it.\n\nEach week, meet them one-to-one.\nGet feedback from their team, and reflect on it together. You should clarify the need for constructive feedback here - it's important to set progression goals and this helps identify areas for development.\nEnsure clarity on role expectations and core values.\nTalk often about whether they're on-track to pass.\nBe honest and upfront about concerns or skills gaps and support your direct report by providing clarity on what those are, and discuss finding opportunities for them to demonstrate progress.\n\nBefore the end of the probation period you must have confidence that the team member meets their role expectations and is aligned with our core values. Demonstrating both of these generally means that they are a great addition to our team and will help drive the company goals forward. Absence of either of those needs to be looked into more closely.",
+        "citation_id": 5
+      },
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "## Explaining how to pass probation\n\nTalk about what good looks like for your direct report's role. [The handbook role pages](../../roles/README.md) may help with this.\nIt's good to spend the first two weeks talking about this.\n\nExplain that feedback is useful evidence on how they're performing.\n\nTell them to ask their team for feedback. You can talk to their team directly to help get more feedback, if needed.",
+        "citation_id": 6
+      },
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "## Finishing probation\n\nMake a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob.\n\nActioning a probation through Hibob.\nThis is done via your direct reports profile > Actions > Employee Updates > Probation.\n\nYou’ll have the space to add in all feedback gathered from you and your direct report, finishing this recommendation with either a “pass”, “Extend” or “Fail” decision before submitting. \nOnce submitted, this will go straight to your 'Head of’ for approval.\n\nHighlight feedback from the team about them and a short summary of how they demonstrated meeting or exceeding their role expectations and our core values. Be sure to include balanced feedback that also includes areas for development or further focus and growth for your team member based on the feedback provided or that you have observed as line manager.\n\n*Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback*",
+        "citation_id": 7
+      },
+      {
+        "source": "guides/line-management/README.md",
+        "content": "### Probation\nHelp your direct reports to pass their probation period.\nWork with your 'Head of' to extend or fail probations, if necessary.\n\n[See more guidance on probation](./probation.md)",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0041",
+    "question": "May I unlock 1Password using biometrics and use its Chrome extension?",
+    "answer": "Theo handbook Made Tech tại Anh, bạn hoàn toàn có thể sử dụng phương pháp sinh trắc học để mở khóa 1Password và sử dụng extension của 1Password trên Google Chrome [1].",
+    "sources": [
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## 1Password\nMade Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information.\n\nPlease use this as your only password management tool for Made Tech and client passwords.\n\nYour password to access 1Password should conform to the password policy. Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/cloud/aws_sandbox.md",
+        "content": "### CLI Usage\n\n1. Add the following config to your `~/.aws/config` file.\n    ```\n    [profile mt-playground]\n    sso_start_url=https://madetech.awsapps.com/start\n    sso_region=eu-west-2\n    sso_account_id=261219435789\n    sso_role_name=SandboxUser\n    output=json\n    ```\n \n 2. Test with `aws sso login --profile mt-playground`\n 3. This pops open a browser where you need to login to create a session.\n 4. Once completed to avoid having to use the profile flag again run `export AWS_PROFILE=mt-playground`. You can set this in your .zshrc file to avoid having to run this command in each new terminal session.\n 5. Run any CLI based command in the same way e.g `terraform apply`",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/work_ready.md",
+        "content": "bcams.\nErgonomics: Ergonomic chairs, stools, standing desks.\nAudio/Power: Headsets for calls, extension leads.\nProtection: Laptop bags/sleeves, privacy screens.\n\n** Ineligible Items (non-work expenses)**\nTo maintain the integrity of this benefit, the budget cannot be used for general household, lifestyle, or comfort items, including but not limited to:\nFood/Drink: Coffee machines, kettles, snacks etc.\nDecor: Plants, rugs, art etc.\nGeneral furniture: Sofas, armchairs, side tables etc.\nUtilities: Bills, heating equipment, streaming subscriptions etc.\nNon-work tech: Personal mobile phones, tablets, TVs etc.\n\nNote: If you are unsure whether an item is eligible, please get in touch with the Business Operations team by submitting a request through Ask Made Tech for pre-approval before purchasing. Unauthorised or non-compliant purchases may result in a declined expense or a request for reimbursement to the company.",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## Password Security\nCracking passwords or a brute force attack are not the only ways in which individuals with bad intentions can get into the Made Tech systems. Social engineering also makes us vulnerable. Attackers will use techniques to gain your trust, or take advantage of inattention or a desire to be helpful to obtain passwords.\n- Be aware of someone using social engineering to gain access to your password / account\n- Do not store passwords on your device outside of 1Password\n- Do not write passwords down\n- Be sure you're entering your password in to a legitimate website\n- Passwords should generally not be shared. When these is need to share a piece of secure information do so via 1Password\n\nIn all cases, report anything you think is amiss!",
+        "citation_id": 4
+      },
+      {
+        "source": "README.md",
+        "content": "#### Security\n\n* [Acceptable Usage Policy](guides/security/acceptable_use_policy.md)\n* [BYOD Policy](guides/security/bring_your_own_device.md)\n* [Device Profiles](guides/security/device_profiles.md)\n* [What To Do If Your Device Is Lost Or Stolen](guides/security/lost_or_stolen.md)\n* [Office Visitors](guides/security/office_visitors.md)\n* [Last Day](guides/security/last_day.md)\n* [Password Policy](guides/security/password_policy.md)",
+        "citation_id": 5
+      },
+      {
+        "source": "guides/it/software_licenses.md",
+        "content": "## Standard Software\nIf you need access to existing software email [it@madetech.com](mailto:it@madetech.com) (except where indicated). This is not an exhaustive list (we're still working on that).\n\n- Google Workspace\n- [Slack](https://github.com/madetech/handbook/blob/main/guides/it/slack.md)\n- Trello\n- [Miro](https://github.com/madetech/handbook/blob/main/guides/it/Miro.md)\n- Salesforce / Kimble (slack #ops-kimble-support)\n- 1Password\n- Learnably\n- HiBob (slack #team-people)\n- GitHub\n- Microsoft Teams\n- Workable (slack #team-people)\n- Xero (slack #ops-finance)",
+        "citation_id": 6
+      },
+      {
+        "source": "company/welcome_pack.md",
+        "content": "#### Everyone\n\n* [ ] Meet your buddy\n* [ ] Attend first career development 121 to introduce role expectations\n* [ ] Read the [Acceptable Use Policy](../guides/security/acceptable_use_policy.md) & [Bring Your Own Device Policy](../guides/security/bring_your_own_device.md)\n* [ ] Ensure your own devices used for [work are secure](../guides/security/bring_your_own_device.md)\n* [ ] Set up Slack account with picture, name(s), name pronunciation guide and [pronouns](https://www.mypronouns.org/)",
+        "citation_id": 7
+      },
+      {
+        "source": "guides/security/bring_your_own_device.md",
+        "content": "### Use endpoint protection software\nUnless your device is operating iOS or ChromeOS, your device must have endpoint protection software installed, which must also be kept up to date.\n\nEndpoint protection is more than just antivirus software, and usually includes a firewall and may have other tools to protect your device, like network threat detection.\n\nAny device you plug into the device, like an external USB device, must also be scanned for viruses. We recommend doing a full scan at least once a month.",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0042",
+    "question": "As a new starter, how is my laptop delivered before joining, and how often should I have one-to-ones during probation?",
+    "answer": "Theo handbook lịch sử Made Tech tại Anh [1], quản lý sẽ gặp bạn trực tiếp (one-to-one) mỗi tuần trong thời gian thử việc [1]. \n\nTuy nhiên, mình chưa thấy thông tin trong tài liệu về quy trình giao laptop trước khi gia nhập công ty; bạn vui lòng liên hệ bộ phận HR để được hỗ trợ thêm nhé [1].",
+    "sources": [
+      {
+        "source": "guides/line-management/probation.md",
+        "content": "## What happens during probation?\n\nIn the first week, explain probation to your direct report. Talk about what it is, and how to pass it.\n\nEach week, meet them one-to-one.\nGet feedback from their team, and reflect on it together. You should clarify the need for constructive feedback here - it's important to set progression goals and this helps identify areas for development.\nEnsure clarity on role expectations and core values.\nTalk often about whether they're on-track to pass.\nBe honest and upfront about concerns or skills gaps and support your direct report by providing clarity on what those are, and discuss finding opportunities for them to demonstrate progress.\n\nBefore the end of the probation period you must have confidence that the team member meets their role expectations and is aligned with our core values. Demonstrating both of these generally means that they are a great addition to our team and will help drive the company goals forward. Absence of either of those needs to be looked into more closely.",
+        "citation_id": 1
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  }
+]

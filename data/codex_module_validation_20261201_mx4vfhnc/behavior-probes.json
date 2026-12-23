@@ -1,0 +1,12 @@
+{
+  "CFG-04": {
+    "status": "PASS",
+    "observed": "Lỗi Neo4j trước create KB: reached_ready, exception=(False, 'GraphUnavailable'); lỗi encoder=(False, 'RuntimeError').",
+    "layer": "contract"
+  },
+  "GEN-02": {
+    "status": "FAIL",
+    "observed": "Khẳng định đảo ý phủ định lọt qua service: Probationary staff are eligible for counselling [1].",
+    "layer": "contract"
+  }
+}

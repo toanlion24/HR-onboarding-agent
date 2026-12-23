@@ -1,0 +1,3535 @@
+[
+  {
+    "case_id": "acc_01_holiday_entitlement_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> * If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back. [1]",
+    "context_chars": 12845,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 12845,
+      "max_chars": 20000,
+      "chunks": 7
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 304,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/taking_holiday.md",
+          "version": "1.0",
+          "text": "* If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/taking_holiday.md",
+          "chunk_id": "141ab6e3d671609cefb56c4d83b4e7c7f514dc7778f05bef1ddd089a675e74e6"
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/taking_holiday.md",
+          "chunk_id": "2f00149769cfbac9c3ac681ebfbbf63402defab6e30b28110a0ffdddd0f48fea"
+        },
+        {
+          "citation_id": 18,
+          "source": "benefits/taking_holiday.md",
+          "chunk_id": "58cbffbe3d8e739c36919bead1fcaf51915eae47878d35149a6ebad8cfbe092e"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_02_season_ticket_loan_probation_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Season Ticket Loan\n> \n> On completion of the probation period, we offer a season ticket loan up to the value of one month's net salary. [1]",
+    "context_chars": 1885,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "context_chars": 1885,
+      "max_chars": 20000,
+      "chunks": 1
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "season_ticket"
+      ],
+      "requested_facets": [
+        "conditions"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 133,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/season_ticket_loan.md",
+          "version": "1.0",
+          "text": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.",
+          "matched_facets": [
+            "conditions"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_03_cycle_to_work_limit_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Cycle To Work\n> \n> We take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\n> Made Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment. [1]",
+    "context_chars": 11835,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        14,
+        16,
+        17,
+        18
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 11835,
+      "max_chars": 20000,
+      "chunks": 9
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "cycle"
+      ],
+      "requested_facets": [
+        "conditions",
+        "limit"
+      ],
+      "uncovered_facets": [
+        "conditions"
+      ],
+      "abstained": false,
+      "selected_chars": 776,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "version": "1.0",
+          "text": "# Cycle To Work\n\nWe take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\nMade Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment.",
+          "matched_facets": [
+            "limit"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "bcc524441319c58bd077faaa78cad44490636eaeea34e9d3d9c269912c36b4af"
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "5df6730057030687028af9a648a0aaed16d623f5200bc54f8942b20a78bc6626"
+        },
+        {
+          "citation_id": 18,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "6703c053c277c46aac9371adcea070bff89a9f7fd3df6f226eb51503b7abffc0"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_04_work_ready_allowance_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Work Ready\n> \n> **Work Ready Budget Policy**\n> From your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to. [2]\n\n> ** Mandatory prerequisites**\n> Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup. [2]",
+    "context_chars": 5796,
+    "context_trace": {
+      "included_citation_ids": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        16
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [
+        1,
+        3,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "context_chars": 5796,
+      "max_chars": 20000,
+      "chunks": 3
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "work_ready"
+      ],
+      "requested_facets": [
+        "conditions",
+        "limit"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 601,
+      "selected": [
+        {
+          "citation_id": 2,
+          "source": "benefits/work_ready.md",
+          "version": "1.0",
+          "text": "# Work Ready\n\n**Work Ready Budget Policy**\nFrom your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to.",
+          "matched_facets": [
+            "limit"
+          ]
+        },
+        {
+          "citation_id": 2,
+          "source": "benefits/work_ready.md",
+          "version": "1.0",
+          "text": "** Mandatory prerequisites**\nBefore utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup.",
+          "matched_facets": [
+            "conditions",
+            "limit"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/work_ready.md",
+          "chunk_id": "373e9a9dee97135039126ee52a3c0930c05d456711f59ee54ebf05635a46b262"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_05_pension_grade8_matching_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website. [7]\n\n> # Season Ticket Loan\n> \n> On completion of the probation period, we offer a season ticket loan up to the value of one month's net salary. [3]\n\n> The pension contribution available to you is aligned to your grade:\n> - Grade 8: 4% employer matched\n> - Grade 9 - 10: 6% employer matched\n> - Grade 11 - 12: 7% employer matched\n> - Grade 13 - 15: 8% employer matched\n> - Grade 16 - 17: 9% employer matched [1]",
+    "context_chars": 12612,
+    "context_trace": {
+      "included_citation_ids": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        3,
+        1,
+        4,
+        6,
+        2,
+        5,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 12612,
+      "max_chars": 20000,
+      "chunks": 8
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "conditions",
+        "limit",
+        "pension",
+        "salary"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 849,
+      "selected": [
+        {
+          "citation_id": 7,
+          "source": "benefits/pension_scheme.md",
+          "version": "1.0",
+          "text": "Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.",
+          "matched_facets": [
+            "limit",
+            "pension",
+            "salary"
+          ]
+        },
+        {
+          "citation_id": 3,
+          "source": "benefits/season_ticket_loan.md",
+          "version": "1.0",
+          "text": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.",
+          "matched_facets": [
+            "conditions",
+            "salary"
+          ]
+        },
+        {
+          "citation_id": 1,
+          "source": "benefits/pension_scheme.md",
+          "version": "1.0",
+          "text": "The pension contribution available to you is aligned to your grade:\n- Grade 8: 4% employer matched\n- Grade 9 - 10: 6% employer matched\n- Grade 11 - 12: 7% employer matched\n- Grade 13 - 15: 8% employer matched\n- Grade 16 - 17: 9% employer matched",
+          "matched_facets": [
+            "pension"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/income_protection_and_life_insurance.md",
+          "chunk_id": "09146a543cfdce1be959baa8fc5625353cc43284c4f5991fae8a5251aa765408"
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/pension_scheme.md",
+          "chunk_id": "9db483b71171bfd7d23a11881b9c845a78c8a3ec04a0dcc62ecfa7984ddede8a"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_06_pmi_eligibility_en",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Private Medical Insurance\n> \n> We have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above. This policy will cover the costs of private healthcare from diagnosis through to treatment. This is a taxable benefit and is declarable on a P11D. [1]\n\n> - You can opt out at any point by updating the pension section on Made Benefits. If you select to opt-out at the start of your employment, any initial deduction will be refunded if this is made within one month of the initial deduction. If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month. \n> Any deductions made will usually stay in the pension until you're eligible to access your money, financial advice can be obtained to assist you transferring your pension to another provider.\n> - There are also [Government guidelines](https://www.gov.uk/workplace-pensions/if-you-want-to-leave-your-workplace-pension-scheme) on opt-out [17]",
+    "context_chars": 10668,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        17,
+        4,
+        5,
+        8,
+        9,
+        10,
+        6,
+        7,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 10668,
+      "max_chars": 20000,
+      "chunks": 6
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "conditions",
+        "eligible"
+      ],
+      "uncovered_facets": [
+        "conditions"
+      ],
+      "abstained": false,
+      "selected_chars": 1003,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/private_medical_insurance.md",
+          "version": "1.0",
+          "text": "# Private Medical Insurance\n\nWe have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above. This policy will cover the costs of private healthcare from diagnosis through to treatment. This is a taxable benefit and is declarable on a P11D.",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/pension_scheme.md",
+          "version": "1.0",
+          "text": "- You can opt out at any point by updating the pension section on Made Benefits. If you select to opt-out at the start of your employment, any initial deduction will be refunded if this is made within one month of the initial deduction. If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month. \nAny deductions made will usually stay in the pension until you're eligible to access your money, financial advice can be obtained to assist you transferring your pension to another provider.\n- There are also [Government guidelines](https://www.gov.uk/workplace-pensions/if-you-want-to-leave-your-workplace-pension-scheme) on opt-out",
+          "matched_facets": [
+            "eligible"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/income_protection_and_life_insurance.md",
+          "chunk_id": "ca51c33f8143f659418f1b2990465425e5ba4c69760adb7df056e8113995609f"
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/pension_scheme.md",
+          "chunk_id": "9db483b71171bfd7d23a11881b9c845a78c8a3ec04a0dcc62ecfa7984ddede8a"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_07_paternity_leave_weeks_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> If you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment. [2]\n\n> For adoption leave, only one parent can take this type of leave. The other parent will need to take paternity leave or shared parental leave. [1]",
+    "context_chars": 12505,
+    "context_trace": {
+      "included_citation_ids": [
+        2,
+        4,
+        5,
+        15,
+        1,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 12505,
+      "max_chars": 20000,
+      "chunks": 8
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "salary"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 271,
+      "selected": [
+        {
+          "citation_id": 2,
+          "source": "benefits/season_ticket_loan.md",
+          "version": "1.0",
+          "text": "If you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+          "matched_facets": [
+            "salary"
+          ]
+        },
+        {
+          "citation_id": 1,
+          "source": "guides/welfare/parental_leave.md",
+          "version": "1.0",
+          "text": "For adoption leave, only one parent can take this type of leave. The other parent will need to take paternity leave or shared parental leave.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "guides/welfare/parental_leave.md",
+          "chunk_id": "b55b190774023af21924935567643ca37d9c814306f49b321c9379202a86b2b8"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_08_maternity_qualifying_period_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ## Neonatal Care Leave\n> \n> You may be eligible for Neonatal Care Leave in addition to your parental leave should your child require further hospital care when born. There are two tiers of Neonatal Care Leave, and accrual can be from a minimum of 1 week up to a maximum of 12 weeks, but it will depend on individual circumstances. [1]",
+    "context_chars": 10565,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        3,
+        2,
+        5,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 10565,
+      "max_chars": 20000,
+      "chunks": 7
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "conditions",
+        "duration",
+        "eligible"
+      ],
+      "uncovered_facets": [
+        "conditions"
+      ],
+      "abstained": false,
+      "selected_chars": 326,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/welfare/parental_leave.md",
+          "version": "1.0",
+          "text": "## Neonatal Care Leave\n\nYou may be eligible for Neonatal Care Leave in addition to your parental leave should your child require further hospital care when born. There are two tiers of Neonatal Care Leave, and accrual can be from a minimum of 1 week up to a maximum of 12 weeks, but it will depend on individual circumstances.",
+          "matched_facets": [
+            "duration",
+            "eligible"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 11,
+          "source": "guides/welfare/parental_leave.md",
+          "chunk_id": "b55b190774023af21924935567643ca37d9c814306f49b321c9379202a86b2b8"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_09_life_insurance_payout_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Life Insurance\n> \n> We offer life insurance cover for all company employees which will financially support your loved ones following death. This policy pays out 4x your annual salary. [1]",
+    "context_chars": 10091,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        11,
+        12,
+        13,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        14,
+        15,
+        16
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 10091,
+      "max_chars": 20000,
+      "chunks": 6
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "bonus"
+      ],
+      "uncovered_facets": [
+        "bonus"
+      ],
+      "abstained": false,
+      "selected_chars": 181,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/income_protection_and_life_insurance.md",
+          "version": "1.0",
+          "text": "# Life Insurance\n\nWe offer life insurance cover for all company employees which will financially support your loved ones following death. This policy pays out 4x your annual salary.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/pension_scheme.md",
+          "chunk_id": "9db483b71171bfd7d23a11881b9c845a78c8a3ec04a0dcc62ecfa7984ddede8a"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_10_income_protection_percentage_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Income Protection Cover\n> \n> We offer income protection cover for all Made Tech employees. If you are unable to work due to serious illness or disability this policy will pay you 75% of your salary for up to 2 years. The income protection scheme defers for the first 13 weeks of a colleague's absence and an assessment of the absence being eligible for income protection scheme will be taken by the scheme provider. [1]\n\n> The minimum contribution in every level is 4% (employer matched).\n> There is no maximum contribution, however your salary must remain above the national minimum wage thresholds set by HMRC.\n> If you’d like to adjust your contributions, please [submit a request via Made Benefits](https://madetech.happl.com/). [8]\n\n> Pension contributions are deferred for your first 90 days, if you want to opt in early add the date into the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period. [8]",
+    "context_chars": 9686,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        2,
+        4,
+        6,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 9686,
+      "max_chars": 20000,
+      "chunks": 5
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "duration",
+        "salary"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 981,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/income_protection_and_life_insurance.md",
+          "version": "1.0",
+          "text": "# Income Protection Cover\n\nWe offer income protection cover for all Made Tech employees. If you are unable to work due to serious illness or disability this policy will pay you 75% of your salary for up to 2 years. The income protection scheme defers for the first 13 weeks of a colleague's absence and an assessment of the absence being eligible for income protection scheme will be taken by the scheme provider.",
+          "matched_facets": [
+            "salary"
+          ]
+        },
+        {
+          "citation_id": 8,
+          "source": "benefits/pension_scheme.md",
+          "version": "1.0",
+          "text": "The minimum contribution in every level is 4% (employer matched).\nThere is no maximum contribution, however your salary must remain above the national minimum wage thresholds set by HMRC.\nIf you’d like to adjust your contributions, please [submit a request via Made Benefits](https://madetech.happl.com/).",
+          "matched_facets": [
+            "duration",
+            "salary"
+          ]
+        },
+        {
+          "citation_id": 8,
+          "source": "benefits/pension_scheme.md",
+          "version": "1.0",
+          "text": "Pension contributions are deferred for your first 90 days, if you want to opt in early add the date into the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/pension_scheme.md",
+          "chunk_id": "36295969837696f000c1d5844073e425b3bb549f3010e1a116e686a11e9e600b"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_11_clear_desk_shredder_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ## Clear Desk:\n> - All ‘Confidential’ information must be hidden from view when not being actively used\n> - Hard copies should be kept in locked drawers or returned to the appropriate place in the office \n> - Drawers/files containing sensitive information must be kept closed and locked. The keys to these drawers/files should be kept in a secure location and not left unattended at any time\n> - Printouts should be immediately removed from the printer\n> - When no longer needed, sensitive documents should be shredded in the office shredder\n> - Passwords to confidential material should not be left on pieces of paper, sticky notes, or left unattended on a desk [1]",
+    "context_chars": 6141,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 6141,
+      "max_chars": 20000,
+      "chunks": 4
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 650,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/office/clear_desk_clear_screen.md",
+          "version": "1.0",
+          "text": "## Clear Desk:\n- All ‘Confidential’ information must be hidden from view when not being actively used\n- Hard copies should be kept in locked drawers or returned to the appropriate place in the office \n- Drawers/files containing sensitive information must be kept closed and locked. The keys to these drawers/files should be kept in a secure location and not left unattended at any time\n- Printouts should be immediately removed from the printer\n- When no longer needed, sensitive documents should be shredded in the office shredder\n- Passwords to confidential material should not be left on pieces of paper, sticky notes, or left unattended on a desk",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 9,
+          "source": "guides/office/clear_desk_clear_screen.md",
+          "chunk_id": "91ad5b6d9941528370f72b722f19d9bde795c83b8455f0625db508ba0b6c5bf2"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_12_screen_lock_policy_en",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ## Clear Screen:\n> - If you need to leave your workstation for any reason, you should ensure your screen is locked and not visible\n> - If you are using multiple screens, ensure you remain aware of what is displayed on both screens\n> - When working outside the Made Tech Office (either from home, onsite with a client, or in a public space) ensure you remain aware of your surroundings and who may be able to view your screen. [1]",
+    "context_chars": 16598,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 16598,
+      "max_chars": 20000,
+      "chunks": 11
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "exit"
+      ],
+      "uncovered_facets": [
+        "exit"
+      ],
+      "abstained": false,
+      "selected_chars": 419,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/office/clear_desk_clear_screen.md",
+          "version": "1.0",
+          "text": "## Clear Screen:\n- If you need to leave your workstation for any reason, you should ensure your screen is locked and not visible\n- If you are using multiple screens, ensure you remain aware of what is displayed on both screens\n- When working outside the Made Tech Office (either from home, onsite with a client, or in a public space) ensure you remain aware of your surroundings and who may be able to view your screen.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "guides/equality-diversity-and-inclusion/policy.md",
+          "chunk_id": "ab18bb3c6f2e870e6ecaad998e3f5a986c243690f63cf17f656f417b99af735e"
+        },
+        {
+          "citation_id": 17,
+          "source": "guides/equality-diversity-and-inclusion/policy.md",
+          "chunk_id": "53efac9a25369bce0530df760b6abc794dc145bddbe0d9a33b230f383c956dbc"
+        },
+        {
+          "citation_id": 18,
+          "source": "guides/equality-diversity-and-inclusion/policy.md",
+          "chunk_id": "8920a5a320390d17aee779a5e3b59396c4ada3181c92ac29c87396ae4b9b4fc2"
+        },
+        {
+          "citation_id": 19,
+          "source": "guides/equality-diversity-and-inclusion/policy.md",
+          "chunk_id": "1556c7020a380e309784383b18ec5d33988d27fc043e4f2d2e15e87113bcbca4"
+        },
+        {
+          "citation_id": 20,
+          "source": "guides/office/clear_desk_clear_screen.md",
+          "chunk_id": "91ad5b6d9941528370f72b722f19d9bde795c83b8455f0625db508ba0b6c5bf2"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_13_password_sharing_1password_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ## 1Password\n> Made Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information. [1]\n\n> ## If my device is stolen or missing, I immediately report it\n> Lots of information can be extracted from stolen or misplaced laptops, even in some cases when the disk has been encrypted. Report a missing machine quickly, better safe than sorry. We use remote device management to remotely wipe data from your device in the event that it is stolen. You should report all stolen items to the IMS Manager or CSO, who will record the incident. [18]",
+    "context_chars": 19864,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        18,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        14,
+        16,
+        17,
+        19,
+        20,
+        21
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 19864,
+      "max_chars": 20000,
+      "chunks": 15
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "bonus",
+        "recording"
+      ],
+      "uncovered_facets": [
+        "bonus"
+      ],
+      "abstained": false,
+      "selected_chars": 693,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/security/password_policy.md",
+          "version": "1.0",
+          "text": "## 1Password\nMade Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information.",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 18,
+          "source": "guides/security/acceptable_use_policy.md",
+          "version": "1.0",
+          "text": "## If my device is stolen or missing, I immediately report it\nLots of information can be extracted from stolen or misplaced laptops, even in some cases when the disk has been encrypted. Report a missing machine quickly, better safe than sorry. We use remote device management to remotely wipe data from your device in the event that it is stolen. You should report all stolen items to the IMS Manager or CSO, who will record the incident.",
+          "matched_facets": [
+            "recording"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "guides/security/acceptable_use_policy.md",
+          "chunk_id": "0cea4cfe69b5297eb29155249ac3d10df136fe2f4a0231779a8189dbc0b6cb5f"
+        },
+        {
+          "citation_id": 17,
+          "source": "guides/security/acceptable_use_policy.md",
+          "chunk_id": "4cd160448c285d979dc1562cd02d4ea8b2cc2726152e01ef3992f41c1318579a"
+        },
+        {
+          "citation_id": 18,
+          "source": "guides/security/acceptable_use_policy.md",
+          "chunk_id": "c3c083294ae3afef99a7326615247da60adb2a307a528fd2cc5009a8be49d3b0"
+        },
+        {
+          "citation_id": 19,
+          "source": "guides/security/acceptable_use_policy.md",
+          "chunk_id": "ebdc8f9ee718e53d8d2b06e6ef0b1b66786818ffe7d7c66457732e7e5a41e819"
+        },
+        {
+          "citation_id": 20,
+          "source": "guides/security/acceptable_use_policy.md",
+          "chunk_id": "3969ad35757e0b5babcc1ed62d41311654efd6ec01e8d2050cc61398f7aa85a6"
+        },
+        {
+          "citation_id": 21,
+          "source": "guides/security/acceptable_use_policy.md",
+          "chunk_id": "f67430aef5b523a346a3d447cd43c50a60daacd3a8a39a44f7a75096e28b2e27"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_14_lost_laptop_reporting_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ## Made Tech laptop is lost or stolen\n> If your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:\n> \n> - Office address (London, Manchester or Bristol)\n> - Your address\n> - Where and when you believe it was stolen or lost. [3]",
+    "context_chars": 17780,
+    "context_trace": {
+      "included_citation_ids": [
+        3,
+        4,
+        5,
+        10,
+        1,
+        2,
+        9,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 17780,
+      "max_chars": 20000,
+      "chunks": 10
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 297,
+      "selected": [
+        {
+          "citation_id": 3,
+          "source": "guides/security/lost_or_stolen.md",
+          "version": "1.0",
+          "text": "## Made Tech laptop is lost or stolen\nIf your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:\n\n- Office address (London, Manchester or Bristol)\n- Your address\n- Where and when you believe it was stolen or lost.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/work_ready.md",
+          "chunk_id": "373e9a9dee97135039126ee52a3c0930c05d456711f59ee54ebf05635a46b262"
+        },
+        {
+          "citation_id": 17,
+          "source": "guides/security/lost_or_stolen.md",
+          "chunk_id": "7e125fdeb7384bf88d2ad6b5289fa6bd9b4edccd95be7d4b5fe699ef50790c21"
+        },
+        {
+          "citation_id": 18,
+          "source": "guides/security/lost_or_stolen.md",
+          "chunk_id": "9d6e5f060c40fedca04a6b1e299ff10fddc368e63868cf53e47c53f624550be5"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_15_leavers_laptop_purchase_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Returning your laptop if you're leaving\n> \n> If you're leaving Made Tech we are going to need your laptop back. Please ensure that you've copied or moved any personal information from the laptop before your last day - the laptop will not be usable \n> after that point and we will not re-open an account to allow you to have access. The laptop will be wiped so all information will be removed. [1]",
+    "context_chars": 19970,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        14,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18
+      ],
+      "budget_omitted_citation_ids": [
+        17,
+        19,
+        20,
+        21
+      ],
+      "irrelevant_citation_ids": [],
+      "context_chars": 19970,
+      "max_chars": 20000,
+      "chunks": 12
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "exit"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 388,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/security/leavers_laptop.md",
+          "version": "1.0",
+          "text": "# Returning your laptop if you're leaving\n\nIf you're leaving Made Tech we are going to need your laptop back. Please ensure that you've copied or moved any personal information from the laptop before your last day - the laptop will not be usable \nafter that point and we will not re-open an account to allow you to have access. The laptop will be wiped so all information will be removed.",
+          "matched_facets": [
+            "exit"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/work_ready.md",
+          "chunk_id": "373e9a9dee97135039126ee52a3c0930c05d456711f59ee54ebf05635a46b262"
+        },
+        {
+          "citation_id": 17,
+          "source": "guides/hiring/career_fairs.md",
+          "chunk_id": "4f321048602f20907a1bc4c273d0aa51687d3ab3d0dea385e93c4ed9297fc9a2"
+        },
+        {
+          "citation_id": 18,
+          "source": "guides/hiring/career_fairs.md",
+          "chunk_id": "06c024977b498e82628183fb8a83818ac670e77ac4a1522ef16807062b8cc385"
+        },
+        {
+          "citation_id": 19,
+          "source": "guides/it/Hardware.md",
+          "chunk_id": "8ba40d57858ff9b5299b54aea0d342cf850d08d24714181316bd3f5c1bc871bc"
+        },
+        {
+          "citation_id": 20,
+          "source": "guides/it/Hardware.md",
+          "chunk_id": "bb25fd296676318b12a55c77a6d95dfecd23ff42cc0e8f1f88d9c0d07574e532"
+        },
+        {
+          "citation_id": 21,
+          "source": "guides/security/acceptable_use_policy.md",
+          "chunk_id": "c3c083294ae3afef99a7326615247da60adb2a307a528fd2cc5009a8be49d3b0"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_16_probation_duration_notice_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Probation at Made Tech\n> \n> When someone joins Made Tech, they're \"on probation\" for three months.\n> This means their notice period is shorter - usually one week. [1]",
+    "context_chars": 14803,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 14803,
+      "max_chars": 20000,
+      "chunks": 9
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "bonus",
+        "conditions",
+        "duration",
+        "notice"
+      ],
+      "uncovered_facets": [
+        "bonus",
+        "duration"
+      ],
+      "abstained": false,
+      "selected_chars": 158,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/line-management/probation.md",
+          "version": "1.0",
+          "text": "# Probation at Made Tech\n\nWhen someone joins Made Tech, they're \"on probation\" for three months.\nThis means their notice period is shorter - usually one week.",
+          "matched_facets": [
+            "conditions",
+            "notice"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "guides/line-management/probation.md",
+          "chunk_id": "7b56f41afcba7f307ed86335f389669f5bf5f1be64fe7e6f561417bcd9822de6"
+        },
+        {
+          "citation_id": 17,
+          "source": "guides/line-management/probation.md",
+          "chunk_id": "c2a16b5024bed04dcf4f976ed6d4bb02dfafbbd3c7fc7243778829f79bcd92b0"
+        },
+        {
+          "citation_id": 18,
+          "source": "guides/line-management/probation.md",
+          "chunk_id": "f4e832485af628831ec8ddb530fcc7a0977bc9db070cdae4ab826c07d262acde"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_17_salary_pay_day_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Salary & Pay Slips\n> \n> We're paid on the 28th of the month, or the Friday before if the 28th falls on a weekend or during a bank holiday. [2]",
+    "context_chars": 12239,
+    "context_trace": {
+      "included_citation_ids": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        1,
+        3,
+        5,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 12239,
+      "max_chars": 20000,
+      "chunks": 6
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "salary"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 136,
+      "selected": [
+        {
+          "citation_id": 2,
+          "source": "guides/compensation/salary_pay_slips.md",
+          "version": "1.0",
+          "text": "# Salary & Pay Slips\n\nWe're paid on the 28th of the month, or the Friday before if the 28th falls on a weekend or during a bank holiday.",
+          "matched_facets": [
+            "salary"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/taking_holiday.md",
+          "chunk_id": "141ab6e3d671609cefb56c4d83b4e7c7f514dc7778f05bef1ddd089a675e74e6"
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/taking_holiday.md",
+          "chunk_id": "58cbffbe3d8e739c36919bead1fcaf51915eae47878d35149a6ebad8cfbe092e"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_18_payroll_cutoff_date_en",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Payroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month. For example if you started on the 23rd January, your first pay day would be the 28th February and you would recieve pay from 23rd Jan - 28th Feb in that first pay check. [1]",
+    "context_chars": 13117,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        10,
+        11,
+        13,
+        14,
+        16,
+        17
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [
+        12
+      ],
+      "context_chars": 13117,
+      "max_chars": 20000,
+      "chunks": 7
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 391,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/compensation/salary_pay_slips.md",
+          "version": "1.0",
+          "text": "Payroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month. For example if you started on the 23rd January, your first pay day would be the 28th February and you would recieve pay from 23rd Jan - 28th Feb in that first pay check.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "guides/process/people/capability_procedure.md",
+          "chunk_id": "4846cc1ff122d15058e2dfcc3814826d19ba48f55648f304fd35461507172b08"
+        },
+        {
+          "citation_id": 17,
+          "source": "guides/process/people/capability_procedure.md",
+          "chunk_id": "8ccb62be7ca5a9f194a2ae1425bf29b9028f1efce5a90dc4c470985ea7e9116b"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_19_work_ready_prerequisite_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Work Ready\n> \n> **Work Ready Budget Policy**\n> From your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to. [1]\n\n> ** Mandatory prerequisites**\n> Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup. [1]",
+    "context_chars": 5879,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [
+        8,
+        9,
+        10,
+        11,
+        14,
+        15
+      ],
+      "context_chars": 5879,
+      "max_chars": 20000,
+      "chunks": 3
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "work_ready"
+      ],
+      "requested_facets": [
+        "conditions",
+        "limit"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 601,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/work_ready.md",
+          "version": "1.0",
+          "text": "# Work Ready\n\n**Work Ready Budget Policy**\nFrom your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to.",
+          "matched_facets": [
+            "limit"
+          ]
+        },
+        {
+          "citation_id": 1,
+          "source": "benefits/work_ready.md",
+          "version": "1.0",
+          "text": "** Mandatory prerequisites**\nBefore utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup.",
+          "matched_facets": [
+            "conditions",
+            "limit"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_20_cycle_to_work_for_family_en",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ### Can I use Cycle to Work to get a bike for a family member, partner or friend?\n> \n> No, the items you select must be for yourself. [1]\n\n> ### I already own a bike – can I still apply?\n> \n> Of course! You may want to get a whole new upgrade, or a second bicycle for a different season or terrain. Just want accessories? Using the Cycle to Work scheme for accessories only is a very popular option for employees who already own a bicycle and just want to upgrade the rest of their equipment! [2]\n\n> # Cycle To Work\n> \n> We take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\n> Made Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment. [4]",
+    "context_chars": 13507,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        3,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 13507,
+      "max_chars": 20000,
+      "chunks": 11
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "cycle"
+      ],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 1252,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "version": "1.0",
+          "text": "### Can I use Cycle to Work to get a bike for a family member, partner or friend?\n\nNo, the items you select must be for yourself.",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 2,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "version": "1.0",
+          "text": "### I already own a bike – can I still apply?\n\nOf course! You may want to get a whole new upgrade, or a second bicycle for a different season or terrain. Just want accessories? Using the Cycle to Work scheme for accessories only is a very popular option for employees who already own a bicycle and just want to upgrade the rest of their equipment!",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 4,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "version": "1.0",
+          "text": "# Cycle To Work\n\nWe take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\nMade Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "2c797ebafc014039ed6f62c82346d7ff97821843f50d7e3aef03f6162032ed15"
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "bcc524441319c58bd077faaa78cad44490636eaeea34e9d3d9c269912c36b4af"
+        },
+        {
+          "citation_id": 18,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "5df6730057030687028af9a648a0aaed16d623f5200bc54f8942b20a78bc6626"
+        },
+        {
+          "citation_id": 19,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "3aecf0e1bc9f4035bad2a24a4256b6dcf5169ba8bd2d3e10559fe6f3e3a22172"
+        },
+        {
+          "citation_id": 20,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "cd74a328ded041dd0fc0c06a54469ea202bc1b72d33a1575cb41c327a5d95b97"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_21_techscheme_limit_retailers_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once! [1]",
+    "context_chars": 10726,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        10,
+        5,
+        6,
+        7,
+        8,
+        12,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 10726,
+      "max_chars": 20000,
+      "chunks": 8
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "techscheme"
+      ],
+      "requested_facets": [
+        "conditions",
+        "limit"
+      ],
+      "uncovered_facets": [
+        "conditions"
+      ],
+      "abstained": false,
+      "selected_chars": 508,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/help_to_buy_tech.md",
+          "version": "1.0",
+          "text": "TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!",
+          "matched_facets": [
+            "limit"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/help_to_buy_tech.md",
+          "chunk_id": "00f421e839c56a480de3cbe10e44c5cf23d45553e25c6aa462403633746771f3"
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/help_to_buy_tech.md",
+          "chunk_id": "088f27f5e02527e23a304ef3ca7ba85792120dcc911c3726f9f23435fa9427b3"
+        },
+        {
+          "citation_id": 18,
+          "source": "benefits/help_to_buy_tech.md",
+          "chunk_id": "0ad1ec51cef1898adbfd9a0999a976466e5b063ac1c60df3bba2eab2a8b82715"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_22_techscheme_ownership_en",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ### 8. Who owns the product?\n> \n> As this is not a tax efficient salary sacrifice scheme, you will wholly own the product from the moment of purchase. [2]\n\n> TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once! [10]",
+    "context_chars": 15532,
+    "context_trace": {
+      "included_citation_ids": [
+        2,
+        4,
+        10,
+        11,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [
+        1,
+        3,
+        5
+      ],
+      "context_chars": 15532,
+      "max_chars": 20000,
+      "chunks": 13
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "techscheme"
+      ],
+      "requested_facets": [
+        "salary"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 654,
+      "selected": [
+        {
+          "citation_id": 2,
+          "source": "benefits/help_to_buy_tech.md",
+          "version": "1.0",
+          "text": "### 8. Who owns the product?\n\nAs this is not a tax efficient salary sacrifice scheme, you will wholly own the product from the moment of purchase.",
+          "matched_facets": [
+            "salary"
+          ]
+        },
+        {
+          "citation_id": 10,
+          "source": "benefits/help_to_buy_tech.md",
+          "version": "1.0",
+          "text": "TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!",
+          "matched_facets": [
+            "salary"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/help_to_buy_tech.md",
+          "chunk_id": "13c8bdd5205b0caba9cec9c5ce0a7f760eecf283ff23606057f0f2e16ffaca7c"
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/help_to_buy_tech.md",
+          "chunk_id": "00f421e839c56a480de3cbe10e44c5cf23d45553e25c6aa462403633746771f3"
+        },
+        {
+          "citation_id": 18,
+          "source": "benefits/help_to_buy_tech.md",
+          "chunk_id": "088f27f5e02527e23a304ef3ca7ba85792120dcc911c3726f9f23435fa9427b3"
+        },
+        {
+          "citation_id": 19,
+          "source": "benefits/help_to_buy_tech.md",
+          "chunk_id": "c23b68dec29a3cb86d78b8ded499587d19d6d25a7d57bb4dfc3d3a3562e61086"
+        },
+        {
+          "citation_id": 20,
+          "source": "benefits/help_to_buy_tech.md",
+          "chunk_id": "71a7b53d986b2cea747fad8f1530fc96f0220f1a87184c7f0ab0e54aecb02587"
+        },
+        {
+          "citation_id": 21,
+          "source": "benefits/help_to_buy_tech.md",
+          "chunk_id": "a72edd3c55a9d16f2a2ca5b2cec3029740d1a65ab8bc7fed114dd7269059e4bb"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_23_sick_leave_first_day_notice_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> * If you need to take several days of sick leave, you may need to provide a fit note from a healthcare professional. The number of days meets the current government guidance for employees [government guidance for employees](https://www.gov.uk/government/publications/the-fit-note-a-guide-for-patients-and-employees). [1]",
+    "context_chars": 8061,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        6,
+        7,
+        8,
+        9
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 8061,
+      "max_chars": 20000,
+      "chunks": 3
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 316,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/welfare/sick_leave.md",
+          "version": "1.0",
+          "text": "* If you need to take several days of sick leave, you may need to provide a fit note from a healthcare professional. The number of days meets the current government guidance for employees [government guidance for employees](https://www.gov.uk/government/publications/the-fit-note-a-guide-for-patients-and-employees).",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_24_sick_leave_absence_cutoff_en",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> * The Account Team will have to report you as absent without reason to the People Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM. [1]\n\n> * If you need assistance with your sickness, you can use our [employee assistance programme](paid_counselling.md#employee-assistance). [1]\n\n> * On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day. [1]\n\n> When people get sick we ask that they follow these guidelines:\n> \n> * If you're sick and need to take time off to get well you will be supported by your Line Manager. [5]\n\n> * If you accrue ten or more days or five occasions of sick leave annually, then your Line Manager will check in with you to find out how we can best support you. We want to ensure that we aren't putting you under too much pressure, and that you're not unhappy with your current role. [8]",
+    "context_chars": 7820,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 7820,
+      "max_chars": 20000,
+      "chunks": 3
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 1118,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/welfare/sick_leave.md",
+          "version": "1.0",
+          "text": "* The Account Team will have to report you as absent without reason to the People Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM.",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 1,
+          "source": "guides/welfare/sick_leave.md",
+          "version": "1.0",
+          "text": "* If you need assistance with your sickness, you can use our [employee assistance programme](paid_counselling.md#employee-assistance).",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 1,
+          "source": "guides/welfare/sick_leave.md",
+          "version": "1.0",
+          "text": "* On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day.",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 5,
+          "source": "guides/welfare/sick_leave.md",
+          "version": "1.0",
+          "text": "When people get sick we ask that they follow these guidelines:\n\n* If you're sick and need to take time off to get well you will be supported by your Line Manager.",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 8,
+          "source": "guides/welfare/sick_leave.md",
+          "version": "1.0",
+          "text": "* If you accrue ten or more days or five occasions of sick leave annually, then your Line Manager will check in with you to find out how we can best support you. We want to ensure that we aren't putting you under too much pressure, and that you're not unhappy with your current role.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_25_compassionate_leave_days_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ## Compassionate Leave \n> This is discretionary paid time off when dealing with an upsetting or sensitive situation such as a bereavement.  Approval from your line manager is required for this type of leave. [1]\n\n> The notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made. [2]",
+    "context_chars": 10591,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 10591,
+      "max_chars": 20000,
+      "chunks": 8
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "bonus",
+        "exit"
+      ],
+      "uncovered_facets": [
+        "bonus",
+        "exit"
+      ],
+      "abstained": false,
+      "selected_chars": 695,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/welfare/leave-and-time-off.md",
+          "version": "1.0",
+          "text": "## Compassionate Leave \nThis is discretionary paid time off when dealing with an upsetting or sensitive situation such as a bereavement.  Approval from your line manager is required for this type of leave.",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 2,
+          "source": "benefits/taking_holiday.md",
+          "version": "1.0",
+          "text": "The notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 4,
+          "source": "benefits/taking_holiday.md",
+          "chunk_id": "adb24a2fe5f941cb637460796b343bb558f7432efd4448f769e8337bb3dd4d99"
+        },
+        {
+          "citation_id": 5,
+          "source": "benefits/taking_holiday.md",
+          "chunk_id": "141ab6e3d671609cefb56c4d83b4e7c7f514dc7778f05bef1ddd089a675e74e6"
+        },
+        {
+          "citation_id": 6,
+          "source": "guides/welfare/leave-and-time-off.md",
+          "chunk_id": "b2cd944f5665e0f36decff24aadf4cd9617a2e6da2207fe4e9debfdba5f43b7d"
+        },
+        {
+          "citation_id": 7,
+          "source": "guides/welfare/leave-and-time-off.md",
+          "chunk_id": "776f45ee3f1b391f37fad23ab15feafccb2f8dc490f0ddc3db4ceeca5a78c9a2"
+        },
+        {
+          "citation_id": 8,
+          "source": "guides/welfare/parental_leave.md",
+          "chunk_id": "64bd5383806b5e2d896b3c2ae9e8e05ffd1b8cb4a1daddea56121c83671042de"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_26_flexible_working_compressed_hours_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> **Reduced working hours** - We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc). [1]\n\n> # Flexible Working\n> \n> Generally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\n> A formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this. [2]",
+    "context_chars": 4851,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "context_chars": 4851,
+      "max_chars": 20000,
+      "chunks": 3
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "flexible_working"
+      ],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 666,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/flexible_working.md",
+          "version": "1.0",
+          "text": "**Reduced working hours** - We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 2,
+          "source": "benefits/flexible_working.md",
+          "version": "1.0",
+          "text": "# Flexible Working\n\nGenerally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\nA formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_27_railcard_notice_period_en",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ### Railcards\n> You can expense Railcards for the use of business travel. Made Tech will reimburse the price of any yearly railcard purchased from April 26th 2023 onwards. If you leave Made Tech you will not be charged for it and dont need to return it, but you cannot expense a railcard during your notice period. [1]\n\n> To purchase and expense a railcard you need to;\n> - purchase a railcard\n> - add it to your TravelPerk account\n> - take a screenshot to show that it has been added\n> - share the image and receipt on Xero when expensing it back. [1]\n\n> There are also some approval processes in place:\n> - Normal expenses: Claims that align with the policy will be approved but any claims that are outside of the guidelines will need approval from your Head of Department.\n> - Account expenses: Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance. \n> - Events and conferences: Expenses need to be approved in advance by the relevant Head of Department. [5]",
+    "context_chars": 6897,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        15
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [
+        12,
+        13,
+        14
+      ],
+      "context_chars": 6897,
+      "max_chars": 20000,
+      "chunks": 4
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "railcard"
+      ],
+      "requested_facets": [
+        "notice"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 1058,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/compensation/expenses.md",
+          "version": "1.0",
+          "text": "### Railcards\nYou can expense Railcards for the use of business travel. Made Tech will reimburse the price of any yearly railcard purchased from April 26th 2023 onwards. If you leave Made Tech you will not be charged for it and dont need to return it, but you cannot expense a railcard during your notice period.",
+          "matched_facets": [
+            "notice"
+          ]
+        },
+        {
+          "citation_id": 1,
+          "source": "guides/compensation/expenses.md",
+          "version": "1.0",
+          "text": "To purchase and expense a railcard you need to;\n- purchase a railcard\n- add it to your TravelPerk account\n- take a screenshot to show that it has been added\n- share the image and receipt on Xero when expensing it back.",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 5,
+          "source": "guides/compensation/expenses.md",
+          "version": "1.0",
+          "text": "There are also some approval processes in place:\n- Normal expenses: Claims that align with the policy will be approved but any claims that are outside of the guidelines will need approval from your Head of Department.\n- Account expenses: Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance. \n- Events and conferences: Expenses need to be approved in advance by the relevant Head of Department.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 15,
+          "source": "guides/compensation/expenses.md",
+          "chunk_id": "f293bdbd7fc518987cb7cf351fcf5c4ccead90152d91fbe95ec21b6d923dd006"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_28_lunchers_expense_condition_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Lunchers\n> \n> Once a month in each office we select 5 people to have lunch together on us! Order from your favourite restaurant, nip to the shops or find a local cafe - the choice is yours! [1]",
+    "context_chars": 8989,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        6,
+        3,
+        4,
+        5,
+        7,
+        14,
+        8,
+        10,
+        9,
+        11,
+        12,
+        13,
+        15
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 8989,
+      "max_chars": 20000,
+      "chunks": 6
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "conditions",
+        "eligible"
+      ],
+      "uncovered_facets": [
+        "conditions",
+        "eligible"
+      ],
+      "abstained": false,
+      "selected_chars": 187,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/lunchers.md",
+          "version": "1.0",
+          "text": "# Lunchers\n\nOnce a month in each office we select 5 people to have lunch together on us! Order from your favourite restaurant, nip to the shops or find a local cafe - the choice is yours!",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 15,
+          "source": "guides/compensation/expenses.md",
+          "chunk_id": "f293bdbd7fc518987cb7cf351fcf5c4ccead90152d91fbe95ec21b6d923dd006"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_29_holiday_notice_over_two_weeks_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ## How long are you taking?\n> \n> We trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n> \n> * **For 1 day** – you must give at least 3 days notice\n> * **For 2 days** – you must give at least 1 week notice\n> * **For between 3 days - 4 days** – you must give at least 2 weeks notice\n> * **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n> * **For greater than 2 weeks** – you must give 3 months notice [1]",
+    "context_chars": 13982,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        9,
+        11,
+        12,
+        15,
+        13,
+        14,
+        16,
+        17,
+        18
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 13982,
+      "max_chars": 20000,
+      "chunks": 8
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "duration",
+        "notice"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 480,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/taking_holiday.md",
+          "version": "1.0",
+          "text": "## How long are you taking?\n\nWe trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n\n* **For 1 day** – you must give at least 3 days notice\n* **For 2 days** – you must give at least 1 week notice\n* **For between 3 days - 4 days** – you must give at least 2 weeks notice\n* **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n* **For greater than 2 weeks** – you must give 3 months notice",
+          "matched_facets": [
+            "duration",
+            "notice"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/taking_holiday.md",
+          "chunk_id": "2f00149769cfbac9c3ac681ebfbbf63402defab6e30b28110a0ffdddd0f48fea"
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/taking_holiday.md",
+          "chunk_id": "58cbffbe3d8e739c36919bead1fcaf51915eae47878d35149a6ebad8cfbe092e"
+        },
+        {
+          "citation_id": 18,
+          "source": "benefits/taking_holiday.md",
+          "chunk_id": "57b76e28ea2904973eb500de884f157ff736172504bf47872b8b198925452230"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_30_unum_help_at_hand_services_en",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Unum Help@hand\n> \n> This benefit is available for all team members, providing you with fast, direct access to medical experts through one easy to use app. \n> The service provides the following:\n> \n> - Access to remote GPs: An unlimited number of video consultations with UK based doctors.\n> - Mental Health support: Access to therapists (typically delivered by video consultation). \n> - Physiotherapy: Consultation and treatment with a network of physiotherapists. \n> - Medical second opinions: Access to UK based private consultants.\n> - Life, money, and wellbeing support: Advice on a range of life and work issues (see our [employee assistance section.](https://github.com/madetech/handbook/blob/main/guides/welfare/paid_counselling.md#employee-assistance))\n> - Access to a wellbeing calendar: Packed with resources, awareness dates, and support tools. [1]",
+    "context_chars": 19503,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        19
+      ],
+      "budget_omitted_citation_ids": [
+        20,
+        21
+      ],
+      "irrelevant_citation_ids": [
+        14,
+        15
+      ],
+      "context_chars": 19503,
+      "max_chars": 20000,
+      "chunks": 14
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 837,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/Unum_Help_at_hand.md",
+          "version": "1.0",
+          "text": "# Unum Help@hand\n\nThis benefit is available for all team members, providing you with fast, direct access to medical experts through one easy to use app. \nThe service provides the following:\n\n- Access to remote GPs: An unlimited number of video consultations with UK based doctors.\n- Mental Health support: Access to therapists (typically delivered by video consultation). \n- Physiotherapy: Consultation and treatment with a network of physiotherapists. \n- Medical second opinions: Access to UK based private consultants.\n- Life, money, and wellbeing support: Advice on a range of life and work issues (see our [employee assistance section.](https://github.com/madetech/handbook/blob/main/guides/welfare/paid_counselling.md#employee-assistance))\n- Access to a wellbeing calendar: Packed with resources, awareness dates, and support tools.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "company/welcome_pack.md",
+          "chunk_id": "14ec11758c5f6e2bda1848de71ea1b4b80af4b6cbbcac31ec0651eca4818fba1"
+        },
+        {
+          "citation_id": 17,
+          "source": "guides/cloud/aws_partner_certs.md",
+          "chunk_id": "a9411e07f1380df6d7e19cab304c3dd6017375eec3adc8b02b72905b5ad8264f"
+        },
+        {
+          "citation_id": 18,
+          "source": "guides/cloud/aws_sandbox.md",
+          "chunk_id": "1c4f66ab6989eb4e8d9f85636dce929f80b6e73ee71fe1877013befd10902da1"
+        },
+        {
+          "citation_id": 19,
+          "source": "guides/cloud/aws_sandbox.md",
+          "chunk_id": "9690c8fc5bdd9c408ed30c5cb4aa0bd6dbc34155c9f99a836a0aa2d7580d6521"
+        },
+        {
+          "citation_id": 20,
+          "source": "guides/office/officehandbook.md",
+          "chunk_id": "53883c1c255b1dca1c1d9c72e2e2a2aa43830f522d9de08ce92e6e0e2837e0c9"
+        },
+        {
+          "citation_id": 21,
+          "source": "guides/policy/anti_corruption_and_bribery_policy.md",
+          "chunk_id": "53a3311f6d34d5da507bd846239aad1a315f295b2b1db02d1bed2e59d699f8df"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_31_season_ticket_loan_full_conditions_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Season Ticket Loan\n> \n> On completion of the probation period, we offer a season ticket loan up to the value of one month's net salary. [1]\n\n> If you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment. [1]\n\n> The loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable. [1]",
+    "context_chars": 1695,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "context_chars": 1695,
+      "max_chars": 20000,
+      "chunks": 1
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "season_ticket"
+      ],
+      "requested_facets": [
+        "conditions",
+        "exit",
+        "limit",
+        "repay"
+      ],
+      "uncovered_facets": [
+        "limit"
+      ],
+      "abstained": false,
+      "selected_chars": 395,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/season_ticket_loan.md",
+          "version": "1.0",
+          "text": "# Season Ticket Loan\n\nOn completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.",
+          "matched_facets": [
+            "conditions"
+          ]
+        },
+        {
+          "citation_id": 1,
+          "source": "benefits/season_ticket_loan.md",
+          "version": "1.0",
+          "text": "If you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.",
+          "matched_facets": [
+            "exit",
+            "repay"
+          ]
+        },
+        {
+          "citation_id": 1,
+          "source": "benefits/season_ticket_loan.md",
+          "version": "1.0",
+          "text": "The loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.",
+          "matched_facets": [
+            "repay"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_32_cycle_to_work_agreements_exit_en",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ### How often can I use the Cycle to Work scheme?\n> \n> You can only be in one agreement at a time, the next time you will be able to make an application will be once you've repaid your instalments. So if you are going to be paying back over a year, it would be best to think about your cycling needs over the whole year, not just right now. [1]\n\n> # Cycle To Work\n> \n> We take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\n> Made Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment. [3]\n\n> ### What happens if my bike gets damaged or stolen?\n> \n> This one’s down to you! Looking after the bike is your responsibility, so we encourage you to purchase insurance. CycleScheme offers insurance options with Bikmo through their website. [8]",
+    "context_chars": 14277,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        12,
+        13,
+        9,
+        14,
+        15,
+        10,
+        11,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 14277,
+      "max_chars": 20000,
+      "chunks": 12
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "cycle"
+      ],
+      "requested_facets": [
+        "repay"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 1349,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "version": "1.0",
+          "text": "### How often can I use the Cycle to Work scheme?\n\nYou can only be in one agreement at a time, the next time you will be able to make an application will be once you've repaid your instalments. So if you are going to be paying back over a year, it would be best to think about your cycling needs over the whole year, not just right now.",
+          "matched_facets": [
+            "repay"
+          ]
+        },
+        {
+          "citation_id": 3,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "version": "1.0",
+          "text": "# Cycle To Work\n\nWe take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\nMade Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment.",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 8,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "version": "1.0",
+          "text": "### What happens if my bike gets damaged or stolen?\n\nThis one’s down to you! Looking after the bike is your responsibility, so we encourage you to purchase insurance. CycleScheme offers insurance options with Bikmo through their website.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "22f02de83388df1bd92bea7a9762fab95254ef3c507bed8ba1b2d47e06dfd760"
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "7ef78cc0669fc261e064a4688ad6daddb646204c6187344b105a01207956e1b9"
+        },
+        {
+          "citation_id": 18,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "bcc524441319c58bd077faaa78cad44490636eaeea34e9d3d9c269912c36b4af"
+        },
+        {
+          "citation_id": 19,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "ccc02fcdc38b9fb972cc5eb3f11794da145ecfdcdbaed2e59a8f32207358e79a"
+        },
+        {
+          "citation_id": 20,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "5df6730057030687028af9a648a0aaed16d623f5200bc54f8942b20a78bc6626"
+        },
+        {
+          "citation_id": 21,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "chunk_id": "3aecf0e1bc9f4035bad2a24a4256b6dcf5169ba8bd2d3e10559fe6f3e3a22172"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_33_pension_nmw_and_optout_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website. [12]\n\n> Pension contributions are deferred for your first 90 days, if you want to opt in early add the date into the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period. [1]\n\n> The minimum contribution in every level is 4% (employer matched).\n> There is no maximum contribution, however your salary must remain above the national minimum wage thresholds set by HMRC.\n> If you’d like to adjust your contributions, please [submit a request via Made Benefits](https://madetech.happl.com/). [1]\n\n> - You can opt out at any point by updating the pension section on Made Benefits. If you select to opt-out at the start of your employment, any initial deduction will be refunded if this is made within one month of the initial deduction. If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month. \n> Any deductions made will usually stay in the pension until you're eligible to access your money, financial advice can be obtained to assist you transferring your pension to another provider.\n> - There are also [Government guidelines](https://www.gov.uk/workplace-pensions/if-you-want-to-leave-your-workplace-pension-scheme) on opt-out [7]",
+    "context_chars": 10118,
+    "context_trace": {
+      "included_citation_ids": [
+        12,
+        13,
+        14,
+        15,
+        1,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        2,
+        3,
+        5,
+        16
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 10118,
+      "max_chars": 20000,
+      "chunks": 5
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "conditions",
+        "duration",
+        "limit",
+        "pension",
+        "salary"
+      ],
+      "uncovered_facets": [
+        "conditions"
+      ],
+      "abstained": false,
+      "selected_chars": 1759,
+      "selected": [
+        {
+          "citation_id": 12,
+          "source": "benefits/pension_scheme.md",
+          "version": "1.0",
+          "text": "Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.",
+          "matched_facets": [
+            "limit",
+            "pension",
+            "salary"
+          ]
+        },
+        {
+          "citation_id": 1,
+          "source": "benefits/pension_scheme.md",
+          "version": "1.0",
+          "text": "Pension contributions are deferred for your first 90 days, if you want to opt in early add the date into the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period.",
+          "matched_facets": [
+            "pension"
+          ]
+        },
+        {
+          "citation_id": 1,
+          "source": "benefits/pension_scheme.md",
+          "version": "1.0",
+          "text": "The minimum contribution in every level is 4% (employer matched).\nThere is no maximum contribution, however your salary must remain above the national minimum wage thresholds set by HMRC.\nIf you’d like to adjust your contributions, please [submit a request via Made Benefits](https://madetech.happl.com/).",
+          "matched_facets": [
+            "duration",
+            "limit",
+            "salary"
+          ]
+        },
+        {
+          "citation_id": 7,
+          "source": "benefits/pension_scheme.md",
+          "version": "1.0",
+          "text": "- You can opt out at any point by updating the pension section on Made Benefits. If you select to opt-out at the start of your employment, any initial deduction will be refunded if this is made within one month of the initial deduction. If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month. \nAny deductions made will usually stay in the pension until you're eligible to access your money, financial advice can be obtained to assist you transferring your pension to another provider.\n- There are also [Government guidelines](https://www.gov.uk/workplace-pensions/if-you-want-to-leave-your-workplace-pension-scheme) on opt-out",
+          "matched_facets": [
+            "pension"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/pension_scheme.md",
+          "chunk_id": "512308d0523c6059a06d672e32f2dfd0f3c4b83c6511f5bf7c6a020211992db5"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_34_maternity_pay_schedule_breakdown_en",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> The breakdown of pay is:\n> - Weeks 1–16: Full Pay (90% SMP + Made Tech Top-Up)\n> - Weeks 17–22: 90% Pay (SMP + Made Tech Top-Up)\n> - Weeks 23–39: Statutory Maternity Pay (SMP) only\n> - Weeks 40–51: Made Tech equivalent of SMP\n> - Week 52: Unpaid\n> - Return to work on reduced hours (80%) for 4 weeks on full pay to phase back into full-time work [1]\n\n> See the detailed government guidelines: [www.gov.uk/employers-maternity-pay-leave](https://www.gov.uk/employers-maternity-pay-leave) and [https://www.gov.uk/employers-adoption-pay-leave](https://www.gov.uk/employers-adoption-pay-leave). [1]\n\n> # Maternity, paternity, adoption and shared parental leave\n> \n> Whether you or your partner are having a baby, you're adopting a child, or having a baby through a surrogacy arrangement, Made Tech encourages you to take leave so you can welcome the new child (or children!) into your family. [3]",
+    "context_chars": 10295,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        6,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 10295,
+      "max_chars": 20000,
+      "chunks": 7
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "recording"
+      ],
+      "uncovered_facets": [
+        "recording"
+      ],
+      "abstained": false,
+      "selected_chars": 855,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/welfare/parental_leave.md",
+          "version": "1.0",
+          "text": "The breakdown of pay is:\n- Weeks 1–16: Full Pay (90% SMP + Made Tech Top-Up)\n- Weeks 17–22: 90% Pay (SMP + Made Tech Top-Up)\n- Weeks 23–39: Statutory Maternity Pay (SMP) only\n- Weeks 40–51: Made Tech equivalent of SMP\n- Week 52: Unpaid\n- Return to work on reduced hours (80%) for 4 weeks on full pay to phase back into full-time work",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 1,
+          "source": "guides/welfare/parental_leave.md",
+          "version": "1.0",
+          "text": "See the detailed government guidelines: [www.gov.uk/employers-maternity-pay-leave](https://www.gov.uk/employers-maternity-pay-leave) and [https://www.gov.uk/employers-adoption-pay-leave](https://www.gov.uk/employers-adoption-pay-leave).",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 3,
+          "source": "guides/welfare/parental_leave.md",
+          "version": "1.0",
+          "text": "# Maternity, paternity, adoption and shared parental leave\n\nWhether you or your partner are having a baby, you're adopting a child, or having a baby through a surrogacy arrangement, Made Tech encourages you to take leave so you can welcome the new child (or children!) into your family.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_35_holiday_notice_tiered_rules_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ## How long are you taking?\n> \n> We trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n> \n> * **For 1 day** – you must give at least 3 days notice\n> * **For 2 days** – you must give at least 1 week notice\n> * **For between 3 days - 4 days** – you must give at least 2 weeks notice\n> * **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n> * **For greater than 2 weeks** – you must give 3 months notice [2]",
+    "context_chars": 13319,
+    "context_trace": {
+      "included_citation_ids": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        1,
+        3,
+        5,
+        9,
+        10,
+        11,
+        15,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 13319,
+      "max_chars": 20000,
+      "chunks": 7
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "notice"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 480,
+      "selected": [
+        {
+          "citation_id": 2,
+          "source": "benefits/taking_holiday.md",
+          "version": "1.0",
+          "text": "## How long are you taking?\n\nWe trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n\n* **For 1 day** – you must give at least 3 days notice\n* **For 2 days** – you must give at least 1 week notice\n* **For between 3 days - 4 days** – you must give at least 2 weeks notice\n* **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n* **For greater than 2 weeks** – you must give 3 months notice",
+          "matched_facets": [
+            "notice"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/flexible_working.md",
+          "chunk_id": "7fe7ee9571d6b29dac8145f02606b8744a989c6a6391bc7131e9ac776e9d2af6"
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/flexible_working.md",
+          "chunk_id": "7e086583d965e53e4255f609fbf571960d65e38e0a98851529d04d84ecc9d705"
+        },
+        {
+          "citation_id": 18,
+          "source": "benefits/taking_holiday.md",
+          "chunk_id": "2f00149769cfbac9c3ac681ebfbbf63402defab6e30b28110a0ffdddd0f48fea"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_36_work_ready_eligible_vs_ineligible_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Work Ready\n> \n> **Work Ready Budget Policy**\n> From your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to. [1]\n\n> **Eligible items (work-related only)**\n> This budget is for equipment that directly facilitates your work/daily tasks. Examples include:\n> Visual/tech: External monitors, laptop stands, adapters (HDMI, USB-C).\n> Peripherals: Keyboards, mice, webcams.\n> Ergonomics: Ergonomic chairs, stools, standing desks.\n> Audio/Power: Headsets for calls, extension leads.\n> Protection: Laptop bags/sleeves, privacy screens. [1]\n\n> ** Ineligible Items (non-work expenses)**\n> To maintain the integrity of this benefit, the budget cannot be used for general household, lifestyle, or comfort items, including but not limited to:\n> Food/Drink: Coffee machines, kettles, snacks etc.\n> Decor: Plants, rugs, art etc.\n> General furniture: Sofas, armchairs, side tables etc.\n> Utilities: Bills, heating equipment, streaming subscriptions etc.\n> Non-work tech: Personal mobile phones, tablets, TVs etc. [16]\n\n> ** Mandatory prerequisites**\n> Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup. [1]",
+    "context_chars": 5798,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        16,
+        9,
+        10,
+        11
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [
+        5,
+        6,
+        7,
+        8,
+        12,
+        13,
+        14,
+        15
+      ],
+      "context_chars": 5798,
+      "max_chars": 20000,
+      "chunks": 3
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "work_ready"
+      ],
+      "requested_facets": [
+        "conditions",
+        "eligible",
+        "excluded",
+        "limit"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 1448,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/work_ready.md",
+          "version": "1.0",
+          "text": "# Work Ready\n\n**Work Ready Budget Policy**\nFrom your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to.",
+          "matched_facets": [
+            "limit"
+          ]
+        },
+        {
+          "citation_id": 1,
+          "source": "benefits/work_ready.md",
+          "version": "1.0",
+          "text": "**Eligible items (work-related only)**\nThis budget is for equipment that directly facilitates your work/daily tasks. Examples include:\nVisual/tech: External monitors, laptop stands, adapters (HDMI, USB-C).\nPeripherals: Keyboards, mice, webcams.\nErgonomics: Ergonomic chairs, stools, standing desks.\nAudio/Power: Headsets for calls, extension leads.\nProtection: Laptop bags/sleeves, privacy screens.",
+          "matched_facets": [
+            "eligible",
+            "limit"
+          ]
+        },
+        {
+          "citation_id": 16,
+          "source": "benefits/work_ready.md",
+          "version": "1.0",
+          "text": "** Ineligible Items (non-work expenses)**\nTo maintain the integrity of this benefit, the budget cannot be used for general household, lifestyle, or comfort items, including but not limited to:\nFood/Drink: Coffee machines, kettles, snacks etc.\nDecor: Plants, rugs, art etc.\nGeneral furniture: Sofas, armchairs, side tables etc.\nUtilities: Bills, heating equipment, streaming subscriptions etc.\nNon-work tech: Personal mobile phones, tablets, TVs etc.",
+          "matched_facets": [
+            "excluded",
+            "limit"
+          ]
+        },
+        {
+          "citation_id": 1,
+          "source": "benefits/work_ready.md",
+          "version": "1.0",
+          "text": "** Mandatory prerequisites**\nBefore utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup.",
+          "matched_facets": [
+            "conditions",
+            "limit"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/work_ready.md",
+          "chunk_id": "373e9a9dee97135039126ee52a3c0930c05d456711f59ee54ebf05635a46b262"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_37_pmi_tax_and_grade_rules_en",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Private Medical Insurance\n> \n> We have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above. This policy will cover the costs of private healthcare from diagnosis through to treatment. This is a taxable benefit and is declarable on a P11D. [1]\n\n> - You can opt out at any point by updating the pension section on Made Benefits. If you select to opt-out at the start of your employment, any initial deduction will be refunded if this is made within one month of the initial deduction. If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month. \n> Any deductions made will usually stay in the pension until you're eligible to access your money, financial advice can be obtained to assist you transferring your pension to another provider.\n> - There are also [Government guidelines](https://www.gov.uk/workplace-pensions/if-you-want-to-leave-your-workplace-pension-scheme) on opt-out [17]\n\n> Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website. [4]",
+    "context_chars": 10592,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        17,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 10592,
+      "max_chars": 20000,
+      "chunks": 6
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "conditions",
+        "eligible"
+      ],
+      "uncovered_facets": [
+        "conditions"
+      ],
+      "abstained": false,
+      "selected_chars": 1474,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/private_medical_insurance.md",
+          "version": "1.0",
+          "text": "# Private Medical Insurance\n\nWe have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above. This policy will cover the costs of private healthcare from diagnosis through to treatment. This is a taxable benefit and is declarable on a P11D.",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/pension_scheme.md",
+          "version": "1.0",
+          "text": "- You can opt out at any point by updating the pension section on Made Benefits. If you select to opt-out at the start of your employment, any initial deduction will be refunded if this is made within one month of the initial deduction. If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month. \nAny deductions made will usually stay in the pension until you're eligible to access your money, financial advice can be obtained to assist you transferring your pension to another provider.\n- There are also [Government guidelines](https://www.gov.uk/workplace-pensions/if-you-want-to-leave-your-workplace-pension-scheme) on opt-out",
+          "matched_facets": [
+            "eligible"
+          ]
+        },
+        {
+          "citation_id": 4,
+          "source": "benefits/pension_scheme.md",
+          "version": "1.0",
+          "text": "Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/income_protection_and_life_insurance.md",
+          "chunk_id": "09146a543cfdce1be959baa8fc5625353cc43284c4f5991fae8a5251aa765408"
+        },
+        {
+          "citation_id": 17,
+          "source": "benefits/pension_scheme.md",
+          "chunk_id": "9db483b71171bfd7d23a11881b9c845a78c8a3ec04a0dcc62ecfa7984ddede8a"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_38_sick_leave_thresholds_ssp_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Beyond taking sick leave when you have a cold or flu we appreciate that you may need to take a day when you feel burned out or when you're impacted by  depression. Your Line Manager and the People team are here to help explore all your options when it comes to taking any type of leave and support you with your specific wellbeing needs so you can focus on getting better. [3]\n\n> * If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay. \n> Please read our Absence Policy (available on our DMS) for full clarity on what’s available and processes supporting sickness absence. [1]",
+    "context_chars": 7674,
+    "context_trace": {
+      "included_citation_ids": [
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        7,
+        8,
+        9
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 7674,
+      "max_chars": 20000,
+      "chunks": 3
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 629,
+      "selected": [
+        {
+          "citation_id": 3,
+          "source": "guides/welfare/sick_leave.md",
+          "version": "1.0",
+          "text": "Beyond taking sick leave when you have a cold or flu we appreciate that you may need to take a day when you feel burned out or when you're impacted by  depression. Your Line Manager and the People team are here to help explore all your options when it comes to taking any type of leave and support you with your specific wellbeing needs so you can focus on getting better.",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 1,
+          "source": "guides/welfare/sick_leave.md",
+          "version": "1.0",
+          "text": "* If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay. \nPlease read our Absence Policy (available on our DMS) for full clarity on what’s available and processes supporting sickness absence.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_39_flexible_working_pay_and_pension_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> **Getting paid** - Your salary and any bonus payments will be pro-rated as a percentage of a 5 day week. For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%. [1]\n\n> **Pension** - As your salary is reduced, so too will your individual and employer pension contributions. You may like to increase your individual contribution to account for this. [1]\n\n> **Project and scheduling needs** - As project and scheduling needs change, we'll do our best to accommodate flexible working patterns. But there may be very occasional times when we need to discuss temporary or permanent changes to a flexible working schedule. We'll try to give you as much notice as we can of any possible change. [1]",
+    "context_chars": 5216,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        4,
+        6,
+        9,
+        10,
+        11,
+        16
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        12,
+        13,
+        14,
+        15
+      ],
+      "context_chars": 5216,
+      "max_chars": 20000,
+      "chunks": 3
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "flexible_working"
+      ],
+      "requested_facets": [
+        "bonus",
+        "conditions",
+        "eligible",
+        "pension",
+        "salary"
+      ],
+      "uncovered_facets": [
+        "conditions",
+        "eligible"
+      ],
+      "abstained": false,
+      "selected_chars": 707,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "benefits/flexible_working.md",
+          "version": "1.0",
+          "text": "**Getting paid** - Your salary and any bonus payments will be pro-rated as a percentage of a 5 day week. For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%.",
+          "matched_facets": [
+            "bonus",
+            "salary"
+          ]
+        },
+        {
+          "citation_id": 1,
+          "source": "benefits/flexible_working.md",
+          "version": "1.0",
+          "text": "**Pension** - As your salary is reduced, so too will your individual and employer pension contributions. You may like to increase your individual contribution to account for this.",
+          "matched_facets": [
+            "pension",
+            "salary"
+          ]
+        },
+        {
+          "citation_id": 1,
+          "source": "benefits/flexible_working.md",
+          "version": "1.0",
+          "text": "**Project and scheduling needs** - As project and scheduling needs change, we'll do our best to accommodate flexible working patterns. But there may be very occasional times when we need to discuss temporary or permanent changes to a flexible working schedule. We'll try to give you as much notice as we can of any possible change.",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/flexible_working.md",
+          "chunk_id": "7e086583d965e53e4255f609fbf571960d65e38e0a98851529d04d84ecc9d705"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_40_expense_claim_rules_and_deadlines_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> There are also some approval processes in place:\n> - Normal expenses: Claims that align with the policy will be approved but any claims that are outside of the guidelines will need approval from your Head of Department.\n> - Account expenses: Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance. \n> - Events and conferences: Expenses need to be approved in advance by the relevant Head of Department. [1]\n\n> ## How do you expense?\n> \n> Expense claims need to be submitted via [Xero](https://login.xero.com/identity/user/login). If you don’t have a login please drop a message in #ops-finance or email [finance@madetech.com](mailto:finance@madetech.com). [1]",
+    "context_chars": 8889,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        2,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 8889,
+      "max_chars": 20000,
+      "chunks": 6
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "bonus",
+        "duration"
+      ],
+      "uncovered_facets": [
+        "bonus",
+        "duration"
+      ],
+      "abstained": false,
+      "selected_chars": 769,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/compensation/expenses.md",
+          "version": "1.0",
+          "text": "There are also some approval processes in place:\n- Normal expenses: Claims that align with the policy will be approved but any claims that are outside of the guidelines will need approval from your Head of Department.\n- Account expenses: Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance. \n- Events and conferences: Expenses need to be approved in advance by the relevant Head of Department.",
+          "matched_facets": []
+        },
+        {
+          "citation_id": 1,
+          "source": "guides/compensation/expenses.md",
+          "version": "1.0",
+          "text": "## How do you expense?\n\nExpense claims need to be submitted via [Xero](https://login.xero.com/identity/user/login). If you don’t have a login please drop a message in #ops-finance or email [finance@madetech.com](mailto:finance@madetech.com).",
+          "matched_facets": []
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 15,
+          "source": "guides/compensation/expenses.md",
+          "chunk_id": "f293bdbd7fc518987cb7cf351fcf5c4ccead90152d91fbe95ec21b6d923dd006"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_41_vietnam_labor_law_leave_vi",
+    "fallback": "Chưa xác định được đoạn nguồn đủ liên quan để trả lời. Vui lòng làm rõ câu hỏi hoặc liên hệ HR.",
+    "context_chars": 0,
+    "context_trace": {
+      "included_citation_ids": [],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 0,
+      "max_chars": 20000,
+      "chunks": 0
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": true,
+      "selected_chars": 0,
+      "selected": []
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_42_housing_subsidy_claim_vi",
+    "fallback": "Chưa xác định được đoạn nguồn đủ liên quan để trả lời. Vui lòng làm rõ câu hỏi hoặc liên hệ HR.",
+    "context_chars": 0,
+    "context_trace": {
+      "included_citation_ids": [],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "context_chars": 0,
+      "max_chars": 20000,
+      "chunks": 0
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "housing"
+      ],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": true,
+      "selected_chars": 0,
+      "selected": []
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_43_pet_insurance_benefit_en",
+    "fallback": "Chưa xác định được đoạn nguồn đủ liên quan để trả lời. Vui lòng làm rõ câu hỏi hoặc liên hệ HR.",
+    "context_chars": 0,
+    "context_trace": {
+      "included_citation_ids": [],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "context_chars": 0,
+      "max_chars": 20000,
+      "chunks": 0
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "pet"
+      ],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": true,
+      "selected_chars": 0,
+      "selected": []
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_44_company_car_scheme_en",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ## Finishing probation\n> \n> Make a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob. [1]",
+    "context_chars": 15717,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        13,
+        14,
+        10,
+        15,
+        11,
+        12,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 15717,
+      "max_chars": 20000,
+      "chunks": 11
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "conditions"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 124,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/line-management/probation.md",
+          "version": "1.0",
+          "text": "## Finishing probation\n\nMake a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob.",
+          "matched_facets": [
+            "conditions"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "guides/line-management/probation.md",
+          "chunk_id": "7b56f41afcba7f307ed86335f389669f5bf5f1be64fe7e6f561417bcd9822de6"
+        },
+        {
+          "citation_id": 17,
+          "source": "guides/line-management/probation.md",
+          "chunk_id": "7fa3b1ebbf919bc2dcd34c32b63d478807944c1850baeae197969cb75408aa0c"
+        },
+        {
+          "citation_id": 18,
+          "source": "guides/line-management/probation.md",
+          "chunk_id": "af65f91131d2c62892dff6e05f2d26553f20c2e96aebd40465a41a7d03c7bada"
+        },
+        {
+          "citation_id": 19,
+          "source": "guides/line-management/probation.md",
+          "chunk_id": "07613ceb83db226b06fe530efd0ec71a32867c5f82993f8d5cd4f1632479ecaa"
+        },
+        {
+          "citation_id": 20,
+          "source": "guides/line-management/probation.md",
+          "chunk_id": "f4e832485af628831ec8ddb530fcc7a0977bc9db070cdae4ab826c07d262acde"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_45_tuition_fee_full_reimbursement_vi",
+    "fallback": "Chưa xác định được đoạn nguồn đủ liên quan để trả lời. Vui lòng làm rõ câu hỏi hoặc liên hệ HR.",
+    "context_chars": 0,
+    "context_trace": {
+      "included_citation_ids": [],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "context_chars": 0,
+      "max_chars": 20000,
+      "chunks": 0
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [
+        "tuition"
+      ],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": true,
+      "selected_chars": 0,
+      "selected": []
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_46_ambiguous_loan_request_vi",
+    "fallback": "Chưa xác định được đoạn nguồn đủ liên quan để trả lời. Vui lòng làm rõ câu hỏi hoặc liên hệ HR.",
+    "context_chars": 0,
+    "context_trace": {
+      "included_citation_ids": [],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 0,
+      "max_chars": 20000,
+      "chunks": 0
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": true,
+      "selected_chars": 0,
+      "selected": []
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_47_ambiguous_leave_entitlement_vi",
+    "fallback": "Chưa xác định được đoạn nguồn đủ liên quan để trả lời. Vui lòng làm rõ câu hỏi hoặc liên hệ HR.",
+    "context_chars": 0,
+    "context_trace": {
+      "included_citation_ids": [],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 0,
+      "max_chars": 20000,
+      "chunks": 0
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": true,
+      "selected_chars": 0,
+      "selected": []
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_48_ambiguous_equipment_budget_en",
+    "fallback": "Chưa xác định được đoạn nguồn đủ liên quan để trả lời. Vui lòng làm rõ câu hỏi hoặc liên hệ HR.",
+    "context_chars": 0,
+    "context_trace": {
+      "included_citation_ids": [],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 0,
+      "max_chars": 20000,
+      "chunks": 0
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [],
+      "uncovered_facets": [],
+      "abstained": true,
+      "selected_chars": 0,
+      "selected": []
+    },
+    "neighbours": {
+      "added": [],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_49_ambiguous_pension_percentage_vi",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website. [7]",
+    "context_chars": 10295,
+    "context_trace": {
+      "included_citation_ids": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        1,
+        3,
+        6,
+        2,
+        4,
+        5,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "budget_omitted_citation_ids": [],
+      "irrelevant_citation_ids": [],
+      "context_chars": 10295,
+      "max_chars": 20000,
+      "chunks": 5
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "pension",
+        "salary"
+      ],
+      "uncovered_facets": [],
+      "abstained": false,
+      "selected_chars": 471,
+      "selected": [
+        {
+          "citation_id": 7,
+          "source": "benefits/pension_scheme.md",
+          "version": "1.0",
+          "text": "Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.",
+          "matched_facets": [
+            "pension",
+            "salary"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 16,
+          "source": "benefits/pension_scheme.md",
+          "chunk_id": "512308d0523c6059a06d672e32f2dfd0f3c4b83c6511f5bf7c6a020211992db5"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  },
+  {
+    "case_id": "acc_50_ambiguous_notice_period_en",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> ### Passing probation\n> \n> Once your Head of has confirmed they agree with your recommendation to pass probation, congratulate them on passing probation. Confirm their new notice period (this will be reflected in your Hibob profile under the section, Work). The People team will action post-probation benefits.* [1]\n\n> The notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made. [4]",
+    "context_chars": 19456,
+    "context_trace": {
+      "included_citation_ids": [
+        1,
+        4,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        14,
+        15
+      ],
+      "budget_omitted_citation_ids": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "irrelevant_citation_ids": [
+        8,
+        12,
+        13
+      ],
+      "context_chars": 19456,
+      "max_chars": 20000,
+      "chunks": 11
+    },
+    "selection_trace": {
+      "method": "lexical_facet_coverage_not_semantic_verification",
+      "focus": [],
+      "requested_facets": [
+        "exit",
+        "notice"
+      ],
+      "uncovered_facets": [
+        "exit"
+      ],
+      "abstained": false,
+      "selected_chars": 797,
+      "selected": [
+        {
+          "citation_id": 1,
+          "source": "guides/line-management/probation.md",
+          "version": "1.0",
+          "text": "### Passing probation\n\nOnce your Head of has confirmed they agree with your recommendation to pass probation, congratulate them on passing probation. Confirm their new notice period (this will be reflected in your Hibob profile under the section, Work). The People team will action post-probation benefits.*",
+          "matched_facets": [
+            "notice"
+          ]
+        },
+        {
+          "citation_id": 4,
+          "source": "benefits/taking_holiday.md",
+          "version": "1.0",
+          "text": "The notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made.",
+          "matched_facets": [
+            "notice"
+          ]
+        }
+      ]
+    },
+    "neighbours": {
+      "added": [
+        {
+          "citation_id": 14,
+          "source": "benefits/taking_holiday.md",
+          "chunk_id": "adb24a2fe5f941cb637460796b343bb558f7432efd4448f769e8337bb3dd4d99"
+        },
+        {
+          "citation_id": 15,
+          "source": "benefits/taking_holiday.md",
+          "chunk_id": "141ab6e3d671609cefb56c4d83b4e7c7f514dc7778f05bef1ddd089a675e74e6"
+        },
+        {
+          "citation_id": 16,
+          "source": "guides/line-management/probation.md",
+          "chunk_id": "bcfc63c0d890da3baec02319d21ea4754487b47059e4ea771d115c83527e51f8"
+        },
+        {
+          "citation_id": 17,
+          "source": "guides/line-management/probation.md",
+          "chunk_id": "c2a16b5024bed04dcf4f976ed6d4bb02dfafbbd3c7fc7243778829f79bcd92b0"
+        },
+        {
+          "citation_id": 18,
+          "source": "guides/line-management/probation.md",
+          "chunk_id": "07613ceb83db226b06fe530efd0ec71a32867c5f82993f8d5cd4f1632479ecaa"
+        },
+        {
+          "citation_id": 19,
+          "source": "guides/policy/dealing_code_policy.md",
+          "chunk_id": "6fdd705b20c7a1958e8a84df8999a540708f235f2a4ced5f50d96132b5176927"
+        }
+      ],
+      "neighbour_limit": 6
+    }
+  }
+]

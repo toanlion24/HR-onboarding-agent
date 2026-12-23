@@ -1,0 +1,12 @@
+{
+  "LOAD-02": {
+    "status": "PASS",
+    "layer": "contract",
+    "observed": "{'.csv': ['row 1'], '.xls': ['sheet Alpha, row 2', 'sheet Beta, row 2'], '.xlsx': ['sheet Alpha, row 2', 'sheet Beta, row 2'], '.pdf': ['page 1', 'page 2']}"
+  },
+  "HTTP-04": {
+    "status": "FAIL",
+    "layer": "contract",
+    "observed": "Workflow test upload=202, trạng thái=awaiting_approval, download=200, preview/file khớp=True; route tải draft thiếu dependency xác thực."
+  }
+}

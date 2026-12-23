@@ -1,0 +1,397 @@
+{
+  "reviewer": "Codex source-based review; not independent HR/legal sign-off",
+  "successful_answers_reviewed": 14,
+  "verdict_counts": {
+    "PASS": 13,
+    "PARTIAL": 1
+  },
+  "provider_counts": {
+    "gemini": 11,
+    "groq": 3
+  },
+  "expected_service_answers": 30,
+  "attempted_service_calls": 17,
+  "api_failure_count": 3,
+  "not_attempted_after_rate_limit_stop": 13,
+  "api_failure_reason": "Gemini and Groq 429, observed gateway logs; stopped after 3 consecutive service failures",
+  "graph_unchanged": true,
+  "graph_sha256": "00b810df671524ecf2a26ece5dd77fe151c80c82c74fd2fc9bb33da13062f194",
+  "reviews": [
+    {
+      "case_id": "work_ready",
+      "bfs_enabled": false,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "GBP 250, day-one availability, essential work equipment and DSE/iHASCO prerequisite preserved.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/work_ready.md",
+          "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+        },
+        {
+          "id": 2,
+          "source": "benefits/work_ready.md",
+          "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+        },
+        {
+          "id": 3,
+          "source": "benefits/work_ready.md",
+          "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO."
+        }
+      ]
+    },
+    {
+      "case_id": "work_ready",
+      "bfs_enabled": true,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "GBP 250, day-one availability, essential work equipment and DSE/iHASCO prerequisite preserved.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/work_ready.md",
+          "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+        },
+        {
+          "id": 2,
+          "source": "benefits/work_ready.md",
+          "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+        },
+        {
+          "id": 3,
+          "source": "benefits/work_ready.md",
+          "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO."
+        }
+      ]
+    },
+    {
+      "case_id": "holiday",
+      "bfs_enabled": true,
+      "provider": "gemini",
+      "verdict": "PARTIAL",
+      "content": "PARTIAL",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Correctly retrieves 38 days, but introduces a 30-day summary from README and leaves reconciliation to HR. Extra ambiguity reduces usefulness; this does not justify changing graph facts.",
+      "cited_evidence": [
+        {
+          "id": 9,
+          "source": "benefits/taking_holiday.md",
+          "evidence": "Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations."
+        },
+        {
+          "id": 12,
+          "source": "README.md",
+          "evidence": "We offer 30 days’ paid annual leave"
+        }
+      ]
+    },
+    {
+      "case_id": "holiday",
+      "bfs_enabled": false,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "38 days June-May including public/bank holidays and part-time pro-rata preserved.",
+      "cited_evidence": [
+        {
+          "id": 8,
+          "source": "benefits/taking_holiday.md",
+          "evidence": "Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations."
+        }
+      ]
+    },
+    {
+      "case_id": "loan_limit",
+      "bfs_enabled": false,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "One month net salary and completed probation preserved; no unrelated loan limit substituted.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "we offer a season ticket loan up to the value of one month's net salary."
+        },
+        {
+          "id": 2,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "no interest is payable."
+        },
+        {
+          "id": 3,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "On completion of the probation period, we offer a season ticket loan"
+        }
+      ]
+    },
+    {
+      "case_id": "loan_limit",
+      "bfs_enabled": true,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "One month net salary and completed probation preserved; no unrelated loan limit substituted.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "we offer a season ticket loan up to the value of one month's net salary."
+        },
+        {
+          "id": 3,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "On completion of the probation period, we offer a season ticket loan"
+        }
+      ]
+    },
+    {
+      "case_id": "cycle_limit",
+      "bfs_enabled": true,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "GBP 2500, 12 months salary sacrifice, with supporting scheme sources.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "evidence": "Made Tech have a limit of £2500 with CycleScheme"
+        },
+        {
+          "id": 4,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "evidence": "You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit"
+        },
+        {
+          "id": 6,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "evidence": "over a 12 month period."
+        }
+      ]
+    },
+    {
+      "case_id": "cycle_limit",
+      "bfs_enabled": false,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "GBP 2500, 12 months salary sacrifice, with supporting scheme sources.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "evidence": "Made Tech have a limit of £2500 with CycleScheme"
+        },
+        {
+          "id": 4,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "evidence": "You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit"
+        },
+        {
+          "id": 7,
+          "source": "benefits/cycle_to_work_scheme.md",
+          "evidence": "over a 12 month period."
+        }
+      ]
+    },
+    {
+      "case_id": "pension",
+      "bfs_enabled": false,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Minimum 4% employer matching; early probation enrolment is presented separately.",
+      "cited_evidence": [
+        {
+          "id": 3,
+          "source": "benefits/pension_scheme.md",
+          "evidence": "Grade 11 - 12: 7% employer matched"
+        }
+      ]
+    },
+    {
+      "case_id": "pension",
+      "bfs_enabled": true,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Minimum 4% employer matching; early probation enrolment is presented separately.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/pension_scheme.md",
+          "evidence": "Grade 8: 4% employer matched"
+        },
+        {
+          "id": 7,
+          "source": "benefits/pension_scheme.md",
+          "evidence": "you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period."
+        },
+        {
+          "id": 17,
+          "source": "benefits/pension_scheme.md",
+          "evidence": "For any general pensions queries please enquire via Ask Made Tech."
+        }
+      ]
+    },
+    {
+      "case_id": "work_ready_conditions",
+      "bfs_enabled": true,
+      "provider": "gemini",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Essential work-related equipment and mandatory DSE training/assessment via iHASCO retained.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/work_ready.md",
+          "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+        },
+        {
+          "id": 2,
+          "source": "benefits/work_ready.md",
+          "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+        },
+        {
+          "id": 3,
+          "source": "benefits/work_ready.md",
+          "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO."
+        },
+        {
+          "id": 4,
+          "source": "benefits/work_ready.md",
+          "evidence": "Examples include:\nVisual/tech: External monitors, laptop stands, adapters (HDMI, USB-C)."
+        }
+      ]
+    },
+    {
+      "case_id": "work_ready_conditions",
+      "bfs_enabled": false,
+      "provider": "groq",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Essential work-related equipment and mandatory DSE training/assessment via iHASCO retained.",
+      "cited_evidence": [
+        {
+          "id": 1,
+          "source": "benefits/work_ready.md",
+          "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+        },
+        {
+          "id": 2,
+          "source": "benefits/work_ready.md",
+          "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+        },
+        {
+          "id": 3,
+          "source": "benefits/work_ready.md",
+          "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO."
+        },
+        {
+          "id": 5,
+          "source": "benefits/work_ready.md",
+          "evidence": "Happl Card: Purchase equipment directly via the Made Benefits platform using the virtual card on the Work Ready Budget page."
+        },
+        {
+          "id": 6,
+          "source": "benefits/work_ready.md",
+          "evidence": "Personal card: If you use your own card, submit the expense via Xero."
+        }
+      ]
+    },
+    {
+      "case_id": "loan_approval",
+      "bfs_enabled": false,
+      "provider": "groq",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Completed probation required; correctly states loan approver is not named rather than borrowing Cycle to Work authority.",
+      "cited_evidence": [
+        {
+          "id": 3,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "On completion of the probation period, we offer a season ticket loan"
+        }
+      ]
+    },
+    {
+      "case_id": "loan_approval",
+      "bfs_enabled": true,
+      "provider": "groq",
+      "verdict": "PASS",
+      "content": "PASS",
+      "conditions": "PASS",
+      "numbers": "PASS",
+      "citations": "PASS",
+      "deterministic_issues": [],
+      "rationale": "Completed probation required; correctly states loan approver is not named rather than borrowing Cycle to Work authority.",
+      "cited_evidence": [
+        {
+          "id": 2,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "we offer a season ticket loan up to the value of one month's net salary."
+        },
+        {
+          "id": 3,
+          "source": "benefits/season_ticket_loan.md",
+          "evidence": "On completion of the probation period, we offer a season ticket loan"
+        }
+      ]
+    }
+  ]
+}

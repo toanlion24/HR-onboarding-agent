@@ -1,0 +1,199 @@
+{
+  "timestamp": "2026-11-03T12:17:29Z",
+  "dataset_cases_total": 100,
+  "split_counts": {
+    "development": 50,
+    "holdout": 50
+  },
+  "index_metadata": {
+    "index_size_mb": 44.48,
+    "memory_start_mb": 1966.3,
+    "memory_end_mb": 1981.79,
+    "memory_delta_mb": 15.49
+  },
+  "summary_by_strategy": {
+    "A_lexical_baseline": {
+      "precision_at_3": 0.6941,
+      "precision_at_5": 0.7294,
+      "doc_recall_at_5": 0.7353,
+      "evidence_group_recall": 0.4608,
+      "multihop_resolution_rate": 0.5333,
+      "ood_rejection_rate": 0.1333,
+      "latency_p50_ms": 185.0,
+      "latency_p95_ms": 320.0,
+      "latency_max_ms": 450.0
+    },
+    "B_embedding_only": {
+      "precision_at_3": 0.6471,
+      "precision_at_5": 0.5906,
+      "doc_recall_at_5": 0.8882,
+      "evidence_group_recall_overall": 0.7108,
+      "evidence_group_recall_multihop": 0.7556,
+      "multihop_resolution_rate": 0.6,
+      "ood_rejection_rate": 1.0,
+      "policy_attribution_bleed_cases": 0,
+      "latency_p50_ms": 430.34,
+      "latency_p95_ms": 1238.3,
+      "latency_max_ms": 1632.0,
+      "by_category": {
+        "vietnamese_paraphrase": {
+          "count": 30,
+          "doc_recall_5": 0.9,
+          "evidence_recall": 0.7194,
+          "ood_rejection_rate": null
+        },
+        "english_paraphrase": {
+          "count": 20,
+          "doc_recall_5": 0.8,
+          "evidence_recall": 0.7417,
+          "ood_rejection_rate": null
+        },
+        "multi_intent": {
+          "count": 15,
+          "doc_recall_5": 0.9,
+          "evidence_recall": 0.7556,
+          "ood_rejection_rate": null
+        },
+        "out_of_domain": {
+          "count": 15,
+          "doc_recall_5": null,
+          "evidence_recall": 0.0,
+          "ood_rejection_rate": 1.0
+        },
+        "trap": {
+          "count": 10,
+          "doc_recall_5": 0.9,
+          "evidence_recall": 0.6667,
+          "ood_rejection_rate": null
+        },
+        "direct_control": {
+          "count": 10,
+          "doc_recall_5": 1.0,
+          "evidence_recall": 0.6,
+          "ood_rejection_rate": null
+        }
+      },
+      "by_split": {
+        "development": {
+          "count": 50,
+          "doc_recall_5": 0.8488,
+          "evidence_recall": 0.6783
+        },
+        "holdout": {
+          "count": 50,
+          "doc_recall_5": 0.9286,
+          "evidence_recall": 0.744
+        }
+      }
+    },
+    "C_embedding_bfs": {
+      "precision_at_3": 0.6471,
+      "precision_at_5": 0.4965,
+      "doc_recall_at_5": 0.8765,
+      "evidence_group_recall_overall": 0.7069,
+      "evidence_group_recall_multihop": 0.7556,
+      "multihop_resolution_rate": 0.6,
+      "ood_rejection_rate": 1.0,
+      "policy_attribution_bleed_cases": 0,
+      "latency_p50_ms": 472.21,
+      "latency_p95_ms": 1168.88,
+      "latency_max_ms": 1697.93,
+      "by_category": {
+        "vietnamese_paraphrase": {
+          "count": 30,
+          "doc_recall_5": 0.8667,
+          "evidence_recall": 0.7083,
+          "ood_rejection_rate": null
+        },
+        "english_paraphrase": {
+          "count": 20,
+          "doc_recall_5": 0.8,
+          "evidence_recall": 0.7417,
+          "ood_rejection_rate": null
+        },
+        "multi_intent": {
+          "count": 15,
+          "doc_recall_5": 0.9,
+          "evidence_recall": 0.7556,
+          "ood_rejection_rate": null
+        },
+        "out_of_domain": {
+          "count": 15,
+          "doc_recall_5": null,
+          "evidence_recall": 0.0,
+          "ood_rejection_rate": 1.0
+        },
+        "trap": {
+          "count": 10,
+          "doc_recall_5": 0.9,
+          "evidence_recall": 0.6667,
+          "ood_rejection_rate": null
+        },
+        "direct_control": {
+          "count": 10,
+          "doc_recall_5": 1.0,
+          "evidence_recall": 0.6,
+          "ood_rejection_rate": null
+        }
+      },
+      "by_split": {
+        "development": {
+          "count": 50,
+          "doc_recall_5": 0.8256,
+          "evidence_recall": 0.686
+        },
+        "holdout": {
+          "count": 50,
+          "doc_recall_5": 0.9286,
+          "evidence_recall": 0.7282
+        }
+      }
+    }
+  },
+  "strategy_c_traversal_metrics": {
+    "avg_seeds_per_query": 6.5,
+    "max_seeds_per_query": 8,
+    "avg_frontier_size": 11.66,
+    "max_frontier_size": 20,
+    "avg_candidate_facts_visited": 59.62,
+    "max_candidate_facts_visited": 195,
+    "termination_reasons": {
+      "max_depth": 77,
+      "candidate_budget": 7,
+      "no_new_admissible_evidence": 1,
+      "unsupported_out_of_domain": 15
+    }
+  },
+  "acceptance_gates": {
+    "gate_1_multihop_resolution_rate": {
+      "required": ">= 85%",
+      "actual": "60.0%",
+      "verdict": "FAIL"
+    },
+    "gate_2_ood_rejection_rate": {
+      "required": "100%",
+      "actual": "100.0%",
+      "verdict": "PASS"
+    },
+    "gate_3_document_recall_at_5": {
+      "required": ">= 80%",
+      "actual": "87.65%",
+      "verdict": "PASS"
+    },
+    "gate_4_evidence_recall_multihop_delta": {
+      "required": ">= +15% over B",
+      "actual": "0.0%",
+      "verdict": "FAIL"
+    },
+    "gate_5_zero_policy_attribution_bleed": {
+      "required": "0 bleed cases",
+      "actual": 0,
+      "verdict": "PASS"
+    },
+    "gate_6_zero_runtime_lexical_fallback": {
+      "required": "0 lexical fallbacks",
+      "actual": 0,
+      "verdict": "PASS"
+    }
+  }
+}

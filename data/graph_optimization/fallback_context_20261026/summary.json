@@ -1,0 +1,34 @@
+{
+  "replayed_cases": 50,
+  "forced_fallback_pipeline_cases": 5,
+  "forced_fallback_assertions_passed": true,
+  "live_llm_calls": 0,
+  "graph_writes": 0,
+  "graph_fingerprint": "57feea083cb4b99462a0c59326ad44b91d63b9936d2691f28ee5d7cac92188cc",
+  "graph_unchanged": true,
+  "source_unchanged": true,
+  "graph_revision": 17,
+  "deployment": "local_source_only_no_restart",
+  "unit_tests": {
+    "run": 132,
+    "passed": 86,
+    "skipped": 46,
+    "failed": 0
+  },
+  "context_chars_median_on_retained_cases": {
+    "before": 19889,
+    "after": 10592
+  },
+  "changed_code_sha256": {
+    "app/rag/answer_checks.py": "f2c2f0fc8a1704d71b9eb68e056cfae25f1b0aa6cb7c8878941104062682b419",
+    "app/rag/evidence_selection.py": "f7ba7e8e2f84f332ec5a0c153aae57dbe86db6ee5f8568911fe242500b27bb27",
+    "app/rag/service.py": "845539870f486bdd2c13a41d7ca11d013773f58cd49aa7a8bfa0fffacb61979d",
+    "tests/test_evidence_selection.py": "a3621496a218ee0ab3a71bba362c25a586eebfd46fd4e46491e8c57cecf9cae2"
+  },
+  "limitations": [
+    "Lexical coverage is not semantic verification.",
+    "New graph reads may add context only from immediately adjacent approved chunks, up to six.",
+    "Source excerpts remain in source language; no synthesis or new legal claims.",
+    "No new acceptance score without live model collection."
+  ]
+}

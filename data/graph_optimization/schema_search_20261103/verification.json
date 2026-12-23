@@ -1,0 +1,34 @@
+{
+  "tests": {
+    "passed": 193,
+    "skipped": 50,
+    "failed": 0,
+    "warnings": 13,
+    "log": "completed_tests.log"
+  },
+  "api_llm_calls": 0,
+  "live_neo4j_integration": "NOT_RUN",
+  "graph_or_corpus_mutations_executed": false,
+  "changed_reference_documents_vs_prior_hashes": [],
+  "snapshot_sha256": "2c3a8057a3051a68d26a194c81874e5c587342e57aaf621459a26645f571bb34",
+  "snapshot_unchanged": true,
+  "runtime_flags_observed_only": {
+    "multihop_enabled": false,
+    "graph_bfs_enabled": false
+  },
+  "source_sha256": {
+    "app/rag/policy_support.py": "91436082abae5d48769863623f7d67009224f8fdef1692f3d897655002d9050b",
+    "app/rag/graph_traversal.py": "9afc1db324084781ece3721df6cb98a40b0ca53c245e26c90f82cdfa9eff11c3",
+    "app/rag/graph_search.py": "9a89765474a38fb29a81cd1d419beafc96b9adb35e1445abc0e48bac87c441be",
+    "app/rag/multihop.py": "df0fdba3766a836e19036358957e99673bfb8fc1285e9785d1b49555910d9688",
+    "app/rag/neo4j_store.py": "69f2594047a2fa16a87cdf4eeb6d701c46247f7abdc48397e3b8db2cc711d775",
+    "app/rag/service.py": "f8d6aea0f9e535f4a820386e921f349b9b1da6fd3932283e6fc747a9293df160",
+    "scratch/snapshot_graph_search.py": "8c3a20f0e62f19a340de62f00992eeb505b64856c44c405365b52053b3f78b96",
+    "scripts/check_schema_search.py": "1e8a247b2ea756074744e09e147425152241d2f3bd03469ad66ecb3eae95b7f3",
+    "tests/test_graph_search_contract.py": "0ac9f881dc482d060b429017e779ab510d00431c6bd429fe58a8f6fad273f0a3",
+    "tests/test_graph_bfs.py": "29d66c8506abb15e12a5da5c1e13442e7f90ff88938ed10b7b16e29495630edd",
+    "tests/test_graph_bfs_integration.py": "3761bdfedf0013b650cdaa9e48ebde154e165f61855c701e5d00861a9863f858"
+  },
+  "verdict": "OFFLINE_FIXES_VERIFIED_LIVE_INTEGRATION_PENDING",
+  "reference_document_hash_method": "UTF-8 text with normalized newlines, same method as original gold builder"
+}

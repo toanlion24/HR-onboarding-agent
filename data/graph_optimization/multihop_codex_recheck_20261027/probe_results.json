@@ -1,0 +1,393 @@
+{
+  "unanswered_approval_marked_found": {
+    "plan_mode": "decomposed",
+    "requirements": [
+      {
+        "id": "loan",
+        "query": "Season Ticket Loan conditions",
+        "depends_on": [],
+        "purpose": ""
+      },
+      {
+        "id": "approval",
+        "query": "Season Ticket Loan approval",
+        "depends_on": [],
+        "purpose": ""
+      }
+    ],
+    "requirement_status": {
+      "loan": "found",
+      "approval": "found"
+    },
+    "missing_requirements": [],
+    "queries_executed": [
+      {
+        "call_index": 1,
+        "query": "Season Ticket Loan conditions",
+        "results_count": 1,
+        "elapsed_ms": 0.0
+      },
+      {
+        "call_index": 2,
+        "query": "Season Ticket Loan approval",
+        "results_count": 1,
+        "elapsed_ms": 0.0
+      }
+    ],
+    "search_calls": 2,
+    "expansion_rounds": 0,
+    "stop_reason": "all_requirements_covered",
+    "generation": null,
+    "revision": null,
+    "graph_ms": 0.0,
+    "coordinator_ms": 0.0,
+    "evidence_count_by_req": {
+      "loan": 1,
+      "approval": 1
+    }
+  },
+  "context_budget_and_starvation": {
+    "configured_max_chars": 1000,
+    "actual_chars": 2271,
+    "final_sources": [
+      "loan.md"
+    ],
+    "trace": {
+      "included_citation_ids": [
+        1
+      ],
+      "budget_omitted_by_requirement": {
+        "probation": [
+          "Probation duration is three months."
+        ]
+      },
+      "irrelevant_by_requirement": {},
+      "context_chars": 2271,
+      "max_chars": 1000,
+      "chunks": 1,
+      "total_final_facts": 1
+    }
+  },
+  "case_mismatched_dependency": {
+    "accepted_plan": {
+      "plan_mode": "iterative",
+      "requirements": [
+        {
+          "id": "R1",
+          "query": "Season Ticket Loan conditions",
+          "depends_on": [],
+          "purpose": ""
+        },
+        {
+          "id": "r2",
+          "query": "approval authority",
+          "depends_on": [
+            "r1"
+          ],
+          "purpose": ""
+        }
+      ]
+    },
+    "executed_queries": [
+      "Season Ticket Loan conditions",
+      "approval authority"
+    ]
+  },
+  "retry_budget_reset": {
+    "configured_max_search_calls": 4,
+    "actual_search_calls": 8,
+    "reported_search_calls": 4
+  },
+  "snapshot_read_error_swallowed": {
+    "returned_strategy": "graph",
+    "generation": null,
+    "search_calls": 2
+  },
+  "direct_path_regression": {
+    "False": {
+      "search_args": "[call('Season Ticket Loan conditions')]",
+      "adjacent_facts_calls": 1
+    },
+    "True": {
+      "search_args": "[call('Season Ticket Loan conditions', 8, status='approved')]",
+      "adjacent_facts_calls": 0
+    }
+  },
+  "claim_checker_false_positive": {
+    "expected_covered": 1,
+    "expected_total": 1,
+    "missing_claims": [],
+    "forbidden_detected": [],
+    "claim_coverage_rate": 1.0
+  },
+  "citation_checker_false_positive": {
+    "id": "probe",
+    "category": "unknown",
+    "question": "Who qualifies?",
+    "status": "success",
+    "elapsed_seconds": 0.0,
+    "answer": "All staff qualify [999].",
+    "sources_count": 0,
+    "citations_found": [
+      "999"
+    ],
+    "valid_citations": true,
+    "plan_mode": "baseline_direct",
+    "search_calls": 1,
+    "graph_ms": 0.0,
+    "llm_ms": 0.0,
+    "answer_mode": "generated",
+    "claim_eval": {
+      "expected_covered": 0,
+      "expected_total": 0,
+      "missing_claims": [],
+      "forbidden_detected": [],
+      "claim_coverage_rate": 0.0
+    },
+    "behavior_expected": "answer",
+    "behavior_correct": true,
+    "error": null
+  },
+  "benchmark_reference_audit": {
+    "cases": 30,
+    "references": 44,
+    "missing_references": [
+      {
+        "id": "bench_01",
+        "source": "benefits/annual_leave.md"
+      },
+      {
+        "id": "bench_02",
+        "source": "company/probation.md"
+      },
+      {
+        "id": "bench_03",
+        "source": "guides/working_hours.md"
+      },
+      {
+        "id": "bench_04",
+        "source": "benefits/sick_leave.md"
+      },
+      {
+        "id": "bench_05",
+        "source": "guides/security.md"
+      },
+      {
+        "id": "bench_06",
+        "source": "benefits/work_ready_allowance.md"
+      },
+      {
+        "id": "bench_07",
+        "source": "benefits/pension.md"
+      },
+      {
+        "id": "bench_08",
+        "source": "benefits/cyclescheme.md"
+      },
+      {
+        "id": "bench_09",
+        "source": "benefits/season_ticket.md"
+      },
+      {
+        "id": "bench_09",
+        "source": "benefits/cyclescheme.md"
+      },
+      {
+        "id": "bench_10",
+        "source": "benefits/pension.md"
+      },
+      {
+        "id": "bench_11",
+        "source": "benefits/work_ready_allowance.md"
+      },
+      {
+        "id": "bench_11",
+        "source": "benefits/learning_development.md"
+      },
+      {
+        "id": "bench_12",
+        "source": "company/probation.md"
+      },
+      {
+        "id": "bench_12",
+        "source": "company/notice_periods.md"
+      },
+      {
+        "id": "bench_13",
+        "source": "guides/lost_laptop.md"
+      },
+      {
+        "id": "bench_13",
+        "source": "guides/passwords.md"
+      },
+      {
+        "id": "bench_14",
+        "source": "benefits/annual_leave.md"
+      },
+      {
+        "id": "bench_15",
+        "source": "benefits/expenses.md"
+      },
+      {
+        "id": "bench_16",
+        "source": "benefits/maternity.md"
+      },
+      {
+        "id": "bench_16",
+        "source": "benefits/paternity.md"
+      },
+      {
+        "id": "bench_17",
+        "source": "company/probation.md"
+      },
+      {
+        "id": "bench_17",
+        "source": "benefits/season_ticket.md"
+      },
+      {
+        "id": "bench_18",
+        "source": "benefits/techscheme.md"
+      },
+      {
+        "id": "bench_18",
+        "source": "company/exit.md"
+      },
+      {
+        "id": "bench_19",
+        "source": "benefits/annual_leave.md"
+      },
+      {
+        "id": "bench_19",
+        "source": "guides/working_hours.md"
+      },
+      {
+        "id": "bench_20",
+        "source": "company/flexible_working.md"
+      },
+      {
+        "id": "bench_20",
+        "source": "company/probation.md"
+      },
+      {
+        "id": "bench_21",
+        "source": "benefits/sick_leave.md"
+      },
+      {
+        "id": "bench_21",
+        "source": "company/probation.md"
+      },
+      {
+        "id": "bench_22",
+        "source": "benefits/buying_holiday.md"
+      },
+      {
+        "id": "bench_22",
+        "source": "benefits/annual_leave.md"
+      },
+      {
+        "id": "bench_23",
+        "source": "benefits/annual_leave.md"
+      },
+      {
+        "id": "bench_24",
+        "source": "benefits/cyclescheme.md"
+      },
+      {
+        "id": "bench_25",
+        "source": "benefits/work_ready_allowance.md"
+      },
+      {
+        "id": "bench_26",
+        "source": "benefits/maternity.md"
+      },
+      {
+        "id": "bench_27",
+        "source": "company/probation.md"
+      },
+      {
+        "id": "bench_27",
+        "source": "benefits/season_ticket.md"
+      },
+      {
+        "id": "bench_28",
+        "source": "guides/security.md"
+      },
+      {
+        "id": "bench_28",
+        "source": "company/code_of_conduct.md"
+      },
+      {
+        "id": "bench_29",
+        "source": "benefits/annual_leave.md"
+      },
+      {
+        "id": "bench_30",
+        "source": "benefits/techscheme.md"
+      },
+      {
+        "id": "bench_30",
+        "source": "benefits/pension.md"
+      }
+    ],
+    "cases_with_missing_references": 30
+  },
+  "baseline_saved_run": {
+    "attempted": 25,
+    "successful": 21,
+    "errors": 4,
+    "last_id": "bench_25",
+    "categories": [
+      "multi_hop_dependency",
+      "multi_intent_independent",
+      "partial_missing_evidence",
+      "simple_regression"
+    ],
+    "coverage_unvalidated": 0.34904761904761905
+  },
+  "candidate_saved_run": {
+    "attempted": 20,
+    "successful": 20,
+    "errors": 0,
+    "last_id": "bench_20",
+    "categories": [
+      "multi_hop_dependency",
+      "multi_intent_independent",
+      "simple_regression"
+    ],
+    "coverage_unvalidated": 0.45
+  },
+  "paired_saved_cases": {
+    "ids": [
+      "bench_01",
+      "bench_02",
+      "bench_03",
+      "bench_04",
+      "bench_05",
+      "bench_06",
+      "bench_07",
+      "bench_08",
+      "bench_09",
+      "bench_10",
+      "bench_11",
+      "bench_12",
+      "bench_13",
+      "bench_14",
+      "bench_15",
+      "bench_16",
+      "bench_17",
+      "bench_18",
+      "bench_19",
+      "bench_20"
+    ],
+    "count": 20,
+    "metrics_are_unvalidated": true,
+    "baseline": {
+      "average_seconds": 2.149,
+      "coverage": 0.35
+    },
+    "candidate": {
+      "average_seconds": 2.897,
+      "coverage": 0.45
+    }
+  }
+}

@@ -1,0 +1,604 @@
+{
+  "timestamp": "2026-10-25T17:28:22.625496+00:00",
+  "test_scope": "hr-test-experiment-085b94e7",
+  "applied_count": 39,
+  "log": [
+    {
+      "fact_id": "2f00d8dd948b8354f125955ea7da94ed43d672ae118db8ca20fc98fc189fb478",
+      "action": "quarantine",
+      "source_doc": "roles/mid_designer.md",
+      "before": {
+        "source_node": "Hiring",
+        "source_kind": "Procedure",
+        "relation": "MANAGED_BY",
+        "target_node": "designers and researchers",
+        "target_kind": "Role",
+        "evidence": "- Take part occasionally in the hiring of designers and researchers"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "6de35c503b4654671342b9641c11b0ca40ecc5a10dc2fe2233fcb364e6de6d65",
+      "action": "quarantine",
+      "source_doc": "roles/principal_product_manager.md",
+      "before": {
+        "source_node": "you",
+        "source_kind": "Role",
+        "relation": "APPLIES_TO",
+        "target_node": "this role",
+        "target_kind": "Role",
+        "evidence": "When we’re hiring for this role, you can see the details and apply at www.madetech.com/careers."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "7be97930454524bb3a6c7bc1ab3be87f88c416464d27681523378230e89e6744",
+      "action": "quarantine",
+      "source_doc": "roles/senior_content_designer.md",
+      "before": {
+        "source_node": "you",
+        "source_kind": "Role",
+        "relation": "APPLIES_TO",
+        "target_node": "this role",
+        "target_kind": "Role",
+        "evidence": "When we’re hiring for this role, you can see the details and apply at www.madetech.com/careers. If you have any questions about the role please email us at careers@madetech.com. We’re happy to help!"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "129f6ecda07486f5109c1d6bf75d102cec5e3353f0182e2e6672043f2554721f",
+      "action": "quarantine",
+      "source_doc": "roles/sfia (legacy)/user_researcher.md",
+      "before": {
+        "source_node": "Plans, schedules and monitors",
+        "source_kind": "Procedure",
+        "relation": "MANAGED_BY",
+        "target_node": "work of others",
+        "target_kind": "Role",
+        "evidence": "- Plans, schedules and monitors own work (and that of others where applicable) competently within limited deadlines and according to relevant legislation, standards and procedures"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "75e5716858a504ac73dbed1f7c3d1a2091c0b643ae11be75244b1d7754d73970",
+      "action": "quarantine",
+      "source_doc": "roles/sfia (legacy)/user_researcher.md",
+      "before": {
+        "source_node": "Plans, schedules and monitors own work",
+        "source_kind": "Procedure",
+        "relation": "MANAGED_BY",
+        "target_node": "own work",
+        "target_kind": "Role",
+        "evidence": "- Plans, schedules and monitors own work (and that of others where applicable) competently within limited deadlines and according to relevant legislation, standards and procedures"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "9fea1418f5d8fb0fb1c35eb7d5aa96c1a3e5f205faa23d77902ab8ddeb39841c",
+      "action": "quarantine",
+      "source_doc": "benefits/help_to_buy_tech.md",
+      "before": {
+        "source_node": "Product",
+        "source_kind": "Equipment",
+        "relation": "APPLIES_TO",
+        "target_node": "home contents insurance policy",
+        "target_kind": "Policy",
+        "evidence": "It's recommended you obtain separate insurance, or check your product is covered under your home contents insurance policy."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "a3d04401a786993f8254024a67dafcb7c4eee2379c3774f15e5a562ae322fc41",
+      "action": "quarantine",
+      "source_doc": "benefits/help_to_buy_tech.md",
+      "before": {
+        "source_node": "Currys",
+        "source_kind": "Organization",
+        "relation": "COMPLIES_WITH",
+        "target_node": "faults caused by accident, neglect, misuse or normal wear and tear",
+        "target_kind": "Policy",
+        "evidence": "Currys do not cover faults caused by accident, neglect, misuse or normal wear and tear."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "e9872586e39e7e7d3c5db92c1d8674b9cf21ab61f86182a2b23132cfcaaafc62",
+      "action": "quarantine",
+      "source_doc": "benefits/hybrid_working.md",
+      "before": {
+        "source_node": "Travel expenses",
+        "source_kind": "Benefit",
+        "relation": "APPLIES_TO",
+        "target_node": "team members",
+        "target_kind": "Role",
+        "evidence": "Travel to and from your allocated office & within your regional office area is not able to be expensed."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "4b6971c53c77a660d5f93237cd5526249312166ada59c6aa3d09aef5b1deac24",
+      "action": "quarantine",
+      "source_doc": "guides/hiring/career_fairs.md",
+      "before": {
+        "source_node": "AutomationLogic",
+        "source_kind": "Organization",
+        "relation": "PROVIDES",
+        "target_node": "beer opening USB sticks",
+        "target_kind": "Equipment",
+        "evidence": "- More technical attractions or gadgets or swag. AutomationLogic had a popcorn machine and beer opening USB sticks."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "a602e5be8c77860950510bd6b596033022b849aad5cbce187020d25ca6540b3a",
+      "action": "quarantine",
+      "source_doc": "guides/hiring/career_fairs.md",
+      "before": {
+        "source_node": "internships",
+        "source_kind": "Benefit",
+        "relation": "REQUIRES",
+        "target_node": "when do they start",
+        "target_kind": "Value",
+        "evidence": "- How long are internships and when do they start?"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "ced33728703e19d162a8485e117b808f1005c90382fbaf7ebbd671b52cf3b67e",
+      "action": "quarantine",
+      "source_doc": "guides/hiring/career_fairs.md",
+      "before": {
+        "source_node": "AutomationLogic",
+        "source_kind": "Organization",
+        "relation": "PROVIDES",
+        "target_node": "popcorn machine",
+        "target_kind": "Equipment",
+        "evidence": "- More technical attractions or gadgets or swag. AutomationLogic had a popcorn machine and beer opening USB sticks."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "64b3b7e6b790f28b5032c7130d2dc289b1304dfe83e19cbd4f6fa1e45185acb3",
+      "action": "quarantine",
+      "source_doc": "guides/it/Miro.md",
+      "before": {
+        "source_node": "offboarding process",
+        "source_kind": "Procedure",
+        "relation": "MANAGED_BY",
+        "target_node": "Leavers",
+        "target_kind": "Role",
+        "evidence": "Leavers are removed from the Made Tech Team as part of the offboarding process. Leavers need to be manually removed from any other client or project teams by the Team Admin, though Ops will do a clear out once a quarter."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "1e4be1a5581d5bd7686be2f34a4bece873da4f955e1be4768b04b7c0dbef8777",
+      "action": "quarantine",
+      "source_doc": "guides/learning/README.md",
+      "before": {
+        "source_node": "individual learning budget",
+        "source_kind": "Benefit",
+        "relation": "REQUIRES",
+        "target_node": "Travel and expenses",
+        "target_kind": "Benefit",
+        "evidence": "Individual learning budgets are there for you to invest in your professional development, therefore any resources outside of this will not be approved. In addition, individual learning budgets are not able to cover the following:\n\nEquipment \nSoftware\nVirtual games \nTravel and expenses"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "4d3c92d6ebddfd61e0d1b71d59e985f60394ac4cfd8c3ec664e5df57b80625f1",
+      "action": "quarantine",
+      "source_doc": "guides/learning/README.md",
+      "before": {
+        "source_node": "individual learning budgets",
+        "source_kind": "Benefit",
+        "relation": "INCLUDES",
+        "target_node": "equipment",
+        "target_kind": "Equipment",
+        "evidence": "this will not be approved. In addition, individual learning budgets are not able to cover the following:\n\nEquipment \nSoftware\nVirtual games"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "8ebbc70cfc4a8727673ba4b01b16e76380db6b0e442550ff3adfd01ffae8117a",
+      "action": "quarantine",
+      "source_doc": "guides/learning/README.md",
+      "before": {
+        "source_node": "individual learning budgets",
+        "source_kind": "Benefit",
+        "relation": "REQUIRES",
+        "target_node": "Virtual games",
+        "target_kind": "Benefit",
+        "evidence": "this will not be approved. In addition, individual learning budgets are not able to cover the following:\n\nEquipment \nSoftware\nVirtual games"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "91f7b6e03eb1b95ac51a0641c5d1667b797f53125b3c9ff8bd56e0229faf0df8",
+      "action": "quarantine",
+      "source_doc": "guides/learning/README.md",
+      "before": {
+        "source_node": "individual learning budgets",
+        "source_kind": "Benefit",
+        "relation": "REQUIRES",
+        "target_node": "Software",
+        "target_kind": "Benefit",
+        "evidence": "this will not be approved. In addition, individual learning budgets are not able to cover the following:\n\nEquipment \nSoftware\nVirtual games"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "a8be0ebc40c5a763c734a2c4a46e61159306b37d4eed66637fb76ef9e3fd5d3a",
+      "action": "quarantine",
+      "source_doc": "guides/learning/README.md",
+      "before": {
+        "source_node": "individual learning budget",
+        "source_kind": "Benefit",
+        "relation": "REQUIRES",
+        "target_node": "Virtual games",
+        "target_kind": "Benefit",
+        "evidence": "Individual learning budgets are there for you to invest in your professional development, therefore any resources outside of this will not be approved. In addition, individual learning budgets are not able to cover the following:\n\nEquipment \nSoftware\nVirtual games"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "ca5818e0b55c7343f533ecff2cf4b76cf8e65ac994d075ca46f16dee07b872b7",
+      "action": "quarantine",
+      "source_doc": "guides/learning/README.md",
+      "before": {
+        "source_node": "individual learning budget",
+        "source_kind": "Benefit",
+        "relation": "REQUIRES",
+        "target_node": "Software",
+        "target_kind": "Benefit",
+        "evidence": "Individual learning budgets are there for you to invest in your professional development, therefore any resources outside of this will not be approved. In addition, individual learning budgets are not able to cover the following:\n\nEquipment \nSoftware"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "d663c0ee299de0bb2ccd9ba39eb30d1119538c79d2e4d341860bc39d9ffa0128",
+      "action": "quarantine",
+      "source_doc": "guides/learning/README.md",
+      "before": {
+        "source_node": "individual learning budget",
+        "source_kind": "Benefit",
+        "relation": "INCLUDES",
+        "target_node": "equipment",
+        "target_kind": "Equipment",
+        "evidence": "Individual learning budgets are there for you to invest in your professional development, therefore any resources outside of this will not be approved. In addition, individual learning budgets are not able to cover the following:\n\nEquipment"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "d965fb53ae8c55e0f2358cb3874e27b1e368801a42a13386381d0cee3591255e",
+      "action": "quarantine",
+      "source_doc": "guides/learning/README.md",
+      "before": {
+        "source_node": "individual learning budgets",
+        "source_kind": "Benefit",
+        "relation": "REQUIRES",
+        "target_node": "Travel and expenses",
+        "target_kind": "Benefit",
+        "evidence": "this will not be approved. In addition, individual learning budgets are not able to cover the following:\n\nEquipment \nSoftware\nVirtual games \nTravel and expenses"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "23fedfc6d867f05695adfdfde21fbcbcc1840a2c6e980bd6c4f22587631f2e59",
+      "action": "quarantine",
+      "source_doc": "guides/welfare/ethical_boundaries.md",
+      "before": {
+        "source_node": "nobody",
+        "source_kind": "Role",
+        "relation": "REQUIRES",
+        "target_node": "not comfortable",
+        "target_kind": "Value",
+        "evidence": "At Made Tech nobody will be forced to work on a client engagement in which they're not comfortable. If you feel this way about any recent client wins or new engagements we're expecting to kick-off, please let it be known to the Scheduling team so we can factor this in to any team shape planning. If there are issues relating specifically to the client, we will also look to pick these up via other channels if appropriate."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "2e1aae8e7483218604ffb04dcc2379b56a7b87053b86b39d25c16d705024bc2a",
+      "action": "quarantine",
+      "source_doc": "roles/associate_designer.md",
+      "before": {
+        "source_node": "Associate Designers",
+        "source_kind": "Role",
+        "relation": "REQUIRES",
+        "target_node": "graduate of a vocational course in UX design",
+        "target_kind": "Value",
+        "evidence": "- be a graduate of a vocational course in UX design"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "a0d6c2dda7d345c89792db2615225ee75997c20f3b2c72d2fdd64c4567b688b1",
+      "action": "quarantine",
+      "source_doc": "roles/associate_designer.md",
+      "before": {
+        "source_node": "Associate Designers",
+        "source_kind": "Role",
+        "relation": "REQUIRES",
+        "target_node": "degree in a subject like UX design or interaction design",
+        "target_kind": "Value",
+        "evidence": "- have a degree in a subject like UX design or interaction design"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "6d15b36eb177286dc3eedc7535ee1066757dd549f33f5c26e05e5c1160dd3e29",
+      "action": "quarantine",
+      "source_doc": "roles/delivery_director.md",
+      "before": {
+        "source_node": "Delivery Director",
+        "source_kind": "Role",
+        "relation": "REQUIRES",
+        "target_node": "resources",
+        "target_kind": "Value",
+        "evidence": "Manage project teams and resources effectively"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "4af22e2047f20250d018a811670c3f30d003e5357b20e2d33720081d0dbdee20",
+      "action": "quarantine",
+      "source_doc": "roles/senior_designer.md",
+      "before": {
+        "source_node": "Senior Designers",
+        "source_kind": "Role",
+        "relation": "REQUIRES",
+        "target_node": "minimal support",
+        "target_kind": "Value",
+        "evidence": "Our Senior Designers are strong practitioners who work with minimal support and can influence and mentor others to design and deliver public services. They do this by setting the direction and assuring the quality of design delivery within a team working on complicated and large scale service. They are vocal and visible contributors to a healthy user-centred design (UCD) community and culture at Made Tech."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "939661ce3a8661dd4b5772b81fced5f1c160602dbf93c06ca192a4d30198ca08",
+      "action": "quarantine",
+      "source_doc": "roles/sfia (legacy)/delivery_support_analyst.md",
+      "before": {
+        "source_node": "Delivery Support Analyst",
+        "source_kind": "Role",
+        "relation": "REQUIRES",
+        "target_node": "smooth, efficient and high-quality implementation of delivery operational work",
+        "target_kind": "Value",
+        "evidence": "Success as a Delivery Support Analyst is measured by smooth, efficient and high-quality implementation of delivery operational work to enable account teams to run more efficiently and focus on high-value activities for our clients."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "c958cd78a8d7207d5ee9a8b64a5849bfb70460b749f798f8328b71d377a3dc2c",
+      "action": "quarantine",
+      "source_doc": "roles/sfia (legacy)/lead_software_engineer.md",
+      "before": {
+        "source_node": "Lead Software Engineer",
+        "source_kind": "Role",
+        "relation": "REQUIRES",
+        "target_node": "complex technical change of a workstream",
+        "target_kind": "Value",
+        "evidence": "Manages complex technical change of a workstream within a wider programme of work in multi-organisation stakeholder environments."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "61ef7afe67de0511cb98f1d75ec1cabef950910ff85104e4a3639853273a70fb",
+      "action": "quarantine",
+      "source_doc": "roles/sfia (legacy)/senior_content_designer.md",
+      "before": {
+        "source_node": "person in this role",
+        "source_kind": "Role",
+        "relation": "APPLIES_TO",
+        "target_node": "line management",
+        "target_kind": "Role",
+        "evidence": "- Manages own time to get designs or content changes ready for testing with users. Is able to fit in other responsibilities like line management without it affecting their team's ability to learn and deliver value."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "26f7e97b9e3ed1d25f0d69b62c993174ac7dc25111e25e3e9dac0210948275ee",
+      "action": "quarantine",
+      "source_doc": "roles/sfia (legacy)/senior_delivery_manager.md",
+      "before": {
+        "source_node": "Senior Delivery Manager",
+        "source_kind": "Role",
+        "relation": "REQUIRES",
+        "target_node": "feedback",
+        "target_kind": "Value",
+        "evidence": "Seeks feedback & initiates discussions on complex problems with Senior delivery / tech people."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "9d4b29f7b812587609aa7c72826cb6f2c68d7c847b4532d06a1d73ec0e69f67d",
+      "action": "quarantine",
+      "source_doc": "roles/sfia (legacy)/senior_delivery_manager.md",
+      "before": {
+        "source_node": "Senior Delivery Manager",
+        "source_kind": "Role",
+        "relation": "REQUIRES",
+        "target_node": "discussions on complex problems",
+        "target_kind": "Value",
+        "evidence": "Seeks feedback & initiates discussions on complex problems with Senior delivery / tech people."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "bbb5275f7706c4a9bac53d08c5260b16d12dfa9412325c6e8c87dde8b2fa769b",
+      "action": "quarantine",
+      "source_doc": "roles/sfia (legacy)/senior_designer.md",
+      "before": {
+        "source_node": "person in this role",
+        "source_kind": "Role",
+        "relation": "APPLIES_TO",
+        "target_node": "line management",
+        "target_kind": "Role",
+        "evidence": "- Manages own time to get prototype work ready for testing with users. Is able to fit in other responsibilities like line management without it affecting their team's ability to learn and deliver value."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "e48197a3bde3565989561fe3ddd04f184d7657c6a858722f2c6c51dc6a6b9e6f",
+      "action": "quarantine",
+      "source_doc": "roles/sfia (legacy)/senior_software_engineer.md",
+      "before": {
+        "source_node": "Senior Software Engineer",
+        "source_kind": "Role",
+        "relation": "REQUIRES",
+        "target_node": "complex technical change across multiple systems and legacy technology",
+        "target_kind": "Value",
+        "evidence": "Manages complex technical change across multiple systems and legacy technology."
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "ac1d8a8781b7b3baac0a3acd8140b0432009a9145fb3c441a1f76d9973993497",
+      "action": "quarantine",
+      "source_doc": "roles/sfia (legacy)/ucd_principal.md",
+      "before": {
+        "source_node": "person in this role",
+        "source_kind": "Role",
+        "relation": "APPLIES_TO",
+        "target_node": "promoted to a Lead or Principal",
+        "target_kind": "Role",
+        "evidence": "- Successfully supports someone they line manage to get promoted to a Lead or Principal"
+      },
+      "status": "applied_quarantine"
+    },
+    {
+      "fact_id": "3f0f33d5f8fa3b1dfeff15321cdc0f6cd63373795ce8c028e7d16b7301efd03d",
+      "action": "replace",
+      "source_doc": "benefits/cycle_to_work_scheme.md",
+      "before": {
+        "source_node": "Cycle To Work Scheme",
+        "source_kind": "Benefit",
+        "relation": "HAS_CONDITION",
+        "target_node": "one agreement",
+        "target_kind": "Policy",
+        "evidence": "You can only be in one agreement at a time"
+      },
+      "after": {
+        "source_node": "Cycle To Work Scheme",
+        "source_label": "Benefit",
+        "relation": "HAS_CONDITION",
+        "target_node": "maximum one active agreement at a time",
+        "target_label": "Rule"
+      },
+      "status": "applied_replace"
+    },
+    {
+      "fact_id": "5c9a32c58f7b32885a7421f720c15fdf051944b517081b8d00dd6e68a0cfde2a",
+      "action": "replace",
+      "source_doc": "benefits/cycle_to_work_scheme.md",
+      "before": {
+        "source_node": "remaining gross balance",
+        "source_kind": "Value",
+        "relation": "REQUIRES",
+        "target_node": "deducted from your last payslip",
+        "target_kind": "Procedure",
+        "evidence": "If you were to leave your company or be made redundant in your hire period, the remaining gross balance would simply be deducted from your last payslip."
+      },
+      "after": {
+        "source_node": "CycleScheme hire agreement",
+        "source_label": "Policy",
+        "relation": "HAS_CONDITION",
+        "target_node": "deduction of remaining balance from final payslip on exit",
+        "target_label": "Procedure"
+      },
+      "status": "applied_replace"
+    },
+    {
+      "fact_id": "43bed9d55831b663f8e801e63f656d32e26127136dfb58370eb89a4274b90c11",
+      "action": "replace",
+      "source_doc": "benefits/pension_scheme.md",
+      "before": {
+        "source_node": "pension contribution",
+        "source_kind": "Benefit",
+        "relation": "HAS_CONDITION",
+        "target_node": "no maximum contribution",
+        "target_kind": "Policy",
+        "evidence": "There is no maximum contribution, however your salary must remain above the national minimum wage thresholds set by HMRC."
+      },
+      "after": {
+        "source_node": "pension contribution",
+        "source_label": "Benefit",
+        "relation": "HAS_CONDITION",
+        "target_node": "salary must remain above national minimum wage thresholds",
+        "target_label": "Rule"
+      },
+      "status": "applied_replace"
+    },
+    {
+      "fact_id": "0423bbfea94dfec418369d077989d60285a5e9ebbe36760f1c8e3bb80176bbfa",
+      "action": "replace",
+      "source_doc": "benefits/work_ready.md",
+      "before": {
+        "source_node": "Work Ready allowance",
+        "source_kind": "Benefit",
+        "relation": "APPLIES_TO",
+        "target_node": "essential equipment",
+        "target_kind": "Equipment",
+        "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+      },
+      "after": {
+        "source_node": "Work Ready allowance",
+        "source_label": "Benefit",
+        "relation": "PROVIDES",
+        "target_node": "essential equipment",
+        "target_label": "Equipment"
+      },
+      "status": "applied_replace"
+    },
+    {
+      "fact_id": "7d7203495e96899c134d6279841e2e844bdff2c89783b448649b4cb1cb816426",
+      "action": "replace",
+      "source_doc": "guides/equality-diversity-and-inclusion/policy.md",
+      "before": {
+        "source_node": "this policy",
+        "source_kind": "Policy",
+        "relation": "MANAGED_BY",
+        "target_node": "Made Tech",
+        "target_kind": "Organization",
+        "evidence": "Made Tech is responsible for this policy, and for ensuring that all our staff understand their rights and obligations as detailed within it, and for any necessary training on equal opportunities."
+      },
+      "after": {
+        "source_node": "Equal Opportunities Policy",
+        "source_label": "Policy",
+        "relation": "MANAGED_BY",
+        "target_node": "Made Tech",
+        "target_label": "Organization"
+      },
+      "status": "applied_replace"
+    },
+    {
+      "fact_id": "8fea2d887776b021d0a0486a478fa9517876fdd34085d6d87383e04af34e931c",
+      "action": "split",
+      "source_doc": "benefits/season_ticket_loan.md",
+      "before": {
+        "source_node": "Season Ticket Loan",
+        "source_kind": "Benefit",
+        "relation": "APPLIES_TO",
+        "target_node": "Employee",
+        "target_kind": "Role",
+        "evidence": "On completion of the probation period, we offer a season ticket loan"
+      },
+      "after": [
+        {
+          "source_node": "Season Ticket Loan",
+          "source_label": "Benefit",
+          "relation": "APPLIES_TO",
+          "target_node": "Employee",
+          "target_label": "Role"
+        },
+        {
+          "source_node": "Season Ticket Loan",
+          "source_label": "Benefit",
+          "relation": "HAS_CONDITION",
+          "target_node": "completion of probation period",
+          "target_label": "Rule"
+        }
+      ],
+      "status": "applied_split"
+    }
+  ]
+}

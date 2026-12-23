@@ -1,0 +1,25 @@
+{
+  "run_directory": "data/graph_optimization/acceptance_after_context_fix_20261026_1416",
+  "timestamp": "2026-10-26T14:27:00Z",
+  "artifacts_count": 18,
+  "artifacts_sha256": {
+    "answers.json": "2cb1c83bd024627a3f49534d1ac427d41d7c442412798d4eecca514eeacae485",
+    "case_scores.csv": "088d4610f072a33f7540f0b3743d3b92550926ee9d19a01520fb6697e32ef137",
+    "collection_verification.json": "ce87381e9ab2d142bffdcc0c93c67b7122ee8ec202c1ce5d9e10554201fef0d0",
+    "comparison.json": "d4639573df3e034fd0de93bbce0f8a1939a41748e020099bbc58df721ad45194",
+    "demo_script.md": "744b3455c3c0b14f364e553a102953de753de49794a9fedc3d15ad4404966bdd",
+    "deployed_code_snapshot/answer_checks.py": "f2c2f0fc8a1704d71b9eb68e056cfae25f1b0aa6cb7c8878941104062682b419",
+    "deployed_code_snapshot/evidence_selection.py": "f7ba7e8e2f84f332ec5a0c153aae57dbe86db6ee5f8568911fe242500b27bb27",
+    "deployed_code_snapshot/service.py": "845539870f486bdd2c13a41d7ca11d013773f58cd49aa7a8bfa0fffacb61979d",
+    "deployed_code_snapshot/test_evidence_selection.py": "a3621496a218ee0ab3a71bba362c25a586eebfd46fd4e46491e8c57cecf9cae2",
+    "deployment_checks.json": "557f327b490bdbcbeb8f86a1c44f92dff5824e3111a4eb81b6a2c3a5cbffff2f",
+    "frozen_manifest.json": "fffc5ada3e5bb0544bad92d9c928c5588dd2dada6380ab975bfaf7d6a9e3d152",
+    "gold.json": "c027942f918f5beabf2e017f9593357ddffbd56bd5614201f66bcbd4187198f1",
+    "metrics.json": "78f8285c28838010d1c3dbdfcb2e3cbd645c2cb17f29dd0e11fdca19d809456d",
+    "questions.json": "93161ea206be64ae02f8dd7e8a142e11be5c0b8763d559e836c0b58227efb028",
+    "raw_attempts.jsonl": "ec036470cb5a47aa5890c35ac184ec23851e7b5c8377b0c5b545d2d0b9956c85",
+    "report.md": "b7f0703fb36fd77bc1db45d187d59965e0a5f9324d57fa1df1f3cef65ed48122",
+    "review_decisions.json": "5ddfaef81fc9884e30e8356270c927ab54d7e378e5ebb1f2c047c6268a556d77",
+    "tests.log": "4a0c4442414f29011479ad56d69267cd87e8ee62f5bb723f4a43274f9e3cc25b"
+  }
+}

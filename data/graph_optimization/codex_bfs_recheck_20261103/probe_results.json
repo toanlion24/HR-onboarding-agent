@@ -1,0 +1,67 @@
+{
+  "wrong_policy_approval_still_relevant": true,
+  "mixed_policy_coverage_still_true": true,
+  "unrelated_short_evidence_accepted": true,
+  "passage_bridge_queries": [
+    "Source",
+    "Bridge"
+  ],
+  "effective_bfs_deadline_ms": 30000,
+  "snapshot_returns_facts_with_all_docs_draft_in_ram": true,
+  "reported_depth2_cases": [
+    {
+      "id": "chain_04",
+      "category": "two_step_chain"
+    },
+    {
+      "id": "chain_08",
+      "category": "two_step_chain"
+    },
+    {
+      "id": "chain_11",
+      "category": "two_step_chain"
+    },
+    {
+      "id": "trap_01",
+      "category": "trap_cases"
+    },
+    {
+      "id": "trap_03",
+      "category": "trap_cases"
+    },
+    {
+      "id": "trap_05",
+      "category": "trap_cases"
+    },
+    {
+      "id": "trap_08",
+      "category": "trap_cases"
+    }
+  ],
+  "depth2_path_counts": {
+    "chain_04": 2,
+    "chain_08": 10,
+    "chain_11": 21,
+    "trap_01": 6,
+    "trap_03": 2,
+    "trap_05": 19,
+    "trap_08": 2
+  },
+  "chain_cases_with_depth2": 3,
+  "service_bypass_case_count": 33,
+  "total_adjacency_calls": 34,
+  "empty_gold_perfect_cases": [
+    "trap_03",
+    "trap_08"
+  ],
+  "answer_leak_still_present": {
+    "plan_mode": "direct",
+    "requirements": [
+      {
+        "id": "r1",
+        "query": "Work Ready allowance £250 budget",
+        "depends_on": []
+      }
+    ]
+  }
+}

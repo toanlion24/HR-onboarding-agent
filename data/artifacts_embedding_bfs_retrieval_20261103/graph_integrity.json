@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-11-03 19:31:07",
+  "verdict": "PASS",
+  "checks": {
+    "node_count": {
+      "before": 15373,
+      "after": 15373,
+      "match": true
+    },
+    "rel_count": {
+      "before": 22325,
+      "after": 22325,
+      "match": true
+    },
+    "revision": {
+      "before": 17,
+      "after": 17,
+      "match": true
+    },
+    "generation": {
+      "before": "0444f6d3edca4be4bc65704191c023bb",
+      "after": "0444f6d3edca4be4bc65704191c023bb",
+      "match": true
+    },
+    "snapshot_sha256": {
+      "before": "facfbf7509e13aaa70d4dc59f34ca780669a3bdec0bdb61c8d8783c72c8d3104",
+      "after": "facfbf7509e13aaa70d4dc59f34ca780669a3bdec0bdb61c8d8783c72c8d3104",
+      "match": true
+    }
+  },
+  "guarantee": "Zero in-place modifications to Neo4j graph, corpus, Facts, or aliases during retrieval architecture refactor."
+}

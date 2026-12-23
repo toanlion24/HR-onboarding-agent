@@ -1,0 +1,36 @@
+{
+  "duplicate_bridge_retest": {
+    "returned_facts": 2,
+    "stop_reason": "max_depth",
+    "depth": 2,
+    "batch_calls": [
+      [
+        "A"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "passage_encodes": 1,
+    "failed_closed": false
+  },
+  "final_state_failure_retest": {
+    "failed_closed": true
+  },
+  "blacklist_removed": true,
+  "context_tiny_budget_retest": {
+    "chars": 0,
+    "citations": 0,
+    "sources": 0
+  },
+  "ranking_outside_deadline": {
+    "budget_ms": 10,
+    "returned_elapsed_ms": 2000.0,
+    "stop_reason": "max_depth",
+    "returned_facts": 2
+  },
+  "multihop_flag_route": {
+    "old_coordinator_called": true,
+    "unified_answer_called": false
+  }
+}

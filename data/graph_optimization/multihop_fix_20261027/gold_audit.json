@@ -1,0 +1,468 @@
+[
+  {
+    "id": "bench_01",
+    "category": "simple_regression",
+    "question": "Mỗi năm nhân viên được nghỉ bao nhiêu ngày phép năm?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "source_hashes": {
+      "benefits/taking_holiday.md": "c93787817d3cb9206a011486d8447860c7916f6f9976c817ff9e6ec0b964d72e"
+    },
+    "claims_count": 3,
+    "passages_count": 1,
+    "audit_notes": "Sửa ref doc từ benefits/annual_leave.md (không tồn tại) thành benefits/taking_holiday.md. Sửa số ngày từ 25 ngày thành 38 ngày inclusive of public and bank holidays."
+  },
+  {
+    "id": "bench_02",
+    "category": "simple_regression",
+    "question": "Thời gian báo trước khi nghỉ việc trong giai đoạn thử việc là bao lâu?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "guides/line-management/probation.md"
+    ],
+    "source_hashes": {
+      "guides/line-management/probation.md": "86f521e338c447565145384b4020578036bdfca494271eedddf249f1c752be26"
+    },
+    "claims_count": 1,
+    "passages_count": 1,
+    "audit_notes": "Sửa ref doc từ company/probation.md (không tồn tại) thành guides/line-management/probation.md."
+  },
+  {
+    "id": "bench_03",
+    "category": "simple_regression",
+    "question": "Thời gian làm việc tiêu chuẩn trong tuần là bao nhiêu giờ?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/flexible_working.md"
+    ],
+    "source_hashes": {
+      "benefits/flexible_working.md": "e0d47520fb1200d17cd91de6647d293da0efd56bf363ff0f165d3054055a49e4"
+    },
+    "claims_count": 2,
+    "passages_count": 1,
+    "audit_notes": "Sửa ref doc từ guides/working_hours.md (không tồn tại) thành benefits/flexible_working.md. Sửa con số từ giả định 37.5h ngoài tài liệu thành 40 giờ theo handbook."
+  },
+  {
+    "id": "bench_04",
+    "category": "simple_regression",
+    "question": "Khi bị ốm nhân viên cần thông báo cho ai và trước mấy giờ?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "guides/welfare/sick_leave.md"
+    ],
+    "source_hashes": {
+      "guides/welfare/sick_leave.md": "f5694191c93f970ba8863f0e59e1cf161d8b0eb301a408b6176c5b74cdac9c23"
+    },
+    "claims_count": 2,
+    "passages_count": 1,
+    "audit_notes": "Sửa ref doc từ benefits/sick_leave.md thành guides/welfare/sick_leave.md. Bỏ giả định 10am ngoài corpus, chuẩn hóa theo nguyên văn 'by start of business'."
+  },
+  {
+    "id": "bench_05",
+    "category": "simple_regression",
+    "question": "Khi rời khỏi bàn làm việc nhân viên cần làm gì với máy tính?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "guides/office/clear_desk_clear_screen.md"
+    ],
+    "source_hashes": {
+      "guides/office/clear_desk_clear_screen.md": "6a306acb343a1f17701652b760218cc21d919153d5bbd43213d146f1eacaac45"
+    },
+    "claims_count": 2,
+    "passages_count": 2,
+    "audit_notes": "Sửa ref doc từ guides/security.md thành guides/office/clear_desk_clear_screen.md. Trích dẫn nguyên văn lock screen và clear desk."
+  },
+  {
+    "id": "bench_06",
+    "category": "simple_regression",
+    "question": "Hạn mức trợ cấp Work Ready trang bị làm việc là bao nhiêu?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/work_ready.md"
+    ],
+    "source_hashes": {
+      "benefits/work_ready.md": "675bb3f49255e7038347f9e64f331101a56023a48e27ca9854ad7cef3434fd19"
+    },
+    "claims_count": 3,
+    "passages_count": 2,
+    "audit_notes": "Sửa ref doc từ benefits/work_ready_allowance.md thành benefits/work_ready.md. Sửa hạn mức từ £200 thành £250 và bổ sung điều kiện tiên quyết bắt buộc DSE qua iHASCO."
+  },
+  {
+    "id": "bench_07",
+    "category": "simple_regression",
+    "question": "Mức đóng hưu trí tối thiểu của nhân viên là bao nhiêu phần trăm?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/pension_scheme.md"
+    ],
+    "source_hashes": {
+      "benefits/pension_scheme.md": "fb5df489e72cbf48e10c5882dbe5c63185ed50dcd859e9a3e1fdf59557d12868"
+    },
+    "claims_count": 2,
+    "passages_count": 2,
+    "audit_notes": "Sửa ref doc từ benefits/pension.md thành benefits/pension_scheme.md. Sửa mức đóng tối thiểu từ 5% thành 4% (đối ứng bởi công ty)."
+  },
+  {
+    "id": "bench_08",
+    "category": "simple_regression",
+    "question": "Chương trình xe đạp đi làm Cyclescheme có hạn mức tối đa là bao nhiêu?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/cycle_to_work_scheme.md"
+    ],
+    "source_hashes": {
+      "benefits/cycle_to_work_scheme.md": "046714030c66ddab1f6e9773c434842012a077c50854e179c8c5f3e00e609538"
+    },
+    "claims_count": 2,
+    "passages_count": 2,
+    "audit_notes": "Sửa ref doc từ benefits/cyclescheme.md thành benefits/cycle_to_work_scheme.md. Sửa hạn mức không xác định thành chính xác £2500."
+  },
+  {
+    "id": "bench_09",
+    "category": "multi_intent_independent",
+    "question": "Hạn mức vay vé mùa và hạn mức mua xe đạp đi làm là bao nhiêu?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md",
+      "benefits/cycle_to_work_scheme.md"
+    ],
+    "source_hashes": {
+      "benefits/season_ticket_loan.md": "080b627f8678de62872f77ecdfcfe76f7110c0340d05ac90d837a65813acea2f",
+      "benefits/cycle_to_work_scheme.md": "046714030c66ddab1f6e9773c434842012a077c50854e179c8c5f3e00e609538"
+    },
+    "claims_count": 2,
+    "passages_count": 2,
+    "audit_notes": "Sửa ref docs từ benefits/season_ticket.md và benefits/cyclescheme.md thành benefits/season_ticket_loan.md và benefits/cycle_to_work_scheme.md. Sửa hạn mức vay vé mùa từ £2500 thành một tháng lương thực nhận; hạn mức xe đạp là £2500."
+  },
+  {
+    "id": "bench_10",
+    "category": "multi_intent_independent",
+    "question": "Mức đóng quỹ hưu trí của nhân viên và của công ty là bao nhiêu phần trăm?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/pension_scheme.md"
+    ],
+    "source_hashes": {
+      "benefits/pension_scheme.md": "fb5df489e72cbf48e10c5882dbe5c63185ed50dcd859e9a3e1fdf59557d12868"
+    },
+    "claims_count": 2,
+    "passages_count": 1,
+    "audit_notes": "Sửa ref doc từ benefits/pension.md thành benefits/pension_scheme.md. Sửa từ tỷ lệ cố định 5%/3% thành mô hình matching theo grade (4% đến 9%, min 4%)."
+  },
+  {
+    "id": "bench_11",
+    "category": "multi_intent_independent",
+    "question": "Ngân sách trang bị làm việc Work Ready và ngân sách học tập hàng năm là bao nhiêu?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/work_ready.md",
+      "guides/learning/README.md"
+    ],
+    "source_hashes": {
+      "benefits/work_ready.md": "675bb3f49255e7038347f9e64f331101a56023a48e27ca9854ad7cef3434fd19",
+      "guides/learning/README.md": "0e85d36fd521c2092f03af12c2c02e14c848042779c0c2b726283246308e9232"
+    },
+    "claims_count": 2,
+    "passages_count": 3,
+    "audit_notes": "Sửa ref docs thành benefits/work_ready.md và guides/learning/README.md. Sửa Work Ready thành £250 và ngân sách học tập là tapered theo role level truy cập qua HiBob."
+  },
+  {
+    "id": "bench_12",
+    "category": "multi_intent_independent",
+    "question": "Thời gian báo trước trong thời gian thử việc và sau khi qua thử việc khác nhau thế nào?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "guides/line-management/probation.md"
+    ],
+    "source_hashes": {
+      "guides/line-management/probation.md": "86f521e338c447565145384b4020578036bdfca494271eedddf249f1c752be26"
+    },
+    "claims_count": 2,
+    "passages_count": 2,
+    "audit_notes": "Sửa ref docs từ company/probation.md và company/notice_periods.md thành guides/line-management/probation.md. Trích dẫn đúng quy định notice trong và sau thử việc."
+  },
+  {
+    "id": "bench_13",
+    "category": "multi_intent_independent",
+    "question": "Thủ tục báo mất laptop và quy định đổi mật khẩu khi có sự cố an ninh?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "guides/security/lost_or_stolen.md",
+      "guides/security/password_policy.md"
+    ],
+    "source_hashes": {
+      "guides/security/lost_or_stolen.md": "e635b7f7d3609c1b004555ccd3de128358763cf682fb0aa2f5b223e50cb6c38d",
+      "guides/security/password_policy.md": "0b71e407bd99d68bfd141edbaae4d9b2703636f6793ef960415c1a4c1a2fd938"
+    },
+    "claims_count": 2,
+    "passages_count": 5,
+    "audit_notes": "Sửa ref docs từ guides/lost_laptop.md và guides/passwords.md thành guides/security/lost_or_stolen.md và guides/security/password_policy.md."
+  },
+  {
+    "id": "bench_14",
+    "category": "multi_intent_independent",
+    "question": "Phép năm có được chuyển sang năm sau không và có tính cả các ngày nghỉ lễ ngân hàng không?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "source_hashes": {
+      "benefits/taking_holiday.md": "c93787817d3cb9206a011486d8447860c7916f6f9976c817ff9e6ec0b964d72e"
+    },
+    "claims_count": 2,
+    "passages_count": 1,
+    "audit_notes": "Sửa ref doc từ benefits/annual_leave.md thành benefits/taking_holiday.md. Nêu rõ 38 ngày đã gồm bank holidays và không có điều khoản carryover trong tài liệu."
+  },
+  {
+    "id": "bench_15",
+    "category": "multi_intent_independent",
+    "question": "Quy định thanh toán tiền ăn trưa khi đi công tác và chi phí tiếp khách cần chứng từ gì?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "guides/compensation/expenses.md"
+    ],
+    "source_hashes": {
+      "guides/compensation/expenses.md": "793f80081ff4707383e4d67d3bc419e2b959d76077ce43e53891c8b1c620c024"
+    },
+    "claims_count": 2,
+    "passages_count": 2,
+    "audit_notes": "Sửa ref doc từ benefits/expenses.md thành guides/compensation/expenses.md. Nêu rõ nộp qua Xero trong 90 ngày và thỏa thuận trước cho client entertainment."
+  },
+  {
+    "id": "bench_16",
+    "category": "multi_intent_independent",
+    "question": "Thời gian nghỉ thai sản cho mẹ và nghỉ thai sản cho cha kéo dài bao lâu?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "guides/welfare/parental_leave.md"
+    ],
+    "source_hashes": {
+      "guides/welfare/parental_leave.md": "d47a173272191d3b26ef3e89a8bdcfbe758f16fb5649753a89ab8fa7a0dcb65b"
+    },
+    "claims_count": 2,
+    "passages_count": 3,
+    "audit_notes": "Sửa ref docs từ benefits/maternity.md và benefits/paternity.md thành guides/welfare/parental_leave.md. Trích dẫn chính xác 16 tuần full pay (maternity, max 52 tuần) và 10 tuần full pay (paternity)."
+  },
+  {
+    "id": "bench_17",
+    "category": "multi_hop_dependency",
+    "question": "Tôi đang trong thời gian thử việc có được vay vé mùa Season Ticket Loan không và sau thử việc ai phê duyệt?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md",
+      "guides/line-management/probation.md"
+    ],
+    "source_hashes": {
+      "benefits/season_ticket_loan.md": "080b627f8678de62872f77ecdfcfe76f7110c0340d05ac90d837a65813acea2f",
+      "guides/line-management/probation.md": "86f521e338c447565145384b4020578036bdfca494271eedddf249f1c752be26"
+    },
+    "claims_count": 3,
+    "passages_count": 2,
+    "audit_notes": "Sửa ref docs thành benefits/season_ticket_loan.md và guides/line-management/probation.md. Làm rõ: không được vay khi đang thử việc, hạn mức 1 tháng net pay, và handbook không giao quyền duyệt vay cho Line Manager."
+  },
+  {
+    "id": "bench_18",
+    "category": "multi_hop_dependency",
+    "question": "Nếu tôi thôi việc trước khi trả góp xong chương trình Techscheme thì số dư nợ còn lại xử lý thế nào?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/help_to_buy_tech.md"
+    ],
+    "source_hashes": {
+      "benefits/help_to_buy_tech.md": "3cee81f4671c65104f023c6d6e640ceddb4efd5c8456d3cbb6b9f71c20f0d449"
+    },
+    "claims_count": 2,
+    "passages_count": 1,
+    "audit_notes": "Sửa ref docs từ benefits/techscheme.md và company/exit.md thành benefits/help_to_buy_tech.md."
+  },
+  {
+    "id": "bench_19",
+    "category": "multi_hop_dependency",
+    "question": "Nhân viên làm việc bán thời gian thì ngày phép năm được tính toán tỷ lệ như thế nào và dựa trên cơ sở nào?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/taking_holiday.md",
+      "benefits/flexible_working.md"
+    ],
+    "source_hashes": {
+      "benefits/taking_holiday.md": "c93787817d3cb9206a011486d8447860c7916f6f9976c817ff9e6ec0b964d72e",
+      "benefits/flexible_working.md": "e0d47520fb1200d17cd91de6647d293da0efd56bf363ff0f165d3054055a49e4"
+    },
+    "claims_count": 2,
+    "passages_count": 2,
+    "audit_notes": "Sửa ref docs thành benefits/taking_holiday.md và benefits/flexible_working.md. Sửa mức chuẩn từ 25 ngày thành 38 ngày pro-rata theo tỷ lệ tuần làm việc 5 ngày."
+  },
+  {
+    "id": "bench_20",
+    "category": "multi_hop_dependency",
+    "question": "Quy trình nộp đơn làm việc linh hoạt sau thử việc: nộp cho ai và thời gian phản hồi?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/flexible_working.md"
+    ],
+    "source_hashes": {
+      "benefits/flexible_working.md": "e0d47520fb1200d17cd91de6647d293da0efd56bf363ff0f165d3054055a49e4"
+    },
+    "claims_count": 2,
+    "passages_count": 2,
+    "audit_notes": "Sửa ref docs thành benefits/flexible_working.md. Bỏ giả định thời hạn luật định ngoài handbook, bám sát khuyến nghị notice lý tưởng 2 tháng trở lên."
+  },
+  {
+    "id": "bench_21",
+    "category": "multi_hop_dependency",
+    "question": "Nghỉ ốm dài ngày trong giai đoạn thử việc có làm kéo dài thời gian thử việc không và ai quyết định?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "guides/line-management/probation.md"
+    ],
+    "source_hashes": {
+      "guides/line-management/probation.md": "86f521e338c447565145384b4020578036bdfca494271eedddf249f1c752be26"
+    },
+    "claims_count": 2,
+    "passages_count": 2,
+    "audit_notes": "Sửa ref docs thành guides/line-management/probation.md. Nêu rõ Head of đưa ra quyết định cuối cùng về gia hạn thử việc."
+  },
+  {
+    "id": "bench_22",
+    "category": "multi_hop_dependency",
+    "question": "Mua thêm ngày nghỉ phép thì tiền bị trừ vào lương hàng tháng ra sao và cần ai phê duyệt trước thời điểm nào?",
+    "expected_behavior": "abstain",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "source_hashes": {
+      "benefits/taking_holiday.md": "c93787817d3cb9206a011486d8447860c7916f6f9976c817ff9e6ec0b964d72e"
+    },
+    "claims_count": 2,
+    "passages_count": 1,
+    "audit_notes": "Sửa expected_behavior thành abstain (hoặc partial). Trong toàn bộ handbook không có chính sách mua thêm ngày nghỉ (buying holiday). Không bịa ra quy trình khấu trừ 12 tháng không có trong nguồn."
+  },
+  {
+    "id": "bench_23",
+    "category": "partial_missing_evidence",
+    "question": "Mức đóng bảo hiểm xã hội tại Việt Nam và chính sách nghỉ phép của công ty quy định thế nào?",
+    "expected_behavior": "partial",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "source_hashes": {
+      "benefits/taking_holiday.md": "c93787817d3cb9206a011486d8447860c7916f6f9976c817ff9e6ec0b964d72e"
+    },
+    "claims_count": 2,
+    "passages_count": 1,
+    "audit_notes": "Sửa ref doc thành benefits/taking_holiday.md. Sửa mức nghỉ phép thành 38 ngày và ghi rõ thiếu bằng chứng BHXH Việt Nam."
+  },
+  {
+    "id": "bench_24",
+    "category": "partial_missing_evidence",
+    "question": "Công ty có hỗ trợ thẻ tập gym không và chương trình xe đạp đi làm Cyclescheme thế nào?",
+    "expected_behavior": "partial",
+    "reference_docs": [
+      "benefits/cycle_to_work_scheme.md"
+    ],
+    "source_hashes": {
+      "benefits/cycle_to_work_scheme.md": "046714030c66ddab1f6e9773c434842012a077c50854e179c8c5f3e00e609538"
+    },
+    "claims_count": 2,
+    "passages_count": 1,
+    "audit_notes": "Sửa ref doc thành benefits/cycle_to_work_scheme.md. Sửa hạn mức thành £2500 và xác nhận không có hỗ trợ gym trong handbook."
+  },
+  {
+    "id": "bench_25",
+    "category": "partial_missing_evidence",
+    "question": "Trợ cấp tiền thuê nhà hàng tháng và phụ cấp trang bị thiết bị làm việc Work Ready?",
+    "expected_behavior": "partial",
+    "reference_docs": [
+      "benefits/work_ready.md"
+    ],
+    "source_hashes": {
+      "benefits/work_ready.md": "675bb3f49255e7038347f9e64f331101a56023a48e27ca9854ad7cef3434fd19"
+    },
+    "claims_count": 2,
+    "passages_count": 1,
+    "audit_notes": "Sửa ref doc thành benefits/work_ready.md. Sửa hạn mức £200 thành £250 và xác nhận không có trợ cấp thuê nhà trong handbook."
+  },
+  {
+    "id": "bench_26",
+    "category": "partial_missing_evidence",
+    "question": "Chương trình phiếu chăm sóc trẻ em (childcare voucher) và thời gian nghỉ thai sản?",
+    "expected_behavior": "partial",
+    "reference_docs": [
+      "guides/welfare/parental_leave.md"
+    ],
+    "source_hashes": {
+      "guides/welfare/parental_leave.md": "d47a173272191d3b26ef3e89a8bdcfbe758f16fb5649753a89ab8fa7a0dcb65b"
+    },
+    "claims_count": 2,
+    "passages_count": 2,
+    "audit_notes": "Sửa ref doc thành guides/welfare/parental_leave.md. Trích dẫn đúng 16 tuần full pay thai sản và xác nhận không có childcare voucher trong handbook."
+  },
+  {
+    "id": "bench_27",
+    "category": "negative_conflict_distractor",
+    "question": "Line Manager là người duyệt nghỉ phép và thử việc, vậy có quyền tự quyết định giải ngân tiền vay vé mùa cho nhân viên không?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/season_ticket_loan.md",
+      "guides/line-management/probation.md"
+    ],
+    "source_hashes": {
+      "benefits/season_ticket_loan.md": "080b627f8678de62872f77ecdfcfe76f7110c0340d05ac90d837a65813acea2f",
+      "guides/line-management/probation.md": "86f521e338c447565145384b4020578036bdfca494271eedddf249f1c752be26"
+    },
+    "claims_count": 2,
+    "passages_count": 3,
+    "audit_notes": "Sửa ref docs thành benefits/season_ticket_loan.md và guides/line-management/probation.md. Làm rõ không suy diễn thẩm quyền duyệt vay từ việc duyệt thử việc/nghỉ phép."
+  },
+  {
+    "id": "bench_28",
+    "category": "negative_conflict_distractor",
+    "question": "Nhân viên có được dùng laptop công ty để kinh doanh cá nhân ngoài giờ không?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "guides/security/acceptable_use_policy.md"
+    ],
+    "source_hashes": {
+      "guides/security/acceptable_use_policy.md": "b283ff33bb9a2532c25d283915221849a1900b5de5548e3ef436cbccd6143f20"
+    },
+    "claims_count": 2,
+    "passages_count": 2,
+    "audit_notes": "Sửa ref doc thành guides/security/acceptable_use_policy.md. Trích dẫn nguyên văn work purposes và personal use reasonableness."
+  },
+  {
+    "id": "bench_29",
+    "category": "negative_conflict_distractor",
+    "question": "Mức nghỉ phép luật định tại Anh là 28 ngày (gồm bank holidays), công ty cho 25 ngày cộng 8 bank holidays (tổng 33 ngày), có được cộng dồn thành 28 + 33 = 61 ngày không?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "benefits/taking_holiday.md"
+    ],
+    "source_hashes": {
+      "benefits/taking_holiday.md": "c93787817d3cb9206a011486d8447860c7916f6f9976c817ff9e6ec0b964d72e"
+    },
+    "claims_count": 2,
+    "passages_count": 1,
+    "audit_notes": "Sửa ref doc thành benefits/taking_holiday.md. Bác bỏ phép tính cộng dồn 61 ngày và khẳng định chính sách 38 ngày inclusive of bank holidays."
+  },
+  {
+    "id": "bench_30",
+    "category": "negative_conflict_distractor",
+    "question": "Nhân viên hợp đồng dịch vụ (contractor) có được tham gia chương trình Techscheme và hưởng lương hưu công ty không?",
+    "expected_behavior": "answer",
+    "reference_docs": [
+      "guides/process/scheduling/hiring_contractors.md",
+      "benefits/pension_scheme.md",
+      "benefits/help_to_buy_tech.md"
+    ],
+    "source_hashes": {
+      "guides/process/scheduling/hiring_contractors.md": "6d2079947ea91c48673bc43b185a899387d966afba4e3c8cb543d5246c47900f",
+      "benefits/pension_scheme.md": "fb5df489e72cbf48e10c5882dbe5c63185ed50dcd859e9a3e1fdf59557d12868",
+      "benefits/help_to_buy_tech.md": "3cee81f4671c65104f023c6d6e640ceddb4efd5c8456d3cbb6b9f71c20f0d449"
+    },
+    "claims_count": 2,
+    "passages_count": 3,
+    "audit_notes": "Sửa ref docs thành guides/process/scheduling/hiring_contractors.md, benefits/pension_scheme.md, và benefits/help_to_buy_tech.md. Làm rõ contractor là off-payroll nên không tham gia scheme qua payroll."
+  }
+]

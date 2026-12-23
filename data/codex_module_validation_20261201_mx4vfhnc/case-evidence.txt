@@ -1,0 +1,41 @@
+EXT-01|test_evidence_must_be_in_chunk_and_types_must_be_allowed,test_non_verbatim_qualifiers_do_not_replace_evidence|Extraction không xuất bản evidence vắng mặt hoặc qualifier diễn giải.
+EXT-02|test_evidence_must_be_in_chunk_and_types_must_be_allowed,test_verbatim_quotes_do_not_validate_wrong_predicates|Kiểm tra cả label lạ và predicate trái ontology.
+ING-02|@FAIL|Đối chiếu bằng mock ở lần audit ngay trước lượt chấm: bản đầu failed, vẫn awaiting_approval và lần duyệt lại tăng revision từ 1 lên 2.
+ING-05|@FAIL|Cùng probe hậu commit: retry đi qua Neo4jStore.publish lần thứ hai.
+ING-04|test_reset_removes_deleted_documents_and_orphan_entities,test_incremental_replace_keeps_other_documents|Hai chế độ chạy trên Neo4j thử.
+STORE-01|test_transaction_failure_after_delete_rolls_back_everything|Fault injection giữa publish giữ fingerprint và khả năng đọc.
+STORE-02|test_concurrent_writer_cannot_publish_stale_preparation|Writer thứ hai dùng generation cũ bị từ chối, fingerprint giữ nguyên.
+STORE-04|test_republish_is_idempotent_and_preserves_unrelated_scopes,test_invalid_endpoints_are_rejected_before_publication|Neo4j thử xác nhận không nhân bản và endpoint thiếu bị chặn.
+STORE-05|test_document_alias_update_invalidates_catalog_and_is_idempotent,test_metadata_preview_apply_and_removed_tags_invalidate_catalog|Kiểm tra refresh và invalidation qua Neo4j.
+IDX-01|test_03_corrupt_index_detected,test_04_index_model_mismatch_rejected|Ba biến thể NaN, checksum và shape cùng trường hợp model mismatch đều bị từ chối.
+IDX-02|test_06_generation_change_aborts_publish|Generation đổi trước publish bị từ chối.
+IDX-03|test_05_staging_crash_preserves_current|Lỗi ở staging không đưa build dở vào current pointer.
+IDX-04|@FAIL|Rà tĩnh: export loại chunk có effective_from sau as_of, load_current chỉ xác thực generation và backend nên đổi ngày không tự kích hoạt rebuild.
+SEARCH-01|test_08_quarantine_and_status_guards_in_cypher,test_draft_evidence_is_not_used_for_approved_answers|Kiểm tra Cypher và eligibility draft bằng Neo4j, còn biến thể ngày và retired cần probe riêng.
+SEARCH-02|test_unified_hydration_uses_real_status_scope_date_version_filters,test_actual_cache_scope_isolation|Neo4j thật chỉ hydrate fixture hợp lệ, loại nguồn khác scope hoặc sai version; cache cũng được kiểm tra cô lập.
+BFS-01|test_03_cycle_prevention_does_not_loop,test_08_duplicate_facts_via_multiple_paths_preserves_shortest_depth|Giữ seed/đường ngắn và chống chu trình.
+BFS-02|test_01_dense_hub_does_not_starve_sibling_seed,test_02_fair_seed_allocation_across_requirements|Hai nhánh có lượt xét theo budget.
+BFS-03|test_10_disabled_bfs_strategy_uses_direct_semantic_facts|Chế độ tắt BFS không gọi adjacency.
+BFS-04|test_09_graph_generation_change_between_bfs_turns_raises_graph_consistency_error|Không trả kết quả lẫn generation.
+BFS-06|test_04_db_rows_read_vs_unique_facts_distinction,test_05_candidate_budget_exhaustion_mid_turn,test_07_multiple_seeds_with_tight_candidate_budget_allocates_fairly|Kiểm kê số hàng, fact duy nhất và giới hạn theo tầng. Các biến thể deadline rebuild tính riêng.
+PLAN-02|test_parse_plan_invalid_cyclic_and_oversized,test_planner_timeout_or_unavailable_fallbacks_to_direct|Planner lỗi hoặc unavailable đi theo fallback có giới hạn.
+PLAN-03|test_vietnam_jurisdiction_request_does_not_apply_uk_policy|Câu hỏi Việt Nam không dùng policy UK.
+PLAN-04|test_accented_and_unaccented_queries_normalize_identically,test_specific_and_compound_policy_questions_are_not_hijacked|Chuẩn hóa dấu có test, biến thể thêm qualifier cần xác minh riêng.
+DIALOG-01|test_prior_user_leave_kind_resolves_notice_question|Follow-up giữ loại nghỉ từ lịch sử.
+DIALOG-02|test_followup_inherits_only_prior_user_topic|Câu hỏi chuyển sang policy rõ ràng giữ nguyên chủ đề mới.
+DIALOG-04|@FAIL|test_greeting_uses_model_and_no_graph_or_policy_citation_gate xác nhận chào hỏi gọi LLM một lần. Tiêu chí suite yêu cầu lượt social đơn giản không gọi LLM không cần thiết.
+CTX-01|test_multiple_requested_facets_survive_beyond_two_quotes,test_fallback_rejects_unrelated_chunks_and_unanswered_facets|Kiểm tra giữ nhiều facet và không phục vụ facet thiếu căn cứ.
+CTX-02|test_07_context_admission_before_citation_assignment,test_f2_e_citations_consecutive_and_match_final_facts|Citations khớp fact sau cắt context.
+CTX-03|test_context_and_excerpt_budgets_do_not_slice_source,test_context_deduplicates_chunks_without_renumbering_citations,test_list_and_conditional_lead_in_are_not_detached|Budget, dedup và giữ điều kiện.
+CTX-04|test_wrong_policy_facet_cannot_enter_context_or_stop_search,test_unrelated_policy_does_not_pass_pre_llm_relevance|Guard đúng policy có kiểm tra chung. Chưa dựng cặp holiday/HiBob và sick leave/DMS trong cùng probe.
+GEN-03|test_no_relevant_context_does_not_call_model,test_service_abstains_instead_of_dumping_unrelated_fallback_context|Không có evidence phù hợp thì không sinh quyền lợi.
+LLM-01|test_primary_is_preferred_and_records_provider|Primary thành công không failover, có provider metadata.
+LLM-02|test_quota_fails_over_without_sleep_and_respects_cooldown_then_recovers,test_transient_errors_use_fallback_but_auth_errors_are_visible,test_timeout_recovers_with_explicit_retry_and_no_sdk_retry|Bao phủ 429, 5xx, timeout, 401 và cooldown.
+LLM-03|test_both_limited_return_earliest_retry_and_do_not_hammer,test_exhausted_timeout_is_504_and_releases_capacity,test_provider_errors_are_classified_and_private_details_are_hidden|Phân loại lỗi, retry và không lộ nội dung nhạy cảm.
+LLM-04|test_saturated_queue_does_not_call_provider,test_fallback_shares_remaining_deadline|Giới hạn admission và deadline xuyên provider.
+HTTP-03|test_chat_dependency_failures_return_503,test_chat_returns_structured_dependency_errors_and_keeps_real_bugs_500,test_search_dependency_deadline_and_consistency_failures_return_503|Mã lỗi phụ thuộc và lỗi nội bộ.
+UI-01|@PASS|Node regression 2 ca cho reload và hội thoại mới, chạy lại độc lập.
+OPS-04|@FAIL|Đối chiếu runbook với API thử: readiness payload khác tài liệu và runbook ghi endpoint upload /api/documents/upload, trong khi router đăng ký /api/upload.
+EVAL-02|test_f4_d_citation_exists_but_does_not_support_claim_not_auto_supported|Regression xác nhận citation hợp lệ nhưng evidence không liên quan bị chấm thiếu căn cứ.
+
+STORE-03|test_scope_isolation_prevents_main_graph_contamination|Ghi fixture ở scope riêng trên Neo4j clone và xác minh fingerprint cùng số node của scope gốc không đổi.

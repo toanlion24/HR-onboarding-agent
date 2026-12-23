@@ -1,0 +1,33 @@
+{
+  "valid_plus_unsupported_question_blocked": true,
+  "context_budget": {
+    "context_chars": 270,
+    "configured_max": 1,
+    "citation_count": 2,
+    "source_count": 2,
+    "second_citation_in_context": false
+  },
+  "duplicate_first_layer_stops_bfs": {
+    "returned_facts": 1,
+    "stop_reason": "no_new_admissible_evidence",
+    "depth": 1,
+    "batch_calls": [
+      [
+        "A"
+      ]
+    ],
+    "passage_encodes": 0
+  },
+  "post_state_failure_returns_evidence": {
+    "returned_facts": 1,
+    "stop_reason": "no_new_admissible_evidence",
+    "depth": 1,
+    "batch_calls": [
+      [
+        "A"
+      ]
+    ],
+    "passage_encodes": 0
+  },
+  "carryover_credit_for_hibob_only": 1.0
+}

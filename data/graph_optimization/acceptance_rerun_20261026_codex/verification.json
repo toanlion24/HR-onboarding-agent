@@ -1,0 +1,23 @@
+{
+  "graph_unchanged": true,
+  "source_unchanged": true,
+  "runtime_source_unchanged_during_collection": true,
+  "all_50_directly_reviewed": true,
+  "answers_sha256": "90dc8d7c7f5be7d4f8f506ccd986436152bf311da25e9cd60267ae42ee50c3a3",
+  "fixture_bindings_valid": true,
+  "review_is_bound_to_this_answers_file": true,
+  "artifact_sha256": {
+    "answers.json": "90dc8d7c7f5be7d4f8f506ccd986436152bf311da25e9cd60267ae42ee50c3a3",
+    "case_scores.csv": "2d1e821c737f5ac1b8df96cd0dfd289f15719cbf5bfaf418931e9c80b349ab7b",
+    "collection_verification.json": "ce87381e9ab2d142bffdcc0c93c67b7122ee8ec202c1ce5d9e10554201fef0d0",
+    "comparison.json": "c89da8deba4a3b414ae5dda7ae26e41b2d86e47366f8d72ed95ea2d4c8386ed7",
+    "direct_review_notes.json": "8a51f5418be9222995f46b4505bf72f813d9ccf74fecd7211df23fc16079fe73",
+    "frozen_manifest.json": "23aff3b639381bf755be9148130fc65fad4b37a56ed03eb8927cd6fb76da575d",
+    "gold.json": "c027942f918f5beabf2e017f9593357ddffbd56bd5614201f66bcbd4187198f1",
+    "metrics.json": "d2cb8652158afdef7dcc222888cadfebbf36a63ada555bd9d41484614f28c84a",
+    "questions.json": "93161ea206be64ae02f8dd7e8a142e11be5c0b8763d559e836c0b58227efb028",
+    "raw_attempts.jsonl": "37371100495360790bca3f692513b0bb5d4d419ea11881adf81b45f8f0631438",
+    "report.md": "6da2dfd7f4ee8e365ccb6b8a8c2cf25613354919fbbd8dc25ef451668b1b27bb",
+    "review_decisions.json": "59118837cd29eb900f2baf27f62a00e6998f57dec071fa341c3cc67fa1c5347d"
+  }
+}

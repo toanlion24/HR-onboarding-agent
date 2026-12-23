@@ -1,0 +1,62 @@
+{
+  "timestamp": "2026-10-26T04:06:46.573292+00:00",
+  "backup_file": "neo4j_pre_production_20261026_040644.json",
+  "backup_relative_path": "data/backups/neo4j_pre_production_20261026_040644.json",
+  "backup_file_size": 19412903,
+  "backup_file_sha256": "2c3a8057a3051a68d26a194c81874e5c587342e57aaf621459a26645f571bb34",
+  "primary_graph_snapshot": {
+    "scope": "hr-onboarding-agent",
+    "fingerprint": "b59394489a30a8a530ce84d517a5eea885db93ce8770b78059d4eb39cf032a32",
+    "generation": "a78d332efd4f46abbf79a4994e8a230a",
+    "revision": 16,
+    "node_count": 15366
+  },
+  "counts": {
+    "labels": {
+      "Document": 173,
+      "Chunk": 1532,
+      "Entity": 6730,
+      "Fact": 6930,
+      "GraphState": 1,
+      "Total": 15366
+    },
+    "relationships": {
+      "OBJECT": 6930,
+      "SUBJECT_OF": 6930,
+      "SUPPORTS": 6930,
+      "CONTAINS": 1532,
+      "Total": 22322
+    }
+  },
+  "checksums": {
+    "entity": {
+      "count": 6730,
+      "name_len_sum": 213444,
+      "id_len_sum": 430720,
+      "content_sha256": "26e44e56e3b2b6aba9d9f77c5f74f7178e175debb5f314066632f16c93fc6bf6"
+    },
+    "fact": {
+      "count": 6930,
+      "evidence_len_sum": 1334461,
+      "relation_len_sum": 61029,
+      "content_sha256": "a9c82f02e9e5b5370685f2a422792b732b5534f9fe402592218014b009bd00ee"
+    },
+    "chunk": {
+      "count": 1532,
+      "content_len_sum": 750724,
+      "content_sha256": "ccacca5281a668bcdebd2601f8478ed3882b6d5276a2c653891e2eb15a55a017"
+    },
+    "relationships": {
+      "count": 22322,
+      "signature_sha256": "90991a7a6a15120fc49ab43dcc677cf101b2302e40f62d20c9cb7350648f560e"
+    }
+  },
+  "container_before_deployment": {
+    "container_name": "hr-graph-agent",
+    "container_id": "1ae3143e140f85b8da2cdc8826a64dad0fed61395bb452e3c9e7c7d093d86e01",
+    "image": "hr-onboarding-agent-hr-agent",
+    "image_id": "sha256:6d1d73bbbbee5179c3015bef3016f3191d0c640a48cf38f5b0b548c7d7efc410",
+    "ports": "127.0.0.1:8060->8060/tcp"
+  },
+  "readiness_verified": true
+}

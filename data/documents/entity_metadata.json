@@ -1,0 +1,23 @@
+{
+  "entities": [
+    {"name": "Employee", "label": "Role", "metadata": {"display_name_vi": "Nhân viên", "display_name_en": "Employee", "tags": ["people"]}},
+    {"name": "holiday", "label": "Benefit", "metadata": {"display_name_vi": "Nghỉ phép", "display_name_en": "Holiday", "tags": ["benefits", "leave"]}},
+    {"name": "Flexible holiday", "label": "Policy", "metadata": {"display_name_vi": "Nghỉ phép linh hoạt", "tags": ["leave"]}},
+    {"name": "workplace pension scheme", "label": "Benefit", "metadata": {"display_name_vi": "Chương trình hưu trí tại nơi làm việc", "tags": ["benefits", "pension"]}},
+    {"name": "Pension Scheme", "label": "Benefit", "metadata": {"display_name_vi": "Chương trình hưu trí", "tags": ["benefits", "pension"]}},
+    {"name": "pension contribution", "label": "Benefit", "metadata": {"display_name_vi": "Đóng góp hưu trí", "tags": ["pension"]}},
+    {"name": "Pension contributions", "label": "Benefit", "metadata": {"display_name_vi": "Các khoản đóng góp hưu trí", "tags": ["pension"]}},
+    {"name": "Cycle to Work", "label": "Benefit", "metadata": {"display_name_vi": "Xe đạp đi làm", "tags": ["benefits", "mobility"]}},
+    {"name": "Cycle To Work Scheme", "label": "Benefit", "metadata": {"display_name_vi": "Chương trình xe đạp đi làm", "tags": ["benefits", "mobility"]}},
+    {"name": "cycle_to_work_scheme", "label": "Benefit", "metadata": {"display_name_vi": "Chương trình xe đạp đi làm", "tags": ["benefits", "mobility"]}},
+    {"name": "Flexible Working", "label": "Policy", "metadata": {"display_name_vi": "Làm việc linh hoạt", "tags": ["working_arrangements"]}},
+    {"name": "TechScheme", "label": "Benefit", "metadata": {"display_name_vi": "Hỗ trợ mua thiết bị công nghệ", "description": "Chương trình mua sắm thiết bị công nghệ TechScheme.", "tags": ["benefits", "technology"]}},
+    {"name": "1Password", "label": "System", "metadata": {"display_name_vi": "Công cụ quản lý mật khẩu 1Password", "tags": ["security", "technology"]}},
+    {"name": "Password and 2FA/MFA policy", "label": "Policy", "metadata": {"display_name_vi": "Chính sách mật khẩu và xác thực đa yếu tố", "tags": ["security"]}},
+    {"name": "sick leave", "label": "Benefit", "metadata": {"display_name_vi": "Nghỉ ốm", "tags": ["health", "leave"]}},
+    {"name": "Made Tech laptop", "label": "Equipment", "metadata": {"display_name_vi": "Máy tính công ty", "tags": ["equipment", "technology"]}},
+    {"name": "Client issued laptop", "label": "Equipment", "metadata": {"display_name_vi": "Máy tính khách hàng cấp", "tags": ["equipment", "technology"]}},
+    {"name": "Line Manager", "label": "Role", "metadata": {"display_name_vi": "Quản lý trực tiếp", "tags": ["people"]}},
+    {"name": "people team", "label": "Department", "metadata": {"display_name_vi": "Bộ phận nhân sự", "tags": ["people"]}}
+  ]
+}

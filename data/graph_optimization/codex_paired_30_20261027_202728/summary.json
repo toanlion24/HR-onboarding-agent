@@ -1,0 +1,177 @@
+{
+  "reviewer": "Codex; not independent HR expert or human validation",
+  "rubric": "review_rubric.md",
+  "case_count": 30,
+  "service_calls": 60,
+  "graph_full_snapshot_unchanged": true,
+  "files_unchanged": true,
+  "modes": {
+    "baseline": {
+      "verdicts": {
+        "PASS": 18,
+        "FAIL": 4,
+        "PARTIAL": 8
+      },
+      "pass_rate_percent": 60.0,
+      "api_exceptions": 0,
+      "mean_seconds": 8.266,
+      "median_seconds": 7.249,
+      "p95_seconds_nearest_rank": 20.722,
+      "categories": {
+        "multi_hop_dependency": {
+          "total": 6,
+          "verdicts": {
+            "PASS": 4,
+            "PARTIAL": 1,
+            "FAIL": 1
+          }
+        },
+        "multi_intent_independent": {
+          "total": 8,
+          "verdicts": {
+            "PARTIAL": 5,
+            "PASS": 3
+          }
+        },
+        "negative_conflict_distractor": {
+          "total": 4,
+          "verdicts": {
+            "PASS": 2,
+            "FAIL": 1,
+            "PARTIAL": 1
+          }
+        },
+        "partial_missing_evidence": {
+          "total": 4,
+          "verdicts": {
+            "PARTIAL": 1,
+            "PASS": 3
+          }
+        },
+        "simple_regression": {
+          "total": 8,
+          "verdicts": {
+            "PASS": 6,
+            "FAIL": 2
+          }
+        }
+      },
+      "plan_modes": {
+        "legacy_or_routing": 30
+      },
+      "dependency_case_ids": [],
+      "fallbacks": {
+        "generated": 24,
+        "routing_or_no_context": 2,
+        "verified_source_excerpt": 4
+      }
+    },
+    "candidate": {
+      "verdicts": {
+        "PASS": 18,
+        "FAIL": 4,
+        "PARTIAL": 8
+      },
+      "pass_rate_percent": 60.0,
+      "api_exceptions": 0,
+      "mean_seconds": 11.562,
+      "median_seconds": 10.242,
+      "p95_seconds_nearest_rank": 27.422,
+      "categories": {
+        "multi_hop_dependency": {
+          "total": 6,
+          "verdicts": {
+            "PASS": 5,
+            "PARTIAL": 1
+          }
+        },
+        "multi_intent_independent": {
+          "total": 8,
+          "verdicts": {
+            "PASS": 3,
+            "PARTIAL": 4,
+            "FAIL": 1
+          }
+        },
+        "negative_conflict_distractor": {
+          "total": 4,
+          "verdicts": {
+            "FAIL": 1,
+            "PARTIAL": 2,
+            "PASS": 1
+          }
+        },
+        "partial_missing_evidence": {
+          "total": 4,
+          "verdicts": {
+            "PARTIAL": 1,
+            "PASS": 3
+          }
+        },
+        "simple_regression": {
+          "total": 8,
+          "verdicts": {
+            "PASS": 6,
+            "FAIL": 2
+          }
+        }
+      },
+      "plan_modes": {
+        "legacy_or_routing": 12,
+        "decomposed": 18
+      },
+      "dependency_case_ids": [],
+      "fallbacks": {
+        "generated": 24,
+        "routing_or_no_context": 2,
+        "verified_source_excerpt": 4
+      }
+    }
+  },
+  "changes": [
+    {
+      "id": "bench_09",
+      "baseline": "PARTIAL",
+      "candidate": "PASS",
+      "direction": "improved"
+    },
+    {
+      "id": "bench_14",
+      "baseline": "PASS",
+      "candidate": "FAIL",
+      "direction": "regressed"
+    },
+    {
+      "id": "bench_22",
+      "baseline": "FAIL",
+      "candidate": "PASS",
+      "direction": "improved"
+    },
+    {
+      "id": "bench_27",
+      "baseline": "PASS",
+      "candidate": "FAIL",
+      "direction": "regressed"
+    },
+    {
+      "id": "bench_28",
+      "baseline": "FAIL",
+      "candidate": "PARTIAL",
+      "direction": "improved"
+    }
+  ],
+  "gateway": {
+    "logical_completions_succeeded": 76,
+    "selected_provider_counts": {
+      "gemini": 76
+    },
+    "failed_attempt_events": 0,
+    "usage_tokens_available": false,
+    "note": "Gateway log counts model completions including planners/resolvers; service calls are not API-call counts."
+  },
+  "citation_shape_audit": {
+    "rows_with_invalid_source_ids": [],
+    "rows_with_out_of_context_ids": [],
+    "note": "Shape validity does not prove claim support; see rationale and cited_evidence."
+  }
+}

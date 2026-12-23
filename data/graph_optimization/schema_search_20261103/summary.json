@@ -1,0 +1,29 @@
+{
+  "evaluation_kind": "offline_component_development_raw_questions_no_planner",
+  "not_live_neo4j": true,
+  "not_service_end_to_end": true,
+  "not_unseen_holdout": true,
+  "snapshot_unchanged": true,
+  "snapshot_sha256": "2c3a8057a3051a68d26a194c81874e5c587342e57aaf621459a26645f571bb34",
+  "cases_sha256": "fd138eb9e13f2613c9dec4b6fd72579daa5713cc4aeee4c1fad70f36d37bf718",
+  "runs": 120,
+  "verdict": "LIVE_INTEGRATION_AND_ANSWER_REVIEW_PENDING",
+  "baseline": {
+    "positive_gold_cases": 58,
+    "perfect_evidence_recall_cases": 45,
+    "mean_evidence_group_recall": 0.8103448275862069,
+    "invalid_citation_cases": 0,
+    "invalid_snapshot_evidence_cases": 0,
+    "adjacency_calls": 0,
+    "depth_2_with_selected_path_cases": 0
+  },
+  "candidate": {
+    "positive_gold_cases": 58,
+    "perfect_evidence_recall_cases": 44,
+    "mean_evidence_group_recall": 0.7931034482758621,
+    "invalid_citation_cases": 0,
+    "invalid_snapshot_evidence_cases": 0,
+    "adjacency_calls": 83,
+    "depth_2_with_selected_path_cases": 19
+  }
+}

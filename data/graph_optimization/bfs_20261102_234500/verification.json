@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-11-02T17:33:26.316812+00:00",
+  "snapshot_sha256": "2c3a8057a3051a68d26a194c81874e5c587342e57aaf621459a26645f571bb34",
+  "snapshot_unchanged": true,
+  "cases_total": 60,
+  "development_cases": 30,
+  "holdout_cases": 30,
+  "baseline_metrics": {
+    "count": 60,
+    "overall_recall_mean": 0.9667,
+    "chain_recall_mean": 0.8667,
+    "chain_cases_count": 15,
+    "chain_perfect_recall_count": 13,
+    "direct_recall_mean": 1.0,
+    "direct_lost_evidence_count": 0,
+    "noise_rate_mean": 0.0907,
+    "latency_p50_ms": 77.32,
+    "latency_p95_ms": 122.85,
+    "latency_max_ms": 2743.32,
+    "total_adjacency_calls": 0,
+    "cases_reaching_depth_2": 0
+  },
+  "candidate_metrics": {
+    "count": 60,
+    "overall_recall_mean": 1.0,
+    "chain_recall_mean": 1.0,
+    "chain_cases_count": 15,
+    "chain_perfect_recall_count": 15,
+    "direct_recall_mean": 1.0,
+    "direct_lost_evidence_count": 0,
+    "noise_rate_mean": 0.1054,
+    "latency_p50_ms": 114.69,
+    "latency_p95_ms": 228.76,
+    "latency_max_ms": 1137.82,
+    "total_adjacency_calls": 34,
+    "cases_reaching_depth_2": 7
+  },
+  "differences": {
+    "chain_recall_delta_pp": 13.33,
+    "noise_rate_delta_pp": 1.47,
+    "latency_p95_delta_ms": 105.91
+  },
+  "criteria_evaluation": {
+    "1_no_regressions_or_broken_provenance": true,
+    "2_chain_recall_increased_at_least_10pp": true,
+    "3_direct_control_evidence_preserved": true,
+    "4_candidate_noise_increase_le_5pp": true,
+    "5_retrieval_p95_increase_le_500ms": true,
+    "6_sufficient_depth_2_cases": true
+  },
+  "verdict": "GO"
+}

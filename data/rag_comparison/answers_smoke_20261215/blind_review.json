@@ -1,0 +1,334 @@
+[
+  {
+    "review_id": "review-0001",
+    "question": "Trước khi gia nhập, đơn vị nào gửi biểu mẫu kiểm tra lý lịch trực tuyến?",
+    "answer": "Mình chưa thấy thông tin này trong tài liệu HR hiện có. Bạn có thể liên hệ HR để xác nhận.",
+    "sources": [],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0002",
+    "question": "Trước khi gia nhập, đơn vị nào gửi biểu mẫu kiểm tra lý lịch trực tuyến?",
+    "answer": "Mình chưa thấy thông tin này trong tài liệu HR hiện có. Bạn có thể liên hệ HR để xác nhận.",
+    "sources": [],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0003",
+    "question": "Does flexible working let me compress the full working week into fewer days without reducing hours?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, công ty chỉ có thể hỗ trợ giảm thời gian làm việc chứ không hỗ trợ giờ làm việc nén (compressed hours) hay các hình thức tương tự [1]. Nhìn chung, công ty làm việc từ Thứ Hai đến Thứ Sáu (40 giờ mỗi tuần) và có thể xem xét yêu cầu làm việc ít hơn 5 ngày một tuần [2].",
+    "sources": [
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "s.\n\n**Trial period** - If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed.\n\n**Reduced working hours** - We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+        "citation_id": 1
+      },
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "# Flexible Working\n\nGenerally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\nA formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this.",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "## Some things to consider\n\n**Notice** - Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns. It helps us make sure our client commitments can continue to be met.\n\n**Project and scheduling needs** - As project and scheduling needs change, we'll do our best to accommodate flexible working patterns. But there may be very occasional times when we need to discuss temporary or permanent changes to a flexible working schedule. We'll try to give you as much notice as we can of any possible change.\n\n**Getting paid** - Your salary and any bonus payments will be pro-rated as a percentage of a 5 day week. For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%.\n\n**Pension** - As your salary is reduced, so too will your individual and employer pension contributions. You may like to increase your individual contribution to account for this.\n\n**Trial period** - If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed.",
+        "citation_id": 3
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "# Taking Holiday\n\nWe're building a high-performance organisation that delivers great software products. We recognise that this requires a lot of hard work and that for our team to perform at their highest possible level, they need to live a well-balanced life and take regular time-out for rest, relaxation and rejuvenation.\n\nAll team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) We believe this policy will help us to perform at the highest possible level.\n\nIt is important that you and your colleagues feel that holiday is highly available. That holiday is an easily accessible commodity that enables everyone to get the necessary rest that they need.\n\nMade Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations.",
+        "citation_id": 4
+      },
+      {
+        "source": "guides/welfare/parental_leave.md",
+        "content": "## Other Considerations\n\nWe offer a number of additional company benefits which may be attractive to new parents, including [remote/offsite working](../../benefits/hybrid_working.md), [a generous holiday allowance](../../benefits/taking_holiday.md), [flexible work weeks and flexible working hours](../../benefits/flexible_working.md)",
+        "citation_id": 5
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "## Additional considerations\n\n* We use the HiBob calendar when working out project allocation and the number of days being billed to clients, so it's important that it is always up-to-date and accurate.\n\n* Time off due to illness and/or injury are handled separately. Flexible holiday cannot be used for these types of absences.\n\n* If a team members performance declines significantly due to abuse of this policy, then we reserve the right to review their use of this policy.\n\n* If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back.",
+        "citation_id": 6
+      },
+      {
+        "source": "README.md",
+        "content": "### Benefits & Perks\n\nBalancing life and work:\n\n* ✈️ [Taking Holiday](benefits/taking_holiday.md) – We offer 30 days’ paid annual leave\n* 🗓️ [Flexible Working](benefits/flexible_working.md) – We are flexible with what hours you work and the amount of days you work in a week\n* 👶 [Flexible Parental Leave](guides/welfare/parental_leave.md) – We provide flexible parental leave options\n* 👩‍💻 [Hybrid Working](benefits/hybrid_working.md)– We offer hybrid working for all of our staff\n* 🤗 [Paid counselling](guides/welfare/paid_counselling.md) – We offer paid counselling as well as financial and legal advice\n\nSome little extras at work:\n\n* 💻 [Work Ready](benefits/work_ready.md) – On top of your Macbook, we provide a budget for other equipment you might need to get set up for work\n* 💡 [Learning](guides/learning/README.md) – We provide a learning budget to help develop your skills\n* 🍽️ [Lunchers](benefits/lunchers.md) – Come into the office, book your desk & be in with a chance of having lunch on us!\n* 🏓 [Getting Together](benefits/getting_together.md) –  We hold regular social events so you can get to know your teammates better\n\nFair compensation and benefits:",
+        "citation_id": 7
+      },
+      {
+        "source": "guides/welfare/leave-and-time-off.md",
+        "content": "## Holiday \nWe have adopted a flexible holiday policy, where each team member is given the flexibility to take whatever holiday they need.  \nPlease see our [flexible holiday page](https://github.com/madetech/handbook/blob/main/benefits/taking_holiday.md)",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0004",
+    "question": "May I unlock 1Password using biometrics and use its Chrome extension?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, bạn hoàn toàn có thể mở khóa 1Password bằng sinh trắc học và sử dụng extension của 1Password trên Google Chrome [1].",
+    "sources": [
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## 1Password\nMade Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information.\n\nPlease use this as your only password management tool for Made Tech and client passwords.\n\nYour password to access 1Password should conform to the password policy. Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/cloud/aws_sandbox.md",
+        "content": "### CLI Usage\n\n1. Add the following config to your `~/.aws/config` file.\n    ```\n    [profile mt-playground]\n    sso_start_url=https://madetech.awsapps.com/start\n    sso_region=eu-west-2\n    sso_account_id=261219435789\n    sso_role_name=SandboxUser\n    output=json\n    ```\n \n 2. Test with `aws sso login --profile mt-playground`\n 3. This pops open a browser where you need to login to create a session.\n 4. Once completed to avoid having to use the profile flag again run `export AWS_PROFILE=mt-playground`. You can set this in your .zshrc file to avoid having to run this command in each new terminal session.\n 5. Run any CLI based command in the same way e.g `terraform apply`",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/work_ready.md",
+        "content": "bcams.\nErgonomics: Ergonomic chairs, stools, standing desks.\nAudio/Power: Headsets for calls, extension leads.\nProtection: Laptop bags/sleeves, privacy screens.\n\n** Ineligible Items (non-work expenses)**\nTo maintain the integrity of this benefit, the budget cannot be used for general household, lifestyle, or comfort items, including but not limited to:\nFood/Drink: Coffee machines, kettles, snacks etc.\nDecor: Plants, rugs, art etc.\nGeneral furniture: Sofas, armchairs, side tables etc.\nUtilities: Bills, heating equipment, streaming subscriptions etc.\nNon-work tech: Personal mobile phones, tablets, TVs etc.\n\nNote: If you are unsure whether an item is eligible, please get in touch with the Business Operations team by submitting a request through Ask Made Tech for pre-approval before purchasing. Unauthorised or non-compliant purchases may result in a declined expense or a request for reimbursement to the company.",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## Password Security\nCracking passwords or a brute force attack are not the only ways in which individuals with bad intentions can get into the Made Tech systems. Social engineering also makes us vulnerable. Attackers will use techniques to gain your trust, or take advantage of inattention or a desire to be helpful to obtain passwords.\n- Be aware of someone using social engineering to gain access to your password / account\n- Do not store passwords on your device outside of 1Password\n- Do not write passwords down\n- Be sure you're entering your password in to a legitimate website\n- Passwords should generally not be shared. When these is need to share a piece of secure information do so via 1Password\n\nIn all cases, report anything you think is amiss!",
+        "citation_id": 4
+      },
+      {
+        "source": "README.md",
+        "content": "#### Security\n\n* [Acceptable Usage Policy](guides/security/acceptable_use_policy.md)\n* [BYOD Policy](guides/security/bring_your_own_device.md)\n* [Device Profiles](guides/security/device_profiles.md)\n* [What To Do If Your Device Is Lost Or Stolen](guides/security/lost_or_stolen.md)\n* [Office Visitors](guides/security/office_visitors.md)\n* [Last Day](guides/security/last_day.md)\n* [Password Policy](guides/security/password_policy.md)",
+        "citation_id": 5
+      },
+      {
+        "source": "guides/it/software_licenses.md",
+        "content": "## Standard Software\nIf you need access to existing software email [it@madetech.com](mailto:it@madetech.com) (except where indicated). This is not an exhaustive list (we're still working on that).\n\n- Google Workspace\n- [Slack](https://github.com/madetech/handbook/blob/main/guides/it/slack.md)\n- Trello\n- [Miro](https://github.com/madetech/handbook/blob/main/guides/it/Miro.md)\n- Salesforce / Kimble (slack #ops-kimble-support)\n- 1Password\n- Learnably\n- HiBob (slack #team-people)\n- GitHub\n- Microsoft Teams\n- Workable (slack #team-people)\n- Xero (slack #ops-finance)",
+        "citation_id": 6
+      },
+      {
+        "source": "company/welcome_pack.md",
+        "content": "#### Everyone\n\n* [ ] Meet your buddy\n* [ ] Attend first career development 121 to introduce role expectations\n* [ ] Read the [Acceptable Use Policy](../guides/security/acceptable_use_policy.md) & [Bring Your Own Device Policy](../guides/security/bring_your_own_device.md)\n* [ ] Ensure your own devices used for [work are secure](../guides/security/bring_your_own_device.md)\n* [ ] Set up Slack account with picture, name(s), name pronunciation guide and [pronouns](https://www.mypronouns.org/)",
+        "citation_id": 7
+      },
+      {
+        "source": "guides/security/bring_your_own_device.md",
+        "content": "### Use endpoint protection software\nUnless your device is operating iOS or ChromeOS, your device must have endpoint protection software installed, which must also be kept up to date.\n\nEndpoint protection is more than just antivirus software, and usually includes a firewall and may have other tools to protect your device, like network threat detection.\n\nAny device you plug into the device, like an external USB device, must also be scanned for viruses. We recommend doing a full scan at least once a month.",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0005",
+    "question": "Does flexible working let me compress the full working week into fewer days without reducing hours?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, công ty linh hoạt về số giờ và số ngày làm việc trong tuần [1]. Tuy nhiên, tài liệu ghi nhận thông tin về việc làm việc ít hơn 5 ngày một tuần [2], nhưng chưa thấy thông tin cụ thể về việc có được dồn tổng số giờ làm việc của cả tuần vào ít ngày hơn mà không giảm tổng số giờ hay không; bạn vui lòng liên hệ bộ phận HR để được giải đáp chi tiết nhé.",
+    "sources": [
+      {
+        "source": "README.md",
+        "content": "### Benefits & Perks\n\nBalancing life and work:\n\n* ✈️ [Taking Holiday](benefits/taking_holiday.md) – We offer 30 days’ paid annual leave\n* 🗓️ [Flexible Working](benefits/flexible_working.md) – We are flexible with what hours you work and the amount of days you work in a week\n* 👶 [Flexible Parental Leave](guides/welfare/parental_leave.md) – We provide flexible parental leave options\n* 👩‍💻 [Hybrid Working](benefits/hybrid_working.md)– We offer hybrid working for all of our staff\n* 🤗 [Paid counselling](guides/welfare/paid_counselling.md) – We offer paid counselling as well as financial and legal advice\n\nSome little extras at work:\n\n* 💻 [Work Ready](benefits/work_ready.md) – On top of your Macbook, we provide a budget for other equipment you might need to get set up for work\n* 💡 [Learning](guides/learning/README.md) – We provide a learning budget to help develop your skills\n* 🍽️ [Lunchers](benefits/lunchers.md) – Come into the office, book your desk & be in with a chance of having lunch on us!\n* 🏓 [Getting Together](benefits/getting_together.md) –  We hold regular social events so you can get to know your teammates better\n\nFair compensation and benefits:",
+        "citation_id": 1
+      },
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "# Flexible Working\n\nGenerally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\nA formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this.",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "# Taking Holiday\n\nWe're building a high-performance organisation that delivers great software products. We recognise that this requires a lot of hard work and that for our team to perform at their highest possible level, they need to live a well-balanced life and take regular time-out for rest, relaxation and rejuvenation.\n\nAll team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) We believe this policy will help us to perform at the highest possible level.\n\nIt is important that you and your colleagues feel that holiday is highly available. That holiday is an easily accessible commodity that enables everyone to get the necessary rest that they need.\n\nMade Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations.",
+        "citation_id": 3
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0006",
+    "question": "Chính sách flexible working có cho dồn đủ giờ của cả tuần vào ít ngày hơn không?",
+    "answer": "Theo handbook Made Tech tại Anh, công ty chỉ hỗ trợ giảm số giờ làm việc chứ không hỗ trợ hình thức làm việc dồn giờ (compressed hours) hay các khung giờ tương tự [2]. Do đó, bạn không thể dồn đủ giờ của cả tuần vào ít ngày hơn theo chính sách hiện hành [2].",
+    "sources": [
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "# Flexible Working\n\nGenerally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\nA formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this.",
+        "citation_id": 1
+      },
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "s.\n\n**Trial period** - If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed.\n\n**Reduced working hours** - We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "# Taking Holiday\n\nWe're building a high-performance organisation that delivers great software products. We recognise that this requires a lot of hard work and that for our team to perform at their highest possible level, they need to live a well-balanced life and take regular time-out for rest, relaxation and rejuvenation.\n\nAll team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) We believe this policy will help us to perform at the highest possible level.\n\nIt is important that you and your colleagues feel that holiday is highly available. That holiday is an easily accessible commodity that enables everyone to get the necessary rest that they need.\n\nMade Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations.",
+        "citation_id": 3
+      },
+      {
+        "source": "guides/welfare/parental_leave.md",
+        "content": "## Other Considerations\n\nWe offer a number of additional company benefits which may be attractive to new parents, including [remote/offsite working](../../benefits/hybrid_working.md), [a generous holiday allowance](../../benefits/taking_holiday.md), [flexible work weeks and flexible working hours](../../benefits/flexible_working.md)",
+        "citation_id": 4
+      },
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "## Some things to consider\n\n**Notice** - Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns. It helps us make sure our client commitments can continue to be met.\n\n**Project and scheduling needs** - As project and scheduling needs change, we'll do our best to accommodate flexible working patterns. But there may be very occasional times when we need to discuss temporary or permanent changes to a flexible working schedule. We'll try to give you as much notice as we can of any possible change.\n\n**Getting paid** - Your salary and any bonus payments will be pro-rated as a percentage of a 5 day week. For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%.\n\n**Pension** - As your salary is reduced, so too will your individual and employer pension contributions. You may like to increase your individual contribution to account for this.\n\n**Trial period** - If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed.",
+        "citation_id": 5
+      },
+      {
+        "source": "README.md",
+        "content": "### Benefits & Perks\n\nBalancing life and work:\n\n* ✈️ [Taking Holiday](benefits/taking_holiday.md) – We offer 30 days’ paid annual leave\n* 🗓️ [Flexible Working](benefits/flexible_working.md) – We are flexible with what hours you work and the amount of days you work in a week\n* 👶 [Flexible Parental Leave](guides/welfare/parental_leave.md) – We provide flexible parental leave options\n* 👩‍💻 [Hybrid Working](benefits/hybrid_working.md)– We offer hybrid working for all of our staff\n* 🤗 [Paid counselling](guides/welfare/paid_counselling.md) – We offer paid counselling as well as financial and legal advice\n\nSome little extras at work:\n\n* 💻 [Work Ready](benefits/work_ready.md) – On top of your Macbook, we provide a budget for other equipment you might need to get set up for work\n* 💡 [Learning](guides/learning/README.md) – We provide a learning budget to help develop your skills\n* 🍽️ [Lunchers](benefits/lunchers.md) – Come into the office, book your desk & be in with a chance of having lunch on us!\n* 🏓 [Getting Together](benefits/getting_together.md) –  We hold regular social events so you can get to know your teammates better\n\nFair compensation and benefits:",
+        "citation_id": 6
+      },
+      {
+        "source": "guides/welfare/leave-and-time-off.md",
+        "content": "## Holiday \nWe have adopted a flexible holiday policy, where each team member is given the flexibility to take whatever holiday they need.  \nPlease see our [flexible holiday page](https://github.com/madetech/handbook/blob/main/benefits/taking_holiday.md)",
+        "citation_id": 7
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "## Additional considerations\n\n* We use the HiBob calendar when working out project allocation and the number of days being billed to clients, so it's important that it is always up-to-date and accurate.\n\n* Time off due to illness and/or injury are handled separately. Flexible holiday cannot be used for these types of absences.\n\n* If a team members performance declines significantly due to abuse of this policy, then we reserve the right to review their use of this policy.\n\n* If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back.",
+        "citation_id": 8
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0007",
+    "question": "Before I join, which organisation sends the online screening form?",
+    "answer": "Theo handbook Made Tech tại Anh [1], trước ngày làm việc đầu tiên, tổ chức gửi biểu mẫu sàng lọc trực tuyến (BPSS) cho bạn là CBS Screening [1].",
+    "sources": [
+      {
+        "source": "guides/onboarding.md",
+        "content": "## Before your first day\n\nOnce you’ve signed your contract, we’ll contact you about what you need to get ready for work. We’ll send you a laptop to your chosen address, and check that you’re all set up for working from home. \nWe’ll start getting you approved to work in the public sector. This is called a Baseline Personnel Security Check (BPSS). We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.\n\nIt’s normal to have questions or worries - it’s okay to ask us to explain anything!",
+        "citation_id": 1
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0008",
+    "question": "Chính sách flexible working có cho dồn đủ giờ của cả tuần vào ít ngày hơn không?",
+    "answer": "Theo handbook Made Tech tại Anh [1], [2], nhân viên thường làm việc từ Thứ Hai đến Thứ Sáu với tổng thời gian 40 giờ một tuần và được linh hoạt về giờ làm việc cũng như số ngày làm việc trong tuần [1], [2]. Tuy nhiên, mình chưa thấy thông tin cụ thể trong tài liệu là có được phép dồn đủ giờ của cả tuần vào ít ngày hơn hay không [1], [2]. Bạn có thể liên hệ trực tiếp với bộ phận HR để được giải đáp chi tiết hơn nhé.",
+    "sources": [
+      {
+        "source": "benefits/flexible_working.md",
+        "content": "# Flexible Working\n\nGenerally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\nA formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this.",
+        "citation_id": 1
+      },
+      {
+        "source": "README.md",
+        "content": "### Benefits & Perks\n\nBalancing life and work:\n\n* ✈️ [Taking Holiday](benefits/taking_holiday.md) – We offer 30 days’ paid annual leave\n* 🗓️ [Flexible Working](benefits/flexible_working.md) – We are flexible with what hours you work and the amount of days you work in a week\n* 👶 [Flexible Parental Leave](guides/welfare/parental_leave.md) – We provide flexible parental leave options\n* 👩‍💻 [Hybrid Working](benefits/hybrid_working.md)– We offer hybrid working for all of our staff\n* 🤗 [Paid counselling](guides/welfare/paid_counselling.md) – We offer paid counselling as well as financial and legal advice\n\nSome little extras at work:\n\n* 💻 [Work Ready](benefits/work_ready.md) – On top of your Macbook, we provide a budget for other equipment you might need to get set up for work\n* 💡 [Learning](guides/learning/README.md) – We provide a learning budget to help develop your skills\n* 🍽️ [Lunchers](benefits/lunchers.md) – Come into the office, book your desk & be in with a chance of having lunch on us!\n* 🏓 [Getting Together](benefits/getting_together.md) –  We hold regular social events so you can get to know your teammates better\n\nFair compensation and benefits:",
+        "citation_id": 2
+      },
+      {
+        "source": "benefits/taking_holiday.md",
+        "content": "# Taking Holiday\n\nWe're building a high-performance organisation that delivers great software products. We recognise that this requires a lot of hard work and that for our team to perform at their highest possible level, they need to live a well-balanced life and take regular time-out for rest, relaxation and rejuvenation.\n\nAll team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) We believe this policy will help us to perform at the highest possible level.\n\nIt is important that you and your colleagues feel that holiday is highly available. That holiday is an easily accessible commodity that enables everyone to get the necessary rest that they need.\n\nMade Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations.",
+        "citation_id": 3
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0009",
+    "question": "Tôi có thể mở 1Password bằng sinh trắc học và dùng tiện ích Chrome không?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, bạn hoàn toàn có thể sử dụng phương pháp sinh trắc học để truy cập 1Password và dùng tiện ích của 1Password trên trình duyệt Google Chrome [1].",
+    "sources": [
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## 1Password\nMade Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information.\n\nPlease use this as your only password management tool for Made Tech and client passwords.\n\nYour password to access 1Password should conform to the password policy. Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## Password Creation\n- Passwords must be sufficiently strong such as to make cracking or guessing difficult. Where possible, passwords should be randomly generated (you can do this using 1password)\n- Do not use the same password for access to Made Tech systems as for any personal accounts. If you do this, and your Made Tech password is compromised, it will open your personal accounts up to vulnerabilities and vice versa.",
+        "citation_id": 2
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0010",
+    "question": "May I unlock 1Password using biometrics and use its Chrome extension?",
+    "answer": "Theo chính sách bảo mật của Made Tech tại Anh, bạn hoàn toàn có thể sử dụng phương thức sinh trắc học để mở khóa 1Password và sử dụng tiện ích mở rộng (extension) của 1Password trên trình duyệt Google Chrome [1].",
+    "sources": [
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## 1Password\nMade Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information.\n\nPlease use this as your only password management tool for Made Tech and client passwords.\n\nYour password to access 1Password should conform to the password policy. Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## Password Security\nCracking passwords or a brute force attack are not the only ways in which individuals with bad intentions can get into the Made Tech systems. Social engineering also makes us vulnerable. Attackers will use techniques to gain your trust, or take advantage of inattention or a desire to be helpful to obtain passwords.\n- Be aware of someone using social engineering to gain access to your password / account\n- Do not store passwords on your device outside of 1Password\n- Do not write passwords down\n- Be sure you're entering your password in to a legitimate website\n- Passwords should generally not be shared. When these is need to share a piece of secure information do so via 1Password\n\nIn all cases, report anything you think is amiss!",
+        "citation_id": 2
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0011",
+    "question": "Before I join, which organisation sends the online screening form?",
+    "answer": "Theo handbook Made Tech tại Anh, tổ chức gửi biểu mẫu sàng lọc trực tuyến (online screening form) để thực hiện Kiểm tra An ninh Nhân sự Cơ bản (BPSS) là CBS Screening [1].",
+    "sources": [
+      {
+        "source": "guides/onboarding.md",
+        "content": "## Before your first day\n\nOnce you’ve signed your contract, we’ll contact you about what you need to get ready for work. We’ll send you a laptop to your chosen address, and check that you’re all set up for working from home. \nWe’ll start getting you approved to work in the public sector. This is called a Baseline Personnel Security Check (BPSS). We’ll arrange an online form to be sent to you by CBS Screening, and help you through the process.\n\nIt’s normal to have questions or worries - it’s okay to ask us to explain anything!",
+        "citation_id": 1
+      },
+      {
+        "source": "guides/process/scheduling/hiring_contractors.md",
+        "content": "th you to fill this out. \n   * [from May 2021- the Scheduling team will complete an IR35 assessment to define whether the role falls inside or outside of IR35].\n\n2. The Talent team will add selected recruitment agencies to the vacancy who will upload them to [Workable](https://made-tech.workable.com/backend) (our internal applicant tracking system) and tag the Hiring Manager for evaluation feedback on the system. \n3. The Hiring Manager can then directly deliver feedback and arrange interviews directly through the system. \n4. Once you have identified a candidate to offer, please inform the Talent team so they can relay feedback correctly and negotiate the offer where necessary. \n5. When we have an accepted offer and start date, the People team will complete the administration and contract, the Scheduling team will be kept informed. \n   * [from May - When a contractor begins work, they must complete an IR35 re-assessment to confirm the in-practice IR35 status of the role.]",
+        "citation_id": 2
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  },
+  {
+    "review_id": "review-0012",
+    "question": "Tôi có thể mở 1Password bằng sinh trắc học và dùng tiện ích Chrome không?",
+    "answer": "Theo handbook Made Tech tại Anh [1], bạn hoàn toàn có thể sử dụng sinh trắc học như một phương thức chấp nhận được để truy cập 1Password [1]. Ngoài ra, việc sử dụng tiện ích mở rộng 1Password trên Google Chrome cũng được cho phép [1].",
+    "sources": [
+      {
+        "source": "guides/security/password_policy.md",
+        "content": "## 1Password\nMade Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information.\n\nPlease use this as your only password management tool for Made Tech and client passwords.\n\nYour password to access 1Password should conform to the password policy. Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use.",
+        "citation_id": 1
+      }
+    ],
+    "correctness": null,
+    "completeness": null,
+    "citation_support": null,
+    "refusal_correctness": null,
+    "notes": ""
+  }
+]

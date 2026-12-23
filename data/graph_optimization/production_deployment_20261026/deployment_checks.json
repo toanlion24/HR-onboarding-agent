@@ -1,0 +1,181 @@
+{
+  "timestamp": "2026-10-26T04:18:27.017868+00:00",
+  "graph_scope": "hr-onboarding-agent",
+  "app_health": {
+    "status_code": 200,
+    "body": {
+      "status": "healthy",
+      "retrieval_strategy": "graph",
+      "graph_store": "neo4j",
+      "neo4j_role": "primary",
+      "graph_scope": "hr-onboarding-agent",
+      "graph_revision": 17,
+      "model": "gemini-3.5-flash-lite",
+      "fallback_model": "openai/gpt-oss-120b",
+      "search_engine": "graph-neo4j-ranked-v4"
+    },
+    "is_healthy": true,
+    "scope_matches": true,
+    "revision": 17,
+    "revision_is_17": true
+  },
+  "quarantined_facts_check": {
+    "total_quarantined_expected": 33,
+    "neo4j_quarantine_status": [
+      {
+        "status": "quarantined",
+        "count": 33
+      }
+    ],
+    "all_33_quarantined_in_db": true,
+    "leaked_in_cypher_count": 0,
+    "queries_tested": [
+      "What are the responsibilities of a Mid Designer?",
+      "Principal Product Manager duties",
+      "Senior Content Designer responsibilities",
+      "User Researcher roles"
+    ],
+    "leaked_count": 0,
+    "quarantine_effective": true,
+    "leaked_details": []
+  },
+  "repaired_and_split_check": {
+    "repaired_facts_count": 5,
+    "all_repaired_ok": true,
+    "repaired_details": [
+      {
+        "fid": "3f0f33d5f8fa3b1dfeff15321cdc0f6cd63373795ce8c028e7d16b7301efd03d",
+        "rel": "HAS_CONDITION",
+        "src": "Cycle To Work Scheme",
+        "tgt": "maximum one active agreement at a time",
+        "status": "repaired"
+      },
+      {
+        "fid": "5c9a32c58f7b32885a7421f720c15fdf051944b517081b8d00dd6e68a0cfde2a",
+        "rel": "HAS_CONDITION",
+        "src": "CycleScheme hire agreement",
+        "tgt": "deduction of remaining balance from final payslip on exit",
+        "status": "repaired"
+      },
+      {
+        "fid": "43bed9d55831b663f8e801e63f656d32e26127136dfb58370eb89a4274b90c11",
+        "rel": "HAS_CONDITION",
+        "src": "pension contribution",
+        "tgt": "salary must remain above national minimum wage thresholds",
+        "status": "repaired"
+      },
+      {
+        "fid": "0423bbfea94dfec418369d077989d60285a5e9ebbe36760f1c8e3bb80176bbfa",
+        "rel": "PROVIDES",
+        "src": "Work Ready allowance",
+        "tgt": "essential equipment",
+        "status": "repaired"
+      },
+      {
+        "fid": "7d7203495e96899c134d6279841e2e844bdff2c89783b448649b4cb1cb816426",
+        "rel": "MANAGED_BY",
+        "src": "Equal Opportunities Policy",
+        "tgt": "Made Tech",
+        "status": "repaired"
+      }
+    ],
+    "split_facts_found": 2,
+    "has_split_primary": true,
+    "has_split_condition": true,
+    "split_ok": true,
+    "split_details": [
+      {
+        "fid": "27b618b1db784f5198197578dee8130a5974d4c098182bff4c355c23054751b5",
+        "rel": "HAS_CONDITION",
+        "src": "Season Ticket Loan",
+        "tgt": "completion of probation period",
+        "status": "split_condition",
+        "qualifiers": "{\"condition\": \"On completion of the probation period\"}"
+      },
+      {
+        "fid": "8fea2d887776b021d0a0486a478fa9517876fdd34085d6d87383e04af34e931c",
+        "rel": "APPLIES_TO",
+        "src": "season ticket loan",
+        "tgt": "Employee",
+        "status": "split_primary",
+        "qualifiers": "{\"condition\": \"On completion of the probation period\"}"
+      }
+    ]
+  },
+  "season_ticket_loan_condition_check": {
+    "all_specific_conditions_preserved": true,
+    "query_results": [
+      {
+        "id": "q1_vietnamese_generic_who",
+        "question": "Ai được vay vé đi lại?",
+        "target_benefit_specified": true,
+        "is_ambiguous": false,
+        "season_ticket_in_top15": true,
+        "condition_preserved": true,
+        "condition_status": "condition_preserved",
+        "provenance_condition_in_evidence": true,
+        "provenance_condition_in_qualifiers": true,
+        "provenance_condition_in_chunk_context": true,
+        "provenance_condition_in_graph_context": true,
+        "condition_in_grounded_excerpt": true
+      },
+      {
+        "id": "q2_vietnamese_specific_conditions",
+        "question": "Điều kiện để được vay tiền mua vé mùa (Season Ticket Loan) là gì?",
+        "target_benefit_specified": true,
+        "is_ambiguous": false,
+        "season_ticket_in_top15": true,
+        "condition_preserved": true,
+        "condition_status": "condition_preserved",
+        "provenance_condition_in_evidence": true,
+        "provenance_condition_in_qualifiers": true,
+        "provenance_condition_in_chunk_context": true,
+        "provenance_condition_in_graph_context": true,
+        "condition_in_grounded_excerpt": true
+      },
+      {
+        "id": "q3_english_who_eligible",
+        "question": "Who is eligible for a Season Ticket Loan?",
+        "target_benefit_specified": true,
+        "is_ambiguous": false,
+        "season_ticket_in_top15": true,
+        "condition_preserved": true,
+        "condition_status": "condition_preserved",
+        "provenance_condition_in_evidence": true,
+        "provenance_condition_in_qualifiers": true,
+        "provenance_condition_in_chunk_context": true,
+        "provenance_condition_in_graph_context": true,
+        "condition_in_grounded_excerpt": true
+      },
+      {
+        "id": "q4_english_probation_link",
+        "question": "Can I get a season ticket loan during probation?",
+        "target_benefit_specified": true,
+        "is_ambiguous": false,
+        "season_ticket_in_top15": true,
+        "condition_preserved": true,
+        "condition_status": "condition_preserved",
+        "provenance_condition_in_evidence": true,
+        "provenance_condition_in_qualifiers": true,
+        "provenance_condition_in_chunk_context": true,
+        "provenance_condition_in_graph_context": true,
+        "condition_in_grounded_excerpt": true
+      },
+      {
+        "id": "q5_vietnamese_ambiguous_loan",
+        "question": "Công ty có cho nhân viên vay tiền không?",
+        "target_benefit_specified": false,
+        "is_ambiguous": true,
+        "season_ticket_in_top15": false,
+        "condition_preserved": null,
+        "condition_status": "unverified_ambiguous_query",
+        "provenance_condition_in_evidence": false,
+        "provenance_condition_in_qualifiers": false,
+        "provenance_condition_in_chunk_context": false,
+        "provenance_condition_in_graph_context": false,
+        "condition_in_grounded_excerpt": false
+      }
+    ]
+  },
+  "all_checks_passed": true
+}

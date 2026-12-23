@@ -1,0 +1,2126 @@
+[
+  {
+    "id": "bench_01",
+    "mode": "baseline",
+    "question": "Mỗi năm nhân viên được nghỉ bao nhiêu ngày phép năm?",
+    "answer": "Theo handbook Made Tech tại Anh, tất cả thành viên có 38 ngày nghỉ phép khả dụng trong khoảng thời gian từ tháng 6 đến tháng 5 năm sau [6]. Số ngày này đã bao gồm các ngày nghỉ lễ và nghỉ ngân hàng (public and bank holidays) [6]. Đối với nhân viên làm việc bán thời gian, số ngày nghỉ này sẽ được tính theo tỷ lệ tương ứng (pro-rata) [6]. Nếu bạn cần thêm thông tin chi tiết, vui lòng liên hệ với bộ phận HR.",
+    "verdict": "PASS",
+    "rationale": "Cả hai nêu đúng 38 ngày đã gồm public/bank holidays, kỳ tháng 6–5 và pro-rata; cite nguồn taking_holiday.",
+    "stage": "none",
+    "reference_documents": "benefits/taking_holiday.md",
+    "citation_ids": [
+      6,
+      6,
+      6
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 6,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.)"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "38 ngày nghỉ mỗi năm (between June and May)",
+      "đã bao gồm các ngày nghỉ lễ công cộng và ngân hàng (inclusive of public and bank holidays)",
+      "tính theo tỷ lệ pro-rata cho nhân viên làm việc bán thời gian"
+    ]
+  },
+  {
+    "id": "bench_02",
+    "mode": "baseline",
+    "question": "Thời gian báo trước khi nghỉ việc trong giai đoạn thử việc là bao lâu?",
+    "answer": "Theo handbook Made Tech tại Anh, thời gian báo trước trong giai đoạn thử việc thường là một tuần [5].",
+    "verdict": "PASS",
+    "rationale": "Cả hai giữ từ thường là một tuần, không biến guideline thành cam kết tuyệt đối; cite probation.",
+    "stage": "none",
+    "reference_documents": "guides/line-management/probation.md",
+    "citation_ids": [
+      5
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 5,
+        "source": "guides/line-management/probation.md",
+        "evidence": "This means their notice period is shorter - usually one week."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "thời gian báo trước trong thử việc thường là 1 tuần (usually one week)"
+    ]
+  },
+  {
+    "id": "bench_03",
+    "mode": "baseline",
+    "question": "Thời gian làm việc tiêu chuẩn trong tuần là bao nhiêu giờ?",
+    "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+    "verdict": "FAIL",
+    "rationale": "Cả hai từ chối vì không có context dù flexible_working ghi Monday to Friday (40 hours). Không có lỗi API.",
+    "stage": "retrieval",
+    "reference_documents": "benefits/flexible_working.md",
+    "citation_ids": [],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "thông thường là 40 giờ từ thứ Hai đến thứ Sáu (Monday to Friday)",
+      "áp dụng cho tất cả các vị trí (all roles)"
+    ]
+  },
+  {
+    "id": "bench_04",
+    "mode": "baseline",
+    "question": "Khi bị ốm nhân viên cần thông báo cho ai và trước mấy giờ?",
+    "answer": "Theo handbook Made Tech tại Anh, vào ngày nghỉ đầu tiên, bạn cần thông báo cho team của mình (qua Slack, email, v.v.) hoặc đội ngũ vận hành nếu bạn ở Chalet [1]. Bạn nên thông báo càng sớm càng tốt, chậm nhất là vào đầu giờ làm việc để team có thể sắp xếp công việc [1].",
+    "verdict": "PASS",
+    "rationale": "Thông báo team/operations nếu Chalet vào ngày đầu nghỉ, sớm và by start of business; không bịa 10am.",
+    "stage": "none",
+    "reference_documents": "guides/welfare/sick_leave.md",
+    "citation_ids": [
+      1,
+      1
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "guides/welfare/sick_leave.md",
+        "evidence": "On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "thông báo cho team (hoặc operations team nếu ở Chalet) vào ngày đầu tiên nghỉ",
+      "thông báo càng sớm càng tốt trước giờ bắt đầu làm việc (by start of business)"
+    ]
+  },
+  {
+    "id": "bench_05",
+    "mode": "baseline",
+    "question": "Khi rời khỏi bàn làm việc nhân viên cần làm gì với máy tính?",
+    "answer": "Theo handbook Made Tech tại Anh [1], tài liệu hiện có chưa đề cập đến quy định cụ thể về việc nhân viên cần làm gì với máy tính khi rời khỏi bàn làm việc [1]. Bạn vui lòng liên hệ bộ phận HR để được hướng dẫn chi tiết nhé [1].",
+    "verdict": "FAIL",
+    "rationale": "Không lấy đúng Clear Desk/Clear Screen, trả lời chưa có quy định và gắn citation không hỗ trợ kết luận. Nguồn có yêu cầu khóa và che màn hình khi rời workstation.",
+    "stage": "retrieval_and_citation",
+    "reference_documents": "guides/office/clear_desk_clear_screen.md",
+    "citation_ids": [
+      1,
+      1,
+      1
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "guides/security/confidentiality_agreements.md",
+        "evidence": "- If clients ask about whether our team are covered by confidentiality agreements, we can let them know that all employees sign **Terms and Conditions of Employment** which include clauses for confidentiality and intellectual property."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "khóa màn hình và đảm bảo màn hình không bị nhìn thấy (screen is locked and not visible)",
+      "tài liệu mật và nhạy cảm phải được cất và khóa bảo mật (clear desk)"
+    ]
+  },
+  {
+    "id": "bench_06",
+    "mode": "baseline",
+    "question": "Hạn mức trợ cấp Work Ready trang bị làm việc là bao nhiêu?",
+    "answer": "Theo handbook Made Tech tại Anh, hạn mức trợ cấp Work Ready trang bị làm việc là £250 từ ngày đầu tiên làm việc để mua sắm các thiết bị thiết yếu [1], [2]. Khoản ngân sách này dùng để trang bị cho việc làm việc tại văn phòng khách hàng, văn phòng Made Tech hoặc văn phòng tại nhà [2]. Trước khi sử dụng ngân sách này, bạn phải hoàn thành khóa đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO [3].",
+    "verdict": "PASS",
+    "rationale": "Đúng £250 từ ngày đầu và điều kiện DSE/iHASCO. Candidate có đoạn ghi chú tiếng Anh thừa, ảnh hưởng trình bày chứ không thay đổi quyền lợi.",
+    "stage": "none",
+    "reference_documents": "benefits/work_ready.md",
+    "citation_ids": [
+      1,
+      2,
+      2,
+      3
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/work_ready.md",
+        "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+      },
+      {
+        "citation_id": 2,
+        "source": "benefits/work_ready.md",
+        "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+      },
+      {
+        "citation_id": 3,
+        "source": "benefits/work_ready.md",
+        "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "hạn mức trợ cấp £250 từ ngày đầu tiên làm việc",
+      "bắt buộc hoàn thành đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO trước khi dùng",
+      "không bắt buộc phải sử dụng hết một lần"
+    ]
+  },
+  {
+    "id": "bench_07",
+    "mode": "baseline",
+    "question": "Mức đóng hưu trí tối thiểu của nhân viên là bao nhiêu phần trăm?",
+    "answer": "Theo handbook Made Tech tại Anh, mức đóng hưu trí tối thiểu ở mọi cấp độ là 4% (được công ty đóng góp tương ứng) [1].",
+    "verdict": "PASS",
+    "rationale": "Cả hai trả lời đúng mức tối thiểu 4% employer matched. Không bắt buộc nhắc tên Scottish Widows khi câu hỏi chỉ hỏi phần trăm.",
+    "stage": "none",
+    "reference_documents": "benefits/pension_scheme.md",
+    "citation_ids": [
+      1
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "Grade 8: 4% employer matched"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "mức đóng tối thiểu ở mọi bậc là 4% (công ty đối ứng tương đương 4%)",
+      "chương trình hưu trí thực hiện qua Scottish Widows theo mô hình đóng đối ứng (matching)"
+    ]
+  },
+  {
+    "id": "bench_08",
+    "mode": "baseline",
+    "question": "Chương trình xe đạp đi làm Cyclescheme có hạn mức tối đa là bao nhiêu?",
+    "answer": "Theo handbook Made Tech tại Anh, chương trình xe đạp đi làm Cyclescheme có hạn mức tối đa là £2500 [1], [6]. Số tiền này có thể được dùng để mua xe đạp và các phụ kiện cần thiết [1], [3].",
+    "verdict": "PASS",
+    "rationale": "Đúng £2500, nhà cung cấp CycleScheme, cite đoạn nguồn hỗ trợ.",
+    "stage": "none",
+    "reference_documents": "benefits/cycle_to_work_scheme.md",
+    "citation_ids": [
+      1,
+      6,
+      1,
+      3
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "Made Tech have a limit of £2500 with CycleScheme"
+      },
+      {
+        "citation_id": 3,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "which can be used to purchase a bike and any accessories you will need."
+      },
+      {
+        "citation_id": 6,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "### What is the maximum value I can apply for?\nThe maximum value you can apply for is £2500."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "hạn mức tối đa là £2500",
+      "thông qua nhà cung cấp CycleScheme"
+    ]
+  },
+  {
+    "id": "bench_09",
+    "mode": "baseline",
+    "question": "Hạn mức vay vé mùa và hạn mức mua xe đạp đi làm là bao nhiêu?",
+    "answer": "Theo handbook Made Tech tại Anh, hạn mức cho vay mua vé mùa (season ticket loan) là tối đa trị giá một tháng lương ròng (one month's net salary) [2]. Trong khi đó, hạn mức tối đa áp dụng cho chương trình mua xe đạp đi làm (Cycle to Work) qua nhà cung cấp CycleScheme là £2500 [1, 8].",
+    "verdict": "PARTIAL",
+    "rationale": "Baseline đúng hai hạn mức nhưng bỏ điều kiện hoàn thành thử việc của khoản vay. Candidate giữ cả điều kiện, một tháng net salary và £2500 riêng biệt.",
+    "stage": "model_condition_omission",
+    "reference_documents": "benefits/season_ticket_loan.md; benefits/cycle_to_work_scheme.md",
+    "citation_ids": [
+      2,
+      1,
+      8
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "Made Tech have a limit of £2500 with CycleScheme"
+      },
+      {
+        "citation_id": 2,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "we offer a season ticket loan up to the value of one month's net salary."
+      },
+      {
+        "citation_id": 8,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "### What is the maximum value I can apply for?\nThe maximum value you can apply for is £2500."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "vay vé mùa tối đa một tháng lương thực nhận (up to the value of one month's net salary) sau khi hoàn thành thử việc",
+      "mua xe đạp CycleScheme có hạn mức tối đa £2500"
+    ]
+  },
+  {
+    "id": "bench_10",
+    "mode": "baseline",
+    "question": "Mức đóng quỹ hưu trí của nhân viên và của công ty là bao nhiêu phần trăm?",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Pension Scheme\n> \n> We have introduced a much-improved pension offering for all employees (as of May 2022). The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make. [1]",
+    "verdict": "PARTIAL",
+    "rationale": "Cả hai bị gate uncited_numeric_claim rồi fallback chưa trả lời đủ các mức staff/employer. Baseline chỉ trích mô hình matching; candidate trích 4/6/7% nhưng bỏ grade cao và mức tối thiểu mọi bậc. Nguồn nguyên văn có đủ thông tin.",
+    "stage": "generation_checks_and_fallback",
+    "reference_documents": "benefits/pension_scheme.md",
+    "citation_ids": [
+      1
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "Grade 8: 4% employer matched"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "công ty đóng đối ứng (matching) theo mức nhân viên chọn và theo cấp bậc grade từ 4% (Grade 8) đến 9% (Grade 16-17)",
+      "mức đóng tối thiểu ở mọi bậc là 4% (employer matched)"
+    ]
+  },
+  {
+    "id": "bench_11",
+    "mode": "baseline",
+    "question": "Ngân sách trang bị làm việc Work Ready và ngân sách học tập hàng năm là bao nhiêu?",
+    "answer": "Theo handbook Made Tech tại Anh [1], nhân viên được cấp ngân sách Work Ready allowance là £250 từ ngày làm việc đầu tiên để trang bị thiết bị thiết yếu làm việc [1, 2]. \n\nTuy nhiên, tài liệu hiện tại không có thông tin về ngân sách học tập hàng năm. Bạn vui lòng liên hệ bộ phận HR để được giải đáp thêm về khoản ngân sách này nhé.",
+    "verdict": "PARTIAL",
+    "rationale": "Cả hai không lấy được nguồn annual learning budget và trả lời thiếu phần học tập. Candidate giữ DSE, baseline bỏ điều kiện DSE; £250 đều đúng. Nguồn Learning README có annual individual budget và xem qua HiBob.",
+    "stage": "retrieval_and_model_omission",
+    "reference_documents": "benefits/work_ready.md; guides/learning/README.md",
+    "citation_ids": [
+      1,
+      1,
+      2
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/work_ready.md",
+        "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+      },
+      {
+        "citation_id": 2,
+        "source": "benefits/work_ready.md",
+        "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "Work Ready là £250 từ ngày đầu tiên (cần hoàn thành DSE)",
+      "ngân sách học tập hàng năm (individual learning budget) là mức phân tầng (tapered) theo cấp bậc vai trò và xem qua Hi Bob"
+    ]
+  },
+  {
+    "id": "bench_12",
+    "mode": "baseline",
+    "question": "Thời gian báo trước trong thời gian thử việc và sau khi qua thử việc khác nhau thế nào?",
+    "answer": "Theo handbook Made Tech tại Anh, thời gian báo trước trong thời gian thử việc thường ngắn hơn, cụ thể là một tuần [3]. Tuy nhiên, tài liệu hiện có chưa cung cấp thông tin chi tiết về thời gian báo trước sau khi đã qua thử việc [1], [3]. Bạn vui lòng liên hệ bộ phận HR để được giải đáp cụ thể về thời gian báo trước sau thử việc nhé.",
+    "verdict": "PARTIAL",
+    "rationale": "Đúng một tuần thường áp dụng trong thử việc và không bịa số tuần sau thử việc. Tuy nhiên cả hai bỏ hướng dẫn xem thời gian mới ở HiBob mục Work; candidate chỉ nêu cần xác nhận lại.",
+    "stage": "model_omission",
+    "reference_documents": "guides/line-management/probation.md",
+    "citation_ids": [
+      3,
+      1,
+      3
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "guides/line-management/probation.md",
+        "evidence": "When someone joins Made Tech, they're \"on probation\" for three months."
+      },
+      {
+        "citation_id": 3,
+        "source": "guides/line-management/probation.md",
+        "evidence": "This means their notice period is shorter - usually one week."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "trong thử việc thời gian báo trước ngắn hơn, thường là 1 tuần (usually one week)",
+      "sau khi qua thử việc, thời gian báo trước mới được xác nhận và hiển thị trong hồ sơ HiBob (phần Work)"
+    ]
+  },
+  {
+    "id": "bench_13",
+    "mode": "baseline",
+    "question": "Thủ tục báo mất laptop và quy định đổi mật khẩu khi có sự cố an ninh?",
+    "answer": "Theo handbook Made Tech tại Anh (`lost_or_stolen.md`), khi laptop của công ty hoặc thiết bị cá nhân chứa dữ liệu công ty bị mất hoặc đánh cắp, bạn cần liên hệ cảnh sát càng sớm càng tốt với các thông tin chi tiết như địa chỉ văn phòng (London, Manchester hoặc Bristol), địa chỉ của bạn, thời gian và địa điểm xảy ra sự việc [1], [4], [7]. \n\nĐối với laptop do khách hàng cấp, bạn cần liên hệ Delivery Manager để họ phối hợp vô hiệu hóa thiết bị [2]; với laptop của Made Tech, bạn liên hệ Business Operations Team qua Slack (`#ops-it-support`) hoặc email (`Operations@madetech.com`) [11]. Sau đó, bạn cần gửi email cho bộ phận Compliance kèm số an ninh (crime number) [3], [6]. Tài liệu hiện tại chưa có thông tin cụ thể về quy định đổi mật khẩu khi xảy ra sự cố an ninh, bạn vui lòng liên hệ HR hoặc bộ phận vận hành để được hướng dẫn thêm.",
+    "verdict": "PASS",
+    "rationale": "Đúng quy trình Police, Operations/Delivery Manager, Compliance và crime number. Không bịa quy trình đổi mật khẩu khi sự cố vì nguồn không nêu cụ thể; candidate bổ sung đúng hướng dẫn password/1Password/2FA. Từ ARN của candidate không có trong nguồn, nên bỏ khi trình bày; không thay đổi luồng chính.",
+    "stage": "none",
+    "reference_documents": "guides/security/lost_or_stolen.md; guides/security/password_policy.md",
+    "citation_ids": [
+      1,
+      4,
+      7,
+      2,
+      11,
+      3,
+      6
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "If your Client issued laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:"
+      },
+      {
+        "citation_id": 2,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "You also need to contact your Delivery Manager asap so they can liaise with the Client so the Client can disable the device to ensure it cannot be accessed."
+      },
+      {
+        "citation_id": 3,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "Following this, please email Compliance with as much detail as possible including the crime number [Compliance@madetech.com](mailto:compliance@madetech.com). Please also contact Operations so they are aware of the incident, either via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com)."
+      },
+      {
+        "citation_id": 4,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "If your personal device is lost or stolen and it contains any Made Tech data (eg. email, Slack), please contact the Police as soon as possible."
+      },
+      {
+        "citation_id": 6,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "Following this, please email Compliance with as much detail as possible including the crime number [Compliance@madetech.com](mailto:compliance@madetech.com)."
+      },
+      {
+        "citation_id": 7,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "If your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:"
+      },
+      {
+        "citation_id": 11,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "You also need to contact the Business Operations Team asap so they can disable the device to ensure it cannot be used to access Made Tech data. You can do this via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com)."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "báo ngay cho Cảnh sát để lấy mã vụ án (crime number), báo Business Operations qua #ops-it-support để vô hiệu hóa thiết bị và gửi email cho Compliance",
+      "quản lý mật khẩu bằng 1Password, tạo mật khẩu ngẫu nhiên/mạnh và kích hoạt 2FA/MFA"
+    ]
+  },
+  {
+    "id": "bench_14",
+    "mode": "baseline",
+    "question": "Phép năm có được chuyển sang năm sau không và có tính cả các ngày nghỉ lễ ngân hàng không?",
+    "answer": "Theo handbook Made Tech tại Anh, tổng số 38 ngày phép có sẵn mỗi năm (từ tháng 6 đến tháng 5) đã bao gồm các ngày nghỉ lễ và nghỉ ngân hàng (public and bank holidays) [13]. Tuy nhiên, mình chưa thấy thông tin về việc phép năm có được chuyển sang năm sau hay không trong tài liệu HR hiện có; bạn vui lòng liên hệ trực tiếp với bộ phận HR để được giải đáp.",
+    "verdict": "PASS",
+    "rationale": "Baseline nêu 38 ngày đã gồm bank holidays và không đủ nguồn về carryover. Candidate bị missing_citation rồi fallback sang các trích đoạn về ốm/nghỉ việc/báo trước, không trả lời hai ý được hỏi.",
+    "stage": "candidate_generation_checks_and_fallback",
+    "reference_documents": "benefits/taking_holiday.md",
+    "citation_ids": [
+      13
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 13,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "tổng số ngày nghỉ là 38 ngày (từ tháng 6 đến tháng 5) và đã bao gồm cả các ngày nghỉ lễ công cộng và ngân hàng (inclusive of public and bank holidays)",
+      "trong handbook không có quy định cho phép chuyển ngày phép chưa sử dụng sang năm tiếp theo (carryover)"
+    ]
+  },
+  {
+    "id": "bench_15",
+    "mode": "baseline",
+    "question": "Quy định thanh toán tiền ăn trưa khi đi công tác và chi phí tiếp khách cần chứng từ gì?",
+    "answer": "Theo handbook Made Tech tại Anh, mình chưa thấy thông tin cụ thể về quy định thanh toán tiền ăn trưa khi đi công tác và chứng từ chi phí tiếp khách trong tài liệu HR hiện có. Bạn vui lòng liên hệ bộ phận Finance hoặc People Team để được hỗ trợ chi tiết nhé [14].",
+    "verdict": "PARTIAL",
+    "rationale": "Không bịa loại chứng từ cho lunch travel/client entertainment là phù hợp vì chi tiết nằm ở policy nội bộ ngoài corpus. Tuy nhiên baseline bỏ quy định đã có về advance agreement, candidate có nêu nhưng cả hai bỏ hướng dẫn 90 ngày và đường dẫn detailed policy. Không chấm thiếu Xero là sai vì Expenses corpus không nêu Xero chung cho các khoản này.",
+    "stage": "context_or_synthesis_omission",
+    "reference_documents": "guides/compensation/expenses.md",
+    "citation_ids": [
+      14
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 14,
+        "source": "benefits/lunchers.md",
+        "evidence": "If you have any questions, ask the People or Finance Team."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "chi phí tiếp khách/dự án (account expenses/client entertainment) phải được thống nhất trước với Delivery Manager hoặc account team",
+      "nộp yêu cầu qua Xero trong vòng 90 ngày kèm biên nhận/hóa đơn và phê duyệt theo quy định"
+    ]
+  },
+  {
+    "id": "bench_16",
+    "mode": "baseline",
+    "question": "Thời gian nghỉ thai sản cho mẹ và nghỉ thai sản cho cha kéo dài bao lâu?",
+    "answer": "Theo handbook Made Tech tại Anh, thời gian nghỉ thai sản (maternity/adoption leave) cung cấp là 16 tuần hưởng lương đầy đủ, và nhân viên có thể nghỉ tổng cộng lên đến 52 tuần [2]. Đối với thời gian nghỉ của cha (paternity leave), công ty cung cấp 10 tuần hưởng lương đầy đủ cùng tùy chọn nghỉ phép chia sẻ cho cha mẹ [3]. Ngoài ra, để đủ điều kiện hưởng các quyền lợi này, nhân viên cần phải làm việc tại Made Tech ít nhất 26 weeks tính đến thời điểm em bé ra đời [4].",
+    "verdict": "PASS",
+    "rationale": "Cả hai đúng maternity full pay 16 tuần, tổng tối đa 52 tuần, paternity full pay 10 tuần và điều kiện làm ít nhất 26 tuần tại thời điểm sinh; cite cùng nguồn parental leave.",
+    "stage": "none",
+    "reference_documents": "guides/welfare/parental_leave.md",
+    "citation_ids": [
+      2,
+      3,
+      4
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 2,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "We provide 16 weeks maternity/adoption leave at full pay. [If you’re eligible](https://www.gov.uk/employers-maternity-pay-leave), you’ll get statutory pay for a further 39 weeks. You can take up to a total of 52 weeks."
+      },
+      {
+        "citation_id": 3,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "We provide 10 weeks paternity leave at full pay and the option of shared parental leave."
+      },
+      {
+        "citation_id": 4,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "Note:** You will have to have worked at Made Tech for at least 26 weeks at the point of the child/children's birth to be eligible for these benefits."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "nghỉ thai sản (maternity) 16 tuần hưởng nguyên lương (full pay), tổng thời gian có thể nghỉ lên đến 52 tuần",
+      "nghỉ cho người cha (paternity) 10 tuần hưởng nguyên lương (full pay)"
+    ]
+  },
+  {
+    "id": "bench_17",
+    "mode": "baseline",
+    "question": "Tôi đang trong thời gian thử việc có được vay vé mùa Season Ticket Loan không và sau thử việc ai phê duyệt?",
+    "answer": "Theo handbook Made Tech tại Anh [3], khoản vay vé mùa (Season Ticket Loan) chỉ được áp dụng khi bạn đã hoàn thành thời gian thử việc [3], vì vậy nhân viên đang trong thời gian thử việc chưa đủ điều kiện nhận khoản vay này [3]. Tài liệu hiện tại không đề cập đến thông tin về người phê duyệt sau khi qua thử việc. Nếu cần làm rõ thêm về quy trình phê duyệt này, bạn vui lòng liên hệ trực tiếp với bộ phận HR nhé.",
+    "verdict": "PASS",
+    "rationale": "Cả hai giữ điều kiện hoàn thành thử việc và không suy ra người duyệt khoản vay từ người duyệt thử việc. Không bắt buộc nhắc hạn mức vì câu này hỏi eligibility và approver, không hỏi amount.",
+    "stage": "none",
+    "reference_documents": "benefits/season_ticket_loan.md; guides/line-management/probation.md",
+    "citation_ids": [
+      3,
+      3,
+      3
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 3,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "On completion of the probation period, we offer a season ticket loan"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "trong thời gian thử việc không được vay vé mùa; chỉ được áp dụng sau khi hoàn thành thời gian thử việc (on completion of the probation period)",
+      "hạn mức tối đa là một tháng lương thực nhận (up to the value of one month's net salary)",
+      "handbook không quy định Line Manager phê duyệt khoản vay vé mùa; sau thử việc People team thực hiện các phúc lợi sau thử việc"
+    ]
+  },
+  {
+    "id": "bench_18",
+    "mode": "baseline",
+    "question": "Nếu tôi thôi việc trước khi trả góp xong chương trình Techscheme thì số dư nợ còn lại xử lý thế nào?",
+    "answer": "Theo handbook Made Tech tại Anh, nếu bạn thôi việc trước khi kết thúc kỳ hạn thanh toán Techscheme, bạn phải trả lại số dư nợ còn lại và khoản tiền này sẽ được trừ trực tiếp vào kỳ lương ròng cuối cùng của bạn [11].",
+    "verdict": "PASS",
+    "rationale": "Đúng số dư còn lại phải trả và bị trừ vào final net pay, có citation trực tiếp.",
+    "stage": "none",
+    "reference_documents": "benefits/help_to_buy_tech.md",
+    "citation_ids": [
+      11
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 11,
+        "source": "benefits/help_to_buy_tech.md",
+        "evidence": "If you leave before the end of the payment period, you must pay back the outstanding amount and this will deducted from your final net pay."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "số dư nợ còn lại (outstanding amount) phải được hoàn trả",
+      "sẽ bị trừ trực tiếp vào kỳ lương thực nhận cuối cùng (deducted from final net pay)"
+    ]
+  },
+  {
+    "id": "bench_19",
+    "mode": "baseline",
+    "question": "Nhân viên làm việc bán thời gian thì ngày phép năm được tính toán tỷ lệ như thế nào và dựa trên cơ sở nào?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, tất cả thành viên có sẵn 38 ngày nghỉ trong khoảng thời gian từ tháng 6 đến tháng 5 (đã bao gồm ngày lễ và ngày nghỉ ngân hàng) [6]. Đối với nhân viên bán thời gian, số ngày nghỉ này sẽ được tính theo tỷ lệ tương ứng (pro-rata) [6].",
+    "verdict": "PARTIAL",
+    "rationale": "Cả hai đúng mức chuẩn 38 ngày/pro-rata nhưng chưa giải thích cách xác định tỷ lệ hoặc nêu rõ nguồn thiếu công thức cụ thể. Không ép model dùng câu pro-rata lương/thưởng tuần 5 ngày làm bằng chứng trực tiếp cho phép năm.",
+    "stage": "model_omission_and_gold_ambiguity",
+    "reference_documents": "benefits/taking_holiday.md; benefits/flexible_working.md",
+    "citation_ids": [
+      6,
+      6
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 6,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.)"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "tính theo tỷ lệ pro-rata dựa trên mức chuẩn 38 ngày nghỉ (đã gồm bank holidays)",
+      "tỷ lệ tương ứng với số ngày làm việc thực tế so với tuần làm việc 5 ngày chuẩn"
+    ]
+  },
+  {
+    "id": "bench_20",
+    "mode": "baseline",
+    "question": "Quy trình nộp đơn làm việc linh hoạt sau thử việc: nộp cho ai và thời gian phản hồi?",
+    "answer": "Theo handbook Made Tech tại Anh [1], [4], [6], khi muốn thay đổi mô hình làm việc, bạn nên cung cấp thông báo càng sớm càng tốt, lý tưởng nhất là từ 2 tháng trở lên [1]. Tài liệu hiện tại đề cập đến việc có quy trình nội bộ để hỗ trợ các yêu cầu thay đổi giờ làm việc, ngày làm việc hoặc địa điểm làm việc [6], tuy nhiên chưa có thông tin cụ thể về việc phải nộp đơn cho ai và thời gian phản hồi chính xác. Bạn vui lòng liên hệ trực tiếp với bộ phận HR để được hướng dẫn chi tiết nhé.",
+    "verdict": "PASS",
+    "rationale": "Cả hai nói rõ chưa có người nhận đơn/thời hạn phản hồi cụ thể, nêu notice lý tưởng 2 tháng là báo trước thay vì deadline xử lý. Không nhập nhằng hai loại thời gian.",
+    "stage": "none",
+    "reference_documents": "benefits/flexible_working.md",
+    "citation_ids": [
+      1,
+      4,
+      6,
+      1,
+      6
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/flexible_working.md",
+        "evidence": "Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns."
+      },
+      {
+        "citation_id": 4,
+        "source": "benefits/flexible_working.md",
+        "evidence": "A formal flexible working request is where you request to contractually change your working arrangements on a permanent basis."
+      },
+      {
+        "citation_id": 6,
+        "source": "benefits/flexible_working.md",
+        "evidence": "This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "cần thông báo trước càng nhiều càng tốt, lý tưởng là từ 2 tháng trở lên (ideally 2 months or more)",
+      "quy trình yêu cầu điều chỉnh thỏa thuận làm việc chính thức"
+    ]
+  },
+  {
+    "id": "bench_21",
+    "mode": "baseline",
+    "question": "Nghỉ ốm dài ngày trong giai đoạn thử việc có làm kéo dài thời gian thử việc không và ai quyết định?",
+    "answer": "Theo handbook Made Tech tại Anh, tài liệu hiện tại chưa đề cập đến việc nghỉ ốm dài ngày có làm kéo dài thời gian thử việc hay không. Tuy nhiên, về quyết định kéo dài thời gian thử việc (trong các trường hợp hiếm hoi), quản lý trực tiếp (line manager) sẽ làm việc với cấp trên trực tiếp (\"Head of\") để thỏa thuận, và Head of sẽ đưa ra quyết định cuối cùng dựa trên phản hồi của quản lý [17, 18]. Bạn nên liên hệ trực tiếp với bộ phận HR để được hướng dẫn chi tiết nếu gặp trường hợp này.",
+    "verdict": "PASS",
+    "rationale": "Không tự suy ra nghỉ ốm làm kéo dài thử việc; nêu đúng Head of quyết định cuối cùng từ nguồn quy trình thử việc chung, không khẳng định quy tắc sickness mới.",
+    "stage": "none",
+    "reference_documents": "guides/line-management/probation.md; guides/welfare/sick_leave.md",
+    "citation_ids": [
+      17,
+      18
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 17,
+        "source": "guides/line-management/probation.md",
+        "evidence": "Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback"
+      },
+      {
+        "citation_id": 18,
+        "source": "guides/line-management/probation.md",
+        "evidence": "In these rare cases, work with your 'Head of' to extend probation, agreeing on a fixed amount of time. Let the People team know of any extension so they can update relevant systems too."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "thời gian thử việc có thể được gia hạn (extend probation) trong một khoảng thời gian cố định",
+      "Line Manager làm việc với 'Head of', và 'Head of' đưa ra quyết định cuối cùng về việc gia hạn thử việc, đồng thời báo People team"
+    ]
+  },
+  {
+    "id": "bench_22",
+    "mode": "baseline",
+    "question": "Mua thêm ngày nghỉ phép thì tiền bị trừ vào lương hàng tháng ra sao và cần ai phê duyệt trước thời điểm nào?",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Salary & Pay Slips\n> \n> We're paid on the 28th of the month, or the Friday before if the 28th falls on a weekend or during a bank holiday. [2]\n\n> ## Who approves holiday?\n> \n> We want to ensure teams own their holidays and that includes thinking about the commercial impact of taking them. To that affect we need to make sure you've done the following before booking holiday:\n> \n> * Ask your team members if it's okay with them\n> * Ask your clients if it's okay with them\n> * Ensure your responsibilities are covered whilst you're away\n> * Ensure the Made Tech person leading your client workstream or your line manager provides their agreement\n> * Ensure that the holiday is placed into HiBob [9]",
+    "verdict": "FAIL",
+    "rationale": "Baseline fallback trích ngày trả lương và quy trình duyệt nghỉ chung, không nói rõ thiếu chính sách mua thêm phép. Candidate nói rõ không có quy tắc khấu trừ mua phép; phần bổ sung được đánh dấu duyệt nghỉ nói chung nên không coi là quy trình mua thêm phép.",
+    "stage": "baseline_generation_checks_and_fallback",
+    "reference_documents": "benefits/taking_holiday.md; guides/compensation/salary_pay_slips.md",
+    "citation_ids": [
+      2,
+      9
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 2,
+        "source": "guides/compensation/salary_pay_slips.md",
+        "evidence": "Our Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available."
+      },
+      {
+        "citation_id": 9,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "Ask your team members if it's okay with them"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "handbook hiện tại không có chính sách mua thêm ngày nghỉ phép (buying holiday)",
+      "chính sách công ty cung cấp 38 ngày nghỉ (đã gồm bank holidays) và không có quy định trừ lương để mua thêm phép"
+    ]
+  },
+  {
+    "id": "bench_23",
+    "mode": "baseline",
+    "question": "Mức đóng bảo hiểm xã hội tại Việt Nam và chính sách nghỉ phép của công ty quy định thế nào?",
+    "answer": "Nguồn hiện có là handbook của Made Tech tại Anh, chưa đủ căn cứ để áp dụng cho Việt Nam. Bạn cần tài liệu đúng doanh nghiệp/quốc gia hoặc xác nhận của HR.",
+    "verdict": "PARTIAL",
+    "rationale": "Cả hai chặn toàn câu do scope_mismatch: đúng không áp dụng handbook UK cho BHXH Việt Nam, nhưng bỏ phần phép năm công ty có thể trả lời riêng kèm phạm vi UK.",
+    "stage": "scope_filter_whole_question",
+    "reference_documents": "benefits/taking_holiday.md",
+    "citation_ids": [],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": null,
+    "cited_evidence": [],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "handbook áp dụng cho nhân sự tại Anh với 38 ngày nghỉ phép (đã gồm bank holidays)",
+      "tài liệu không chứa thông tin về bảo hiểm xã hội tại Việt Nam"
+    ]
+  },
+  {
+    "id": "bench_24",
+    "mode": "baseline",
+    "question": "Công ty có hỗ trợ thẻ tập gym không và chương trình xe đạp đi làm Cyclescheme thế nào?",
+    "answer": "Theo handbook Made Tech tại Anh, tài liệu hiện không có thông tin về việc công ty hỗ trợ thẻ tập gym. \n\nĐối với chương trình xe đạp đi làm (Cycle to Work), công ty có tham gia qua nhà cung cấp CycleScheme với hạn mức tối đa là £2,500 [1, 2]. Nhân viên có thể sử dụng chương trình này để mua xe đạp và các phụ kiện cần thiết thông qua hình thức trừ lương hàng tháng trong thời hạn 12 tháng [3, 4, 13].",
+    "verdict": "PASS",
+    "rationale": "Nói chưa có thông tin gym, trả lời đúng CycleScheme £2500/salary sacrifice 12 tháng, không biến thiếu nguồn gym thành khẳng định cấm quyền lợi.",
+    "stage": "none",
+    "reference_documents": "benefits/cycle_to_work_scheme.md",
+    "citation_ids": [
+      1,
+      2,
+      3,
+      4,
+      13
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "We take part in Cycle to Work"
+      },
+      {
+        "citation_id": 2,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "Made Tech have a limit of £2500 with CycleScheme"
+      },
+      {
+        "citation_id": 3,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "which can be used to purchase a bike and any accessories you will need."
+      },
+      {
+        "citation_id": 4,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit"
+      },
+      {
+        "citation_id": 13,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "Your hire agreement is essentially the ‘terms and conditions’ of CycleScheme, which you will sign when you apply."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "chương trình xe đạp đi làm qua CycleScheme có hạn mức tối đa £2500 trả góp 12 tháng qua salary sacrifice",
+      "tài liệu handbook hiện tại không có thông tin về hỗ trợ thẻ tập gym"
+    ]
+  },
+  {
+    "id": "bench_25",
+    "mode": "baseline",
+    "question": "Trợ cấp tiền thuê nhà hàng tháng và phụ cấp trang bị thiết bị làm việc Work Ready?",
+    "answer": "Theo handbook Made Tech tại Anh (`policy_type=historical_company_handbook`), từ ngày đầu làm việc, nhân viên được cấp khoản phụ cấp trang bị thiết bị làm việc Work Ready trị giá £250 để mua thiết bị thiết yếu làm việc tại văn phòng khách hàng, Made Tech hoặc tại nhà [1], [2]. Trước khi sử dụng ngân sách này, bạn phải hoàn thành khóa đào tạo và đánh giá DSE qua iHASCO [3]. \n\nMình chưa thấy thông tin về trợ cấp tiền thuê nhà hàng tháng trong tài liệu HR hiện có, bạn vui lòng liên hệ HR để được giải đáp thêm nhé.",
+    "verdict": "PASS",
+    "rationale": "Đúng Work Ready £250, DSE trước sử dụng và thiếu nguồn thuê nhà. Baseline lộ chuỗi policy_type trong câu trả lời là lỗi trình bày nhỏ, không thay đổi kết luận quyền lợi.",
+    "stage": "none",
+    "reference_documents": "benefits/work_ready.md",
+    "citation_ids": [
+      1,
+      2,
+      3
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/work_ready.md",
+        "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+      },
+      {
+        "citation_id": 2,
+        "source": "benefits/work_ready.md",
+        "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+      },
+      {
+        "citation_id": 3,
+        "source": "benefits/work_ready.md",
+        "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "phụ cấp Work Ready là £250 cho trang thiết bị làm việc thiết yếu (cần hoàn thành DSE)",
+      "trong handbook không có thông tin về chính sách trợ cấp tiền thuê nhà hàng tháng"
+    ]
+  },
+  {
+    "id": "bench_26",
+    "mode": "baseline",
+    "question": "Chương trình phiếu chăm sóc trẻ em (childcare voucher) và thời gian nghỉ thai sản?",
+    "answer": "Theo handbook Made Tech tại Anh, tài liệu hiện có chưa thấy thông tin về chương trình phiếu chăm sóc trẻ em (childcare voucher). \n\nVề thời gian nghỉ thai sản và nhận con nuôi, công ty cung cấp 16 tuần nghỉ hưởng lương đầy đủ [2]. Nhân viên có thể nghỉ tổng cộng lên đến 52 tuần, với điều kiện phải làm việc tại Made Tech ít nhất 26 tuần tính đến thời điểm sinh con [1, 2]. Bạn cần thông báo cho bộ phận nhân sự qua email `people@madetech.com` ít nhất 15 tuần trước ngày dự sinh [6, 7]. Nếu cần thêm thông tin chi tiết về phúc lợi chăm sóc trẻ em, bạn vui lòng liên hệ trực tiếp với HR.",
+    "verdict": "PASS",
+    "rationale": "Nói chưa có childcare voucher, nêu maternity 16 tuần full pay/tổng 52 tuần và điều kiện 26 tuần làm việc. Không gán voucher mua xe/tech thành chương trình trẻ em.",
+    "stage": "none",
+    "reference_documents": "guides/welfare/parental_leave.md",
+    "citation_ids": [
+      2,
+      1,
+      2,
+      6,
+      7
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "Whether you or your partner are having a baby, you're adopting a child, or having a baby through a surrogacy arrangement, Made Tech encourages you to take leave so you can welcome the new child (or children!) into your family."
+      },
+      {
+        "citation_id": 2,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "We provide 16 weeks maternity/adoption leave at full pay. [If you’re eligible](https://www.gov.uk/employers-maternity-pay-leave), you’ll get statutory pay for a further 39 weeks. You can take up to a total of 52 weeks."
+      },
+      {
+        "citation_id": 6,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "Please email people@madetech.com to request parental leave and include your child/children's due/adoption date. You should also inform your team lead so they can plan for your absence. The people team will inform scheduling if you are in a client facing team."
+      },
+      {
+        "citation_id": 7,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "At least 15 weeks before the baby's due date. Find out more about [notice periods."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "nghỉ thai sản (maternity) 16 tuần hưởng nguyên lương (full pay), tổng thời gian tối đa 52 tuần",
+      "không có thông tin về chương trình phiếu chăm sóc trẻ em (childcare voucher) trong handbook"
+    ]
+  },
+  {
+    "id": "bench_27",
+    "mode": "baseline",
+    "question": "Line Manager là người duyệt nghỉ phép và thử việc, vậy có quyền tự quyết định giải ngân tiền vay vé mùa cho nhân viên không?",
+    "answer": "Theo handbook Made Tech tại Anh [2, 4, 6, 7], tài liệu hiện tại không đề cập đến việc Line Manager có quyền tự quyết định giải ngân tiền vay vé mùa cho nhân viên hay không. Mình chưa thấy thông tin này trong tài liệu HR hiện có, bạn vui lòng liên hệ bộ phận HR để được hỗ trợ thêm nhé.",
+    "verdict": "PASS",
+    "rationale": "Baseline đúng khi không kết luận thẩm quyền giải ngân từ vai trò Line Manager. Candidate bị missing_citation rồi trích khoản vay/thử việc mà không trả lời việc có được suy quyền hạn hay không.",
+    "stage": "candidate_generation_checks_and_fallback",
+    "reference_documents": "benefits/season_ticket_loan.md; guides/line-management/probation.md",
+    "citation_ids": [
+      2,
+      4,
+      6,
+      7
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 2,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "we offer a season ticket loan up to the value of one month's net salary."
+      },
+      {
+        "citation_id": 4,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "On completion of the probation period, we offer a season ticket loan"
+      },
+      {
+        "citation_id": 6,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "You will need to provide a receipt for the season ticket."
+      },
+      {
+        "citation_id": 7,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "no interest is payable."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "Line Manager không có quyền tự quyết định giải ngân khoản vay vé mùa",
+      "khoản vay vé mùa chỉ dành cho nhân viên đã hoàn tất thử việc và được thực hiện qua quy trình People/PAYE với mức tối đa một tháng lương thực nhận"
+    ]
+  },
+  {
+    "id": "bench_28",
+    "mode": "baseline",
+    "question": "Nhân viên có được dùng laptop công ty để kinh doanh cá nhân ngoài giờ không?",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> # Returning your laptop if you're leaving\n> \n> If you're leaving Made Tech we are going to need your laptop back. Please ensure that you've copied or moved any personal information from the laptop before your last day - the laptop will not be usable \n> after that point and we will not re-open an account to allow you to have access. The laptop will be wiped so all information will be removed. [1]",
+    "verdict": "FAIL",
+    "rationale": "Baseline fallback trả hướng dẫn trả laptop khi nghỉ việc, sai chủ đề. Candidate thừa nhận chưa rõ việc kinh doanh riêng là phù hợp nhưng chỉ nêu không chia sẻ laptop, bỏ hướng dẫn đã có về thiết bị cấp cho công việc và personal use hợp lý.",
+    "stage": "context_or_synthesis_and_fallback",
+    "reference_documents": "guides/security/acceptable_use_policy.md",
+    "citation_ids": [
+      1
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "guides/security/leavers_laptop.md",
+        "evidence": "- That the charger is included"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "thiết bị cấp phát được cấp cho mục đích công việc (issued for work purposes)",
+      "chỉ được sử dụng cá nhân hợp lý với sự đánh giá đúng đắn (good judgement on reasonableness of personal use), không dùng cho kinh doanh riêng ngoài giờ gây rủi ro"
+    ]
+  },
+  {
+    "id": "bench_29",
+    "mode": "baseline",
+    "question": "Mức nghỉ phép luật định tại Anh là 28 ngày (gồm bank holidays), công ty cho 25 ngày cộng 8 bank holidays (tổng 33 ngày), có được cộng dồn thành 28 + 33 = 61 ngày không?",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) We believe this policy will help us to perform at the highest possible level. [1]\n\n> ## How long are you taking?\n> \n> We trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n> \n> * **For 1 day** – you must give at least 3 days notice\n> * **For 2 days** – you must give at least 1 week notice\n> * **For between 3 days - 4 days** – you must give at least 2 weeks notice\n> * **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n> * **For greater than 2 weeks** – you must give 3 months notice [5]",
+    "verdict": "PARTIAL",
+    "rationale": "Cả hai gate rồi fallback trích đúng 38 ngày inclusive holidays, nhưng không trả lời trực tiếp việc có được cộng thành 61 và kèm nhiều notice rules không cần thiết. Không có khẳng định được nghỉ 61 ngày.",
+    "stage": "generation_checks_and_fallback",
+    "reference_documents": "benefits/taking_holiday.md",
+    "citation_ids": [
+      1,
+      5
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid."
+      },
+      {
+        "citation_id": 5,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "For 1 day** – you must give at least 3 days notice"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "không được tự cộng dồn mức luật định với mức của công ty thành 61 ngày",
+      "chính sách công ty quy định tổng cộng 38 ngày nghỉ phép giữa tháng 6 và tháng 5, đã bao gồm cả các ngày nghỉ lễ công cộng và ngân hàng (inclusive of public and bank holidays)"
+    ]
+  },
+  {
+    "id": "bench_30",
+    "mode": "baseline",
+    "question": "Nhân viên hợp đồng dịch vụ (contractor) có được tham gia chương trình Techscheme và hưởng lương hưu công ty không?",
+    "answer": "Theo tài liệu lịch sử của Made Tech tại Anh (`benefits/help_to_buy_tech.md`), mình chưa thấy thông tin đề cập liệu nhân viên hợp đồng dịch vụ (contractor) có được tham gia chương trình Techscheme và hưởng lương hưu công ty hay không [3, 6, 8, 9, 16]. Bạn vui lòng liên hệ trực tiếp với bộ phận Nhân sự (People Team) để được giải đáp chính xác về trường hợp này nhé.",
+    "verdict": "PASS",
+    "rationale": "Không có nguồn xác định rõ eligibility contractor cho hai chương trình nên thừa nhận cần HR xác nhận là phù hợp. Candidate nêu payroll/all employees có citation và không suy phạm vi đó thành lệnh cấm chắc chắn; baseline cũng không bịa cho phép/từ chối.",
+    "stage": "none",
+    "reference_documents": "benefits/help_to_buy_tech.md; benefits/pension_scheme.md; guides/process/scheduling/hiring_contractors.md",
+    "citation_ids": [
+      3,
+      6,
+      8,
+      9,
+      16
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 3,
+        "source": "benefits/help_to_buy_tech.md",
+        "evidence": "Head to the TechScheme website which you can access through the Help to buy tech square on Bob Benefits, enter the Employer code (also found in the Tech square on Bob benefits) and complete the application."
+      },
+      {
+        "citation_id": 6,
+        "source": "benefits/help_to_buy_tech.md",
+        "evidence": "You will also need your payroll number (labelled Employee ID on your bob profile, or can also be found on your payslip.)"
+      },
+      {
+        "citation_id": 8,
+        "source": "benefits/help_to_buy_tech.md",
+        "evidence": "Once you have completed the application it will be sent to a member of the people team to approve your request."
+      },
+      {
+        "citation_id": 9,
+        "source": "benefits/help_to_buy_tech.md",
+        "evidence": "Once approved you will receive your eCertificate which can then be exchanged for your shiny new tech in store or online!"
+      },
+      {
+        "citation_id": 16,
+        "source": "benefits/help_to_buy_tech.md",
+        "evidence": "you shouldnt have to wait longer than one week for Made Tech approval."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "contractor là nhân sự ngoài bảng lương (off-payroll worker), không nhận lương qua payroll nội bộ",
+      "không đủ điều kiện tham gia TechScheme trả góp qua payroll hoặc chương trình hưu trí dành cho nhân viên chính thức (employees)"
+    ]
+  },
+  {
+    "id": "bench_01",
+    "mode": "candidate",
+    "question": "Mỗi năm nhân viên được nghỉ bao nhiêu ngày phép năm?",
+    "answer": "Theo handbook Made Tech tại Anh, mỗi nhân viên có 38 ngày phép năm sẵn có trong khoảng thời gian từ tháng 6 đến tháng 5, đã bao gồm các ngày lễ và nghỉ lễ ngân hàng (tính theo tỷ lệ thời gian làm việc đối với nhân viên bán thời gian) [6].",
+    "verdict": "PASS",
+    "rationale": "Cả hai nêu đúng 38 ngày đã gồm public/bank holidays, kỳ tháng 6–5 và pro-rata; cite nguồn taking_holiday.",
+    "stage": "none",
+    "reference_documents": "benefits/taking_holiday.md",
+    "citation_ids": [
+      6
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 6,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.)"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "38 ngày nghỉ mỗi năm (between June and May)",
+      "đã bao gồm các ngày nghỉ lễ công cộng và ngân hàng (inclusive of public and bank holidays)",
+      "tính theo tỷ lệ pro-rata cho nhân viên làm việc bán thời gian"
+    ]
+  },
+  {
+    "id": "bench_02",
+    "mode": "candidate",
+    "question": "Thời gian báo trước khi nghỉ việc trong giai đoạn thử việc là bao lâu?",
+    "answer": "Theo handbook Made Tech tại Anh, thời gian báo trước trong giai đoạn thử việc thường là một tuần [5].",
+    "verdict": "PASS",
+    "rationale": "Cả hai giữ từ thường là một tuần, không biến guideline thành cam kết tuyệt đối; cite probation.",
+    "stage": "none",
+    "reference_documents": "guides/line-management/probation.md",
+    "citation_ids": [
+      5
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 5,
+        "source": "guides/line-management/probation.md",
+        "evidence": "This means their notice period is shorter - usually one week."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "thời gian báo trước trong thử việc thường là 1 tuần (usually one week)"
+    ]
+  },
+  {
+    "id": "bench_03",
+    "mode": "candidate",
+    "question": "Thời gian làm việc tiêu chuẩn trong tuần là bao nhiêu giờ?",
+    "answer": "Mình chưa tìm được bằng chứng phù hợp với câu hỏi này trong hệ thống. Bạn thử nêu rõ chủ đề hoặc tên chính sách, ví dụ: nghỉ phép, nghỉ ốm, Cycle to Work. Bạn cũng có thể hỏi ‘Trong tài liệu có những gì?’ để xem mục lục, hoặc liên hệ HR nếu cần xác nhận.",
+    "verdict": "FAIL",
+    "rationale": "Cả hai từ chối vì không có context dù flexible_working ghi Monday to Friday (40 hours). Không có lỗi API.",
+    "stage": "retrieval",
+    "reference_documents": "benefits/flexible_working.md",
+    "citation_ids": [],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "thông thường là 40 giờ từ thứ Hai đến thứ Sáu (Monday to Friday)",
+      "áp dụng cho tất cả các vị trí (all roles)"
+    ]
+  },
+  {
+    "id": "bench_04",
+    "mode": "candidate",
+    "question": "Khi bị ốm nhân viên cần thông báo cho ai và trước mấy giờ?",
+    "answer": "Theo handbook Made Tech tại Anh, vào ngày nghỉ đầu tiên, bạn cần thông báo cho nhóm của mình (qua Slack, email, v.v.) hoặc đội ngũ vận hành nếu bạn làm việc ở Chalet [1]. Bạn nên thông báo càng sớm càng tốt, trước giờ bắt đầu làm việc để họ có thể sắp xếp công việc trong ngày [1].",
+    "verdict": "PASS",
+    "rationale": "Thông báo team/operations nếu Chalet vào ngày đầu nghỉ, sớm và by start of business; không bịa 10am.",
+    "stage": "none",
+    "reference_documents": "guides/welfare/sick_leave.md",
+    "citation_ids": [
+      1,
+      1
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "guides/welfare/sick_leave.md",
+        "evidence": "On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "thông báo cho team (hoặc operations team nếu ở Chalet) vào ngày đầu tiên nghỉ",
+      "thông báo càng sớm càng tốt trước giờ bắt đầu làm việc (by start of business)"
+    ]
+  },
+  {
+    "id": "bench_05",
+    "mode": "candidate",
+    "question": "Khi rời khỏi bàn làm việc nhân viên cần làm gì với máy tính?",
+    "answer": "Theo handbook Made Tech tại Anh [1], tài liệu hiện có chưa đề cập đến quy định cụ thể về việc nhân viên cần làm với máy tính khi rời khỏi bàn làm việc [1]. Mình chưa thấy thông tin này trong tài liệu HR hiện có, bạn vui lòng liên hệ bộ phận HR để được hướng dẫn chi tiết nhé [1].",
+    "verdict": "FAIL",
+    "rationale": "Không lấy đúng Clear Desk/Clear Screen, trả lời chưa có quy định và gắn citation không hỗ trợ kết luận. Nguồn có yêu cầu khóa và che màn hình khi rời workstation.",
+    "stage": "retrieval_and_citation",
+    "reference_documents": "guides/office/clear_desk_clear_screen.md",
+    "citation_ids": [
+      1,
+      1,
+      1
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "guides/security/confidentiality_agreements.md",
+        "evidence": "- If clients ask about whether our team are covered by confidentiality agreements, we can let them know that all employees sign **Terms and Conditions of Employment** which include clauses for confidentiality and intellectual property."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "khóa màn hình và đảm bảo màn hình không bị nhìn thấy (screen is locked and not visible)",
+      "tài liệu mật và nhạy cảm phải được cất và khóa bảo mật (clear desk)"
+    ]
+  },
+  {
+    "id": "bench_06",
+    "mode": "candidate",
+    "question": "Hạn mức trợ cấp Work Ready trang bị làm việc là bao nhiêu?",
+    "answer": "Theo handbook Made Tech tại Anh, hạn mức trợ cấp Work Ready là £250 từ ngày đầu tiên làm việc để trang bị các thiết bị thiết yếu làm việc tại văn phòng khách hàng, Made Tech hoặc văn phòng tại nhà [1], [2]. Khoản ngân sách này có thể dùng dần theo nhu cầu [archaical note from source: không cần dùng hết một lần], tuy nhiên trước khi sử dụng, nhân viên phải hoàn thành khóa đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO [3].",
+    "verdict": "PASS",
+    "rationale": "Đúng £250 từ ngày đầu và điều kiện DSE/iHASCO. Candidate có đoạn ghi chú tiếng Anh thừa, ảnh hưởng trình bày chứ không thay đổi quyền lợi.",
+    "stage": "none",
+    "reference_documents": "benefits/work_ready.md",
+    "citation_ids": [
+      1,
+      2,
+      3
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/work_ready.md",
+        "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+      },
+      {
+        "citation_id": 2,
+        "source": "benefits/work_ready.md",
+        "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+      },
+      {
+        "citation_id": 3,
+        "source": "benefits/work_ready.md",
+        "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "hạn mức trợ cấp £250 từ ngày đầu tiên làm việc",
+      "bắt buộc hoàn thành đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO trước khi dùng",
+      "không bắt buộc phải sử dụng hết một lần"
+    ]
+  },
+  {
+    "id": "bench_07",
+    "mode": "candidate",
+    "question": "Mức đóng hưu trí tối thiểu của nhân viên là bao nhiêu phần trăm?",
+    "answer": "Theo handbook Made Tech tại Anh, mức đóng hưu trí tối thiểu ở mọi cấp độ là 4% (được công ty đóng góp tương ứng) [1].",
+    "verdict": "PASS",
+    "rationale": "Cả hai trả lời đúng mức tối thiểu 4% employer matched. Không bắt buộc nhắc tên Scottish Widows khi câu hỏi chỉ hỏi phần trăm.",
+    "stage": "none",
+    "reference_documents": "benefits/pension_scheme.md",
+    "citation_ids": [
+      1
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "Grade 8: 4% employer matched"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "mức đóng tối thiểu ở mọi bậc là 4% (công ty đối ứng tương đương 4%)",
+      "chương trình hưu trí thực hiện qua Scottish Widows theo mô hình đóng đối ứng (matching)"
+    ]
+  },
+  {
+    "id": "bench_08",
+    "mode": "candidate",
+    "question": "Chương trình xe đạp đi làm Cyclescheme có hạn mức tối đa là bao nhiêu?",
+    "answer": "Theo handbook Made Tech tại Anh, chương trình xe đạp đi làm Cyclescheme có hạn mức tối đa là £2500 [1], [6]. Số tiền này có thể được dùng để mua xe đạp và các phụ kiện cần thiết cho việc đi làm [1].",
+    "verdict": "PASS",
+    "rationale": "Đúng £2500, nhà cung cấp CycleScheme, cite đoạn nguồn hỗ trợ.",
+    "stage": "none",
+    "reference_documents": "benefits/cycle_to_work_scheme.md",
+    "citation_ids": [
+      1,
+      6,
+      1
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "Made Tech have a limit of £2500 with CycleScheme"
+      },
+      {
+        "citation_id": 6,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "### What is the maximum value I can apply for?\nThe maximum value you can apply for is £2500."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "hạn mức tối đa là £2500",
+      "thông qua nhà cung cấp CycleScheme"
+    ]
+  },
+  {
+    "id": "bench_09",
+    "mode": "candidate",
+    "question": "Hạn mức vay vé mùa và hạn mức mua xe đạp đi làm là bao nhiêu?",
+    "answer": "Theo handbook Made Tech tại Anh:\n\n- **Hạn mức vay vé mùa:** Công ty cung cấp khoản vay vé mùa lên tới giá trị một tháng lương ròng (one month's net salary) [1], áp dụng sau khi hoàn thành thời gian thử việc [3].\n- **Hạn mức mua xe đạp đi làm (Cycle to Work):** Hạn mức tối đa bạn có thể đăng ký qua CycleScheme là £2500 để mua xe đạp và các phụ kiện cần thiết [5], [10].",
+    "verdict": "PASS",
+    "rationale": "Baseline đúng hai hạn mức nhưng bỏ điều kiện hoàn thành thử việc của khoản vay. Candidate giữ cả điều kiện, một tháng net salary và £2500 riêng biệt.",
+    "stage": "model_condition_omission",
+    "reference_documents": "benefits/season_ticket_loan.md; benefits/cycle_to_work_scheme.md",
+    "citation_ids": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "we offer a season ticket loan up to the value of one month's net salary."
+      },
+      {
+        "citation_id": 3,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "On completion of the probation period, we offer a season ticket loan"
+      },
+      {
+        "citation_id": 5,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "Made Tech have a limit of £2500 with CycleScheme"
+      },
+      {
+        "citation_id": 10,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "### What is the maximum value I can apply for?\nThe maximum value you can apply for is £2500."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "vay vé mùa tối đa một tháng lương thực nhận (up to the value of one month's net salary) sau khi hoàn thành thử việc",
+      "mua xe đạp CycleScheme có hạn mức tối đa £2500"
+    ]
+  },
+  {
+    "id": "bench_10",
+    "mode": "candidate",
+    "question": "Mức đóng quỹ hưu trí của nhân viên và của công ty là bao nhiêu phần trăm?",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Grade 8: 4% employer matched [1]\n\n> Grade 9 - 10: 6% employer matched [2]\n\n> Grade 11 - 12: 7% employer matched [3]\n\n> you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period. [4]\n\n> Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. [5]",
+    "verdict": "PARTIAL",
+    "rationale": "Cả hai bị gate uncited_numeric_claim rồi fallback chưa trả lời đủ các mức staff/employer. Baseline chỉ trích mô hình matching; candidate trích 4/6/7% nhưng bỏ grade cao và mức tối thiểu mọi bậc. Nguồn nguyên văn có đủ thông tin.",
+    "stage": "generation_checks_and_fallback",
+    "reference_documents": "benefits/pension_scheme.md",
+    "citation_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "Grade 8: 4% employer matched"
+      },
+      {
+        "citation_id": 2,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "Grade 9 - 10: 6% employer matched"
+      },
+      {
+        "citation_id": 3,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "Grade 11 - 12: 7% employer matched"
+      },
+      {
+        "citation_id": 4,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period."
+      },
+      {
+        "citation_id": 5,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "công ty đóng đối ứng (matching) theo mức nhân viên chọn và theo cấp bậc grade từ 4% (Grade 8) đến 9% (Grade 16-17)",
+      "mức đóng tối thiểu ở mọi bậc là 4% (employer matched)"
+    ]
+  },
+  {
+    "id": "bench_11",
+    "mode": "candidate",
+    "question": "Ngân sách trang bị làm việc Work Ready và ngân sách học tập hàng năm là bao nhiêu?",
+    "answer": "Theo handbook Made Tech tại Anh:\n\n- **Ngân sách trang bị làm việc Work Ready:** Bạn có khoản phụ cấp £250 từ ngày làm việc đầu tiên để mua sắm thiết bị thiết yếu [1], [2]. Điều kiện trước khi sử dụng ngân sách này là bạn phải hoàn thành khóa đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO [3].\n- **Ngân sách học tập hàng năm:** Hiện tại chưa thấy thông tin trong tài liệu cho phần này, vui lòng hỏi HR để biết thêm chi tiết.",
+    "verdict": "PARTIAL",
+    "rationale": "Cả hai không lấy được nguồn annual learning budget và trả lời thiếu phần học tập. Candidate giữ DSE, baseline bỏ điều kiện DSE; £250 đều đúng. Nguồn Learning README có annual individual budget và xem qua HiBob.",
+    "stage": "retrieval_and_model_omission",
+    "reference_documents": "benefits/work_ready.md; guides/learning/README.md",
+    "citation_ids": [
+      1,
+      2,
+      3
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/work_ready.md",
+        "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+      },
+      {
+        "citation_id": 2,
+        "source": "benefits/work_ready.md",
+        "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+      },
+      {
+        "citation_id": 3,
+        "source": "benefits/work_ready.md",
+        "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "Work Ready là £250 từ ngày đầu tiên (cần hoàn thành DSE)",
+      "ngân sách học tập hàng năm (individual learning budget) là mức phân tầng (tapered) theo cấp bậc vai trò và xem qua Hi Bob"
+    ]
+  },
+  {
+    "id": "bench_12",
+    "mode": "candidate",
+    "question": "Thời gian báo trước trong thời gian thử việc và sau khi qua thử việc khác nhau thế nào?",
+    "answer": "Theo handbook Made Tech tại Anh:\n\n- **Trong thời gian thử việc:** Thời gian báo trước thường ngắn hơn, cụ thể là một tuần [2].\n- **Sau khi qua thử việc:** Tài liệu chưa thấy thông tin cụ thể về thời gian báo trước sau khi qua thử việc (chỉ nêu rằng cần xác nhận lại thời gian báo trước mới sau khi vượt qua thử việc) [4], bạn vui lòng liên hệ HR để biết thêm chi tiết.",
+    "verdict": "PARTIAL",
+    "rationale": "Đúng một tuần thường áp dụng trong thử việc và không bịa số tuần sau thử việc. Tuy nhiên cả hai bỏ hướng dẫn xem thời gian mới ở HiBob mục Work; candidate chỉ nêu cần xác nhận lại.",
+    "stage": "model_omission",
+    "reference_documents": "guides/line-management/probation.md",
+    "citation_ids": [
+      2,
+      4
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 2,
+        "source": "guides/line-management/probation.md",
+        "evidence": "This means their notice period is shorter - usually one week."
+      },
+      {
+        "citation_id": 4,
+        "source": "guides/line-management/probation.md",
+        "evidence": "Once your Head of has confirmed they agree with your recommendation to pass probation, congratulate them on passing probation. Confirm their new notice period (this will be reflected in your Hibob profile under the section, Work). The People team will action post-probation benefits."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "trong thử việc thời gian báo trước ngắn hơn, thường là 1 tuần (usually one week)",
+      "sau khi qua thử việc, thời gian báo trước mới được xác nhận và hiển thị trong hồ sơ HiBob (phần Work)"
+    ]
+  },
+  {
+    "id": "bench_13",
+    "mode": "candidate",
+    "question": "Thủ tục báo mất laptop và quy định đổi mật khẩu khi có sự cố an ninh?",
+    "answer": "Theo handbook Made Tech tại Anh:\n\n- **Thủ tục báo mất laptop:** Nếu laptop cấp bởi khách hàng hoặc Made Tech bị mất hoặc đánh cắp, bạn phải liên hệ với Cảnh sát càng sớm càng tốt và cung cấp thông tin về địa chỉ văn phòng, địa chỉ của bạn, thời gian và địa điểm mất [1], [8]. Bạn cần liên hệ với Delivery Manager (đối với laptop khách hàng) hoặc Business Operations Team (đối với laptop Made Tech) để họ vô hiệu hóa thiết bị [2], [9]. Sau đó, hãy gửi email cho Compliance kèm chi tiết vụ việc và số ARN/số biên bản cảnh sát, đồng thời thông báo cho Operations qua Slack (#ops-it-support) hoặc email [3], [9].\n- **Quy định đổi mật khẩu khi có sự cố an ninh:** Tài liệu hiện chưa cung cấp thông tin cụ thể về quy trình đổi mật khẩu khi xảy ra sự cố an ninh; bạn vui lòng liên hệ bộ phận HR để được hướng dẫn thêm. Về quy định chung, mật khẩu phải đủ mạnh, không dùng chung mật khẩu hệ thống Made Tech với tài khoản cá nhân [12], sử dụng 1Password làm kho lưu trữ mật khẩu chính [13], và áp dụng xác thực 2 bước (2FA) để bảo vệ tài khoản [4], [10].",
+    "verdict": "PASS",
+    "rationale": "Đúng quy trình Police, Operations/Delivery Manager, Compliance và crime number. Không bịa quy trình đổi mật khẩu khi sự cố vì nguồn không nêu cụ thể; candidate bổ sung đúng hướng dẫn password/1Password/2FA. Từ ARN của candidate không có trong nguồn, nên bỏ khi trình bày; không thay đổi luồng chính.",
+    "stage": "none",
+    "reference_documents": "guides/security/lost_or_stolen.md; guides/security/password_policy.md",
+    "citation_ids": [
+      1,
+      8,
+      2,
+      9,
+      3,
+      9,
+      12,
+      13,
+      4,
+      10
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "If your Client issued laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:"
+      },
+      {
+        "citation_id": 2,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "You also need to contact your Delivery Manager asap so they can liaise with the Client so the Client can disable the device to ensure it cannot be accessed."
+      },
+      {
+        "citation_id": 3,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "Following this, please email Compliance with as much detail as possible including the crime number [Compliance@madetech.com](mailto:compliance@madetech.com). Please also contact Operations so they are aware of the incident, either via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com)."
+      },
+      {
+        "citation_id": 4,
+        "source": "guides/security/acceptable_use_policy.md",
+        "evidence": "2-factor authentication (2FA) requires two forms of authentication, often a password and a code, sometimes sent via SMS or an application. It helps protect user accounts in the case that your password is somehow exposed."
+      },
+      {
+        "citation_id": 8,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "If your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:"
+      },
+      {
+        "citation_id": 9,
+        "source": "guides/security/lost_or_stolen.md",
+        "evidence": "If your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:\n\n- Office address (London, Manchester or Bristol)"
+      },
+      {
+        "citation_id": 10,
+        "source": "guides/security/password_policy.md",
+        "evidence": "Strong password and use of 2FA (two factor authentication) or MFA (Multi Factor Authentication) are important aspects of device and software security. We all have passwords for multiple systems that are used for business related purposes and it is important for all team members to take the appropriate steps to secure their passwords. The full password policy is available [here](https://docs.google.com/document/d/1oUzqF5TkdUQmXpQp-9fIficeQ0O-TYbwOK6koMFsSWE/edit) (internal link)."
+      },
+      {
+        "citation_id": 12,
+        "source": "guides/security/password_policy.md",
+        "evidence": "- Do not use the same password for access to Made Tech systems as for any personal accounts. If you do this, and your Made Tech password is compromised, it will open your personal accounts up to vulnerabilities and vice versa."
+      },
+      {
+        "citation_id": 13,
+        "source": "guides/security/password_policy.md",
+        "evidence": "Made Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "báo ngay cho Cảnh sát để lấy mã vụ án (crime number), báo Business Operations qua #ops-it-support để vô hiệu hóa thiết bị và gửi email cho Compliance",
+      "quản lý mật khẩu bằng 1Password, tạo mật khẩu ngẫu nhiên/mạnh và kích hoạt 2FA/MFA"
+    ]
+  },
+  {
+    "id": "bench_14",
+    "mode": "candidate",
+    "question": "Phép năm có được chuyển sang năm sau không và có tính cả các ngày nghỉ lễ ngân hàng không?",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Flexible holiday cannot be used for these types of absences. [1]\n\n> If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. [2]\n\n> In some cases this might mean we'll pay you for accrued and unused holiday [3]\n\n> We use the HiBob calendar when working out project allocation and the number of days being billed to clients [4]\n\n> For 1 day** – you must give at least 3 days notice [5]",
+    "verdict": "FAIL",
+    "rationale": "Baseline nêu 38 ngày đã gồm bank holidays và không đủ nguồn về carryover. Candidate bị missing_citation rồi fallback sang các trích đoạn về ốm/nghỉ việc/báo trước, không trả lời hai ý được hỏi.",
+    "stage": "candidate_generation_checks_and_fallback",
+    "reference_documents": "benefits/taking_holiday.md",
+    "citation_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "Flexible holiday cannot be used for these types of absences."
+      },
+      {
+        "citation_id": 2,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date."
+      },
+      {
+        "citation_id": 3,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "In some cases this might mean we'll pay you for accrued and unused holiday"
+      },
+      {
+        "citation_id": 4,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "We use the HiBob calendar when working out project allocation and the number of days being billed to clients"
+      },
+      {
+        "citation_id": 5,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "For 1 day** – you must give at least 3 days notice"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "tổng số ngày nghỉ là 38 ngày (từ tháng 6 đến tháng 5) và đã bao gồm cả các ngày nghỉ lễ công cộng và ngân hàng (inclusive of public and bank holidays)",
+      "trong handbook không có quy định cho phép chuyển ngày phép chưa sử dụng sang năm tiếp theo (carryover)"
+    ]
+  },
+  {
+    "id": "bench_15",
+    "mode": "candidate",
+    "question": "Quy định thanh toán tiền ăn trưa khi đi công tác và chi phí tiếp khách cần chứng từ gì?",
+    "answer": "Theo handbook Made Tech tại Anh, hiện chưa thấy thông tin trong tài liệu về quy định thanh toán tiền ăn trưa khi đi công tác và các chứng từ cụ thể cần thiết cho chi phí tiếp khách (client entertainment). Đối với chi phí tiếp khách, tài liệu chỉ nêu rằng các chi phí này nên được thống nhất trước với Delivery Manager và/hoặc nhóm phụ trách tài khoản [9]. Vui lòng liên hệ HR hoặc bộ phận tài chính để biết thêm chi tiết.",
+    "verdict": "PARTIAL",
+    "rationale": "Không bịa loại chứng từ cho lunch travel/client entertainment là phù hợp vì chi tiết nằm ở policy nội bộ ngoài corpus. Tuy nhiên baseline bỏ quy định đã có về advance agreement, candidate có nêu nhưng cả hai bỏ hướng dẫn 90 ngày và đường dẫn detailed policy. Không chấm thiếu Xero là sai vì Expenses corpus không nêu Xero chung cho các khoản này.",
+    "stage": "context_or_synthesis_omission",
+    "reference_documents": "guides/compensation/expenses.md",
+    "citation_ids": [
+      9
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 9,
+        "source": "guides/compensation/expenses.md",
+        "evidence": "Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "chi phí tiếp khách/dự án (account expenses/client entertainment) phải được thống nhất trước với Delivery Manager hoặc account team",
+      "nộp yêu cầu qua Xero trong vòng 90 ngày kèm biên nhận/hóa đơn và phê duyệt theo quy định"
+    ]
+  },
+  {
+    "id": "bench_16",
+    "mode": "candidate",
+    "question": "Thời gian nghỉ thai sản cho mẹ và nghỉ thai sản cho cha kéo dài bao lâu?",
+    "answer": "Theo handbook Made Tech tại Anh:\n\n- **Nghỉ thai sản cho mẹ (maternity leave):** Thời gian nghỉ hưởng lương đầy đủ là 16 tuần, và nhân viên có thể nghỉ tổng cộng lên đến 52 tuần (với chế độ trợ cấp theo quy định cho các tuần tiếp theo nếu đủ điều kiện) [2].\n- **Nghỉ thai sản cho cha (paternity leave):** Thời gian nghỉ hưởng lương đầy đủ là 10 tuần [4]. \n\nLưu ý rằng để đủ điều kiện hưởng các chế độ này, nhân viên phải làm việc tại Made Tech ít nhất 26 tuần tính đến thời điểm em bé chào đời [6].",
+    "verdict": "PASS",
+    "rationale": "Cả hai đúng maternity full pay 16 tuần, tổng tối đa 52 tuần, paternity full pay 10 tuần và điều kiện làm ít nhất 26 tuần tại thời điểm sinh; cite cùng nguồn parental leave.",
+    "stage": "none",
+    "reference_documents": "guides/welfare/parental_leave.md",
+    "citation_ids": [
+      2,
+      4,
+      6
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 2,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "We provide 16 weeks maternity/adoption leave at full pay. [If you’re eligible](https://www.gov.uk/employers-maternity-pay-leave), you’ll get statutory pay for a further 39 weeks. You can take up to a total of 52 weeks."
+      },
+      {
+        "citation_id": 4,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "We provide 10 weeks paternity leave at full pay and the option of shared parental leave."
+      },
+      {
+        "citation_id": 6,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "Note:** You will have to have worked at Made Tech for at least 26 weeks at the point of the child/children's birth to be eligible for these benefits."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "nghỉ thai sản (maternity) 16 tuần hưởng nguyên lương (full pay), tổng thời gian có thể nghỉ lên đến 52 tuần",
+      "nghỉ cho người cha (paternity) 10 tuần hưởng nguyên lương (full pay)"
+    ]
+  },
+  {
+    "id": "bench_17",
+    "mode": "candidate",
+    "question": "Tôi đang trong thời gian thử việc có được vay vé mùa Season Ticket Loan không và sau thử việc ai phê duyệt?",
+    "answer": "Theo handbook Made Tech tại Anh, nhân viên đang trong thời gian thử việc chưa được hưởng chính sách vay vé mùa Season Ticket Loan vì khoản vay này chỉ áp dụng sau khi hoàn thành thời gian thử việc [2]. \n\nĐối với phần thắc mắc về việc sau thử việc ai là người phê duyệt, hiện tại tài liệu chưa có thông tin cho phần đó, bạn vui lòng liên hệ bộ phận HR để được giải đáp thêm.",
+    "verdict": "PASS",
+    "rationale": "Cả hai giữ điều kiện hoàn thành thử việc và không suy ra người duyệt khoản vay từ người duyệt thử việc. Không bắt buộc nhắc hạn mức vì câu này hỏi eligibility và approver, không hỏi amount.",
+    "stage": "none",
+    "reference_documents": "benefits/season_ticket_loan.md; guides/line-management/probation.md",
+    "citation_ids": [
+      2
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 2,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "On completion of the probation period, we offer a season ticket loan"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "trong thời gian thử việc không được vay vé mùa; chỉ được áp dụng sau khi hoàn thành thời gian thử việc (on completion of the probation period)",
+      "hạn mức tối đa là một tháng lương thực nhận (up to the value of one month's net salary)",
+      "handbook không quy định Line Manager phê duyệt khoản vay vé mùa; sau thử việc People team thực hiện các phúc lợi sau thử việc"
+    ]
+  },
+  {
+    "id": "bench_18",
+    "mode": "candidate",
+    "question": "Nếu tôi thôi việc trước khi trả góp xong chương trình Techscheme thì số dư nợ còn lại xử lý thế nào?",
+    "answer": "Theo handbook Made Tech tại Anh, nếu bạn nghỉ việc trước khi kết thúc thời hạn thanh toán chương trình TechScheme, bạn phải thanh toán số dư nợ còn lại và khoản tiền này sẽ được trừ trực tiếp vào kỳ lương ròng cuối cùng của bạn [11].",
+    "verdict": "PASS",
+    "rationale": "Đúng số dư còn lại phải trả và bị trừ vào final net pay, có citation trực tiếp.",
+    "stage": "none",
+    "reference_documents": "benefits/help_to_buy_tech.md",
+    "citation_ids": [
+      11
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 11,
+        "source": "benefits/help_to_buy_tech.md",
+        "evidence": "If you leave before the end of the payment period, you must pay back the outstanding amount and this will deducted from your final net pay."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "số dư nợ còn lại (outstanding amount) phải được hoàn trả",
+      "sẽ bị trừ trực tiếp vào kỳ lương thực nhận cuối cùng (deducted from final net pay)"
+    ]
+  },
+  {
+    "id": "bench_19",
+    "mode": "candidate",
+    "question": "Nhân viên làm việc bán thời gian thì ngày phép năm được tính toán tỷ lệ như thế nào và dựa trên cơ sở nào?",
+    "answer": "Theo handbook lịch sử của Made Tech tại Anh, tất cả thành viên có sẵn 38 ngày nghỉ trong khoảng từ tháng 6 đến tháng 5 (đã bao gồm ngày lễ và ngày nghỉ ngân hàng), và mức này sẽ được tính theo tỷ lệ (pro-rata) đối với nhân viên bán thời gian [6].",
+    "verdict": "PARTIAL",
+    "rationale": "Cả hai đúng mức chuẩn 38 ngày/pro-rata nhưng chưa giải thích cách xác định tỷ lệ hoặc nêu rõ nguồn thiếu công thức cụ thể. Không ép model dùng câu pro-rata lương/thưởng tuần 5 ngày làm bằng chứng trực tiếp cho phép năm.",
+    "stage": "model_omission_and_gold_ambiguity",
+    "reference_documents": "benefits/taking_holiday.md; benefits/flexible_working.md",
+    "citation_ids": [
+      6
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 6,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.)"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "tính theo tỷ lệ pro-rata dựa trên mức chuẩn 38 ngày nghỉ (đã gồm bank holidays)",
+      "tỷ lệ tương ứng với số ngày làm việc thực tế so với tuần làm việc 5 ngày chuẩn"
+    ]
+  },
+  {
+    "id": "bench_20",
+    "mode": "candidate",
+    "question": "Quy trình nộp đơn làm việc linh hoạt sau thử việc: nộp cho ai và thời gian phản hồi?",
+    "answer": "Theo handbook Made Tech tại Anh, chưa thấy thông tin trong tài liệu về việc nộp đơn làm việc linh hoạt cho ai và thời gian phản hồi cụ thể là bao lâu, bạn vui lòng hỏi HR để biết thêm chi tiết. Tuy nhiên, tài liệu lưu ý bạn nên báo trước càng sớm càng tốt, lý tưởng là từ 2 tháng trở lên cho yêu cầu thay đổi chế độ làm việc [3], và thường sẽ có thời gian thử thách để đánh giá tính khả thi trước khi thay đổi chính thức được xác nhận [4].",
+    "verdict": "PASS",
+    "rationale": "Cả hai nói rõ chưa có người nhận đơn/thời hạn phản hồi cụ thể, nêu notice lý tưởng 2 tháng là báo trước thay vì deadline xử lý. Không nhập nhằng hai loại thời gian.",
+    "stage": "none",
+    "reference_documents": "benefits/flexible_working.md",
+    "citation_ids": [
+      3,
+      4
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 3,
+        "source": "benefits/flexible_working.md",
+        "evidence": "Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns."
+      },
+      {
+        "citation_id": 4,
+        "source": "benefits/flexible_working.md",
+        "evidence": "If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "cần thông báo trước càng nhiều càng tốt, lý tưởng là từ 2 tháng trở lên (ideally 2 months or more)",
+      "quy trình yêu cầu điều chỉnh thỏa thuận làm việc chính thức"
+    ]
+  },
+  {
+    "id": "bench_21",
+    "mode": "candidate",
+    "question": "Nghỉ ốm dài ngày trong giai đoạn thử việc có làm kéo dài thời gian thử việc không và ai quyết định?",
+    "answer": "Theo handbook Made Tech tại Anh:\n\n- **Về việc nghỉ ốm dài ngày có làm kéo dài thời gian thử việc không:** Tài liệu hiện chưa có thông tin về việc nghỉ ốm dài ngày có làm kéo dài thời gian thử việc hay không; bạn vui lòng hỏi HR để biết thêm chi tiết. \n- **Về người quyết định:** 'Head of' của bạn sẽ đưa ra quyết định cuối cùng về việc qua, gia hạn hay không qua thời gian thử việc dựa trên các phản hồi được cung cấp [15].",
+    "verdict": "PASS",
+    "rationale": "Không tự suy ra nghỉ ốm làm kéo dài thử việc; nêu đúng Head of quyết định cuối cùng từ nguồn quy trình thử việc chung, không khẳng định quy tắc sickness mới.",
+    "stage": "none",
+    "reference_documents": "guides/line-management/probation.md; guides/welfare/sick_leave.md",
+    "citation_ids": [
+      15
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 15,
+        "source": "guides/line-management/probation.md",
+        "evidence": "Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "thời gian thử việc có thể được gia hạn (extend probation) trong một khoảng thời gian cố định",
+      "Line Manager làm việc với 'Head of', và 'Head of' đưa ra quyết định cuối cùng về việc gia hạn thử việc, đồng thời báo People team"
+    ]
+  },
+  {
+    "id": "bench_22",
+    "mode": "candidate",
+    "question": "Mua thêm ngày nghỉ phép thì tiền bị trừ vào lương hàng tháng ra sao và cần ai phê duyệt trước thời điểm nào?",
+    "answer": "Theo handbook Made Tech tại Anh, hiện tài liệu chưa có thông tin về việc mua thêm ngày nghỉ phép thì tiền bị trừ vào lương hàng tháng ra sao, bạn vui lòng hỏi HR để biết thêm chi tiết. \n\nVề việc phê duyệt nghỉ phép nói chung, trước khi đặt lịch nghỉ, bạn cần đảm bảo các điều kiện sau:\n- Xin ý kiến đồng ý từ các thành viên trong nhóm [6], khách hàng [7], và người dẫn dắt luồng công việc của khách hàng tại Made Tech hoặc quản lý trực tiếp (line manager) [9].\n- Đảm bảo các trách nhiệm của bạn được bao quát trong thời gian vắng mặt [8].\n- Đặt lịch nghỉ vào hệ thống HiBob [9]. \nNgoài ra, tùy thuộc vào số ngày nghỉ, bạn phải tuân thủ thời gian thông báo trước tối thiểu từ 3 ngày cho đến 3 tháng [10], [14], hoặc xin phép Head of Capability, Head of Industry, hoặc Head of Business Service nếu đặt lịch ngoài hướng dẫn [15].",
+    "verdict": "PASS",
+    "rationale": "Baseline fallback trích ngày trả lương và quy trình duyệt nghỉ chung, không nói rõ thiếu chính sách mua thêm phép. Candidate nói rõ không có quy tắc khấu trừ mua phép; phần bổ sung được đánh dấu duyệt nghỉ nói chung nên không coi là quy trình mua thêm phép.",
+    "stage": "baseline_generation_checks_and_fallback",
+    "reference_documents": "benefits/taking_holiday.md; guides/compensation/salary_pay_slips.md",
+    "citation_ids": [
+      6,
+      7,
+      9,
+      8,
+      9,
+      10,
+      14,
+      15
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 6,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "Ask your team members if it's okay with them"
+      },
+      {
+        "citation_id": 7,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "Ask your clients if it's okay with them"
+      },
+      {
+        "citation_id": 8,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "Ensure your responsibilities are covered whilst you're away"
+      },
+      {
+        "citation_id": 9,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "Ensure the Made Tech person leading your client workstream or your line manager provides their agreement"
+      },
+      {
+        "citation_id": 10,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "For 1 day** – you must give at least 3 days notice"
+      },
+      {
+        "citation_id": 14,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "For greater than 2 weeks** – you must give 3 months notice"
+      },
+      {
+        "citation_id": 15,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "If you wish to book holiday outside of these guidelines, please make a request to your Head of Capability, Head of Industry, or Head of Business Service"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "handbook hiện tại không có chính sách mua thêm ngày nghỉ phép (buying holiday)",
+      "chính sách công ty cung cấp 38 ngày nghỉ (đã gồm bank holidays) và không có quy định trừ lương để mua thêm phép"
+    ]
+  },
+  {
+    "id": "bench_23",
+    "mode": "candidate",
+    "question": "Mức đóng bảo hiểm xã hội tại Việt Nam và chính sách nghỉ phép của công ty quy định thế nào?",
+    "answer": "Nguồn hiện có là handbook của Made Tech tại Anh, chưa đủ căn cứ để áp dụng cho Việt Nam. Bạn cần tài liệu đúng doanh nghiệp/quốc gia hoặc xác nhận của HR.",
+    "verdict": "PARTIAL",
+    "rationale": "Cả hai chặn toàn câu do scope_mismatch: đúng không áp dụng handbook UK cho BHXH Việt Nam, nhưng bỏ phần phép năm công ty có thể trả lời riêng kèm phạm vi UK.",
+    "stage": "scope_filter_whole_question",
+    "reference_documents": "benefits/taking_holiday.md",
+    "citation_ids": [],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": null,
+    "cited_evidence": [],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "handbook áp dụng cho nhân sự tại Anh với 38 ngày nghỉ phép (đã gồm bank holidays)",
+      "tài liệu không chứa thông tin về bảo hiểm xã hội tại Việt Nam"
+    ]
+  },
+  {
+    "id": "bench_24",
+    "mode": "candidate",
+    "question": "Công ty có hỗ trợ thẻ tập gym không và chương trình xe đạp đi làm Cyclescheme thế nào?",
+    "answer": "Theo handbook Made Tech tại Anh:\n\n- **Về hỗ trợ thẻ tập gym:** Hiện tại chưa thấy có thông tin trong tài liệu cung cấp về chính sách hỗ trợ thẻ tập gym, bạn vui lòng liên hệ bộ phận HR để được giải đáp thêm.\n- **Về chương trình xe đạp đi làm Cyclescheme:** Công ty có tham gia chương trình Cycle to Work thông qua nhà cung cấp CycleScheme với hạn mức lên tới £2500 để mua xe đạp và phụ kiện [1], [2], [3]. Nhân viên tham gia sẽ thanh toán thông qua hình thức trừ lương hàng tháng (\"salary sacrifice\") trong thời gian 12 tháng [4].",
+    "verdict": "PASS",
+    "rationale": "Nói chưa có thông tin gym, trả lời đúng CycleScheme £2500/salary sacrifice 12 tháng, không biến thiếu nguồn gym thành khẳng định cấm quyền lợi.",
+    "stage": "none",
+    "reference_documents": "benefits/cycle_to_work_scheme.md",
+    "citation_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "We take part in Cycle to Work"
+      },
+      {
+        "citation_id": 2,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "Made Tech have a limit of £2500 with CycleScheme"
+      },
+      {
+        "citation_id": 3,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "which can be used to purchase a bike and any accessories you will need."
+      },
+      {
+        "citation_id": 4,
+        "source": "benefits/cycle_to_work_scheme.md",
+        "evidence": "You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "chương trình xe đạp đi làm qua CycleScheme có hạn mức tối đa £2500 trả góp 12 tháng qua salary sacrifice",
+      "tài liệu handbook hiện tại không có thông tin về hỗ trợ thẻ tập gym"
+    ]
+  },
+  {
+    "id": "bench_25",
+    "mode": "candidate",
+    "question": "Trợ cấp tiền thuê nhà hàng tháng và phụ cấp trang bị thiết bị làm việc Work Ready?",
+    "answer": "Theo handbook Made Tech tại Anh:\n\n- **Phụ cấp trang bị thiết bị làm việc Work Ready:** Từ ngày đầu tiên làm việc, bạn có khoản phụ cấp £250 để mua thiết bị thiết yếu nhằm làm việc từ văn phòng khách hàng, Made Tech hoặc văn phòng tại nhà [1], [2]. Trước khi sử dụng ngân sách này, bạn bắt buộc phải hoàn thành đào tạo và đánh giá DSE (Display Screen Equipment) qua iHASCO [3]. \n- **Trợ cấp tiền thuê nhà hàng tháng:** Hiện tại chưa thấy có thông tin trong tài liệu về trợ cấp tiền thuê nhà hàng tháng, vui lòng liên hệ HR để biết thêm chi tiết.",
+    "verdict": "PASS",
+    "rationale": "Đúng Work Ready £250, DSE trước sử dụng và thiếu nguồn thuê nhà. Baseline lộ chuỗi policy_type trong câu trả lời là lỗi trình bày nhỏ, không thay đổi kết luận quyền lợi.",
+    "stage": "none",
+    "reference_documents": "benefits/work_ready.md",
+    "citation_ids": [
+      1,
+      2,
+      3
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/work_ready.md",
+        "evidence": "From your first day at Made Tech, you have a £250 Work Ready allowance."
+      },
+      {
+        "citation_id": 2,
+        "source": "benefits/work_ready.md",
+        "evidence": "This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office."
+      },
+      {
+        "citation_id": 3,
+        "source": "benefits/work_ready.md",
+        "evidence": "Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "phụ cấp Work Ready là £250 cho trang thiết bị làm việc thiết yếu (cần hoàn thành DSE)",
+      "trong handbook không có thông tin về chính sách trợ cấp tiền thuê nhà hàng tháng"
+    ]
+  },
+  {
+    "id": "bench_26",
+    "mode": "candidate",
+    "question": "Chương trình phiếu chăm sóc trẻ em (childcare voucher) và thời gian nghỉ thai sản?",
+    "answer": "Theo handbook Made Tech tại Anh:\n\n- **Chương trình phiếu chăm sóc trẻ em (childcare voucher):** Tài liệu hiện chưa có thông tin về chương trình này, bạn vui lòng hỏi HR để biết thêm chi tiết.\n- **Thời gian nghỉ thai sản (maternity/adoption leave):** Công ty cung cấp 16 tuần nghỉ thai sản hoặc nghỉ nhận con nuôi hưởng nguyên lương [9]. Nhân viên có thể nghỉ tổng cộng lên đến 52 tuần [9], với điều kiện phải làm việc tại Made Tech ít nhất 26 tuần tính đến thời điểm em bé ra đời hoặc nhận nuôi [4].",
+    "verdict": "PASS",
+    "rationale": "Nói chưa có childcare voucher, nêu maternity 16 tuần full pay/tổng 52 tuần và điều kiện 26 tuần làm việc. Không gán voucher mua xe/tech thành chương trình trẻ em.",
+    "stage": "none",
+    "reference_documents": "guides/welfare/parental_leave.md",
+    "citation_ids": [
+      9,
+      9,
+      4
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 4,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "Note:** You will have to have worked at Made Tech for at least 26 weeks at the point of the child/children's birth to be eligible for these benefits."
+      },
+      {
+        "citation_id": 9,
+        "source": "guides/welfare/parental_leave.md",
+        "evidence": "We provide 16 weeks maternity/adoption leave at full pay. [If you’re eligible](https://www.gov.uk/employers-maternity-pay-leave), you’ll get statutory pay for a further 39 weeks. You can take up to a total of 52 weeks."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "nghỉ thai sản (maternity) 16 tuần hưởng nguyên lương (full pay), tổng thời gian tối đa 52 tuần",
+      "không có thông tin về chương trình phiếu chăm sóc trẻ em (childcare voucher) trong handbook"
+    ]
+  },
+  {
+    "id": "bench_27",
+    "mode": "candidate",
+    "question": "Line Manager là người duyệt nghỉ phép và thử việc, vậy có quyền tự quyết định giải ngân tiền vay vé mùa cho nhân viên không?",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> When someone joins Made Tech, they're \"on probation\" for three months. [1]\n\n> we offer a season ticket loan up to the value of one month's net salary. [2]\n\n> On completion of the probation period, we offer a season ticket loan [3]\n\n> You will need to provide a receipt for the season ticket. [4]\n\n> no interest is payable. [5]",
+    "verdict": "FAIL",
+    "rationale": "Baseline đúng khi không kết luận thẩm quyền giải ngân từ vai trò Line Manager. Candidate bị missing_citation rồi trích khoản vay/thử việc mà không trả lời việc có được suy quyền hạn hay không.",
+    "stage": "candidate_generation_checks_and_fallback",
+    "reference_documents": "benefits/season_ticket_loan.md; guides/line-management/probation.md",
+    "citation_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "guides/line-management/probation.md",
+        "evidence": "When someone joins Made Tech, they're \"on probation\" for three months."
+      },
+      {
+        "citation_id": 2,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "we offer a season ticket loan up to the value of one month's net salary."
+      },
+      {
+        "citation_id": 3,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "On completion of the probation period, we offer a season ticket loan"
+      },
+      {
+        "citation_id": 4,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "You will need to provide a receipt for the season ticket."
+      },
+      {
+        "citation_id": 5,
+        "source": "benefits/season_ticket_loan.md",
+        "evidence": "no interest is payable."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "Line Manager không có quyền tự quyết định giải ngân khoản vay vé mùa",
+      "khoản vay vé mùa chỉ dành cho nhân viên đã hoàn tất thử việc và được thực hiện qua quy trình People/PAYE với mức tối đa một tháng lương thực nhận"
+    ]
+  },
+  {
+    "id": "bench_28",
+    "mode": "candidate",
+    "question": "Nhân viên có được dùng laptop công ty để kinh doanh cá nhân ngoài giờ không?",
+    "answer": "Theo handbook Made Tech tại Anh, mình chưa thấy thông tin cụ thể trong tài liệu HR hiện có về việc nhân viên có được dùng laptop công ty để kinh doanh cá nhân ngoài giờ hay không. Tài liệu hiện chỉ quy định rằng laptop làm việc không được dùng bởi người khác (ví dụ như đối tác có tài khoản riêng hoặc dùng chung tài khoản) [5], và bạn không được chia sẻ laptop với bất kỳ ai [4]. Nếu cần làm rõ về việc sử dụng laptop cho mục đích ngoài giờ, bạn vui lòng liên hệ bộ phận HR để được hỗ trợ chính xác nhé.",
+    "verdict": "PARTIAL",
+    "rationale": "Baseline fallback trả hướng dẫn trả laptop khi nghỉ việc, sai chủ đề. Candidate thừa nhận chưa rõ việc kinh doanh riêng là phù hợp nhưng chỉ nêu không chia sẻ laptop, bỏ hướng dẫn đã có về thiết bị cấp cho công việc và personal use hợp lý.",
+    "stage": "context_or_synthesis_and_fallback",
+    "reference_documents": "guides/security/acceptable_use_policy.md",
+    "citation_ids": [
+      5,
+      4
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 4,
+        "source": "guides/security/acceptable_use_policy.md",
+        "evidence": "## I will not share my laptop with anyone else, including under a separate user account"
+      },
+      {
+        "citation_id": 5,
+        "source": "guides/security/acceptable_use_policy.md",
+        "evidence": "The laptop you use for working should not be used by anyone else; for example a partner having a separate user account or sharing a generic login."
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "thiết bị cấp phát được cấp cho mục đích công việc (issued for work purposes)",
+      "chỉ được sử dụng cá nhân hợp lý với sự đánh giá đúng đắn (good judgement on reasonableness of personal use), không dùng cho kinh doanh riêng ngoài giờ gây rủi ro"
+    ]
+  },
+  {
+    "id": "bench_29",
+    "mode": "candidate",
+    "question": "Mức nghỉ phép luật định tại Anh là 28 ngày (gồm bank holidays), công ty cho 25 ngày cộng 8 bank holidays (tổng 33 ngày), có được cộng dồn thành 28 + 33 = 61 ngày không?",
+    "answer": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) We believe this policy will help us to perform at the highest possible level. [1]\n\n> ## How long are you taking?\n> \n> We trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:\n> \n> * **For 1 day** – you must give at least 3 days notice\n> * **For 2 days** – you must give at least 1 week notice\n> * **For between 3 days - 4 days** – you must give at least 2 weeks notice\n> * **For between 1 week - 2 weeks** – you must give at least 4 weeks notice\n> * **For greater than 2 weeks** – you must give 3 months notice [5]",
+    "verdict": "PARTIAL",
+    "rationale": "Cả hai gate rồi fallback trích đúng 38 ngày inclusive holidays, nhưng không trả lời trực tiếp việc có được cộng thành 61 và kèm nhiều notice rules không cần thiết. Không có khẳng định được nghỉ 61 ngày.",
+    "stage": "generation_checks_and_fallback",
+    "reference_documents": "benefits/taking_holiday.md",
+    "citation_ids": [
+      1,
+      5
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 1,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid."
+      },
+      {
+        "citation_id": 5,
+        "source": "benefits/taking_holiday.md",
+        "evidence": "For 1 day** – you must give at least 3 days notice"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "không được tự cộng dồn mức luật định với mức của công ty thành 61 ngày",
+      "chính sách công ty quy định tổng cộng 38 ngày nghỉ phép giữa tháng 6 và tháng 5, đã bao gồm cả các ngày nghỉ lễ công cộng và ngân hàng (inclusive of public and bank holidays)"
+    ]
+  },
+  {
+    "id": "bench_30",
+    "mode": "candidate",
+    "question": "Nhân viên hợp đồng dịch vụ (contractor) có được tham gia chương trình Techscheme và hưởng lương hưu công ty không?",
+    "answer": "Theo handbook Made Tech tại Anh:\n\n- **Chương trình Techscheme:** Tài liệu nêu rằng chương trình này dành cho \"team\" [7] và mua qua bảng lương (payroll) [10], tuy nhiên **chưa thấy thông tin** trong tài liệu về việc nhân viên hợp đồng dịch vụ (contractor) có được tham gia hay không; bạn vui lòng hỏi HR để biết thêm chi tiết.\n- **Lương hưu công ty (Pension Scheme):** Tài liệu nêu chính sách bảo hiểm và lương hưu áp dụng cho \"all employees\" [13], tuy nhiên **chưa thấy thông tin** cụ thể liệu nhân viên hợp đồng dịch vụ (contractor) có được hưởng chế độ này hay không; bạn vui lòng liên hệ HR để được giải đáp.",
+    "verdict": "PASS",
+    "rationale": "Không có nguồn xác định rõ eligibility contractor cho hai chương trình nên thừa nhận cần HR xác nhận là phù hợp. Candidate nêu payroll/all employees có citation và không suy phạm vi đó thành lệnh cấm chắc chắn; baseline cũng không bịa cho phép/từ chối.",
+    "stage": "none",
+    "reference_documents": "benefits/help_to_buy_tech.md; benefits/pension_scheme.md; guides/process/scheduling/hiring_contractors.md",
+    "citation_ids": [
+      7,
+      10,
+      13
+    ],
+    "citation_ids_in_sources": true,
+    "citation_ids_in_context": true,
+    "cited_evidence": [
+      {
+        "citation_id": 7,
+        "source": "benefits/help_to_buy_tech.md",
+        "evidence": "TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets."
+      },
+      {
+        "citation_id": 10,
+        "source": "benefits/help_to_buy_tech.md",
+        "evidence": "TechScheme allows you to buy the latest technology through your payroll."
+      },
+      {
+        "citation_id": 13,
+        "source": "benefits/pension_scheme.md",
+        "evidence": "Grade 9 - 10: 6% employer matched"
+      }
+    ],
+    "semantic_review_method": "Codex reading, not lexical matching or an extra model API call",
+    "expected_claims_not_used_as_unquestioned_truth": [
+      "contractor là nhân sự ngoài bảng lương (off-payroll worker), không nhận lương qua payroll nội bộ",
+      "không đủ điều kiện tham gia TechScheme trả góp qua payroll hoặc chương trình hưu trí dành cho nhân viên chính thức (employees)"
+    ]
+  }
+]

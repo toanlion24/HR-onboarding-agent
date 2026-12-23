@@ -1,0 +1,971 @@
+=== benefits/taking_holiday.md ===
+# Taking Holiday
+
+We're building a high-performance organisation that delivers great software products. We recognise that this requires a lot of hard work and that for our team to perform at their highest possible level, they need to live a well-balanced life and take regular time-out for rest, relaxation and rejuvenation.
+
+All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) We believe this policy will help us to perform at the highest possible level.
+
+It is important that you and your colleagues feel that holiday is highly available. That holiday is an easily accessible commodity that enables everyone to get the necessary rest that they need. 
+
+Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. Please see our [Flexible Working](flexible_working.md) as the alternative to Flexible Holiday in those situations.
+
+## How long are you taking?
+
+We trust you'll use your best judgement when taking holidays. This is the level of notice we expect when you take your holiday:
+
+* **For 1 day** – you must give at least 3 days notice
+* **For 2 days** – you must give at least 1 week notice
+* **For between 3 days - 4 days** – you must give at least 2 weeks notice
+* **For between 1 week - 2 weeks** – you must give at least 4 weeks notice
+* **For greater than 2 weeks** – you must give 3 months notice
+
+The notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made.
+
+The ability to book holiday/learning days at shorter notice whilst you are within the chalet is an accepted exception to the above notice periods - in those instances please check in with Scheduling to ensure you are not due to be imminently assigned to an account and let your line manager know. 
+
+If you wish to book holiday outside of these guidelines, please make a request to your Head of Capability, Head of Industry, or Head of Business Service who will help you plan for this time off. 
+
+## How will it affect your team?
+
+Having several team members away at the same time can make life really difficult for everyone else. Try to forward-plan your holiday, so it doesn't have a detrimental affect on your team members or on the company.
+
+We recommend you check with your Delivery Lead whenever you join a new team. Our general guideline on this is that only 1 person from a small team (less than 4) may be away at any one time. For larger teams (5+) please refer to your Delivery or Team Lead to confirm what works best for your team. 
+
+## Who approves holiday?
+
+We want to ensure teams own their holidays and that includes thinking about the commercial impact of taking them. To that affect we need to make sure you've done the following before booking holiday:
+
+* Ask your team members if it's okay with them
+* Ask your clients if it's okay with them
+* Ensure your responsibilities are covered whilst you're away
+* Ensure the Made Tech person leading your client workstream or your line manager provides their agreement
+* Ensure that the holiday is placed into HiBob
+
+## How is holiday approved?
+
+It is the responsibility of the person agreeing to a holiday booking to ensure it is made in aligment to this policy and that the holiday will not impact the quality of service we're able to provide our clients
+
+## Additional considerations
+
+* We use the HiBob calendar when working out project allocation and the number of days being billed to clients, so it's important that it is always up-to-date and accurate.
+
+* Time off due to illness and/or injury are handled separately. Flexible holiday cannot be used for these types of absences.
+
+* If a team members performance declines significantly due to abuse of this policy, then we reserve the right to review their use of this policy.
+
+* If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back.
+
+## Festive period at Made Tech 
+
+
+### Between Christmas and New Years
+* We only work for clients during the 3 days between Christmas and New Years if they specifically ask for this. Where there is a client requirement we'd look for volunteers to provide this cover. Most team members will not be working during this time.
+* Please note - you will need to book this time off as holiday in HiBob unless it has been agreed that you are working.
+
+### December and January
+Taking time off works differently for the two weeks before Christmas and the first week in January as this is a popular time for holidays.
+This means we need to coordinate with our team beyond what we may do ordinarily to ensure that there is fair access to holiday and adequate cover of team members working across client deliveries.
+
+* We'll consult with our clients as early as possible to understand what level of cover they will need.
+* Time off requests submitted for this period are typically reviewed and confirmed by mid October. 
+
+
+
+==================================================
+
+=== guides/line-management/probation.md ===
+# Probation at Made Tech
+
+When someone joins Made Tech, they're "on probation" for three months.
+This means their notice period is shorter - usually one week.
+
+At the end of probation, people either pass or fail. Most people pass.
+Rarely, you'll extend probation, or pass someone early.
+
+This guidance is written for line managers, but may be useful for people on probation too.
+
+- [What happens during probation?](#what-happens-during-probation)
+- [Explaining how to pass probation](#explaining-how-to-pass-probation)
+- [One-to-one meetings during probation](#one-to-one-121-meetings-during-probation)
+- [Finishing probation](#finishing-probation)
+
+## What happens during probation?
+
+In the first week, explain probation to your direct report. Talk about what it is, and how to pass it.
+
+Each week, meet them one-to-one.
+Get feedback from their team, and reflect on it together. You should clarify the need for constructive feedback here - it's important to set progression goals and this helps identify areas for development.
+Ensure clarity on role expectations and core values.
+Talk often about whether they're on-track to pass.
+Be honest and upfront about concerns or skills gaps and support your direct report by providing clarity on what those are, and discuss finding opportunities for them to demonstrate progress.
+
+Before the end of the probation period you must have confidence that the team member meets their role expectations and is aligned with our core values. Demonstrating both of these generally means that they are a great addition to our team and will help drive the company goals forward. Absence of either of those needs to be looked into more closely.
+
+### Week 6
+
+This is a great time for a half way review. Discuss how their time has gone so far, reflect and review on feedback and work examples you have already discussed and identify what you want to focus on for the following 6 weeks.
+Feedback is easier to receive if you give colleagues a heads up and a chance to better observe you. Send out a probation feedback request to the team leads, peers and other stakeholders they work with via Small Improvements asking to observe the team member for the following 4 - 6 week. A template 'Probation Feedback' is available to use.
+
+### Week 10
+
+It's time to review the feedback you have received over the past few weeks. If you are missing feedback then this is a good time to nudge colleagues.
+Reviewing the feedback during week 10 will allow a further 2 weeks (week 12 is your probation review) to reflect and work through anything that is unclear or outstanding.
+
+### Week 10 - 12
+
+Please see 'Finishing probation' below.
+
+## Explaining how to pass probation
+
+Talk about what good looks like for your direct report's role. [The handbook role pages](../../roles/README.md) may help with this.
+It's good to spend the first two weeks talking about this.
+
+Explain that feedback is useful evidence on how they're performing.
+
+Tell them to ask their team for feedback. You can talk to their team directly to help get more feedback, if needed.
+
+### Worries about failing probation
+
+It can be stressful to be on probation. Explain early that:
+
+- Most people pass
+- Getting regular feedback means the result won't be a surprise
+- You will guide and support them
+
+## One-to-one (121) meetings during probation
+
+Read our [general guidance for 121 meetings](./121s.md).
+
+In probation, focus more on:
+
+- Giving and receiving feedback
+- Reflecting on feedback together
+- Whether they're on-track to pass
+
+Feedback can be difficult to get. If it's not clear whether they are on-track four weeks in, ask their team for feedback directly.
+
+## Finishing probation
+
+Make a recommendation on behalf of your direct report to your 'Head of'. This is done through Hibob.
+
+Actioning a probation through Hibob.
+This is done via your direct reports profile > Actions > Employee Updates > Probation.
+
+You’ll have the space to add in all feedback gathered from you and your direct report, finishing this recommendation with either a “pass”, “Extend” or “Fail” decision before submitting. 
+Once submitted, this will go straight to your 'Head of’ for approval.
+
+Highlight feedback from the team about them and a short summary of how they demonstrated meeting or exceeding their role expectations and our core values. Be sure to include balanced feedback that also includes areas for development or further focus and growth for your team member based on the feedback provided or that you have observed as line manager.
+
+*Your 'Head of' will make the final decision on whether to pass, extend, or fail probation, informed by your feedback*
+
+### Passing probation
+
+Once your Head of has confirmed they agree with your recommendation to pass probation, congratulate them on passing probation. Confirm their new notice period (this will be reflected in your Hibob profile under the section, Work). The People team will action post-probation benefits.*
+
+Decide together how often to have one-to-ones from now on (we'd recommend a minimum of monthly).
+
+### Failing probation
+
+Ensure conversations happen early on to assess and review progress during the probation period and gives your direct report an opportunity to improve.
+
+If there is no/limited progress, get in touch with your Head of and the People team. Explore and agree next steps.
+
+If the probation period has not been successful, hold a probation review meeting where you will tell the individual they haven't passed probation, and give them notice of their employment with Made Tech ending.
+
+It can be difficult and stressful for all involved. Talk to the People team for support.
+
+### Extending probation
+
+Sometimes, it's not clear at the end of probation if someone would succeed at Made Tech long-term.
+
+In these rare cases, work with your 'Head of' to extend probation, agreeing on a fixed amount of time. Let the People team know of any extension so they can update relevant systems too.
+
+Being on probation can be stressful. Think carefully when deciding between extending and failing.
+
+### Learning from failed probations
+
+Failed probations sometimes mean something went wrong in our hiring.
+
+Talk to the hiring team and the People team about a failed probation, to see if anything can be learned or changed.
+
+
+
+==================================================
+
+=== guides/office/officehandbook.md ===
+# Office handbook
+
+Each office has its own individual office handbook packed with information to help you understand areas such as 
+access, meeting rooms and connecting to the internet.
+Please take a look at the [main office handbook](https://docs.google.com/document/d/1trOGW8mUDmMhDLLJxZwi194WkA6liFk1j0wiAu27C3Q/edit) 
+(internal link) which holds general office information and links to the regional handbook for the office you are attached to. The office handbooks are also pinned to the top of the relevant office slack channel.
+
+For any queries regarding offices please email [operations@madetech.com](mailto:operations@madetech.com) or get in contact via slack #ops
+
+# How to book a desk
+
+You can book a desk in any office using [Office RnD](https://hybrid.officernd.com/community/madetech/dashboard?date=2023-06-02). There is more information on how to book desks for yourself, your team and any visitors [here](https://docs.google.com/document/d/1wCGrHN-prrUt8RnyNux2MshCTQ36D_rvTKTeu1qJwMk/edit) (internal link).
+
+# Access information
+
+Below is information on access and layout for each of our offices. If anyone has a disability that may require additional needs whilst in an office, please slack either #ops or email [operations@madetech.com](mailto:operations@madetech.com), and we will assist you with completing a PEEP.
+
+# Office etiquette
+
+Please leave desks and meeting rooms as you (should hopefully) find them. This means making sure all the equipment, including stationery, remotes, USB-C cables, keyboards, etc., are back where they should be. Chairs should be returned to the correct desk or room, and meeting room tables should be clear.
+
+## London 
+
+### Entry to London 
+
+Entry to the office is via the stairs. Due to the steepness of the steps, we are unable to add ramps for wheelchair access. 
+
+There are steps at the front door to enter the building and a narrow staircase. 
+
+There is a spiral metal staircase joining the first and second floors within the office.  Alternatively, you can exit the office and use the entry staircase.
+
+### Layout and office information 
+
+There are low beams on the ceiling.
+
+The floors are hardwood, they are fairly flat. 
+
+The office is split over two floors. The office is all open space with one large and one small meeting room available on the second floor. The first floor has glass partitions but these do not exclude all office noise. Both floors can be quite noisy.
+
+The kitchen is on the second floor, and access is through double doors made of glass. They are relatively light to open and open inwards and outwards. You can access snacks and cold drinks from lower cupboards, and some snacks are laid on the counter. Kettles and coffee machines are stored on the worktops. Mugs are stored in upper cupboards. The dishwasher is integrated into the lower cupboard units.
+
+Most of the desks are adjustable with extension leads to plug into located on top of the desks.
+
+The toilets are on the first floor. They are unisex, with four stalls and one shower.
+
+There is a shared external garden space, which is only accessible by metal grilled stairs with a gap to the immediate right and no handrail. Anyone with balance difficulties might need assistance.
+
+### Health and safety information
+There is no visual fire alarm, only an audio alarm.
+
+The office is brightly lit.
+
+There is no Braille in the office.
+
+Fire and first aid information can be found on the notice board.
+
+## Bristol 
+
+### Entry to Bristol
+
+The office and all its facilities are on the ground floor.
+ 
+Entry to the Made Tech office does not involve steps when entering through the Runway East entrance; there are three steps and an escalator to enter through the 101 entrance.
+ 
+The office is on the same floor as the entrance and requires access via two key card-locked fire doors.
+ 
+The doors are wide enough for a standard wheelchair.
+ 
+### Layout and office information 
+ 
+The desks are a set height (approximately 70 cm) with extension leads to plug into located on top of the desks.
+
+The office is all open plan and can get quite noisy.
+ 
+The kitchen is a shared kitchen within Runway East; there are dishwashers within the lower cabinets, as well as a full-height fridge. Cups are stored in an upper cabinet which may be difficult for some people to access without assistance. Hot drinks supplies are stored on the countertop and may be difficult to access from a lower height.
+
+
+### Health and safety information 
+ 
+There is an audio fire alarm, but no visual fire alarm.
+ 
+The office is brightly lit.
+ 
+There is no Braille in the office.
+ 
+Toilets are gendered, with accessible toilets within the gendered bathroom. Only the accessible toilets have self-contained hand-washing facilities.
+
+There are wheelchair accessible showers, however these are currently located within gender segregated bathrooms.
+ 
+Fire and first aid information can be found on the notice board.
+
+## Manchester 
+
+### Entry to Manchester 
+
+There is a wheelchair ramp on the left of the main building entry door with an automatic door at the top. The office is on the 4th floor; there is access via both stairs and lifts. The Manchester office is accessible to anyone using a standard wheelchair. 
+
+ 
+### Layout and office information 
+
+The desks are a set height (73.5 cm tall) with extension leads to plug into located on top of the desks. One desk raiser is available, allowing one desk to be converted into a standing desk.
+
+Pathways within the office are wide enough to be easily accessed by a wheelchair.
+
+The office is all open plan and can get quite noisy.
+
+The kitchen is on the same floor as the office and is a shared kitchen; there are no doors to access the kitchen. Cups are stored in upper cabinets, while plates are in lower cabinets. Hot drinks supplies are stored on the countertops in the kitchen; these may be difficult for some people to access without assistance. There is a dishwasher in a lower cabinet. There is a microwave on the counter and one in the upper cabinets.
+
+The ground and 4th floors have accessible toilets.
+
+ 
+### Health and safety information
+There is a non-hearing and visual fire alarm system in the office and on the 4th-floor landing.
+
+The office is brightly lit.
+
+There is no Braille in the office.
+
+Fire and first aid information can be found on the notice board.
+
+
+
+
+
+==================================================
+
+=== guides/welfare/sick_leave.md ===
+# Sick Leave
+
+We recognise that it requires a lot of hard work to perform at the highest possible level and our mental and physical wellbeing is an important foundation for this.
+
+Beyond taking sick leave when you have a cold or flu we appreciate that you may need to take a day when you feel burned out or when you're impacted by  depression. Your Line Manager and the People team are here to help explore all your options when it comes to taking any type of leave and support you with your specific wellbeing needs so you can focus on getting better.
+
+When people get sick we ask that they follow these guidelines:
+
+* If you're sick and need to take time off to get well you will be supported by your Line Manager.
+
+* We can provide support if you need help with your [state of mind](state_of_mind.md).
+
+* If you need assistance with your sickness, you can use our [employee assistance programme](paid_counselling.md#employee-assistance).
+
+* On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day.
+
+* Provide regular updates to your team, and an expected return date as soon as you have one.
+
+* If you need to take several days of sick leave, you may need to provide a fit note from a healthcare professional. The number of days meets the current government guidance for employees [government guidance for employees](https://www.gov.uk/government/publications/the-fit-note-a-guide-for-patients-and-employees).
+
+* Record your sick leave on HiBob, for every day that you are on sick leave.
+
+* The Account Team will have to report you as absent without reason to the People Team by 10:30 AM if we haven't heard from you. They will then get in touch, and if unable to get a hold of you, will call your emergency contact at 11:30 AM.
+
+* On your return to work, we’ll ask that you complete a return to work form on HiBob to make sure you’re well enough to come back to work, and agree any support we can put in place
+
+* If you accrue ten or more days or five occasions of sick leave annually, then your Line Manager will check in with you to find out how we can best support you. We want to ensure that we aren't putting you under too much pressure, and that you're not unhappy with your current role.
+
+* If you accrue more than ten days of sick leave in a 12 month rolling period then this may be paid as Statutory Sick Pay. 
+Please read our Absence Policy (available on our DMS) for full clarity on what’s available and processes supporting sickness absence.
+
+
+==================================================
+
+=== benefits/pension_scheme.md ===
+# Pension Scheme
+
+We have introduced a much-improved pension offering for all employees (as of May 2022). The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make.
+
+The pension contribution available to you is aligned to your grade:
+- Grade 8: 4% employer matched
+- Grade 9 - 10: 6% employer matched
+- Grade 11 - 12: 7% employer matched
+- Grade 13 - 15: 8% employer matched
+- Grade 16 - 17: 9% employer matched
+
+The minimum contribution in every level is 4% (employer matched).
+There is no maximum contribution, however your salary must remain above the national minimum wage thresholds set by HMRC.
+If you’d like to adjust your contributions, please [submit a request via Made Benefits](https://madetech.happl.com/).
+
+Pension contributions are deferred for your first 90 days, if you want to opt in early add the date into the "Pension Scheme" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period.
+
+Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website.
+
+- You can opt out at any point by updating the pension section on Made Benefits. If you select to opt-out at the start of your employment, any initial deduction will be refunded if this is made within one month of the initial deduction. If you selected to opt out before the cut-off date (on the 18th) it will be processed in the same month, otherwise it will be in the following month. 
+Any deductions made will usually stay in the pension until you're eligible to access your money, financial advice can be obtained to assist you transferring your pension to another provider.
+- There are also [Government guidelines](https://www.gov.uk/workplace-pensions/if-you-want-to-leave-your-workplace-pension-scheme) on opt-out
+
+You can read more about Workplace pensions on [gov.uk](https://www.gov.uk/workplace-pensions/about-workplace-pensions)
+
+You can read more about Pensions and some third party advice on [MoneySavingExpert](http://www.moneysavingexpert.com/savings/discount-pensions)
+
+For any general pensions queries please enquire via Ask Made Tech.
+
+
+==================================================
+
+=== benefits/help_to_buy_tech.md ===
+# Help to buy Tech with TechScheme
+
+We've signed up to TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets.
+
+TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once!
+
+You can now shop at Ikea for all your furniture, flat pack & meatball needs! The process works the exact same, simply select Ikea as your chosen retailer at check out.
+
+## TechScheme FAQs
+
+### 1. How do I apply?
+
+Head to the TechScheme website which you can access through the Help to buy tech square on Bob Benefits, enter the Employer code (also found in the Tech square on Bob benefits) and complete the application. You will also need your payroll number (labelled Employee ID on your bob profile, or can also be found on your payslip.) 
+
+Once you have completed the application it will be sent to a member of the people team to approve your request. Once approved you will receive your eCertificate which can then be exchanged for your shiny new tech in store or online!
+
+
+### 2. I've applied when will I get the eCertificate?
+
+We will review all new applications every Friday afternoon, so you shouldnt have to wait longer than one week for Made Tech approval. Once we have approved and paid for your voucher you will then be sent this automatically from TechScheme.
+
+### 3. What is TechScheme?
+
+TechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple.
+
+### 4. How much will the product(s) cost me?
+
+Your net pay will be reduced by a monthly amount equivalent to the total cost of the product(s) that you've chosen. This will be spread evenly over the selected period of time.
+
+If you request your product before the 18th of the month your deductions will begin the same month, however if you request your voucher on or after the 18th your deductions will begin the following month.
+
+### 5. Hold on I'm not buying the actual product?
+
+No, you're receiving an Instant eGift Card that you can spend online or in-store at any Currys PC World. This enables you to get total flexibility just in case something changes in-store and you can change your mind.
+
+### 6. Where can I get my Product?
+
+From Currys PC World network of over 450 stores, which have the largest selection of technology in the UK including all the top brand products. You can purchase online at www.currys.co.uk or www.pcworld.co.uk too.
+
+### 7. Can I spend more on top of what I buy on TechScheme?
+
+Yes, of course. You can use your TechScheme voucher to purchase the majority of the product and then pay for the rest!
+
+### 8. Who owns the product?
+
+As this is not a tax efficient salary sacrifice scheme, you will wholly own the product from the moment of purchase.
+
+### 9. Can I select more than one product?
+
+Yes, your spend limit is £2000, but it's up to you how use that amount all at once or over a few smaller products.
+
+### 10. What happens if I leave before the end of the payment period?
+
+If you leave before the end of the payment period, you must pay back the outstanding amount and this will deducted from your final net pay.
+
+### 11. What if my product gets stolen or damaged?
+
+It's recommended you obtain separate insurance, or check your product is covered under your home contents insurance policy. Payments from your salary will not stop or be suspended due to loss or damage of the product.
+
+### 12. What happens if my product breaks?
+
+If your product breaks you need to get in contact with Currys PC World: Within 30 days of purchase or delivery: You always have the option of an exchange or refund if the fault occurs within 30-days of purchase or delivery. You can return it to the store or arrange a pick up by calling the Knowhow contact centre on 0344 561 1234, or by emailing (customer.services@currys.co.uk) Extended range large kitchen appliances cannot be returned to one of Currys PC World stores, please call Knowhow contact centre on 0344 561 1234. Returns and exchanges can only be processed with proof of purchase. This can be the sales receipt, a bank statement or an online sales invoice. Please provide your Currys PC World order numbers when you return a product. Within each product’s guarantee period (normally 12 months from purchase or delivery), Currys PC World offer you a prompt repair service. In all cases, Currys PC World reserves the right to inspect the product and verify the fault. Please call the Knowhow contact centre on 0344 561 1234 or emailing (customer.services@currys.co.uk) to arrange a collection. To speed up the process, please have your order number to hand before calling. Currys do not cover faults caused by accident, neglect, misuse or normal wear and tear.
+
+### 13. How do I request a refund?
+
+You have a right to withdraw from the benefit and cancel the Funding Plan at any time prior to, and within 14 calendar days of, receipt of an email containing the Redemption Code, such 14 days to begin on the day after receipt of the said Redemption Code (“Cooling Off Period”). If You redeem any of Your Redemption Codes with one of the Authorised Retailers (online or in-store) at any time during the Cooling Off Period You will no longer be able to cancel this Funding Plan.
+If You wish to cancel the Funding Plan in accordance with “Your Rights” described above You need to send written confirmation of Your request to cancel to Techscheme via email at info@techscheme.co.uk, or by post to Techscheme, PO Box 3809, BATH, BA1 1WX.
+
+
+==================================================
+
+=== guides/welfare/parental_leave.md ===
+# Maternity, paternity, adoption and shared parental leave
+
+Whether you or your partner are having a baby, you're adopting a child, or having a baby through a surrogacy arrangement, Made Tech encourages you to take leave so you can welcome the new child (or children!) into your family. 
+
+**Note:** You will have to have worked at Made Tech for at least 26 weeks at the point of the child/children's birth to be eligible for these benefits.
+
+## Maternity and adoption leave
+
+We provide 16 weeks maternity/adoption leave at full pay. [If you’re eligible](https://www.gov.uk/employers-maternity-pay-leave), you’ll get statutory pay for a further 39 weeks. You can take up to a total of 52 weeks.
+
+For adoption leave, only one parent can take this type of leave. The other parent will need to take paternity leave or shared parental leave.
+
+The breakdown of pay is:
+- Weeks 1–16: Full Pay (90% SMP + Made Tech Top-Up)
+- Weeks 17–22: 90% Pay (SMP + Made Tech Top-Up)
+- Weeks 23–39: Statutory Maternity Pay (SMP) only
+- Weeks 40–51: Made Tech equivalent of SMP
+- Week 52: Unpaid
+- Return to work on reduced hours (80%) for 4 weeks on full pay to phase back into full-time work
+
+See the detailed government guidelines: [www.gov.uk/employers-maternity-pay-leave](https://www.gov.uk/employers-maternity-pay-leave) and [https://www.gov.uk/employers-adoption-pay-leave](https://www.gov.uk/employers-adoption-pay-leave).
+
+The rules around SPL are fairly complex. See the government guidelines: [https://www.gov.uk/shared-parental-leave-and-pay](https://www.gov.uk/shared-parental-leave-and-pay).
+
+## Paternity leave
+We provide 10 weeks paternity leave at full pay and the option of shared parental leave.
+
+The breakdown of pay is:
+- Weeks 1–10: Full Pay 
+- Return to work on reduced hours (30 hours) for 4 weeks on full pay to phase back into full-time work
+
+
+See the government guidelines: [www.gov.uk/paternity-pay-leave](https://www.gov.uk/paternity-pay-leave).
+
+
+## Neonatal Care Leave
+
+You may be eligible for Neonatal Care Leave in addition to your parental leave should your child require further hospital care when born. There are two tiers of Neonatal Care Leave, and accrual can be from a minimum of 1 week up to a maximum of 12 weeks, but it will depend on individual circumstances. 
+
+As we appreciate that any need for this type of leave will likely arise during sensitive and stressful moments, please contact your People Manager or member of the People Team to discuss this in more detail. They will work closely with you to manage any leave needs in the best way possible.
+
+## Other Considerations
+
+We offer a number of additional company benefits which may be attractive to new parents, including [remote/offsite working](../../benefits/hybrid_working.md), [a generous holiday allowance](../../benefits/taking_holiday.md), [flexible work weeks and flexible working hours](../../benefits/flexible_working.md)
+
+### Who do I need to inform about upcoming parental leave?
+
+Please email people@madetech.com to request parental leave and include your child/children's due/adoption date. You should also inform your team lead so they can plan for your absence. The people team will inform scheduling if you are in a client facing team.
+
+### When do I need to inform you about upcoming parental leave?
+
+At least 15 weeks before the baby's due date. Find out more about [notice periods.](https://www.gov.uk/employers-maternity-pay-leave/notice-period)
+
+
+==================================================
+
+=== benefits/flexible_working.md ===
+# Flexible Working
+
+Generally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.
+A formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this.
+
+## Some things to consider
+
+**Notice** - Please provide as much notice as you can - ideally 2 months or more - for a request to change your working patterns. It helps us make sure our client commitments can continue to be met.
+
+**Project and scheduling needs** - As project and scheduling needs change, we'll do our best to accommodate flexible working patterns. But there may be very occasional times when we need to discuss temporary or permanent changes to a flexible working schedule. We'll try to give you as much notice as we can of any possible change.
+
+**Getting paid** - Your salary and any bonus payments will be pro-rated as a percentage of a 5 day week. For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%.
+
+**Pension** - As your salary is reduced, so too will your individual and employer pension contributions. You may like to increase your individual contribution to account for this.
+
+**Trial period** - If you request a flexible working pattern, there’s usually a trial period to assess the feasibility before any final change is confirmed.
+
+**Reduced working hours** - We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc).
+
+
+==================================================
+
+=== guides/compensation/expenses.md ===
+# Expenses
+
+There is now a fully documented Made Tech expenses policy which covers trains, travel, hotel accommodation, and reimbursement of other business expenses. As it is more detailed than the previous guidance, the policy has been changed to an internally facing document for now. [You can find the document here](https://docs.google.com/document/d/1NthAC1xepzAI07o40c6WxXHbPttNxaCidhJ22eJHD-k/edit#).
+
+There is additional information on [equipment to enable you to work from home](../../benefits/work_ready.md), and [eye tests](expenses/eyetest.md) on those pages.
+
+## Travel
+Made Tech is also now using TravelPerk to enable you to book all your business travel in one place. Payment is made directly by Finance so you don’t have to pay for travel yourself. For more information on when and how to use this take a look at the [TravelPerk document](https://docs.google.com/document/d/12NiB2QxHZ5k8ajqP95fOo2I-GBKZQLuzQutKAiem0DQ/edit#) (internal link).
+
+### Railcards
+You can expense Railcards for the use of business travel. Made Tech will reimburse the price of any yearly railcard purchased from April 26th 2023 onwards. If you leave Made Tech you will not be charged for it and dont need to return it, but you cannot expense a railcard during your notice period.
+
+To purchase and expense a railcard you need to;
+- purchase a railcard
+- add it to your TravelPerk account
+- take a screenshot to show that it has been added
+- share the image and receipt on Xero when expensing it back.
+
+## How do you expense?
+
+Expense claims need to be submitted via [Xero](https://login.xero.com/identity/user/login). If you don’t have a login please drop a message in #ops-finance or email [finance@madetech.com](mailto:finance@madetech.com).
+
+There is more detail in the policy but all claims must be made within 90 days, and will typically be paid within 2 weeks.
+
+There are also some approval processes in place:
+- Normal expenses: Claims that align with the policy will be approved but any claims that are outside of the guidelines will need approval from your Head of Department.
+- Account expenses: Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance. 
+- Events and conferences: Expenses need to be approved in advance by the relevant Head of Department.
+
+For all other information please read the policy document and send any questions to #ops-finance or [finance@madetech.com](mailto:finance@madetech.com).
+
+
+
+
+==================================================
+
+=== guides/security/lost_or_stolen.md ===
+# Lost stolen devices
+
+## What to do when a device is lost or stolen
+Any lost or stolen devices (laptops, mobiles or tablets) pose a security threat to both us and our clients. So if this happens to you, don’t panic! Please follow the steps below and let us know as soon as you can. This process is in place to help you - you won’t get shouted at.
+
+## Made Tech laptop is lost or stolen
+If your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:
+
+- Office address (London, Manchester or Bristol)
+- Your address
+- Where and when you believe it was stolen or lost.
+
+You also need to contact the Business Operations Team asap so they can disable the device to ensure it cannot be used to access Made Tech data. You can do this via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com).
+
+Following this, please email Compliance with as much detail as possible including the crime number. [Compliance@madetech.com](mailto:compliance@madetech.com).
+
+## Client laptop is lost or stolen
+If your Client issued laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details:
+
+- Office address (London, Manchester or Bristol)
+- Your address
+- Where and when you believe it was stolen or lost.
+
+You also need to contact your Delivery Manager asap so they can liaise with the Client so the Client can disable the device to ensure it cannot be accessed.
+
+Following this, please email Compliance with as much detail as possible including the crime number [Compliance@madetech.com](mailto:compliance@madetech.com). Please also contact Operations so they are aware of the incident, either via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com).
+
+## Personal Devices lost or stolen (laptop, mobiles and tablets)
+If your personal device is lost or stolen and it contains any Made Tech data (eg. email, Slack), please contact the Police as soon as possible. 
+
+You also need to contact the Business Operations Team asap so they can remove the device from your Made Tech profile to ensure it cannot be used to access Made Tech data. You can do this via Slack: #ops-it-support or email: [Operations@madetech.com](mailto:operations@madetech.com).
+
+Following this, please email Compliance with as much detail as possible including the crime number [Compliance@madetech.com](mailto:compliance@madetech.com).
+
+## Further help
+If you are affected by your loss or theft then please reach out to our People Team, Mental Health First Aiders or just reach out, you are not on your own
+
+
+==================================================
+
+=== guides/security/password_policy.md ===
+# Password and 2FA/MFA policy
+Strong password and use of 2FA (two factor authentication) or MFA (Multi Factor Authentication) are important aspects of device and software security. We all have passwords for multiple systems that are used for business related purposes and it is important for all team members to take the appropriate steps to secure their passwords. The full password policy is available [here](https://docs.google.com/document/d/1oUzqF5TkdUQmXpQp-9fIficeQ0O-TYbwOK6koMFsSWE/edit) (internal link).
+
+## Password Creation
+- Passwords must be sufficiently strong such as to make cracking or guessing difficult. Where possible, passwords should be randomly generated (you can do this using 1password)
+- Do not use the same password for access to Made Tech systems as for any personal accounts. If you do this, and your Made Tech password is compromised, it will open your personal accounts up to vulnerabilities and vice versa.
+
+## 1Password
+Made Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information. 
+
+Please use this as your only password management tool for Made Tech and client passwords.
+
+Your password to access 1Password should conform to the password policy. Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use. 
+
+## Password Security
+Cracking passwords or a brute force attack are not the only ways in which individuals with bad intentions can get into the Made Tech systems. Social engineering also makes us vulnerable. Attackers will use techniques to gain your trust, or take advantage of inattention or a desire to be helpful to obtain passwords.
+- Be aware of someone using social engineering to gain access to your password / account
+- Do not store passwords on your device outside of 1Password
+- Do not write passwords down
+- Be sure you're entering your password in to a legitimate website
+- Passwords should generally not be shared. When these is need to share a piece of secure information do so via 1Password
+
+In all cases, report anything you think is amiss!
+
+## 2FA/MFA
+Wherever possible Made Tech enforces 2FA/MFA or implements SSO.  Please ensure you are enabling 2FA where it is available. 
+
+
+==================================================
+
+=== guides/security/acceptable_use_policy.md ===
+# Acceptable Use Policy
+
+This Acceptable Use Policy (AUP) details how all users of any Made Tech IT device or service must behave, and is based on Made Tech’s guiding principles of treating people fairly and like adults. We trust our team members to do the right thing, and this policy is here to help guide individuals when they seek advice in how they should conduct themselves in any situation.
+
+The AUP policy outlines the acceptable use of equipment and services at Made Tech and puts in place rules to protect everyone who uses them. Inappropriate use of equipment and services exposes both Made Tech and our clients to risks. These risks include virus attacks, compromise of network systems and services, and legal action. 
+
+As with any policy, there are consequences to non-compliance, including potential disciplinary action being taken which may lead to dismissal and/or criminal proceedings.
+
+Made Tech endeavours to continually improve all policies and if you have feedback, please contact the Operations Team.
+
+Below are the minimum expectations for accessing those services appropriate to your role and responsibilities.
+
+## I will act with integrity at all times
+
+I will use the Made Tech service for the purpose it is intended for at all times, and not do anything knowingly that could harm the integrity or reputation of Made Tech.
+
+## I will use any Made Tech issued devices properly
+I understand Made Tech issued devices are issued for work purposes and I agree to return them for inspection as and when required. I will return it on leaving the employment of Made Tech or when it is no longer required unless otherwise agreed with Made Tech prior to leaving.
+
+## Personal Use
+I will exercise good judgement at all times regarding the reasonableness of any personal use
+
+## I will enable  2-factor authentication where this is available
+2-factor authentication (2FA) requires two forms of authentication, often a password and a code, sometimes sent via SMS or an application. It helps protect user accounts in the case that your password is somehow exposed.  
+
+## If my device is stolen or missing, I immediately report it
+Lots of information can be extracted from stolen or misplaced laptops, even in some cases when the disk has been encrypted. Report a missing machine quickly, better safe than sorry. We use remote device management to remotely wipe data from your device in the event that it is stolen. You should report all stolen items to the IMS Manager or CSO, who will record the incident. 
+
+## I will backup my work in the right place
+Information saved on a device is at risk of loss or theft and will not be backed up. To protect against theft, laptops are encrypted. Made Tech backs up data stored on G-Suite, GitHub, and Slack. Each team at Made Tech has their own Team Drive and it is the responsibility of those teams to maintain what is kept in those drives. All data must be copied to these locations to ensure there is no data loss in the event of your laptop becoming unusable.
+
+## I follow the guidance around passwords
+Keep passwords secure and do not share accounts with anyone else. You are responsible for the security of your passwords and account.
+
+## I will not share my laptop with anyone else, including under a separate user account
+The laptop you use for working should not be used by anyone else; for example a partner having a separate user account or sharing a generic login.
+
+## I will not open unfamiliar email attachments, and I will always check the actual address for links in emails, even from trusted colleagues
+Phishing and in particular spear phishing (which targets specific individuals within a specific organisation) is a genuine threat with recorded attacks everyday.
+
+## I report anything that could be a security incident
+If you experience or see anything suspicious, or anything that you know breaks one of our security policies, report it to either the IMS manager or CSO. As a general rule, if you are not sure whether to report something, report it anyway. We'd always rather know. 
+
+## I will manage software responsibly
+Made Tech needs to account for, and report against all its software assets to comply with best industry practice, so you should install any software in accordance with the licensing requirements. You should also not remove any software installed by the Made Tech Internal IT team without first agreeing a case for doing so, and should install updates promptly if requested.
+
+## I ensure any software I use is up to date
+You are responsible for keeping your device software up to date with updates and security patches. The Made Tech Internal IT Services team, will from time to time audit and validate the status of your device.
+
+## I use any admin privileges I receive responsibly
+I will ensure the Admin Account on Made Tech IT issued equipment remains accessible to the Made Tech Internal IT Team at all times.
+
+## I am careful when using bluetooth connections
+Bluetooth is enabled on your device and can be used safely within an office or your home. Its use outside of those environments is not recommended as they may be easily compromised.
+
+## I use my email account responsibly
+Use of your company email addresses should be for work-related content only. Do not use your email address to login to non-work related websites or social media
+
+## I am conscious of my web footprint
+Be aware that your online profiles and activity may link back to Made Tech so be aware of this when you publish anything online
+
+## I am responsible when using personal devices on Made Tech networks
+The Made Tech Staff Wifi may be accessed using personal devices subject to these Rules and the Made Tech BYOD policy.
+If you're using your own device on the Made Tech network, do not use it for anything which is not acceptable at work.
+
+## I abide by the Made Tech network security and monitoring policies
+The intentional bypassing of Made Tech network security and monitoring, such as via Tor or VPN, is forbidden.
+
+## I follow the Made Tech Secure Device OS Administration policies
+No user account is to be provided with administrative privileges on secure devices unless a case has been agreed by the IMS management team and/or leadership. The administrator account is to be used for all higher level access. Administrator passwords are to be stored securely.
+
+
+==================================================
+
+=== guides/learning/README.md ===
+# Learning and development at Made Tech
+
+Learning and mentoring is a core value at Made Tech. We strive to continuously learn and improve ourselves. We want to share our own knowledge with others and adopt a mentoring mindset, both with team members and clients.
+
+
+## What resources are available?
+
+All team members receive an annual individual learning budget (pro rata’d) to support them with their professional development at Made Tech, whether that is for their current role or, to support their progression and career pathway at Made Tech. Individual learning budgets can be viewed and accessed via Hi Bob. 
+
+It is important that you are investing your individual learning budget on resources that will help you to develop professionally and we will only approve requests that support this. 
+
+We know that individuals all learn in different ways therefore there is a lot of variety in terms of how you could invest in your learning budget, examples could be (not exhaustive):
+
+Professional memberships 
+Conferences and events 
+Subscriptions 
+Specialised courses 
+Books 
+Webinars 
+
+Individual learning budgets are there for you to invest in your professional development, therefore any resources outside of this will not be approved. In addition, individual learning budgets are not able to cover the following:
+
+Equipment 
+Software
+Virtual games 
+Travel and expenses 
+
+Where you spend your individual learning budget is not restricted, we would just ask that you use a reputable site if you are purchasing online so you know you are making a safe purchase. Further information on individual learning budgets and how to access in Bob can be found in the team member guidance document. 
+
+There is also a variety of learning content developed and shared by people at Made Tech, plus partnerships with external providers for anything that we can't deliver in-house, like certifications and specialised courses.
+
+### In House learning programmes 
+
+Intro to Line Management
+
+We deliver an inhouse intro to line management programme for all individuals or are new to line management at Made Tech. We are currently reviewing this course and looking to launch a revised programme by Quarter 3 (Dec-Feb)
+
+Technical Training: Clean Code 101
+
+We deliver an in person Clean Code 101 training programme, a bootcamp covering programming concepts which is suitable for all Engineering levels. This programme is delivered throughout the year - more information can be found at https://learn.madetech.com/technology/calendar/ 
+
+Technical Training: Recapping TDD and Testing along the spectrum
+
+A 1.5 day in person boot camp aimed to build confidence in 'test driven development' using different tools across different areas of testing. This programme is delivered throughout the year - more information can be found at https://learn.madetech.com/technology/calendar/ 
+
+What is Consulting and How I should do it at Made Tech. 
+
+A one day in person bootcamp covering the consulting market, how Made tech fits into that market, how to approach account strategy and influence your client. This course is suitable for all roles at Made tech. This programme is delivered throughout the year - more information can be found at https://learn.madetech.com/technology/calendar/ 
+
+
+### When joining Made Tech
+Based on the feedback we have received that more junior roles in Made Tech would benefit from having an increased budget available to support their development earlier in their careers, and that senior roles would benefit from investment in a more custom learning programme, we have introduced a tapered amount dependent on role level. 
+
+### When leaving Made Tech
+
+Individual learning budgets will end as a benefit from the day it’s confirmed that a team member will be leaving Made Tech (e.g. when their notice has been accepted).  
+
+## Showcases
+
+We have showcases every Friday between 4:30pm and 5pm. You'll have opportunities to present to the team, or learn something new from other teammates. All full-time team members should come along when work commitments allow.
+
+
+
+==================================================
+
+=== guides/office/clear_desk_clear_screen.md ===
+# Clear Desk/Clear Screen
+
+Made Tech operates a Clear Desk/Clear Screen policy. This means that all sensitive/confidential materials should be removed from a user workspace and secured when no one is using it.
+
+## Clear Desk:
+- All ‘Confidential’ information must be hidden from view when not being actively used
+- Hard copies should be kept in locked drawers or returned to the appropriate place in the office 
+- Drawers/files containing sensitive information must be kept closed and locked. The keys to these drawers/files should be kept in a secure location and not left unattended at any time
+- Printouts should be immediately removed from the printer
+- When no longer needed, sensitive documents should be shredded in the office shredder
+- Passwords to confidential material should not be left on pieces of paper, sticky notes, or left unattended on a desk
+
+## Clear Screen:
+- If you need to leave your workstation for any reason, you should ensure your screen is locked and not visible
+- If you are using multiple screens, ensure you remain aware of what is displayed on both screens
+- When working outside the Made Tech Office (either from home, onsite with a client, or in a public space) ensure you remain aware of your surroundings and who may be able to view your screen. 
+
+### Devices:
+- When not in use, turn off your device to ensure disk encryption is enabled.
+- USB drives or other mass storage devices should be secured a locked drawer when not in use. Personal data (as defined in the Data Protection Act 2018) must not be stored on such storage devices
+
+### Other:
+- Confidential and restricted information should not be displayed on any whiteboards or sticky notes around the office
+
+
+==================================================
+
+=== benefits/work_ready.md ===
+# Work Ready
+
+**Work Ready Budget Policy**
+From your first day at Made Tech, you have a £250 Work Ready allowance. This budget is strictly intended for essential equipment to equip yourself to be able to work from a client, Made Tech, or home office. It doesn't need to all be used in one go - you can come back and use the remaining budget when you need to.
+
+** Mandatory prerequisites**
+Before utilising this budget, you must complete your DSE (Display Screen Equipment) training and assessment via iHASCO. This ensures your purchases align with health and safety requirements for your specific setup.
+
+**Eligible items (work-related only)**
+This budget is for equipment that directly facilitates your work/daily tasks. Examples include:
+Visual/tech: External monitors, laptop stands, adapters (HDMI, USB-C).
+Peripherals: Keyboards, mice, webcams.
+Ergonomics: Ergonomic chairs, stools, standing desks.
+Audio/Power: Headsets for calls, extension leads.
+Protection: Laptop bags/sleeves, privacy screens.
+
+
+** Ineligible Items (non-work expenses)**
+To maintain the integrity of this benefit, the budget cannot be used for general household, lifestyle, or comfort items, including but not limited to:
+Food/Drink: Coffee machines, kettles, snacks etc.
+Decor: Plants, rugs, art etc.
+General furniture: Sofas, armchairs, side tables etc.
+Utilities: Bills, heating equipment, streaming subscriptions etc.
+Non-work tech: Personal mobile phones, tablets, TVs etc.
+
+Note: If you are unsure whether an item is eligible, please get in touch with the Business Operations team by submitting a request through Ask Made Tech for pre-approval before purchasing. Unauthorised or non-compliant purchases may result in a declined expense or a request for reimbursement to the company.
+
+**How to purchase**
+Happl Card: Purchase equipment directly via the Made Benefits platform using the virtual card on the Work Ready Budget page.
+Personal card: If you use your own card, submit the expense via Xero.
+Amazon orders: You must upload the final VAT invoice (available after delivery), not the order confirmation receipt.
+
+Security reminder: To prevent unauthorised charges, do not save the virtual card as a "default" or "one-click" payment method on any retail websites.
+
+
+==================================================
+
+=== benefits/cycle_to_work_scheme.md ===
+# Cycle To Work 
+
+We take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.
+Made Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment.
+
+
+## Process for getting a bike through Cycle to Work:
+
+### How do I use CycleScheme?
+
+Start your application quickly and easily through the CycleScheme portal which you can access via Bob benefits. All you will need is the Employer Code which can be found in the information section of the Bob benefits CycleScheme tile. Once you have entered the Employee code go through the application process using your Payroll number (labelled Employee ID on your bob profile, or can be found on your payslip.) 
+
+Once you have completed the application it will be sent to a member of the people team to approve your request. Once approved you will receive your eCertificate which can then be exchanged for your gear in store or online!
+ 
+If you request your product before the 18th of the month your deductions will begin the same month, however if you request your voucher on or after the 18th your deductions will begin the following month.
+
+### Who are CycleScheme?
+
+CycleScheme is a great employee benefit which offers the most cost-effective way to get new cycling equipment. The scheme is run via a salary sacrifice meaning you won’t pay tax or national insurance – this saves you between 25% and 39% on your new bike and accessories. This reduced cost is simply deducted out of your payslip over 12 months, so no need to worry about large one-off costs!
+
+### Is CycleScheme the only provider I can utilise this scheme through?
+
+Yes, as of 5th December 2022.
+
+### What is the maximum value I can apply for?
+The maximum value you can apply for is £2500.
+
+### How do I know how much to apply for?
+
+We recommend finding your perfect bike and accessories before applying so you know exactly what amount to apply for. This way you won’t apply for too much or too little – this is really important to get right because you cannot amend your application once you have been approved. You can also use the [Savings Calculator](https://www.cyclescheme.co.uk/calculator) to find out how much you will be saving on your package.
+
+### How often can I use the Cycle to Work scheme?
+
+You can only be in one agreement at a time, the next time you will be able to make an application will be once you've repaid your instalments. So if you are going to be paying back over a year, it would be best to think about your cycling needs over the whole year, not just right now.
+
+### Can I use Cycle to Work to get a bike for a family member, partner or friend?
+
+No, the items you select must be for yourself.
+
+### I already own a bike – can I still apply?
+
+Of course! You may want to get a whole new upgrade, or a second bicycle for a different season or terrain. Just want accessories? Using the Cycle to Work scheme for accessories only is a very popular option for employees who already own a bicycle and just want to upgrade the rest of their equipment!
+
+### Where can I get my bike and accessories from?
+
+You can shop in-store or online, with over 2,600 CycleScheme retailers to choose from across the UK.
+
+### Do I have to get a bike? Can I just get accessories?
+
+Yes! You are more than welcome to just get cycle accessories. Treat yourself to a new helmet, clothing for every season, locks, lights and much more!
+
+
+### What is an eCertificate?
+
+An eCertiificate is the voucher you will be given once your application is approved. This is how you can purchase your bike or any equipment or accessories. 
+
+### Do I have to spend my eCertificate all at once?
+
+Although you do not have to use your eCertificate all at once, we would advise that you do as your salary sacrifice amount will be according to the total amount you applied for, even if you spend less. 
+
+### Can I amend my application once I've applied?
+
+Technically once you have submitted your application, you are unable to amend it. What you would need to do is cancel your application and reapply for your new amount.
+
+### Do I have to cycle to work every day?
+No, the government guidelines state that you should use your bike and accessories for commuting for at least 50% of its usage however you do not have to log your bikes mileage and we thoroughly encourage you to use your bike in your spare time.
+
+### What happens if my bike gets damaged or stolen?
+
+This one’s down to you! Looking after the bike is your responsibility, so we encourage you to purchase insurance. CycleScheme offers insurance options with Bikmo through their website.
+
+### What happens to the bike at the end of the scheme?
+
+Once your hire period has come to an end, CycleScheme team will get in touch to discuss your options (Own it later, Own it now and Return.) The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options. 
+
+### Who owns the bike?
+
+CycleScheme are the legal owners of the bike from the start of the hire period, the bike is leased to you. Once you reach the end of your initial 12 month hire period, ownership of the bike will then automatically be transferred to you depending on which ownership option you choose at the end of your initial agreement. Should you not wish to purchase the equipment you can continue to loan it until it is 4 years old at which point the bike automatically becomes yours (unless you wish to return it.) 
+
+
+### What are 'hire periods' and 'hire agreements'?
+
+Your hire agreement is essentially the ‘terms and conditions’ of CycleScheme, which you will sign when you apply. Your hire period is the period that this agreement is valid for - this is also the period in which you will pay your salary sacrifice (12 months.)
+
+### What if I leave my company within my Hire Agreement?
+
+We completely understand that life can be unpredictable. If you were to leave your company or be made redundant in your hire period, the remaining gross balance would simply be deducted from your last payslip.
+
+### How does Cycle to Work differ to Interest Free Finance that some retailers offer?
+
+Through CycleScheme, you will save between 25% and 39% through tax and national insurance and the cost will simply be deducted from your payslip. You’ll also get loads of free extras, discounts and benefits on the CycleScheme website which you would not get on Interest Free Finance! For example, a bike costing £1000 could cost as little as £56.60 a month over 12 months on CycleScheme - compared to £83.33 through Interest Free Finance.
+
+### Once I put in my application via the CycleScheme website how long will it take to process my application?
+
+We will review any new requests every Friday afternoon so you shouldnt be waiting for more than one week for approval from Made Tech. 
+
+
+
+==================================================
+
+=== benefits/season_ticket_loan.md ===
+# Season Ticket Loan
+
+On completion of the probation period, we offer a season ticket loan up to the value of one month's net salary.
+
+You will need to provide a receipt for the season ticket.
+
+The loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable.
+
+If you leave the company prior to your loan being repaid, the outstanding balance will be deducted from your final salary payment.
+
+
+==================================================

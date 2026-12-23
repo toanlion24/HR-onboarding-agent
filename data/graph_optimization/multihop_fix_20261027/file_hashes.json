@@ -1,0 +1,28 @@
+{
+  "baseline_sha256": {
+    "app/config.py": "8fe2af404228bf2232f9f9fdce5831677e854e4e3538cc3a8fe11b38c728db8f",
+    "app/rag/multihop.py": "d88b9bc504e0070d0daaf151f981aecc01c5f70560352674a0caf311916dfef2",
+    "app/rag/retrieval_plan.py": "17007d9ab0cd854e2c63a4fe2ab05955ba16c52f429475c1c62e83a4ce63a30d",
+    "app/rag/citation_registry.py": "257c7bba10c57d8e3c499679f2e2439860b1131bcf1991fed18f978c54d9cc6e",
+    "app/rag/evidence_selection.py": "7b88d124846a2d5c4367df5c73fa90555d85d194f53d650a8bf54d6ffb6877dd",
+    "app/rag/answer_checks.py": "51d51657ed64bc1145091c2443a512f29bf2b5b4ad4650d82df2b527333124c7",
+    "app/rag/service.py": "2970fccfd9ddfbc8ec3d148160fa2114a40274234f5afa1a242142fc1c04b8f9",
+    "app/rag/prompts.py": "7d5f6356c35fa436f0a1c173bb40ee6f7e8a656b26f1b9aee60e429e03ef4e56",
+    "scripts/evaluate_multihop_benchmark.py": "c99ad0064f00fc4c5d2f139ab1aa36b84e05f1eb5b812930232b37f6c9b67da5",
+    "tests/test_multihop_unit.py": "26562a75c3200a012bfb07e3a504175f189f15a8ed1bf49248c21eb1daed2125"
+  },
+  "post_fix_sha256": {
+    "app/config.py": "8fe2af404228bf2232f9f9fdce5831677e854e4e3538cc3a8fe11b38c728db8f",
+    "app/rag/multihop.py": "9e0bec451fb06d96f0131d1d4c7b83cb7d7552c6abbe45d0fc014d53fea67573",
+    "app/rag/retrieval_plan.py": "81da8950c6aa76d7bc6534fad2ab04ad0c6873fc3926bd609d3ffbd92c438730",
+    "app/rag/citation_registry.py": "e46f44288a1ef67435feb9a4e02c0e471373601e1eacf4d65b974f89a333293f",
+    "app/rag/evidence_selection.py": "6e484be4c73e3bed1ef892950c4e74d236e40b54291fc87d377a49573ffa2426",
+    "app/rag/answer_checks.py": "51d51657ed64bc1145091c2443a512f29bf2b5b4ad4650d82df2b527333124c7",
+    "app/rag/service.py": "f9080cd1ffe2dedc0dd7824e3bcc9f780fb3b698c927900415c39817ba2ade31",
+    "app/rag/prompts.py": "7d5f6356c35fa436f0a1c173bb40ee6f7e8a656b26f1b9aee60e429e03ef4e56",
+    "scripts/evaluate_multihop_benchmark.py": "645d4fb2fdb86115cbb804f862dc3eb376c0549e0ce950faa7d1794caa0e8aec",
+    "scripts/validate_gold_benchmark.py": "62bf8cf8b026888b8c8816017eb5d9d0237a4176f5e04e83cb6622fd4133e829",
+    "tests/test_multihop_unit.py": "26562a75c3200a012bfb07e3a504175f189f15a8ed1bf49248c21eb1daed2125",
+    "tests/test_multihop_codex_fixes.py": "a0cfa541ee5a3d7b7767e11844f5da62d8e862e58d7516fb405de42704f6c271"
+  }
+}

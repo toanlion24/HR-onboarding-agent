@@ -1,0 +1,12 @@
+{
+  "UI-02": {
+    "status": "PASS",
+    "observed": "Hiện lỗi 503=true; input mở lại=true; trả lời sau retry=true.",
+    "layer": "contract"
+  },
+  "UI-03": {
+    "status": "PASS",
+    "observed": "Citation hiện nguồn=true; tiến độ 1/3=true; hiển thị hoàn tất=true.",
+    "layer": "contract"
+  }
+}

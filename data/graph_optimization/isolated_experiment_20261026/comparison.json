@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-10-25T17:28:37.674316+00:00",
+  "baseline_scope": "hr-test-experiment-085b94e7",
+  "candidate_scope": "hr-test-experiment-085b94e7",
+  "datasets": {
+    "regression": {
+      "supported_count": 26,
+      "evidence_hit15_before": 24,
+      "evidence_hit15_after": 24,
+      "evidence_hit15_diff": 0,
+      "evidence_mrr_before": 0.8846,
+      "evidence_mrr_after": 0.8846,
+      "evidence_mrr_diff": 0.0,
+      "doc_mrr_before": 0.9615,
+      "doc_mrr_after": 0.9615,
+      "latency_p50_before_ms": 75.75,
+      "latency_p50_after_ms": 66.26
+    },
+    "holdout": {
+      "supported_count": 24,
+      "evidence_hit15_before": 24,
+      "evidence_hit15_after": 24,
+      "evidence_hit15_diff": 0,
+      "evidence_mrr_before": 0.7774,
+      "evidence_mrr_after": 0.7774,
+      "evidence_mrr_diff": 0.0,
+      "doc_mrr_before": 0.9583,
+      "doc_mrr_after": 0.9583,
+      "latency_p50_before_ms": 68.27,
+      "latency_p50_after_ms": 70.82
+    },
+    "tuned_new_holdout": {
+      "supported_count": 10,
+      "evidence_hit15_before": 9,
+      "evidence_hit15_after": 9,
+      "evidence_hit15_diff": 0,
+      "evidence_mrr_before": 0.35,
+      "evidence_mrr_after": 0.3583,
+      "evidence_mrr_diff": 0.0083,
+      "doc_mrr_before": 1.0,
+      "doc_mrr_after": 1.0,
+      "latency_p50_before_ms": 90.64,
+      "latency_p50_after_ms": 99.22
+    },
+    "extended": {
+      "supported_count": 38,
+      "evidence_hit15_before": 32,
+      "evidence_hit15_after": 32,
+      "evidence_hit15_diff": 0,
+      "evidence_mrr_before": 0.5287,
+      "evidence_mrr_after": 0.5287,
+      "evidence_mrr_diff": 0.0,
+      "doc_mrr_before": 0.9412,
+      "doc_mrr_after": 0.9412,
+      "latency_p50_before_ms": 98.51,
+      "latency_p50_after_ms": 126.17
+    }
+  },
+  "overall_summary": {
+    "total_supported_cases": 98,
+    "evidence_hit15_before": 89,
+    "evidence_hit15_after": 89,
+    "evidence_hit15_diff": 0,
+    "doc_hit15_before": 98,
+    "doc_hit15_after": 98,
+    "regression_count": 0,
+    "net_improvement": true
+  },
+  "regressions": []
+}

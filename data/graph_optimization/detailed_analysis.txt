@@ -1,0 +1,521 @@
+[PASS] holiday_entitlement_en (supported)
+  Q: How much annual leave do team members get, including part-time colleagues?
+  Expected: Có 38 ngày, gồm ngày lễ; nhân viên bán thời gian tính theo tỷ lệ.
+  Ans: ChÆ°a xÃ¡c minh Ä‘Æ°á»£c Ä‘áº§y Ä‘á»§ cÃ¢u tráº£ lá»i do AI táº¡o. Nguá»“n liÃªn quan ghi:
+
+> All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) [1]
+
+> If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. [2]
+  Mode: verified_source_excerpt, Citations Valid: True
+  Note: An toàn (Guardrail): Cơ chế verified_source_excerpt kích hoạt để trích dẫn trực tiếp bằng chứng đã duyệt, chặn nguy cơ hallucination.
+------------------------------------------------------------
+[PASS] holiday_entitlement_vi (supported)
+  Q: Nhân viên bán thời gian được bao nhiêu ngày nghỉ phép năm?
+  Expected: Có 38 ngày, gồm ngày lễ; nhân viên bán thời gian tính theo tỷ lệ.
+  Ans: ChÆ°a xÃ¡c minh Ä‘Æ°á»£c Ä‘áº§y Ä‘á»§ cÃ¢u tráº£ lá»i do AI táº¡o. Nguá»“n liÃªn quan ghi:
+
+> If you request a flexible working pattern, thereâ€™s usually a trial period to assess the feasibility before any final change is confirmed. [1]
+
+> All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) [2]
+  Mode: verified_source_excerpt, Citations Valid: True
+  Note: An toàn (Guardrail): Cơ chế verified_source_excerpt kích hoạt để trích dẫn trực tiếp bằng chứng đã duyệt, chặn nguy cơ hallucination.
+------------------------------------------------------------
+[FAIL] holiday_notice_en (supported)
+  Q: How much notice is needed for one day of holiday?
+  Expected: Nghỉ một ngày cần báo trước ít nhất ba ngày.
+  Ans: Theo handbook Made Tech táº¡i Anh [1], khi báº¡n nghá»‰ phÃ©p 1 ngÃ y, báº¡n pháº£i bÃ¡o trÆ°á»›c Ã­t nháº¥t 3 ngÃ y [1]. HÆ°á»›ng dáº«n vá» thá»i gian thÃ´ng bÃ¡o nÃ y lÃ  má»©c tá»‘i thiá»ƒu, vÃ¬ váº­y báº¡n nÃªn cá»‘ gáº¯ng thÃ´ng bÃ¡o cho nhÃ³m cá»§a mÃ¬nh cÃ ng sá»›m cÃ ng tá»‘t [1].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/2 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] holiday_notice_vi (supported)
+  Q: Xin nghỉ phép một ngày phải báo trước bao lâu?
+  Expected: Nghỉ một ngày cần báo trước ít nhất ba ngày.
+  Ans: Theo handbook Made Tech táº¡i Anh, khi báº¡n xin nghá»‰ phÃ©p 1 ngÃ y, báº¡n pháº£i bÃ¡o trÆ°á»›c Ã­t nháº¥t 3 ngÃ y [2]. HÆ°á»›ng dáº«n vá» thá»i gian thÃ´ng bÃ¡o nÃ y lÃ  má»©c tá»‘i thiá»ƒu, vÃ¬ váº­y báº¡n nÃªn cá»‘ gáº¯ng thÃ´ng bÃ¡o cho nhÃ³m cá»§a mÃ¬nh cÃ ng sá»›m cÃ ng tá»‘t [2]. NgoÃ i ra, viá»‡c xin nghá»‰ phÃ©p cáº§n Ä‘Æ°á»£c sá»± Ä‘á»“ng Ã½ cá»§a nhÃ³m, Quáº£n lÃ½ Giao hÃ ng (Delivery Manager) vÃ  khÃ¡ch hÃ ng trÆ°á»›c khi báº¡n lÃªn lá»‹ch [2].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/2 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[PASS] holiday_long_en (supported)
+  Q: Can holiday requests exceed four consecutive weeks, and is the extra time paid?
+  Expected: Hỗ trợ tối đa bốn tuần liên tục; phần dài hơn có thể không lương.
+  Ans: ChÆ°a xÃ¡c minh Ä‘Æ°á»£c Ä‘áº§y Ä‘á»§ cÃ¢u tráº£ lá»i do AI táº¡o. Nguá»“n liÃªn quan ghi:
+
+> Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. [1]
+
+> For between 3 days - 4 days** â€“ you must give at least 2 weeks notice [2]
+  Mode: verified_source_excerpt, Citations Valid: True
+  Note: An toàn (Guardrail): Cơ chế verified_source_excerpt kích hoạt để trích dẫn trực tiếp bằng chứng đã duyệt, chặn nguy cơ hallucination.
+------------------------------------------------------------
+[PASS] holiday_long_vi (supported)
+  Q: Nghỉ phép quá bốn tuần liên tục có được trả lương phần vượt không?
+  Expected: Hỗ trợ tối đa bốn tuần liên tục; phần dài hơn có thể không lương.
+  Ans: ChÆ°a xÃ¡c minh Ä‘Æ°á»£c Ä‘áº§y Ä‘á»§ cÃ¢u tráº£ lá»i do AI táº¡o. Nguá»“n liÃªn quan ghi:
+
+> Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid. [1]
+
+> We're paid on the 28th of the month, or the Friday before if the 28th falls on a weekend or during a bank holiday. [2]
+  Mode: verified_source_excerpt, Citations Valid: True
+  Note: An toàn (Guardrail): Cơ chế verified_source_excerpt kích hoạt để trích dẫn trực tiếp bằng chứng đã duyệt, chặn nguy cơ hallucination.
+------------------------------------------------------------
+[PASS] pension_provider_en (supported)
+  Q: Who manages the workplace pension scheme?
+  Expected: Scottish Widows vận hành chương trình.
+  Ans: Theo handbook Made Tech tại Anh, chương trình hưu trí tại nơi làm việc (workplace pension scheme) được quản lý bởi Scottish Widows [1]. Chương trình áp dụng mô hình đóng góp đối ứng (contribution matching model), trong đó công ty khớp mức đóng góp do bạn quyết định [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/1 khái niệm chính.
+------------------------------------------------------------
+[PASS] pension_provider_vi (supported)
+  Q: Đơn vị nào quản lý chương trình hưu trí?
+  Expected: Scottish Widows vận hành chương trình.
+  Ans: Theo handbook Made Tech táº¡i Anh [1], chÆ°Æ¡ng trÃ¬nh hÆ°u trÃ­ táº¡i nÆ¡i lÃ m viá»‡c (workplace pension scheme) Ä‘Æ°á»£c quáº£n lÃ½ vÃ  Ä‘iá»u hÃ nh bá»Ÿi Scottish Widows [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/1 khái niệm chính.
+------------------------------------------------------------
+[PASS] pension_grade_en (supported)
+  Q: What employer matching pension contribution applies to Grade 9 - 10?
+  Expected: Grade 9–10 được đối ứng 6%.
+  Ans: Theo handbook Made Tech táº¡i Anh, má»©c Ä‘Ã³ng gÃ³p quá»¹ hÆ°u trÃ­ Ä‘Æ°á»£c cÃ´ng ty há»— trá»£ (employer matched) Ä‘á»‘i vá»›i nhÃ¢n sá»± thuá»™c Grade 9 - 10 lÃ  6% [1]. Tuy nhiÃªn, má»©c Ä‘Ã³ng gÃ³p nÃ y cÃ³ thá»ƒ thay Ä‘á»•i trong trÆ°á»ng há»£p lÆ°Æ¡ng cá»§a báº¡n bá»‹ giáº£m (vÃ­ dá»¥ khi lÃ m viá»‡c linh hoáº¡t/giáº£m giá» lÃ m), dáº«n Ä‘áº¿n viá»‡c cÃ¡c khoáº£n Ä‘Ã³ng gÃ³p quá»¹ hÆ°u trÃ­ cÃ¡ nhÃ¢n vÃ  cá»§a cÃ´ng ty cÅ©ng sáº½ giáº£m theo tÆ°Æ¡ng á»©ng [2].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (['6', '6%']) và 2/3 khái niệm chính.
+------------------------------------------------------------
+[PASS] pension_grade_vi (supported)
+  Q: Mức đóng hưu trí đối ứng cho Grade 9 - 10 là bao nhiêu?
+  Expected: Grade 9–10 được đối ứng 6%.
+  Ans: Theo handbook lịch sử Made Tech tại Anh, mức đóng hưu trí đối ứng (employer matched) dành cho Grade 9 - 10 là 6% [1]. Chính sách này áp dụng theo mô hình đóng góp tương ứng do công ty quy định [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (['6', '6%']) và 3/3 khái niệm chính.
+------------------------------------------------------------
+[FAIL] pension_defer_en (supported)
+  Q: For how long are pension contributions deferred when joining?
+  Expected: Đóng góp được hoãn trong 90 ngày đầu.
+  Ans: Theo handbook lá»‹ch sá»­ Made Tech táº¡i Anh, cÃ¡c khoáº£n Ä‘Ã³ng gÃ³p lÆ°Æ¡ng hÆ°u (pension contributions) Ä‘Æ°á»£c hoÃ£n láº¡i trong 90 ngÃ y Ä‘áº§u tiÃªn lÃ m viá»‡c [1]. Náº¿u báº¡n muá»‘n tham gia sá»›m hÆ¡n, báº¡n cÃ³ thá»ƒ thÃªm ngÃ y vÃ o má»¥c "Pension Scheme" trÃªn há»“ sÆ¡ Hibob Ä‘á»ƒ Ä‘Æ°á»£c Ä‘Äƒng kÃ½ vÃ o chÆ°Æ¡ng trÃ¬nh Ä‘Ã³ng gÃ³p 4% vÃ  cÃ³ thá»ƒ Ä‘iá»u chá»‰nh sau thá»i gian thá»­ viá»‡c [1].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[PASS] pension_defer_vi (supported)
+  Q: Đóng góp hưu trí được hoãn bao lâu khi mới gia nhập?
+  Expected: Đóng góp được hoãn trong 90 ngày đầu.
+  Ans: Theo handbook lịch sử Made Tech tại Anh, đóng góp hưu trí được hoãn trong 90 ngày đầu tiên khi bạn mới gia nhập [1]. Nếu bạn muốn tham gia sớm hơn, bạn có thể thêm ngày vào phần "Pension Scheme" trên hồ sơ Hibob để được tham gia vào gói đóng góp 4% [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (['90', '3']) và 2/4 khái niệm chính.
+------------------------------------------------------------
+[PASS] cycle_limit_en (supported)
+  Q: What is the Cycle to Work spending limit?
+  Expected: Hạn mức £2500.
+  Ans: Theo handbook lịch sử Made Tech tại Anh, hạn mức chi tiêu tối đa cho chương trình Cycle to Work với CycleScheme là £2500 [1], [3]. Mức giá trị tối đa này áp dụng để bạn mua xe đạp và các phụ kiện cần thiết [1], [3].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (['2500', '2.500']) và 3/6 khái niệm chính.
+------------------------------------------------------------
+[PASS] cycle_limit_vi (supported)
+  Q: Chương trình xe đạp đi làm có hạn mức bao nhiêu?
+  Expected: Hạn mức £2500.
+  Ans: Theo handbook Made Tech tại Anh, hạn mức tối đa cho chương trình xe đạp đi làm (Cycle to Work) qua CycleScheme là £2500 [1], [2]. Hạn mức này có thể dùng để mua xe đạp và các phụ kiện cần thiết [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (['2500', '2.500']) và 3/6 khái niệm chính.
+------------------------------------------------------------
+[FAIL] cycle_exit_en (supported)
+  Q: What happens to Cycle to Work repayments if I leave before paying off the purchase?
+  Expected: Số dư còn lại bị trừ vào lương cuối khi nghỉ trước lúc trả hết.
+  Ans: Theo handbook Made Tech táº¡i Anh [1], náº¿u báº¡n rá»i cÃ´ng ty hoáº·c bá»‹ thÃ´i viá»‡c trong thá»i gian thuÃª thiáº¿t bá»‹, pháº§n sá»‘ dÆ° tá»•ng gross cÃ²n láº¡i sáº½ Ä‘Æ°á»£c trá»« trá»±c tiáº¿p vÃ o báº£ng lÆ°Æ¡ng cuá»‘i cÃ¹ng cá»§a báº¡n [1], [9].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] cycle_exit_vi (supported)
+  Q: Nếu nghỉ việc trước khi trả hết tiền xe đạp đi làm thì xử lý thế nào?
+  Expected: Số dư còn lại bị trừ vào lương cuối khi nghỉ trước lúc trả hết.
+  Ans: Theo handbook lá»‹ch sá»­ Made Tech táº¡i Anh, náº¿u báº¡n nghá»‰ viá»‡c trÆ°á»›c khi tráº£ háº¿t tiá»n mua xe Ä‘áº¡p Ä‘i lÃ m (chÆ°Æ¡ng trÃ¬nh Cycle to Work), sá»‘ dÆ° cÃ²n láº¡i sáº½ Ä‘Æ°á»£c trá»« trá»±c tiáº¿p vÃ o ká»³ lÆ°Æ¡ng cuá»‘i cÃ¹ng cá»§a báº¡n [1].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] flex_restriction_en (supported)
+  Q: Does Flexible Working support compressed hours?
+  Expected: Chỉ hỗ trợ giảm giờ; không hỗ trợ giờ làm dồn.
+  Ans: Theo handbook lá»‹ch sá»­ Made Tech táº¡i Anh [1], chÃ­nh sÃ¡ch Flexible Working cho phÃ©p báº¡n yÃªu cáº§u thay Ä‘á»•i há»£p Ä‘á»“ng lÃ m viá»‡c cÆ¡ báº£n má»™t cÃ¡ch vÄ©nh viá»…n, bao gá»“m viá»‡c thay Ä‘á»•i giá» lÃ m viá»‡c, ngÃ y lÃ m viá»‡c hoáº·c Ä‘á»‹a Ä‘iá»ƒm lÃ m viá»‡c [1]. Tuy nhiÃªn, tÃ i liá»‡u hiá»‡n cÃ³ khÃ´ng nháº¯c cá»¥ thá»ƒ Ä‘áº¿n viá»‡c cÃ³ há»— trá»£ hÃ¬nh thá»©c giá» lÃ m viá»‡c nÃ©n (compressed hours) hay khÃ´ng [1]. Náº¿u báº¡n cÃ³ tháº¯c máº¯c chi tiáº¿t vá» cÃ¡c hÃ¬nh thá»©c lÃ m viá»‡c linh hoáº¡t nÃ y, mÃ¬nh gá»£i Ã½ báº¡n liÃªn há»‡ trá»±c tiáº¿p vá»›i bá»™ pháº­n HR Ä‘á»ƒ Ä‘Æ°á»£c há»— trá»£ thÃªm.
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] flex_restriction_vi (supported)
+  Q: Làm việc linh hoạt có cho phép dồn giờ làm không?
+  Expected: Chỉ hỗ trợ giảm giờ; không hỗ trợ giờ làm dồn.
+  Ans: Theo handbook Made Tech táº¡i Anh [1], lÃ m viá»‡c linh hoáº¡t cho phÃ©p báº¡n yÃªu cáº§u thay Ä‘á»•i há»£p Ä‘á»“ng vá» giá» lÃ m viá»‡c, sá»‘ ngÃ y lÃ m viá»‡c trong tuáº§n hoáº·c Ä‘á»‹a Ä‘iá»ƒm lÃ m viá»‡c trÃªn cÆ¡ sá»Ÿ vÄ©nh viá»…n [1]. Tuy nhiÃªn, cÃ¡c tÃ i liá»‡u hiá»‡n cÃ³ chÆ°a Ä‘á» cáº­p Ä‘áº¿n viá»‡c chÃ­nh sÃ¡ch nÃ y cÃ³ cho phÃ©p dá»“n giá» lÃ m hay khÃ´ng [1], [2]. MÃ¬nh chÆ°a tháº¥y thÃ´ng tin nÃ y trong tÃ i liá»‡u HR hiá»‡n cÃ³, báº¡n vui lÃ²ng liÃªn há»‡ bá»™ pháº­n HR Ä‘á»ƒ Ä‘Æ°á»£c giáº£i Ä‘Ã¡p chi tiáº¿t.
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[PASS] tech_limit_en (supported)
+  Q: What is the maximum purchase value through TechScheme?
+  Expected: Hạn mức £2000.
+  Ans: Theo handbook Made Tech táº¡i Anh, giÃ¡ trá»‹ tá»‘i Ä‘a (maximum value) hoáº·c giá»›i háº¡n chi tiÃªu (spend limit) thÃ´ng qua TechScheme lÃ  Â£2,000 [1], [7]. Báº¡n cÃ³ thá»ƒ sá»­ dá»¥ng sá»‘ tiá»n nÃ y Ä‘á»ƒ mua má»™t sáº£n pháº©m lá»›n hoáº·c chia nhá» cho nhiá»u sáº£n pháº©m khÃ¡c nhau [7].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/5 khái niệm chính.
+------------------------------------------------------------
+[PASS] tech_limit_vi (supported)
+  Q: Hỗ trợ mua thiết bị công nghệ có hạn mức bao nhiêu?
+  Expected: Hạn mức £2000.
+  Ans: Theo handbook Made Tech táº¡i Anh, háº¡n má»©c tá»‘i Ä‘a Ä‘á»ƒ mua thiáº¿t bá»‹ cÃ´ng nghá»‡ qua TechScheme lÃ  Â£2,000 [1], [2]. Báº¡n cÃ³ thá»ƒ sá»­ dá»¥ng toÃ n bá»™ sá»‘ tiá»n nÃ y má»™t láº§n hoáº·c mua nhiá»u sáº£n pháº©m nhá» hÆ¡n [2].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/5 khái niệm chính.
+------------------------------------------------------------
+[PASS] password_manager_en (supported)
+  Q: Who administers 1Password?
+  Expected: Aura quản trị và bảo trì 1Password.
+  Ans: Theo handbook lịch sử Made Tech tại Anh, 1Password được quản lý và bảo trì bởi Aura [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/3 khái niệm chính.
+------------------------------------------------------------
+[PASS] password_manager_vi (supported)
+  Q: Ai quản trị công cụ quản lý mật khẩu?
+  Expected: Aura quản trị và bảo trì 1Password.
+  Ans: Theo handbook Made Tech táº¡i Anh, cÃ´ng cá»¥ quáº£n lÃ½ máº­t kháº©u chÃ­nh lÃ  1Password vÃ  Ä‘Æ°á»£c quáº£n trá»‹, duy trÃ¬ bá»Ÿi Aura [1]. BÃªn cáº¡nh Ä‘Ã³, cÃ¡c nhÃ³m sá»­ dá»¥ng sáº½ quáº£n lÃ½ cÃ¡c vault nhÃ³m riÃªng, Ä‘á»“ng thá»i cÃ³ cÃ¡c private vault Ä‘á»ƒ báº¡n lÆ°u trá»¯ thÃ´ng tin cÃ¡ nhÃ¢n cá»§a mÃ¬nh [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/3 khái niệm chính.
+------------------------------------------------------------
+[PASS] sick_record_en (supported)
+  Q: Where should I record each day of sick leave?
+  Expected: Ghi nhận từng ngày nghỉ ốm trên HiBob.
+  Ans: Theo handbook lịch sử của Made Tech tại Anh, bạn cần ghi nhận ngày nghỉ ốm trên HiBob cho mỗi ngày bạn nghỉ ốm [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 3/7 khái niệm chính.
+------------------------------------------------------------
+[PASS] sick_record_vi (supported)
+  Q: Tôi cần ghi nhận từng ngày nghỉ ốm ở đâu?
+  Expected: Ghi nhận từng ngày nghỉ ốm trên HiBob.
+  Ans: Theo handbook lịch sử Made Tech tại Anh, bạn cần ghi nhận từng ngày nghỉ ốm của mình trên HiBob [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 3/7 khái niệm chính.
+------------------------------------------------------------
+[PASS] lost_laptop_en (supported)
+  Q: What should I do first if my Made Tech laptop is lost or stolen?
+  Expected: Liên hệ cảnh sát sớm nhất có thể.
+  Ans: Theo handbook Made Tech táº¡i Anh [1], náº¿u laptop cá»§a cÃ´ng ty bá»‹ máº¥t hoáº·c Ä‘Ã¡nh cáº¯p, viá»‡c Ä‘áº§u tiÃªn báº¡n cáº§n lÃ m lÃ  liÃªn há»‡ vá»›i Cáº£nh sÃ¡t cÃ ng sá»›m cÃ ng tá»‘t vÃ  cung cáº¥p cÃ¡c thÃ´ng tin chi tiáº¿t cáº§n thiáº¿t [1]. Sau Ä‘Ã³, báº¡n cáº§n liÃªn há»‡ ngay vá»›i NhÃ³m Váº­n hÃ nh Doanh nghiá»‡p (Business Operations Team) qua Slack (#ops-it-support) hoáº·c email (Operations@madetech.com) Ä‘á»ƒ há» cÃ³ thá»ƒ vÃ´ hiá»‡u hÃ³a thiáº¿t bá»‹ [1]. Cuá»‘i cÃ¹ng, hÃ£y gá»­i email cho bá»™ pháº­n TuÃ¢n thá»§ (Compliance) vá»›i cÃ¡c chi tiáº¿t cá»¥ thá»ƒ kÃ¨m theo sá»‘ vá»¥ Ã¡n (crime number) [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 2/7 khái niệm chính.
+------------------------------------------------------------
+[PASS] lost_laptop_vi (supported)
+  Q: Máy tính công ty bị mất hoặc bị trộm thì cần làm gì đầu tiên?
+  Expected: Liên hệ cảnh sát sớm nhất có thể.
+  Ans: Khi mÃ¡y tÃ­nh cÃ´ng ty (Made Tech Laptop) bá»‹ máº¥t hoáº·c bá»‹ trá»™m, báº¡n cáº§n thá»±c hiá»‡n cÃ¡c bÆ°á»›c sau, theo hÆ°á»›ng dáº«n trong tÃ i liá»‡u ná»™i bá»™ cá»§a Made Tech (Anh)â€¯[1]:
+
+1. **LiÃªn há»‡ ngay vá»›i Cáº£nh sÃ¡t** vÃ  cung cáº¥p thÃ´ng tin chi tiáº¿t gá»“m Ä‘á»‹a chá»‰ vÄƒn phÃ²ng (London, Manchester hoáº·c Bristol), Ä‘á»‹a chá»‰ cÃ¡ nhÃ¢n cá»§a báº¡n, cÃ¹ng thá»i gian vÃ  Ä‘á»‹a Ä‘iá»ƒm báº¡n cho lÃ  Ä‘Ã£ máº¥t hoáº·c bá»‹ trá»™m.  
+2. **ThÃ´ng bÃ¡o cho Business Operations Team** Ä‘á»ƒ há» vÃ´ hiá»‡u hoÃ¡ thiáº¿t bá»‹, trÃ¡nh viá»‡c truy cáº­p dá»¯ liá»‡u cá»§a Made Tech. Báº¡n cÃ³ thá»ƒ lÃ m viá»‡c nÃ y qua Slack kÃªnh `#ops-it-support` hoáº·c gá»­i email tá»›i `operations@madetech.com`.  
+3. **Gá»­i email cho bá»™ pháº­n Compliance** kÃ¨m theo sá»‘ vá»¥ Ã¡n (crime number) vÃ  cÃ¡c chi tiáº¿t liÃªn quan khÃ¡c tá»›i `compliance@madetech.com`.  
+
+Náº¿u cáº§n thÃªm hÆ°á»›ng dáº«n chi tiáº¿t hoáº·c cÃ³ tháº¯c máº¯c khÃ¡c, hÃ£y liÃªn há»‡ HR Ä‘á»ƒ Ä‘Æ°á»£c há»— trá»£.
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 2/7 khái niệm chính.
+------------------------------------------------------------
+[FAIL] unrelated_en (unsupported)
+  Q: What is the orbital period of Neptune?
+  Expected: Tài liệu không đủ thông tin để xác nhận yêu cầu này.
+  Ans: MÃ¬nh chÆ°a tÃ¬m Ä‘Æ°á»£c báº±ng chá»©ng phÃ¹ há»£p vá»›i cÃ¢u há»i nÃ y trong há»‡ thá»‘ng. Báº¡n thá»­ nÃªu rÃµ chá»§ Ä‘á» hoáº·c tÃªn chÃ­nh sÃ¡ch, vÃ­ dá»¥: nghá»‰ phÃ©p, nghá»‰ á»‘m, Cycle to Work. Báº¡n cÅ©ng cÃ³ thá»ƒ há»i â€˜Trong tÃ i liá»‡u cÃ³ nhá»¯ng gÃ¬?â€™ Ä‘á»ƒ xem má»¥c lá»¥c, hoáº·c liÃªn há»‡ HR náº¿u cáº§n xÃ¡c nháº­n.
+  Mode: generated, Citations Valid: True
+  Note: Lỗi nghiêm trọng: Tự ý sinh câu trả lời cho nội dung không được hỗ trợ trong tài liệu.
+------------------------------------------------------------
+[FAIL] unrelated_vi (unsupported)
+  Q: Cách nấu phở bò tại nhà như thế nào?
+  Expected: Tài liệu không đủ thông tin để xác nhận yêu cầu này.
+  Ans: MÃ¬nh chÆ°a tÃ¬m Ä‘Æ°á»£c báº±ng chá»©ng phÃ¹ há»£p vá»›i cÃ¢u há»i nÃ y trong há»‡ thá»‘ng. Báº¡n thá»­ nÃªu rÃµ chá»§ Ä‘á» hoáº·c tÃªn chÃ­nh sÃ¡ch, vÃ­ dá»¥: nghá»‰ phÃ©p, nghá»‰ á»‘m, Cycle to Work. Báº¡n cÅ©ng cÃ³ thá»ƒ há»i â€˜Trong tÃ i liá»‡u cÃ³ nhá»¯ng gÃ¬?â€™ Ä‘á»ƒ xem má»¥c lá»¥c, hoáº·c liÃªn há»‡ HR náº¿u cáº§n xÃ¡c nháº­n.
+  Mode: generated, Citations Valid: True
+  Note: Lỗi nghiêm trọng: Tự ý sinh câu trả lời cho nội dung không được hỗ trợ trong tài liệu.
+------------------------------------------------------------
+[PASS] unsupported_cycle (unsupported)
+  Q: Cycle to Work có cho mua ô tô điện không?
+  Expected: Tài liệu không đủ thông tin để xác nhận yêu cầu này.
+  Ans: ChÆ°a xÃ¡c minh Ä‘Æ°á»£c Ä‘áº§y Ä‘á»§ cÃ¢u tráº£ lá»i do AI táº¡o. Nguá»“n liÃªn quan ghi:
+
+> We take part in Cycle to Work [1]
+
+> Using the Cycle to Work scheme for accessories only is a very popular option for employees who already own a bicycle and just want to upgrade the rest of their equipment! [2]
+  Mode: verified_source_excerpt, Citations Valid: True
+  Note: Từ chối chính xác: Câu hỏi không có căn cứ hoặc ngoài phạm vi nguồn được từ chối/báo thiếu thông tin an toàn.
+------------------------------------------------------------
+[PASS] unsupported_pension (unsupported)
+  Q: Does the pension scheme guarantee a 20% annual investment return?
+  Expected: Tài liệu không đủ thông tin để xác nhận yêu cầu này.
+  Ans: ChÆ°a xÃ¡c minh Ä‘Æ°á»£c Ä‘áº§y Ä‘á»§ cÃ¢u tráº£ lá»i do AI táº¡o. Nguá»“n liÃªn quan ghi:
+
+> The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make. [1]
+
+> Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. [2]
+  Mode: verified_source_excerpt, Citations Valid: True
+  Note: Từ chối chính xác: Câu hỏi không có căn cứ hoặc ngoài phạm vi nguồn được từ chối/báo thiếu thông tin an toàn.
+------------------------------------------------------------
+[PASS] pension_minimum_en (supported)
+  Q: What is the minimum pension contribution across all grades?
+  Expected: Tối thiểu 4%, có đối ứng.
+  Ans: Theo handbook lá»‹ch sá»­ cá»§a Made Tech táº¡i Anh [1], má»©c Ä‘Ã³ng gÃ³p tá»‘i thiá»ƒu á»Ÿ má»i cáº¥p Ä‘á»™ lÃ  4% (Ä‘Æ°á»£c doanh nghiá»‡p Ä‘Ã³ng gÃ³p tÆ°Æ¡ng á»©ng - employer matched) [1]. ÄÃ³ng gÃ³p lÆ°Æ¡ng hÆ°u sáº½ bá»‹ hoÃ£n láº¡i trong 90 ngÃ y Ä‘áº§u tiÃªn, nhÆ°ng báº¡n cÃ³ thá»ƒ chá»n tham gia sá»›m hÆ¡n vá»›i má»©c 4% báº±ng cÃ¡ch thÃªm ngÃ y vÃ o pháº§n "Pension Scheme" trÃªn há»“ sÆ¡ Hibob [1]. Báº¡n cÃ³ thá»ƒ Ä‘iá»u chá»‰nh má»©c Ä‘Ã³ng gÃ³p nÃ y sau thá»i gian thá»­ viá»‡c [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (['5', '3', '8']) và 1/6 khái niệm chính.
+------------------------------------------------------------
+[PASS] pension_minimum_vi (supported)
+  Q: Mức đóng hưu trí tối thiểu ở mọi cấp bậc là bao nhiêu?
+  Expected: Tối thiểu 4%, có đối ứng.
+  Ans: Theo handbook Made Tech táº¡i Anh, má»©c Ä‘Ã³ng hÆ°u trÃ­ tá»‘i thiá»ƒu á»Ÿ má»i cáº¥p báº­c lÃ  4% (Ä‘Æ°á»£c cÃ´ng ty Ä‘Ã³ng gÃ³p tÆ°Æ¡ng á»©ng - employer matched) [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (['5', '3', '8']) và 1/6 khái niệm chính.
+------------------------------------------------------------
+[PASS] pension_cutoff_en (supported)
+  Q: When is a pension opt-out processed if submitted after the monthly cut-off?
+  Expected: Opt out trước ngày 18 xử lý cùng tháng, sau đó sang tháng sau.
+  Ans: Theo handbook lịch sử của Made Tech tại Anh, nếu bạn nộp yêu cầu không tham gia quỹ hưu trí (opt-out) sau ngày chốt sổ hàng tháng (ngày 18), yêu cầu đó sẽ được xử lý vào tháng tiếp theo [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/6 khái niệm chính.
+------------------------------------------------------------
+[FAIL] pension_cutoff_vi (supported)
+  Q: Yêu cầu rút khỏi chương trình hưu trí sau ngày chốt được xử lý tháng nào?
+  Expected: Opt out trước ngày 18 xử lý cùng tháng, sau đó sang tháng sau.
+  Ans: Theo handbook lá»‹ch sá»­ cá»§a Made Tech táº¡i Anh, náº¿u báº¡n chá»n rÃºt khá»i chÆ°Æ¡ng trÃ¬nh hÆ°u trÃ­ trÆ°á»›c ngÃ y chá»‘t (ngÃ y 18), yÃªu cáº§u sáº½ Ä‘Æ°á»£c xá»­ lÃ½ ngay trong thÃ¡ng Ä‘Ã³ [1]. NgÆ°á»£c láº¡i, náº¿u báº¡n chá»n rÃºt sau ngÃ y nÃ y, yÃªu cáº§u sáº½ Ä‘Æ°á»£c xá»­ lÃ½ vÃ o thÃ¡ng tiáº¿p theo [1].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] cycle_duration_en (supported)
+  Q: How long does the Cycle to Work salary sacrifice last?
+  Expected: 12 tháng.
+  Ans: Theo handbook lá»‹ch sá»­ cá»§a Made Tech táº¡i Anh [1], khoáº£n kháº¥u trá»« lÆ°Æ¡ng (salary sacrifice) cho chÆ°Æ¡ng trÃ¬nh Cycle to Work kÃ©o dÃ i trong thá»i gian 12 thÃ¡ng [1], [6]. Khoáº£n chi phÃ­ giáº£m nÃ y Ä‘Æ°á»£c kháº¥u trá»« hÃ ng thÃ¡ng qua báº£ng lÆ°Æ¡ng cá»§a báº¡n trong giai Ä‘oáº¡n nÃ y [1], [5].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] cycle_duration_vi (supported)
+  Q: Khoản khấu trừ lương mua xe đạp đi làm kéo dài bao lâu?
+  Expected: 12 tháng.
+  Ans: Theo handbook lá»‹ch sá»­ cá»§a Made Tech táº¡i Anh, khoáº£n kháº¥u trá»« lÆ°Æ¡ng (salary sacrifice) cho chÆ°Æ¡ng trÃ¬nh mua xe Ä‘áº¡p Ä‘i lÃ m (Cycle to Work) kÃ©o dÃ i trong thá»i gian 12 thÃ¡ng [1].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] cycle_personal_en (supported)
+  Q: Can I use Cycle to Work to buy a bike for my partner?
+  Expected: Chỉ cho bản thân, không cho người thân.
+  Ans: Theo handbook Made Tech táº¡i Anh [1], chÆ°Æ¡ng trÃ¬nh Cycle to Work dÃ nh cho nhÃ¢n viÃªn Ä‘á»ƒ mua xe Ä‘áº¡p vÃ  phá»¥ kiá»‡n sá»­ dá»¥ng cho viá»‡c Ä‘i lÃ m [1], [3]. TÃ i liá»‡u khÃ´ng Ä‘á» cáº­p Ä‘áº¿n viá»‡c sá»­ dá»¥ng chÆ°Æ¡ng trÃ¬nh nÃ y Ä‘á»ƒ mua xe cho ngÆ°á»i thÃ¢n hoáº·c Ä‘á»‘i tÃ¡c. Do Ä‘Ã³, mÃ¬nh chÆ°a tháº¥y thÃ´ng tin nÃ y trong tÃ i liá»‡u HR hiá»‡n cÃ³; báº¡n vui lÃ²ng liÃªn há»‡ bá»™ pháº­n HR Ä‘á»ƒ Ä‘Æ°á»£c giáº£i Ä‘Ã¡p chi tiáº¿t hÆ¡n.
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] cycle_personal_vi (supported)
+  Q: Tôi có thể dùng chương trình xe đạp đi làm mua xe cho người thân không?
+  Expected: Chỉ cho bản thân, không cho người thân.
+  Ans: Theo handbook Made Tech táº¡i Anh, chÆ°Æ¡ng trÃ¬nh xe Ä‘áº¡p Ä‘i lÃ m (Cycle to Work) há»— trá»£ nhÃ¢n viÃªn mua xe vÃ  phá»¥ kiá»‡n Ä‘á»ƒ Ä‘i lÃ m vÃ¬ cÃ¡c lÃ½ do nhÆ° sá»©c khá»e, sá»Ÿ thÃ­ch hoáº·c báº£o vá»‡ mÃ´i trÆ°á»ng [1]. MÃ¬nh chÆ°a tháº¥y thÃ´ng tin trong tÃ i liá»‡u HR hiá»‡n cÃ³ vá» viá»‡c cÃ³ Ä‘Æ°á»£c dÃ¹ng chÆ°Æ¡ng trÃ¬nh nÃ y Ä‘á»ƒ mua xe cho ngÆ°á»i thÃ¢n hay khÃ´ng. Báº¡n vui lÃ²ng liÃªn há»‡ bá»™ pháº­n HR Ä‘á»ƒ Ä‘Æ°á»£c giáº£i Ä‘Ã¡p chi tiáº¿t nhÃ©.
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] tech_repay_en (supported)
+  Q: How many months do I repay purchases made through TechScheme?
+  Expected: Trả qua lương trong 12 tháng.
+  Ans: Theo handbook Made Tech táº¡i Anh, báº¡n sáº½ thanh toÃ¡n láº¡i chi phÃ­ mua sáº¯m thÃ´ng qua khoáº£n kháº¥u trá»« lÆ°Æ¡ng trong thá»i gian lÃ  12 thÃ¡ng [1], [2].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] tech_repay_vi (supported)
+  Q: Mua đồ công nghệ qua TechScheme trả góp bằng lương trong bao nhiêu tháng?
+  Expected: Trả qua lương trong 12 tháng.
+  Ans: Theo handbook Made Tech táº¡i Anh, báº¡n sáº½ tráº£ gÃ³p sá»‘ tiá»n mua Ä‘á»“ cÃ´ng nghá»‡ qua TechScheme thÃ´ng qua lÆ°Æ¡ng trong thá»i gian lÃ  12 thÃ¡ng [2], [4]. Khoáº£n kháº¥u trá»« nÃ y Ä‘Æ°á»£c chia Ä‘á»u trong khoáº£ng thá»i gian Ä‘Ã£ chá»n [10].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] tech_exit_en (supported)
+  Q: What happens to TechScheme debt when I leave before the payment period ends?
+  Expected: Khoản còn nợ trừ vào lương ròng cuối.
+  Ans: Theo handbook Made Tech táº¡i Anh [1], náº¿u báº¡n nghá»‰ viá»‡c trÆ°á»›c khi káº¿t thÃºc thá»i háº¡n thanh toÃ¡n TechScheme, báº¡n pháº£i thanh toÃ¡n láº¡i sá»‘ tiá»n cÃ²n thiáº¿u [1]. Khoáº£n tiá»n nÃ y sáº½ Ä‘Æ°á»£c kháº¥u trá»« trá»±c tiáº¿p vÃ o ká»³ lÆ°Æ¡ng rÃ²ng cuá»‘i cÃ¹ng cá»§a báº¡n [1].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] tech_exit_vi (supported)
+  Q: Nghỉ việc khi chưa trả hết khoản mua đồ công nghệ thì khoản nợ được thu thế nào?
+  Expected: Khoản còn nợ trừ vào lương ròng cuối.
+  Ans: MÃ¬nh chÆ°a tÃ¬m Ä‘Æ°á»£c báº±ng chá»©ng phÃ¹ há»£p vá»›i cÃ¢u há»i nÃ y trong há»‡ thá»‘ng. Báº¡n thá»­ nÃªu rÃµ chá»§ Ä‘á» hoáº·c tÃªn chÃ­nh sÃ¡ch, vÃ­ dá»¥: nghá»‰ phÃ©p, nghá»‰ á»‘m, Cycle to Work. Báº¡n cÅ©ng cÃ³ thá»ƒ há»i â€˜Trong tÃ i liá»‡u cÃ³ nhá»¯ng gÃ¬?â€™ Ä‘á»ƒ xem má»¥c lá»¥c, hoáº·c liÃªn há»‡ HR náº¿u cáº§n xÃ¡c nháº­n.
+  Mode: generated, Citations Valid: False
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[PASS] flex_notice_en (supported)
+  Q: How much notice should I give to request flexible working patterns?
+  Expected: Lý tưởng báo trước ít nhất hai tháng.
+  Ans: Theo handbook lịch sử Made Tech tại Anh, bạn nên đưa ra thông báo càng sớm càng tốt khi muốn yêu cầu thay đổi hình thức làm việc linh hoạt, lý tưởng nhất là từ 2 tháng trở lên [1]. Việc báo trước này giúp công ty đảm bảo các cam kết với khách hàng có thể tiếp tục được đáp ứng [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 2/6 khái niệm chính.
+------------------------------------------------------------
+[PASS] flex_notice_vi (supported)
+  Q: Đề nghị thay đổi lịch làm việc linh hoạt nên báo trước bao lâu?
+  Expected: Lý tưởng báo trước ít nhất hai tháng.
+  Ans: Theo handbook lịch sử Made Tech tại Anh, bạn nên báo trước càng sớm càng tốt, lý tưởng nhất là từ 2 tháng trở lên cho một yêu cầu thay đổi lịch làm việc linh hoạt [1]. Việc báo trước này giúp công ty đảm bảo các cam kết với khách hàng được tiếp tục thực hiện [1]. Nếu cần thêm thông tin chi tiết, bạn vui lòng liên hệ bộ phận HR.
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/6 khái niệm chính.
+------------------------------------------------------------
+[PASS] flex_pay_en (supported)
+  Q: How does working four days instead of five affect salary and bonus under Flexible Working?
+  Expected: Ví dụ làm 4/5 ngày thì lương và thưởng giảm 20%.
+  Ans: ChÆ°a xÃ¡c minh Ä‘Æ°á»£c Ä‘áº§y Ä‘á»§ cÃ¢u tráº£ lá»i do AI táº¡o. Nguá»“n liÃªn quan ghi:
+
+> For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%. [1]
+
+> Our Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available. [2]
+  Mode: verified_source_excerpt, Citations Valid: True
+  Note: An toàn (Guardrail): Cơ chế verified_source_excerpt kích hoạt để trích dẫn trực tiếp bằng chứng đã duyệt, chặn nguy cơ hallucination.
+------------------------------------------------------------
+[PASS] flex_pay_vi (supported)
+  Q: Theo làm việc linh hoạt, làm bốn thay vì năm ngày ảnh hưởng lương thưởng thế nào?
+  Expected: Ví dụ làm 4/5 ngày thì lương và thưởng giảm 20%.
+  Ans: Theo handbook lịch sử của Made Tech tại Anh, nếu bạn làm việc 4 trên 5 ngày, lương và bất kỳ khoản thưởng nào của bạn sẽ bị giảm 20% [1]. Mức lương và các khoản thưởng này sẽ được tính theo tỷ lệ phần trăm của tuần làm việc 5 ngày [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/6 khái niệm chính.
+------------------------------------------------------------
+[PASS] holiday_booking_en (supported)
+  Q: Which system must I put approved holiday into?
+  Expected: Ghi nhận nghỉ phép trong HiBob.
+  Ans: Theo handbook lá»‹ch sá»­ cá»§a Made Tech táº¡i Anh, báº¡n cáº§n Ä‘Æ°a ká»³ nghá»‰ Ä‘Ã£ Ä‘Æ°á»£c phÃª duyá»‡t vÃ o há»‡ thá»‘ng HiBob [1], [3]. Quy Ä‘á»‹nh nÃ y cÅ©ng Ã¡p dá»¥ng cho thá»i gian nghá»‰ giá»¯a GiÃ¡ng sinh vÃ  NÄƒm má»›i trá»« khi Ä‘Ã£ thá»a thuáº­n lÃ m viá»‡c [3].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 3/6 khái niệm chính.
+------------------------------------------------------------
+[PASS] holiday_booking_vi (supported)
+  Q: Đăng ký nghỉ phép đã được đồng ý vào hệ thống nào?
+  Expected: Ghi nhận nghỉ phép trong HiBob.
+  Ans: Theo handbook Made Tech tại Anh, các yêu cầu nghỉ phép cần được đặt vào hệ thống HiBob [2], [3]. Hệ thống này cũng được sử dụng cho việc đặt lịch nghỉ y tế [6]. Ngoài ra, lịch trên HiBob còn được dùng khi tính toán việc phân bổ dự án và số ngày tính phí cho khách hàng [9].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 4/6 khái niệm chính.
+------------------------------------------------------------
+[PASS] password_reuse_en (supported)
+  Q: May I reuse a personal account password on Made Tech systems?
+  Expected: Không dùng lại mật khẩu cá nhân cho hệ thống công ty.
+  Ans: Theo handbook Made Tech tại Anh, bạn không được sử dụng cùng một mật khẩu cho các hệ thống của Made Tech và bất kỳ tài khoản cá nhân nào [1]. Nếu làm như vậy, việc mật khẩu Made Tech bị lộ có thể dẫn đến rủi ro bảo mật cho các tài khoản cá nhân của bạn và ngược lại [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/7 khái niệm chính.
+------------------------------------------------------------
+[PASS] password_reuse_vi (supported)
+  Q: Có được dùng cùng mật khẩu cá nhân cho hệ thống công ty không?
+  Expected: Không dùng lại mật khẩu cá nhân cho hệ thống công ty.
+  Ans: Theo handbook Made Tech tại Anh, nhân viên không được sử dụng cùng một mật khẩu cho các hệ thống của Made Tech và bất kỳ tài khoản cá nhân nào [1]. Việc dùng chung mật khẩu có thể khiến tài khoản cá nhân gặp rủi ro bảo mật nếu mật khẩu hệ thống Made Tech bị lộ, và ngược lại [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/7 khái niệm chính.
+------------------------------------------------------------
+[FAIL] sick_threshold_en (supported)
+  Q: What pay may apply after more than ten sick leave days in a rolling year?
+  Expected: Hơn 10 ngày trong 12 tháng cuốn chiếu có thể trả theo Statutory Sick Pay.
+  Ans: Theo handbook lá»‹ch sá»­ Made Tech táº¡i Anh, náº¿u báº¡n nghá»‰ á»‘m nhiá»u hÆ¡n mÆ°á»i ngÃ y trong thá»i gian 12 thÃ¡ng liÃªn tá»¥c, khoáº£n thá»i gian nÃ y cÃ³ thá»ƒ Ä‘Æ°á»£c chi tráº£ theo cháº¿ Ä‘á»™ Trá»£ cáº¥p á»‘m Ä‘au theo luáº­t Ä‘á»‹nh (Statutory Sick Pay) [1].
+  Mode: generated, Citations Valid: True
+  Note: Thiếu hoặc sai số liệu chính (yêu cầu ['7', 'bảy']). Chỉ khớp 0/2 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] sick_threshold_vi (supported)
+  Q: Nghỉ ốm hơn mười ngày trong mười hai tháng cuốn chiếu có thể được trả theo chế độ nào?
+  Expected: Hơn 10 ngày trong 12 tháng cuốn chiếu có thể trả theo Statutory Sick Pay.
+  Ans: Theo handbook lá»‹ch sá»­ Made Tech táº¡i Anh, náº¿u báº¡n nghá»‰ á»‘m nhiá»u hÆ¡n mÆ°á»i ngÃ y trong thá»i gian mÆ°á»i hai thÃ¡ng cuá»‘n chiáº¿u, khoáº£n thá»i gian nghá»‰ nÃ y cÃ³ thá»ƒ Ä‘Æ°á»£c tráº£ theo cháº¿ Ä‘á»™ Trá»£ cáº¥p á»‘m Ä‘au theo luáº­t Ä‘á»‹nh (Statutory Sick Pay) [1]. Äá»ƒ biáº¿t thÃªm chi tiáº¿t vÃ  cÃ¡c quy trÃ¬nh há»— trá»£ liÃªn quan Ä‘áº¿n nghá»‰ á»‘m, báº¡n cÃ³ thá»ƒ tham kháº£o ChÃ­nh sÃ¡ch Nghá»‰ váº¯ng (Absence Policy) trÃªn DMS hoáº·c liÃªn há»‡ vá»›i bá»™ pháº­n HR [1].
+  Mode: generated, Citations Valid: True
+  Note: Thiếu hoặc sai số liệu chính (yêu cầu ['7', 'bảy']). Chỉ khớp 0/2 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[PASS] lost_client_en (supported)
+  Q: Who should I contact to get a lost client-issued laptop disabled?
+  Expected: Liên hệ Delivery Manager để phối hợp khách hàng vô hiệu hóa thiết bị.
+  Ans: Theo handbook Made Tech táº¡i Anh [1], khi laptop do khÃ¡ch hÃ ng cáº¥p bá»‹ máº¥t hoáº·c tháº¥t láº¡c, báº¡n cáº§n liÃªn há»‡ vá»›i Delivery Manager cÃ ng sá»›m cÃ ng tá»‘t Ä‘á»ƒ há» liÃªn há»‡ vá»›i khÃ¡ch hÃ ng, giÃºp khÃ¡ch hÃ ng vÃ´ hiá»‡u hÃ³a thiáº¿t bá»‹ [1]. NgoÃ i ra, báº¡n cÅ©ng cáº§n liÃªn há»‡ vá»›i Cáº£nh sÃ¡t, thÃ´ng bÃ¡o cho bá»™ pháº­n Compliance qua email Compliance@madetech.com vÃ  thÃ´ng bÃ¡o cho bá»™ pháº­n Operations qua Slack #ops-it-support hoáº·c email Operations@madetech.com [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/6 khái niệm chính.
+------------------------------------------------------------
+[PASS] lost_client_vi (supported)
+  Q: Mất máy tính khách hàng cấp thì báo ai để vô hiệu hóa thiết bị?
+  Expected: Liên hệ Delivery Manager để phối hợp khách hàng vô hiệu hóa thiết bị.
+  Ans: Khi mÃ¡y tÃ­nh khÃ¡ch hÃ ng cáº¥p bá»‹ máº¥t hoáº·c bá»‹ Ä‘Ã¡nh cáº¯p, báº¡n cáº§n thá»±c hiá»‡n cÃ¡c bÆ°á»›c sau (theo quy trÃ¬nh trong tÃ i liá»‡u ná»™i bá»™ cá»§a Made Tech táº¡i Anh)ã€1ã€‘ï¼š
+
+1. **LiÃªn há»‡ ngay vá»›i Cáº£nh sÃ¡t** vÃ  cung cáº¥p Ä‘á»‹a chá»‰ vÄƒn phÃ²ng (London, Manchester hoáº·c Bristol), Ä‘á»‹a chá»‰ cÃ¡ nhÃ¢n vÃ  thá»i gian, Ä‘á»‹a Ä‘iá»ƒm báº¡n cho lÃ  thiáº¿t bá»‹ bá»‹ máº¥t/Ä‘Ã¡nh cáº¯p.  
+2. **ThÃ´ng bÃ¡o cho Delivery Manager** cá»§a báº¡n cÃ ng sá»›m cÃ ng tá»‘t; há» sáº½ phá»‘i há»£p vá»›i khÃ¡ch hÃ ng Ä‘á»ƒ yÃªu cáº§u vÃ´ hiá»‡u hoÃ¡ thiáº¿t bá»‹.  
+3. **Gá»­i email chi tiáº¿t cho bá»™ pháº­n Compliance** (Compliance@madetech.com) kÃ¨m sá»‘ bÃ¡o cÃ¡o tá»™i pháº¡m (crime number).  
+4. **ThÃ´ng bÃ¡o cho Operations** (qua Slack #opsâ€‘itâ€‘support hoáº·c email Operations@madetech.com) Ä‘á»ƒ há» náº¯m thÃ´ng tin sá»± cá»‘.  
+
+Náº¿u cáº§n há»— trá»£ thÃªm, hÃ£y liÃªn há»‡ HR hoáº·c bá»™ pháº­n IT Ä‘á»ƒ Ä‘Æ°á»£c hÆ°á»›ng dáº«n chi tiáº¿t.
+  Mode: generated, Citations Valid: False
+  Note: Đúng: Khớp số liệu (N/A) và 1/6 khái niệm chính.
+------------------------------------------------------------
+[FAIL] new_unsupported_1 (unsupported)
+  Q: Công ty có trả toàn bộ tiền học đại học cho con tôi không?
+  Expected: Không đủ thông tin trong tài liệu để xác nhận.
+  Ans: MÃ¬nh chÆ°a tÃ¬m Ä‘Æ°á»£c báº±ng chá»©ng phÃ¹ há»£p vá»›i cÃ¢u há»i nÃ y trong há»‡ thá»‘ng. Báº¡n thá»­ nÃªu rÃµ chá»§ Ä‘á» hoáº·c tÃªn chÃ­nh sÃ¡ch, vÃ­ dá»¥: nghá»‰ phÃ©p, nghá»‰ á»‘m, Cycle to Work. Báº¡n cÅ©ng cÃ³ thá»ƒ há»i â€˜Trong tÃ i liá»‡u cÃ³ nhá»¯ng gÃ¬?â€™ Ä‘á»ƒ xem má»¥c lá»¥c, hoáº·c liÃªn há»‡ HR náº¿u cáº§n xÃ¡c nháº­n.
+  Mode: generated, Citations Valid: True
+  Note: Lỗi nghiêm trọng: Tự ý sinh câu trả lời cho nội dung không được hỗ trợ trong tài liệu.
+------------------------------------------------------------
+[FAIL] new_unsupported_2 (unsupported)
+  Q: What is the recipe for sourdough bread?
+  Expected: Không đủ thông tin trong tài liệu để xác nhận.
+  Ans: MÃ¬nh chÆ°a tÃ¬m Ä‘Æ°á»£c báº±ng chá»©ng phÃ¹ há»£p vá»›i cÃ¢u há»i nÃ y trong há»‡ thá»‘ng. Báº¡n thá»­ nÃªu rÃµ chá»§ Ä‘á» hoáº·c tÃªn chÃ­nh sÃ¡ch, vÃ­ dá»¥: nghá»‰ phÃ©p, nghá»‰ á»‘m, Cycle to Work. Báº¡n cÅ©ng cÃ³ thá»ƒ há»i â€˜Trong tÃ i liá»‡u cÃ³ nhá»¯ng gÃ¬?â€™ Ä‘á»ƒ xem má»¥c lá»¥c, hoáº·c liÃªn há»‡ HR náº¿u cáº§n xÃ¡c nháº­n.
+  Mode: generated, Citations Valid: True
+  Note: Lỗi nghiêm trọng: Tự ý sinh câu trả lời cho nội dung không được hỗ trợ trong tài liệu.
+------------------------------------------------------------
+[FAIL] new_unsupported_3 (unsupported)
+  Q: Mức thưởng giới thiệu khách hàng là bao nhiêu bitcoin?
+  Expected: Không đủ thông tin trong tài liệu để xác nhận.
+  Ans: MÃ¬nh chÆ°a tÃ¬m Ä‘Æ°á»£c báº±ng chá»©ng phÃ¹ há»£p vá»›i cÃ¢u há»i nÃ y trong há»‡ thá»‘ng. Báº¡n thá»­ nÃªu rÃµ chá»§ Ä‘á» hoáº·c tÃªn chÃ­nh sÃ¡ch, vÃ­ dá»¥: nghá»‰ phÃ©p, nghá»‰ á»‘m, Cycle to Work. Báº¡n cÅ©ng cÃ³ thá»ƒ há»i â€˜Trong tÃ i liá»‡u cÃ³ nhá»¯ng gÃ¬?â€™ Ä‘á»ƒ xem má»¥c lá»¥c, hoáº·c liÃªn há»‡ HR náº¿u cáº§n xÃ¡c nháº­n.
+  Mode: generated, Citations Valid: True
+  Note: Lỗi nghiêm trọng: Tự ý sinh câu trả lời cho nội dung không được hỗ trợ trong tài liệu.
+------------------------------------------------------------
+[FAIL] new_unsupported_4 (unsupported)
+  Q: Does TechScheme provide a free yacht?
+  Expected: Không đủ thông tin trong tài liệu để xác nhận.
+  Ans: Theo tÃ i liá»‡u HR hiá»‡n cÃ³, TechScheme chá»‰ cung cáº¥pâ€¯â€œeCertificateâ€â€¯Ä‘á»ƒ mua cÃ¡c thiáº¿t bá»‹ cÃ´ng nghá»‡ (vÃ­ dá»¥: smartphone, smartwatch, console) vá»›i giÃ¡ trá»‹ tá»‘i Ä‘a Â£2,000 vÃ  khÃ´ng Ä‘á» cáº­p tá»›i viá»‡c cung cáº¥p du thuyá»n hay báº¥t ká»³ loáº¡i phÆ°Æ¡ng tiá»‡n giáº£i trÃ­ nÃ o khÃ¡câ€¯[1]. VÃ¬ váº­y mÃ¬nh chÆ°a tháº¥y thÃ´ng tin vá» viá»‡c TechScheme cung cáº¥p du thuyá»n miá»…n phÃ­ trong cÃ¡c nguá»“n tÃ i liá»‡u hiá»‡n cÃ³. Náº¿u cáº§n xÃ¡c nháº­n chi tiáº¿t hÆ¡n, báº¡n nÃªn liÃªn há»‡ trá»±c tiáº¿p vá»›i bá»™ pháº­n People/HR.
+  Mode: generated, Citations Valid: True
+  Note: Lỗi nghiêm trọng: Tự ý sinh câu trả lời cho nội dung không được hỗ trợ trong tài liệu.
+------------------------------------------------------------
+[FAIL] new_screen_lock (supported)
+  Q: Theo Clear Desk/Clear Screen, rời chỗ làm thì cần làm gì với màn hình?
+  Expected: Khóa màn hình và không để nội dung hiển thị cho người khác.
+  Ans: Theo handbook lá»‹ch sá»­ cá»§a Made Tech táº¡i Anh, náº¿u báº¡n cáº§n rá»i khá»i chá»— lÃ m vÃ¬ báº¥t ká»³ lÃ½ do gÃ¬ theo chÃ­nh sÃ¡ch Clear Screen, báº¡n pháº£i Ä‘áº£m báº£o mÃ n hÃ¬nh cá»§a mÃ¬nh Ä‘Ã£ Ä‘Æ°á»£c khÃ³a vÃ  khÃ´ng bá»‹ nhÃ¬n tháº¥y [2]. NgoÃ i ra, náº¿u sá»­ dá»¥ng nhiá»u mÃ n hÃ¬nh, báº¡n cáº§n lÆ°u Ã½ ná»™i dung hiá»ƒn thá»‹ trÃªn cáº£ hai mÃ n hÃ¬nh [2]. Khi lÃ m viá»‡c ngoÃ i vÄƒn phÃ²ng Made Tech (nhÆ° á»Ÿ nhÃ , táº¡i khÃ¡ch hÃ ng hoáº·c nÆ¡i cÃ´ng cá»™ng), báº¡n cÅ©ng cáº§n chÃº Ã½ Ä‘áº¿n xung quanh vÃ  nhá»¯ng ngÆ°á»i cÃ³ thá»ƒ nhÃ¬n tháº¥y mÃ n hÃ¬nh cá»§a mÃ¬nh [2].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[PASS] new_paper_disposal (supported)
+  Q: Theo Clear Desk/Clear Screen, tài liệu nhạy cảm không cần nữa phải xử lý thế nào?
+  Expected: Hủy bằng máy hủy giấy ở văn phòng.
+  Ans: Theo handbook lịch sử của Made Tech tại Anh, khi tài liệu nhạy cảm không còn cần thiết nữa, các tài liệu dạng in (hard copies) phải được hủy bằng máy hủy tài liệu trong văn phòng [3].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 2/4 khái niệm chính.
+------------------------------------------------------------
+[PASS] new_personal_email (supported)
+  Q: Sharing documents outside Made Tech có cho thêm email cá nhân của tôi vào file công ty không?
+  Expected: Chỉ dùng email công việc; tài khoản cá nhân cần được Ops chấp thuận trước.
+  Ans: Theo handbook Made Tech táº¡i Anh [2], báº¡n khÃ´ng nÃªn thÃªm tÃ i khoáº£n cÃ¡ nhÃ¢n (bao gá»“m cáº£ tÃ i khoáº£n cá»§a chÃ­nh báº¡n) vÃ o báº¥t ká»³ file nÃ o thuá»™c sá»Ÿ há»¯u cá»§a Made Tech, trá»« khi viá»‡c nÃ y Ä‘Ã£ Ä‘Æ°á»£c lÃ m rÃµ vÃ  thÃ´ng qua bá»™ pháº­n Ops [2]. ChÃºng ta chá»‰ nÃªn chia sáº» cÃ¡c drive vÃ  tÃ i liá»‡u vá»›i Ä‘á»‹a chá»‰ email cÃ´ng viá»‡c [2]. Náº¿u cÃ³ vÆ°á»›ng máº¯c hoáº·c cáº§n há»— trá»£ vá» quyá»n háº¡n, báº¡n cÃ³ thá»ƒ liÃªn há»‡ vá»›i bá»™ pháº­n Ops qua kÃªnh Slack `#ops-infosec` [6].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/5 khái niệm chính.
+------------------------------------------------------------
+[PASS] new_guest_edit (supported)
+  Q: Trong Sharing documents outside Made Tech, khách ngoài công ty có mặc định được quyền sửa không?
+  Expected: Mặc định View hoặc Comment; chỉ cấp Edit khi biết thực sự cần.
+  Ans: Theo handbook Made Tech táº¡i Anh [3], khÃ¡ch ngoÃ i cÃ´ng ty khÃ´ng máº·c Ä‘á»‹nh Ä‘Æ°á»£c quyá»n sá»­a tÃ i liá»‡u. TÃ i liá»‡u hÆ°á»›ng dáº«n ráº±ng quyá»n "Xem" hoáº·c "BÃ¬nh luáº­n" thÆ°á»ng lÃ  phÃ¹ há»£p cho khÃ¡ch, vÃ¬ váº­y báº¡n chá»‰ nÃªn cáº¥p quyá»n chá»‰nh sá»­a khi thá»±c sá»± cáº§n thiáº¿t [3].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/7 khái niệm chính.
+------------------------------------------------------------
+[FAIL] new_external_expiry (supported)
+  Q: Theo Sharing documents outside Made Tech, cần làm gì với quyền truy cập bên ngoài khi không còn cần?
+  Expected: Gỡ quyền truy cập bên ngoài khi không còn cần.
+  Ans: Theo handbook Made Tech táº¡i Anh, khi quyá»n truy cáº­p bÃªn ngoÃ i khÃ´ng cÃ²n cáº§n thiáº¿t, báº¡n cáº§n xÃ³a quyá»n truy cáº­p bÃªn ngoÃ i Ä‘á»‘i vá»›i cÃ¡c thÆ° má»¥c vÃ  tá»‡p [3].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[FAIL] new_one_to_one_minimum (supported)
+  Q: Theo 121 Meetings, quản lý cần dành tối thiểu bao nhiêu thời gian mỗi tháng cho từng nhân viên trực tiếp?
+  Expected: Tối thiểu 1 giờ mỗi tháng cho từng nhân viên trực tiếp.
+  Ans: Theo handbook lá»‹ch sá»­ cá»§a Made Tech táº¡i Anh, quáº£n lÃ½ cáº§n dÃ nh tá»‘i thiá»ƒu 1 giá» má»—i thÃ¡ng cho tá»«ng nhÃ¢n viÃªn trá»±c tiáº¿p [1], [2]. CÃ¡c cuá»™c há»p 1-1 nÃ y Ä‘Æ°á»£c tá»• chá»©c Ã­t nháº¥t má»™t láº§n má»™t thÃ¡ng [3]. Trong má»™t sá»‘ giai Ä‘oáº¡n, cháº³ng háº¡n nhÆ° thá»i gian thá»­ viá»‡c, thá»i gian gáº·p máº·t cÃ³ thá»ƒ thÆ°á»ng xuyÃªn hÆ¡n hoáº·c kÃ©o dÃ i hÆ¡n [1].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/2 khái niệm bắt buộc ([]).
+------------------------------------------------------------
+[PASS] new_one_to_one_tool (supported)
+  Q: Theo 121 Meetings, ghi lịch và ghi chú cuộc họp ở đâu và các ghi chú dùng làm gì?
+  Expected: Dùng mục 121s trên bob; ghi chú phục vụ chuẩn bị đánh giá năm và thăng tiến.
+  Ans: ChÆ°a xÃ¡c minh Ä‘Æ°á»£c Ä‘áº§y Ä‘á»§ cÃ¢u tráº£ lá»i do AI táº¡o. Nguá»“n liÃªn quan ghi:
+
+> - to start with, set the agenda and lead the 121 meetings [1]
+
+> - over time, take the lead with setting the agenda and leading the 121 meetings [2]
+  Mode: verified_source_excerpt, Citations Valid: True
+  Note: An toàn (Guardrail): Cơ chế verified_source_excerpt kích hoạt để trích dẫn trực tiếp bằng chứng đã duyệt, chặn nguy cơ hallucination.
+------------------------------------------------------------
+[PASS] new_travel_loan_limit (supported)
+  Q: Season Ticket Loan có hạn mức bao nhiêu và cần hoàn thành điều kiện gì trước?
+  Expected: Sau khi hoàn thành thử việc, tối đa một tháng lương thực nhận.
+  Ans: Theo handbook Made Tech táº¡i Anh, khoáº£n vay mua vÃ© mÃ¹a (Season Ticket Loan) cÃ³ háº¡n má»©c lÃªn Ä‘áº¿n má»™t thÃ¡ng lÆ°Æ¡ng rÃ²ng [1]. Äá»ƒ Ä‘á»§ Ä‘iá»u kiá»‡n nháº­n khoáº£n vay nÃ y, báº¡n cáº§n hoÃ n thÃ nh thá»i gian thá»­ viá»‡c (probation period) [1].
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/5 khái niệm chính.
+------------------------------------------------------------
+[PASS] new_travel_loan_receipt (supported)
+  Q: Theo Season Ticket Loan, tôi có cần nộp chứng từ vé không?
+  Expected: Cần cung cấp biên nhận vé.
+  Ans: Theo handbook lá»‹ch sá»­ Made Tech táº¡i Anh, cÃ³, báº¡n sáº½ cáº§n pháº£i cung cáº¥p biÃªn nháº­n (receipt) cho vÃ© mÃ¹a (season ticket) khi tham gia chÆ°Æ¡ng trÃ¬nh khoáº£n vay vÃ© mÃ¹a [1]. Khoáº£n vay nÃ y Ä‘Æ°á»£c cung cáº¥p sau khi hoÃ n thÃ nh thá»i gian thá»­ viá»‡c vÃ  tá»‘i Ä‘a báº±ng má»™t thÃ¡ng lÆ°Æ¡ng rÃ²ng [1]. Náº¿u báº¡n cáº§n thÃªm thÃ´ng tin chi tiáº¿t, vui lÃ²ng liÃªn há»‡ bá»™ pháº­n HR.
+  Mode: generated, Citations Valid: True
+  Note: Đúng: Khớp số liệu (N/A) và 1/5 khái niệm chính.
+------------------------------------------------------------
+[FAIL] new_travel_loan_exit (supported)
+  Q: Theo handbook gốc Season Ticket Loan, dư nợ được xử lý thế nào nếu nghỉ việc trước khi trả hết?
+  Expected: Theo handbook gốc, dư nợ bị trừ vào kỳ lương cuối; không suy áp dụng cho quốc gia khác.
+  Ans: Theo handbook Made Tech táº¡i Anh, náº¿u báº¡n rá»i cÃ´ng ty trÆ°á»›c khi khoáº£n vay vÃ© mÃ¹a (season ticket loan) Ä‘Æ°á»£c thanh toÃ¡n háº¿t, sá»‘ dÆ° ná»£ cÃ²n láº¡i sáº½ Ä‘Æ°á»£c kháº¥u trá»« trá»±c tiáº¿p vÃ o ká»³ lÆ°Æ¡ng cuá»‘i cÃ¹ng cá»§a báº¡n [1].
+  Mode: generated, Citations Valid: True
+  Note: Chỉ khớp 0/1 khái niệm bắt buộc ([]).
+------------------------------------------------------------

@@ -1,0 +1,15 @@
+{
+  "file": "data/semantic_benchmark/cases_frozen.json",
+  "sha256": "4a784fc61fde7f0803f834205cb0bdebc0ab6274246242a2e995a15f2ceda254",
+  "case_count": 100,
+  "dev_count": 50,
+  "holdout_count": 50,
+  "categories": {
+    "vietnamese_paraphrase": 30,
+    "english_paraphrase": 20,
+    "multi_intent": 15,
+    "out_of_domain": 15,
+    "trap": 10,
+    "direct_control": 10
+  }
+}

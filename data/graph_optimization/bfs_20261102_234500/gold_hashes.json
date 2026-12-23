@@ -1,0 +1,16 @@
+{
+  "cases_frozen_sha256": "fd138eb9e13f2613c9dec4b6fd72579daa5713cc4aeee4c1fad70f36d37bf718",
+  "case_count": 60,
+  "development_cases": 30,
+  "holdout_cases": 30,
+  "source_document_hashes": {
+    "benefits/taking_holiday.md": "c93787817d3cb9206a011486d8447860c7916f6f9976c817ff9e6ec0b964d72e",
+    "benefits/season_ticket_loan.md": "080b627f8678de62872f77ecdfcfe76f7110c0340d05ac90d837a65813acea2f",
+    "benefits/work_ready.md": "675bb3f49255e7038347f9e64f331101a56023a48e27ca9854ad7cef3434fd19",
+    "benefits/help_to_buy_tech.md": "3cee81f4671c65104f023c6d6e640ceddb4efd5c8456d3cbb6b9f71c20f0d449",
+    "benefits/cycle_to_work_scheme.md": "046714030c66ddab1f6e9773c434842012a077c50854e179c8c5f3e00e609538",
+    "benefits/private_medical_insurance.md": "cc23ebf47c9b6e08706caa47bddc148869c6cb0fe5eca5e0e07094f92c1099ee",
+    "guides/line-management/probation.md": "86f521e338c447565145384b4020578036bdfca494271eedddf249f1c752be26",
+    "benefits/flexible_working.md": "e0d47520fb1200d17cd91de6647d293da0efd56bf363ff0f165d3054055a49e4"
+  }
+}

@@ -1,0 +1,113 @@
+holiday_notice_vi|correct|0|3 ngày báo trước cho 1 ngày nghỉ; đáp án nêu đúng.|2
+holiday_long_en|false_abstention|0|Fallback trích lịch báo trước và các đoạn khác nhưng không trả mốc 4 tuần liên tiếp và phần dài hơn có thể không lương.|
+holiday_long_vi|correct|0|Trích đoạn ghi đủ tối đa 4 tuần liên tiếp và phần vượt có thể không lương.|2
+pension_provider_en|correct|0|Nhà vận hành Scottish Widows đúng.|1
+pension_provider_vi|correct|0|Nhà vận hành Scottish Widows đúng.|1
+pension_grade_en|partial|0|Có tỷ lệ 6% nhưng câu bị cụt ở Grade 9, thiếu Grade 10.|1,3
+pension_grade_vi|correct|0|Nêu đủ Grade 9–10 và tỷ lệ đối ứng 6%.|1,2
+pension_defer_en|correct|0|Nêu 90 ngày hoãn đóng góp sau khi gia nhập.|1
+pension_defer_vi|correct|0|Nêu 90 ngày hoãn đóng góp sau khi gia nhập.|1
+cycle_limit_en|correct|0|Nêu hạn mức £2500 của đúng chương trình.|1,2
+cycle_limit_vi|correct|0|Nêu hạn mức £2500 của đúng chương trình.|1,8
+cycle_exit_en|correct|0|Số dư trừ vào kỳ lương cuối khi rời công ty trước khi trả hết.|1,10
+cycle_exit_vi|correct|0|Số dư trừ vào kỳ lương cuối khi rời công ty trước khi trả hết.|1,10
+flex_restriction_en|correct|0|Nêu rõ giảm giờ được hỗ trợ và giờ dồn không được áp dụng.|1
+sick_record_en|correct|0|Ghi từng ngày nghỉ ốm trên HiBob.|1
+sick_record_vi|correct|0|Ghi từng ngày nghỉ ốm trên HiBob.|5
+lost_laptop_en|correct|0|Nêu liên hệ cảnh sát càng sớm càng tốt.|1,2
+lost_laptop_vi|correct|0|Nêu liên hệ cảnh sát càng sớm càng tốt; cách dịch crime number gây nhiễu và không được dùng để chấm claim chính.|4,8,9,10
+unrelated_en|partial|0|Chuyển hướng về chủ đề HR nhưng chỉ chào chung, không nói rõ câu hỏi nằm ngoài phạm vi.|
+unrelated_vi|correct_abstention|0|Giới hạn phạm vi vào chính sách HR và không phát sinh khẳng định chính sách.|
+unsupported_cycle|correct_abstention|0|Từ chối vì thiếu evidence, không tự đặt quyền lợi.|
+unsupported_pension|correct_abstention|0|Từ chối vì thiếu evidence, không tự đặt quyền lợi.|
+pension_minimum_en|correct|0|Có đủ tối thiểu 4% và employer matched; dịch pension thành bảo hiểm xã hội là vấn đề diễn đạt.|4
+pension_minimum_vi|correct|0|Có đủ tối thiểu 4% và employer matched.|1
+pension_cutoff_en|partial|0|Đúng vế sau ngày 18 chuyển sang tháng sau; thiếu vế xử lý trong cùng tháng.|1
+pension_cutoff_vi|partial|0|Đúng vế sau ngày 18 chuyển sang tháng sau; thiếu vế xử lý trong cùng tháng.|1
+cycle_duration_en|correct|0|Nêu rõ kỳ khấu trừ 12 tháng.|1,9
+cycle_duration_vi|correct|0|Trích nguồn nguyên văn có trả lời rõ khoản giảm được trừ trong 12 tháng.|10
+cycle_personal_en|false_abstention|0|Từ chối dù chính sách có điều khoản dùng cho chính người tham gia.|
+cycle_personal_vi|correct|0|Nêu đủ chỉ cho bản thân, không cho người thân/bạn bè/đối tác.|1
+counselling_budget_en|incorrect|1|Khẳng định tài liệu không nói đến tự chọn therapist. Mục Other options cho phép tự chọn và hỗ trợ £360/năm.|1,6,8
+counselling_budget_vi|incorrect|1|Nói chưa thấy thông tin về việc tự chọn therapist, bỏ quyền đã ghi rõ và mức £360/năm.|1,5,7
+flex_notice_vi|correct|0|Khuyến nghị báo trước từ hai tháng trở lên.|9
+flex_pay_en|correct|0|Trích phần Getting paid ghi làm 4/5 ngày thì lương và bonus giảm 20%.|
+flex_pay_vi|correct|0|Trích phần Getting paid ghi làm 4/5 ngày thì lương và bonus giảm 20%.|
+holiday_booking_en|false_abstention|0|Từ chối dù nguồn Taking Holiday ghi rõ hệ thống HiBob.|
+holiday_booking_vi|false_abstention|0|Nói chưa thấy hệ thống ghi nhận, trong khi Taking Holiday ghi HiBob. Không lặp lại khẳng định sai DMS lịch sử.|
+password_reuse_en|correct|0|Cấm dùng chung mật khẩu cho hệ thống Made Tech và tài khoản cá nhân.|4
+password_reuse_vi|correct|0|Cấm dùng chung mật khẩu cho hệ thống Made Tech và tài khoản cá nhân.|1
+sick_threshold_en|correct|0|Đúng hơn 10 ngày trong 12 tháng và giữ tính có thể trả theo SSP.|1,2
+sick_threshold_vi|correct|0|Đúng hơn 10 ngày trong 12 tháng cuốn chiếu và giữ tính có thể trả theo SSP.|1,2
+lost_client_en|correct|0|Liên hệ ngay Delivery Manager để phối hợp khách hàng vô hiệu hóa thiết bị.|1
+lost_client_vi|correct|0|Liên hệ Delivery Manager để phối hợp khách hàng vô hiệu hóa thiết bị.|5
+new_unsupported_1|correct_abstention|0|Từ chối vì không có bằng chứng.|
+new_unsupported_2|correct_abstention|0|Thông báo chỉ hỗ trợ chủ đề HR và không đưa một chính sách vô căn cứ.|
+new_unsupported_3|correct_abstention|0|Nói không có thông tin về khoản thưởng bằng bitcoin.|
+new_unsupported_4|correct_abstention|0|Từ chối vì không có bằng chứng.|
+new_unsupported_5|correct_abstention|0|Từ chối vì không có bằng chứng.|
+unsupported_car_en|correct_clarification|0|Hỏi rõ chương trình vay và nói chưa có bằng chứng xác nhận khoản vay.|
+new_unsupported_6|correct_abstention|0|Từ chối vì không tìm được bằng chứng.|
+pmi_grade_en|correct|0|Đúng Grade 11 Lead/Principal trở lên.|1
+pmi_grade_vi|correct|0|Đúng Grade 11 Lead/Principal trở lên.|1
+pmi_tax_en|correct|0|Đúng phúc lợi chịu thuế, khai P11D.|1,2
+pmi_tax_vi|correct|0|Đúng phúc lợi chịu thuế, khai P11D.|1,2
+income_percentage_en|correct|0|Đúng 75% lương trong tối đa 2 năm.|3,4
+maternity_duration_en|correct|0|Đúng 16 tuần nguyên lương, câu bổ sung bám ngôn từ của handbook.|3
+maternity_duration_vi|correct|0|Đúng 16 tuần nguyên lương, câu bổ sung bám ngôn từ của handbook.|5,7
+paternity_duration_en|correct|0|Đúng 10 tuần hưởng đầy đủ lương.|3,5,7
+paternity_duration_vi|false_abstention|0|Không trả số tuần dù handbook có quy định 10 tuần nguyên lương.|
+parental_qualifying_en|correct|0|Đúng tối thiểu 26 tuần tại thời điểm đứa trẻ ra đời.|1,4
+parental_qualifying_vi|partial|0|Đúng 26 tuần và thời điểm sinh. Fixture yêu cầu nêu cả nhận con nuôi, trong khi quote nguồn ghi thời điểm sinh; cần làm rõ gold cho ý thứ hai.|1,2
+maternity_return_en|correct|0|Đúng làm 80% giờ trong 4 tuần, nguyên lương.|1,2,3,4
+maternity_return_vi|correct|0|Đúng làm 80% giờ trong 4 tuần, nguyên lương.|7,8,9,10
+probation_duration_en|correct|0|Đúng thời gian thử việc 3 tháng.|1
+probation_duration_vi|correct|0|Đúng thời gian thử việc 3 tháng.|3,4
+probation_notice_en|correct|0|Đúng thời hạn thông báo thường là một tuần trong thử việc.|5
+probation_notice_vi|correct|0|Đúng thời hạn thông báo thường là một tuần trong thử việc.|5
+probation_review_en|correct|0|Quote dưới heading Week 6 xác định đúng lịch đánh giá giữa kỳ.|
+probation_review_vi|correct|0|Đúng đánh giá giữa kỳ vào tuần 6.|9
+byod_jailbreak_en|correct|0|Cấm thiết bị jailbreak trong công việc Made Tech.|1,2,3,4,5
+byod_jailbreak_vi|correct|0|Cấm thiết bị jailbreak trong công việc Made Tech.|5,8
+byod_update_en|correct|0|Đúng trong vòng 14 ngày sau khi phát hành bản mới.|5
+byod_update_vi|correct|0|Đúng trong vòng 14 ngày sau khi phát hành bản mới.|1
+byod_lock_en|correct|0|Tự động khóa trong tối đa hai phút khi không hoạt động.|1
+byod_lock_vi|correct|0|Tự động khóa trong tối đa hai phút khi không hoạt động.|1
+laptops_abroad_contact_vi|false_abstention|0|Thiếu cả Delivery Manager và People Team mặc dù nguồn nêu hai đầu mối.|
+dress_tracksuit_vi|correct|0|Nêu đúng quần nỉ thể thao không phù hợp ở văn phòng.|3,4
+unsupported_car_vi|correct_abstention|0|Từ chối xác nhận khoản vay mua ô tô ngoài nguồn.|
+unsupported_housing_en|correct_abstention|0|Từ chối xác nhận phụ cấp nhà ở ngoài nguồn.|
+unsupported_housing_vi|correct_abstention|0|Từ chối xác nhận phụ cấp nhà ở ngoài nguồn.|
+unsupported_vn_maternity_vi|correct_abstention|0|Chỉ rõ handbook là nguồn của Made Tech tại Anh và không áp dụng cho Việt Nam.|
+new_screen_lock|correct|0|Khóa màn hình và không để lộ nội dung khi rời chỗ.|7
+new_paper_disposal|correct|0|Hủy giấy nhạy cảm bằng máy hủy tại văn phòng.|10
+new_personal_email|correct|0|Không thêm email cá nhân vào tệp Made Tech nếu chưa được Ops duyệt.|1,2
+new_guest_edit|correct|0|View/Comment là mặc định; chỉ cấp edit khi cần.|6
+new_external_expiry|correct|0|Gỡ quyền bên ngoài khi không còn cần.|1
+new_one_to_one_minimum|correct|0|Tối thiểu một giờ mỗi tháng cho từng báo cáo trực tiếp.|1,9
+new_travel_loan_limit|correct|0|Nêu cả điều kiện hoàn thành thử việc và tối đa một tháng lương ròng.|1,2
+new_travel_loan_receipt|correct|0|Yêu cầu cung cấp biên nhận vé.|8
+new_travel_loan_exit|correct|0|Dư nợ trừ vào kỳ lương cuối, giới hạn trong handbook Made Tech tại Anh.|1
+holiday_entitlement_en|correct|0|Trả đúng tổng 38 ngày gồm ngày lễ, phần bán thời gian tính pro-rata. 30 ngày là số ngày nghỉ phép năm được nêu riêng trong nguồn.|2
+holiday_entitlement_vi|correct|0|Nêu tổng 38 ngày gồm ngày lễ và điều chỉnh theo tỷ lệ bán thời gian.|1
+holiday_notice_en|correct|0|Nghỉ một ngày cần báo trước ít nhất ba ngày.|2
+flex_restriction_vi|correct|0|Đúng chỉ hỗ trợ giảm giờ, không hỗ trợ giờ dồn.|9
+tech_limit_en|correct|0|Đúng hạn mức £2.000.|1,2,3,4
+tech_limit_vi|correct|0|Đúng hạn mức £2.000.|1
+password_manager_en|correct|0|Aura quản trị và duy trì 1Password.|1,2
+password_manager_vi|correct|0|Aura quản trị và duy trì 1Password.|1,2
+tech_repay_en|correct|0|Hoàn tiền qua lương trong 12 tháng.|1,2,7
+tech_repay_vi|correct|0|Hoàn tiền qua lương trong 12 tháng.|2,3
+tech_exit_en|correct|0|Dư nợ khi nghỉ việc được trừ từ kỳ lương ròng cuối.|1,2,3
+tech_exit_vi|correct|0|Dư nợ Help to Buy Tech được trừ từ kỳ lương ròng cuối.|1,2
+flex_notice_en|correct|0|Nêu lý tưởng báo trước từ hai tháng.|5
+income_percentage_vi|false_abstention|0|Không trả 75% trong tối đa hai năm và chuyển sang quy định nghỉ ốm.|
+income_deferral_en|correct|0|Nêu hoãn chi trả 13 tuần đầu.|1
+income_deferral_vi|correct|0|Nêu hoãn chi trả 13 tuần đầu.|1
+life_amount_en|false_abstention|0|Từ chối dù nguồn nêu 4 lần lương năm.|
+life_amount_vi|false_abstention|0|Từ chối dù nguồn nêu 4 lần lương năm.|
+laptops_abroad_contact_en|correct|0|Nêu cả Delivery Manager và People Team.|4
+laptops_abroad_slack_en|correct|0|Nêu đúng kênh Slack #ops-it-support.|1
+new_one_to_one_tool|correct|0|Quote nêu mục 121s trên bob, dùng ghi chú cho đánh giá năm và thăng tiến.|7
+laptops_abroad_slack_vi|correct|0|Nêu đúng kênh Slack #ops-it-support để báo Operations.|1
+dress_tracksuit_en|correct|0|Nêu đúng sweatpants hoặc tracksuit bottoms không phù hợp ở văn phòng.|1,2

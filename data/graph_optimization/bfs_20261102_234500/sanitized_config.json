@@ -1,0 +1,13 @@
+{
+  "neo4j_uri": "bolt://neo4j:7687",
+  "neo4j_scope": "hr-onboarding-agent",
+  "neo4j_database": "neo4j",
+  "multihop_enabled": false,
+  "multihop_max_requirements": 3,
+  "multihop_max_expansion_rounds": 1,
+  "multihop_max_search_calls": 4,
+  "multihop_per_query_limit": 8,
+  "multihop_context_max_chars": 20000,
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_reasoning_effort": "low"
+}

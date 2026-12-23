@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="10" time="47.273" timestamp="2026-12-01T22:51:55.316024+07:00" hostname="LAPTOP-URLKHLAE"><testcase classname="tests.test_graph_bfs_integration.GraphBFSIntegrationTests" name="test_effective_date_changes_results" time="0.428" /><testcase classname="tests.test_graph_bfs_integration.GraphBFSIntegrationTests" name="test_filters_return_exact_nonempty_fixture_ids" time="0.099" /><testcase classname="tests.test_graph_bfs_integration.GraphBFSIntegrationTests" name="test_limit_and_reverse_direction" time="0.176" /><testcase classname="tests.test_graph_bfs_integration.GraphBFSIntegrationTests" name="test_unified_hydration_uses_real_status_scope_date_version_filters" time="0.156" /><testcase classname="tests.test_graph_bfs_integration.GraphBFSIntegrationTests" name="test_unified_real_cypher_duplicate_layer_reaches_second_business_step" time="0.193" /><testcase classname="tests.test_graph_bfs_integration.GraphBFSIntegrationTests" name="test_unknown_seed_is_explicitly_empty" time="0.173" /><testcase classname="tests.test_graph.Neo4jIntegrationTests" name="test_concurrent_writer_cannot_publish_stale_preparation" time="34.825" /><testcase classname="tests.test_graph.Neo4jIntegrationTests" name="test_metadata_preview_apply_and_removed_tags_invalidate_catalog" time="1.266"><failure message="app.rag.graph_retrieval.RetrievalUnavailable: No active semantic index found for scope 'hr-test-bacca8bd0dae41c4a30d044187c56dd1' (generation: 1c3e3b0388284edba69b25dd4c9567b0)">self = &lt;test_graph.Neo4jIntegrationTests testMethod=test_metadata_preview_apply_and_removed_tags_invalidate_catalog&gt;
+
+    def test_metadata_preview_apply_and_removed_tags_invalidate_catalog(self):
+        self.seed()
+        self.kb.search_graph('Holiday')
+        before=Neo4jStore.fingerprint()
+        manifest=validate_manifest({'entities':[{'name':'Holiday','label':'Policy',
+                                    'metadata':{'tags':['leave'],'display_name_vi':'Nghỉ phép riêng'}}]})
+        self.assertEqual(Neo4jStore.refresh_entities(manifest,False)['entities_updated'],1)
+        self.assertEqual(Neo4jStore.fingerprint(),before)
+        Neo4jStore.refresh_entities(manifest,True)
+        self.assertNotEqual(Neo4jStore.fingerprint(),before)
+        self.assertEqual(self.kb.list_nodes(tag='leave')['total'],1)
+&gt;       self.assertEqual(self.kb.search_graph('Nghỉ phép riêng')[0].source_metadata['tags'],['leave'])
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_graph.py:291: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+app\rag\service.py:157: in search_graph
+    return GraphRetriever.search_graph(query, limit, status=status)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app\rag\retrievers.py:121: in search_graph
+    return GraphSearch.search(query, limit, status)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app\rag\graph_search.py:350: in search
+    res = coord.retrieve(query, status=status, as_of=as_of, strategy=strategy)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;app.rag.graph_retrieval.GraphRetrievalCoordinator object at 0x000001C2ED4C0B00&gt;
+query_or_plan = 'Nghỉ phép riêng', history = None, status = 'approved'
+as_of = '2026-12-01', strategy = 'embedding_bfs', timeout = None
+
+    def retrieve(
+        self,
+        query_or_plan: Union[str, RetrievalPlan, list[Requirement]],
+        *,
+        history: Optional[list[dict]] = None,
+        status: Optional[str] = None,
+        as_of: Optional[str] = None,
+        strategy: Optional[str] = None,
+        timeout: Optional[float] = None,
+    ) -&gt; GraphRetrievalResult:
+        """Execute unified retrieval pipeline."""
+        start_time = time.monotonic()
+        req_timeout = timeout if timeout is not None else self.config.max_elapsed_ms / 1000.0
+        deadline = start_time + req_timeout
+    
+        def remaining():
+            value = deadline - time.monotonic()
+            if value &lt;= 0:
+                raise RetrievalDeadlineExceeded('Semantic retrieval deadline exhausted.')
+            return value
+    
+        remaining()
+        remaining()
+        status = status or self.status
+        as_of = as_of or self.as_of
+        active_strategy = strategy or self.config.strategy
+    
+        # 1. Normalize requirements
+        requirements: list[Requirement]
+        if isinstance(query_or_plan, str):
+            requirements = [Requirement("req_1", query_or_plan)]
+        elif isinstance(query_or_plan, RetrievalPlan):
+            requirements = list(query_or_plan.requirements) or [Requirement("req_1", "")]
+        elif isinstance(query_or_plan, list):
+            requirements = list(query_or_plan) or [Requirement("req_1", "")]
+        else:
+            requirements = [Requirement("req_1", str(query_or_plan))]
+        if len({r.id for r in requirements}) != len(requirements):
+            raise ValueError('Requirement IDs must be unique.')
+    
+        trace: dict[str, Any] = {
+            "retrieval_strategy": active_strategy,
+            "scope": self.scope,
+            "as_of": as_of,
+            "status": status,
+            "requirements": [{"id": r.id, "query": r.query} for r in requirements],
+            "initial_generation": None,
+            "final_generation": None,
+            "queries_executed": [],
+            "stop_reason": "completed",
+            "candidates_count": 0,
+            "depth_reached": 0,
+            "seeds": [],
+            "visited_entities": [],
+            "ambiguous_sources": [],
+            "encoder_elapsed_ms": 0.0,
+            "bfs_elapsed_ms": 0.0,
+            "elapsed_ms": 0.0,
+        }
+    
+        # 2. Check initial graph state in Neo4j
+        remaining_time = remaining()
+        try:
+            initial_state = Neo4jStore.state(scope=self.scope, timeout=remaining_time)
+        except GraphUnavailable:
+            raise
+        except Exception as exc:
+            raise GraphUnavailable(f"Failed to read graph state from Neo4j: {exc}") from exc
+    
+        if not initial_state or not initial_state.get("ready"):
+            raise GraphUnavailable("Neo4j graph primary is not ready or not initialized.")
+    
+        initial_gen = initial_state["generation"]
+        initial_rev = initial_state.get("revision", 0)
+        trace["initial_generation"] = initial_gen
+        trace["revision"] = initial_rev
+    
+        if hasattr(self.backend, "_ensure_loaded"):
+            try:
+                self.backend._ensure_loaded()
+            except Exception as e:
+                raise RetrievalUnavailable('Embedding encoder unavailable.') from e
+            start_time = time.monotonic()
+            deadline = start_time + req_timeout
+        remaining()
+    
+        # 3. Load sidecar semantic index &amp; verify contract compatibility
+        try:
+            index = IndexRegistry.load_current(
+                self.scope,
+                expected_generation=initial_gen,
+                backend=self.backend,
+            )
+        except (StaleIndexError, CorruptIndexError, IncompatibleIndexError) as err:
+            logger.warning("Semantic index error (%s); attempting auto-build...", err)
+            index = None
+        except Exception as err:
+            logger.warning("Failed to load semantic index (%s); attempting auto-build...", err)
+            index = None
+    
+        if index is None and getattr(settings, "auto_recover_index", True):
+            try:
+                from scripts.build_semantic_graph_index import build_semantic_index
+                build_semantic_index(scope=self.scope)
+                index = IndexRegistry.load_current(
+                    self.scope,
+                    expected_generation=initial_gen,
+                    backend=self.backend,
+                )
+                start_time = time.monotonic()
+                deadline = start_time + req_timeout
+            except Exception as b_err:
+                logger.error("Failed to build semantic index on demand: %s", b_err)
+    
+        if index is None:
+&gt;           raise RetrievalUnavailable(
+                f"No active semantic index found for scope '{self.scope}' (generation: {initial_gen})"
+            )
+E           app.rag.graph_retrieval.RetrievalUnavailable: No active semantic index found for scope 'hr-test-bacca8bd0dae41c4a30d044187c56dd1' (generation: 1c3e3b0388284edba69b25dd4c9567b0)
+
+app\rag\graph_retrieval.py:335: RetrievalUnavailable</failure></testcase><testcase classname="tests.test_graph.Neo4jIntegrationTests" name="test_republish_is_idempotent_and_preserves_unrelated_scopes" time="0.865" /><testcase classname="tests.test_graph.Neo4jIntegrationTests" name="test_transaction_failure_after_delete_rolls_back_everything" time="0.922" /></testsuite></testsuites>

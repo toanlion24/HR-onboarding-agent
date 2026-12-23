@@ -1,0 +1,322 @@
+[
+  {
+    "id": "Q1",
+    "query": "Trong bài thi demo EX-01, phiếu S001 chọn A, C, C, D được bao nhiêu điểm?",
+    "in_domain": true,
+    "expected": "7,5/10 điểm nháp",
+    "expected_loc": "Trang 30 (chunk index 50)",
+    "http_client_ms": 391.26,
+    "server_execution_ms": 273.52,
+    "total_facts_returned": 3,
+    "facts": [
+      {
+        "rank": 1,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 50,
+        "evidence": "# Bao Cao Smart Classroom (1)\n\n## Page 30\nSMART CLASSROOM AIOT   |   BÁO CÁO THIẾT KẾ \nPhiên bản 1.0   |   30 \nGiai đoạn Đầu ra Điều kiện chuyển bước \n3 IoT và Flutter Gửi quét thật, phản hồi LCD, snapshot và \nrealtime \nDemo một luồng xuyên suốt; không báo \nthành công giả \n4 OCR và review Dataset, pipeline, durable job, duyệt và \npublish \nCó test ảnh lỗi, worker restart và stale \nresult \n5 Thống kê và ML có điều \nkiện Dashboard; model card nếu dữ liệu đủ Split đúng thời gian, baseline và test độc \nlập \n6 Đóng gói và bảo vệ Runbook, báo cáo cập nhật, video và test \nevidence \nDựng lại được, không còn lỗi chặn dữ liệu \nhoặc quyền \n \nĐây là thứ tự phụ thuộc, chưa phải cam kết số tuần vì chưa biết quy mô nhóm, deadline và số giờ làm. \nKhi có các thông tin đó, chuyển thành kế hoạch lịch có người phụ trách và buffer cho phần cứng, dữ \nliệu và tích hợp. \n10 Thiết kế demo và bằng chứng nghiệm thu \n10.1 Dữ liệu giả cho demo \nChuẩn bị lớp DEMO-A với giảng viên GV-A, ba sinh viên S001, S002, S003; lớp DEMO-B với GV-B và \nS004. Roster buổi SES-01 chỉ có S001, S002, S003. Thẻ CARD-01 gắn S001, CARD-02 gắn S002, \nCARD-04 gắn S004; có thêm thẻ lạ và thẻ bị thu hồi. Đây là định danh giả, không phải dữ liệu thật. \nBuổi SES-01 bắt đầu 08:00, mốc muộn 08:10 theo giờ hiển thị; thiết bị DEV-01 được gán. Bài thi EX-\n01 có bốn câu, đáp án A, B, C, D và max_score 10. Phiếu rõ của S001 có A, C, C, D nên điểm nháp kỳ \nvọng 7,5; phiếu S002 tô hai ô ở câu 2 phải được gắn cờ. Mã đề và đáp án phải đúng phiên bản đã \nchốt. \n10.2 Kịch bản trình diễn khoảng 12 phút \nBước Thao tác Kết quả kỳ vọng và bằng chứng \nD01 Chuẩn bị Mở health, đăng nhập GV-A, xem lớp API và model sẵn sàng; chụp màn hình \nphiên bản và dữ liệu giả \nD02 Mở phiên Mở SES-01, gán DEV-01 Roster 3 người, OPEN; không gán thiết bị \ncho phiên khác được \nD03 Quét thật S001 quét CARD-01 trước mốc muộn LCD xác nhận; UI cập nhật; DB đúng một \nrecord \nD04 Quét trùng Quét lại và gửi lại cùng event_id ALREADY_RECORDED hoặc kết quả \nidempotent cũ; vẫn một record",
+        "score": 0.8396,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 2,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 42,
+        "evidence": "# Bao Cao Smart Classroom (1)\n\n## Page 26\nSMART CLASSROOM AIOT   |   BÁO CÁO THIẾT KẾ \nPhiên bản 1.0   |   26 \nNOT_IN_ROSTER, SESSION_NOT_OPEN. Retry cùng event_id trả đúng kết quả cũ; request mới sau \nđóng phiên trả SESSION_NOT_OPEN. \n7.2 Lỗi, bảo mật và audit \nLỗi trả theo schema gồm code, message, requestId và fieldErrors nếu có. Dùng 400 cho schema sai, \n401 cho chưa xác thực, 403 cho không có quyền, 404 khi không tồn tại trong phạm vi truy cập, 409 cho \nxung đột trạng thái, 413 cho ảnh quá lớn, 415 cho loại file không hỗ trợ, 429 cho rate limit và 503 cho \nphụ thuộc tạm thời không sẵn sàng. Không trả stack trace, SQL hoặc credential cho client. \nKiểm tra quyền ở cả HTTP, kênh đọc ảnh và Socket.IO room. Cấp credential riêng cho mỗi thiết bị, lưu \nhash, cho phép revoke; server từ chối thiết bị bị khóa. HTTPS cần xác minh chứng chỉ thật trên ESP32; \nkhông để chế độ bỏ kiểm tra TLS khi sử dụng ngoài demo kiểm soát. Không nhận image_url tùy ý từ \nclient để AI tải về, nhằm tránh truy cập địa chỉ nội bộ ngoài ý muốn. Kiểm tra magic bytes, số pixel và \nkhả năng decode ảnh; đuôi file không đủ để xác định loại. \nAudit bắt buộc cho cấp thẻ, thu hồi thiết bị, sửa điểm danh, thay đáp án, duyệt và công bố điểm. Log \nvận hành ghi request_id, event_id hoặc job_id, duration, outcome và phiên bản pipeline; tránh log tên \nđầy đủ, UID thô, ảnh, password hoặc token. CSV export phải xử lý chuỗi bắt đầu bằng các ký tự công \nthức theo ứng dụng đích, không để dữ liệu tên sinh viên trở thành công thức khi mở bảng tính. \n8 Thiết kế các thành phần AI \n8.1 Phân biệt OCR và OMR \nOCR nhận dạng ký tự, chẳng hạn mã sinh viên in trong một vùng ảnh. OMR xác định ô được tô trong \nphiếu theo mẫu; baseline có thể chỉ dùng xử lý ảnh cổ điển, không nhất thiết là deep learning. Vì vậy \ncần mô tả đúng: IoT thu thập điểm danh; computer vision xử lý phiếu; OCR có thể sử dụng mô hình \nhọc máy; ML dự đoán là hạng mục riêng. Hệ thống này là workflow xác định trước, chưa có Agent \nquan sát context rồi tự quyết định tool hoặc bước tiếp theo. \n8.2 Pipeline nhận dạng phiếu \nĐầu vào là ảnh của một template_version đã hỗ trợ cùng metadata bài thi. Đầu ra gồm \nstudent_code_candidate, exam_code, answers, bounding boxes, quality flags, pipeline_version và \nscores từng bước. Pipeline gồm kiểm tra ảnh; tìm marker hoặc bốn góc; hiệu chỉnh phối cảnh; cắt vùng \nmã và đáp án; OCR chuỗi mã; OMR ô tô; chuẩn hóa output; đánh dấu trường cần review. OpenCV có \ncơ chế homography cho hiệu chỉnh phối cảnh [S5]. PaddleOCR là một ứng viên OCR cần compatibility \nspike và đánh giá trên ảnh mã sinh viên thực [S6]; chưa khẳng định model cụ thể hay tốc độ. \nVới template cố định, có thể tính tỷ lệ pixel tối của từng ô sau căn chỉnh. Nếu hai ô đều vượt ngưỡng \nhoặc khoảng cách giữa hai ô cao nhất quá nhỏ, đánh dấu AMBIGUOUS. Ngưỡng độ mờ, pixel tối và \nchênh lệch phải được chọn trên development set; không ghi một giá trị tùy ý như ngưỡng tối ưu. Một tỷ \nlệ pixel hoặc score của OCR không đương nhiên là xác suất đúng đã được hiệu chuẩn. \nAI không cần nhận đáp án chuẩn để đọc phiếu. Backend nhận kết quả, xác minh cấu trúc, đối chiếu \ndanh sách lớp và tính điểm. Quy tắc demo là không trừ điểm: điểm bằng số câu đúng chia tổng câu, \nnhân max_score. Ví dụ giả lập 3 câu đúng trong 4 câu với max_score bằng 10 cho 7,5 điểm. Khi dùng \ntrọng số hoặc nhiều đáp án đúng phải version hóa chính sách chấm.",
+        "score": 0.8126,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 3,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 56,
+        "evidence": "# Bao Cao Smart Classroom (1)\n\n## Page 33\nSMART CLASSROOM AIOT   |   BÁO CÁO THIẾT KẾ \nPhiên bản 1.0   |   33 \nID và mức Tiền điều kiện và thao tác Kết quả kỳ vọng \nTC14 P0 Rollback Gây lỗi DB sau insert event nhưng trước \ninsert attendance \nToàn transaction rollback; không báo \nRECORDED; retry khi phục hồi xử lý \nđược \nTC15 P1 Reconnect Ngắt Socket.IO trước một lượt quét, kết nối \nlại app \nAPI snapshot hiển thị trạng thái mới; \nkhông phụ thuộc event bị bỏ lỡ \nTC16 P0 Upload Gửi file đổi đuôi ảnh, file trên 10 MB và ảnh \nvượt giới hạn pixel \n415 hoặc 413 theo loại lỗi; không tạo job \nđọc file nguy hiểm \nTC17 P0 OCR rõ Upload phiếu S001 bốn câu A,C,C,D đúng \ntemplate \nStudent code khớp; đáp án khớp nhãn; \ndraft_score 7,5; NEEDS_REVIEW, chưa \ncông bố \nTC18 P0 OCR mơ hồ Upload phiếu tô đôi, thiếu góc, sai mã đề, \nmã sinh viên không đọc được \nReason code rõ; không đoán người hoặc \ntự công bố điểm \nTC19 P0 Job restart Kill worker sau claim rồi chạy lại sau lease \nhết hạn \nJob được nhận lại; không mất; chỉ đúng \nlease hiện tại ghi kết quả \nTC20 P0 Stale result Tạo job mới hoặc duyệt revision mới trong \nkhi job cũ chạy; trả kết quả cũ muộn \nKết quả cũ bị bỏ qua khi lease hoặc \ninput_revision không khớp \nTC21 P1 Timeout AI timeout liên tục hoặc trả JSON sai \nschema \nRetry tạm thời đúng giới hạn; lỗi schema \nkhông được chấp nhận; FAILED có \nerror_code \nTC22 P0 Approve quyền S001 hoặc GV-B gọi approve; GV-A gửi \nscore tự sửa trong body \nNgười ngoài phạm vi bị chặn; server tính \nđiểm từ đáp án, không tin score client \nTC23 P0 Approve race Hai request approve cùng expected_revision Một thành công; request còn lại 409; audit \nnhất quán \nTC24 P0 Publish S001 xem điểm trước approve, sau approve \nvà sau publish \nChỉ thấy sau PUBLISHED; không đọc \nđiểm hoặc ảnh S002 \nTC25 P1 Duplicate bài Hai phiếu được xác nhận cùng EX-01 và \nS001 \nPhát hiện xung đột; không tạo hai bài \nchính thức; cho phép xử lý lại cùng \nsubmission có version \nTC26 P1 Thống kê Có buổi OPEN, CLOSED, CANCELLED và \nrecord EXCUSED \nChỉ tính buổi đủ điều kiện; loại EXCUSED \nkhỏi mẫu số; không chia cho 0 \nTC27 P0 AI leakage Đối chiếu feature snapshot với as_of và split \nmanifest \nKhông có feature tương lai; ảnh cùng \nphiếu không sang hai tập; fit chỉ dùng \ntrain \nTC28 P1 ML baseline Chạy baseline và model trên cùng held-out \ntest \nBáo AP, precision, recall, Brier và số mẫu; \nkhông kết luận từ train accuracy",
+        "score": 0.8001,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      }
+    ]
+  },
+  {
+    "id": "Q2",
+    "query": "Buổi học bắt đầu 08:00, server nhận lượt quét đúng 08:10 thì có bị tính đi muộn không?",
+    "in_domain": true,
+    "expected": "PRESENT. Chỉ muộn khi vượt mốc 10 phút theo quy ước demo BR07",
+    "expected_loc": "Trang 6 (chunk index 11, BR06/BR07)",
+    "http_client_ms": 296.82,
+    "server_execution_ms": 277.43,
+    "total_facts_returned": 6,
+    "facts": [
+      {
+        "rank": 1,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 11,
+        "evidence": "BR07 Quy ước demo đề xuất: muộn khi received_at lớn hơn start_at cộng 10 phút; \nđúng mốc vẫn là PRESENT",
+        "score": 0.8572,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 2,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 11,
+        "evidence": "BR06 Dùng received_at của server để xác định đúng giờ hoặc muộn",
+        "score": 0.8667,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 3,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 54,
+        "evidence": "Mốc bằng là PRESENT; lớn hơn mốc là \nLATE theo BR07",
+        "score": 0.8301,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 4,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 50,
+        "evidence": "# Bao Cao Smart Classroom (1)\n\n## Page 30\nSMART CLASSROOM AIOT   |   BÁO CÁO THIẾT KẾ \nPhiên bản 1.0   |   30 \nGiai đoạn Đầu ra Điều kiện chuyển bước \n3 IoT và Flutter Gửi quét thật, phản hồi LCD, snapshot và \nrealtime \nDemo một luồng xuyên suốt; không báo \nthành công giả \n4 OCR và review Dataset, pipeline, durable job, duyệt và \npublish \nCó test ảnh lỗi, worker restart và stale \nresult \n5 Thống kê và ML có điều \nkiện Dashboard; model card nếu dữ liệu đủ Split đúng thời gian, baseline và test độc \nlập \n6 Đóng gói và bảo vệ Runbook, báo cáo cập nhật, video và test \nevidence \nDựng lại được, không còn lỗi chặn dữ liệu \nhoặc quyền \n \nĐây là thứ tự phụ thuộc, chưa phải cam kết số tuần vì chưa biết quy mô nhóm, deadline và số giờ làm. \nKhi có các thông tin đó, chuyển thành kế hoạch lịch có người phụ trách và buffer cho phần cứng, dữ \nliệu và tích hợp. \n10 Thiết kế demo và bằng chứng nghiệm thu \n10.1 Dữ liệu giả cho demo \nChuẩn bị lớp DEMO-A với giảng viên GV-A, ba sinh viên S001, S002, S003; lớp DEMO-B với GV-B và \nS004. Roster buổi SES-01 chỉ có S001, S002, S003. Thẻ CARD-01 gắn S001, CARD-02 gắn S002, \nCARD-04 gắn S004; có thêm thẻ lạ và thẻ bị thu hồi. Đây là định danh giả, không phải dữ liệu thật. \nBuổi SES-01 bắt đầu 08:00, mốc muộn 08:10 theo giờ hiển thị; thiết bị DEV-01 được gán. Bài thi EX-\n01 có bốn câu, đáp án A, B, C, D và max_score 10. Phiếu rõ của S001 có A, C, C, D nên điểm nháp kỳ \nvọng 7,5; phiếu S002 tô hai ô ở câu 2 phải được gắn cờ. Mã đề và đáp án phải đúng phiên bản đã \nchốt. \n10.2 Kịch bản trình diễn khoảng 12 phút \nBước Thao tác Kết quả kỳ vọng và bằng chứng \nD01 Chuẩn bị Mở health, đăng nhập GV-A, xem lớp API và model sẵn sàng; chụp màn hình \nphiên bản và dữ liệu giả \nD02 Mở phiên Mở SES-01, gán DEV-01 Roster 3 người, OPEN; không gán thiết bị \ncho phiên khác được \nD03 Quét thật S001 quét CARD-01 trước mốc muộn LCD xác nhận; UI cập nhật; DB đúng một \nrecord \nD04 Quét trùng Quét lại và gửi lại cùng event_id ALREADY_RECORDED hoặc kết quả \nidempotent cũ; vẫn một record",
+        "score": 0.8474,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 5,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 58,
+        "evidence": "# Bao Cao Smart Classroom (1)\n\n## Page 34\nSMART CLASSROOM AIOT   |   BÁO CÁO THIẾT KẾ \nPhiên bản 1.0   |   34 \nID và mức Tiền điều kiện và thao tác Kết quả kỳ vọng \nTC29 P0 File và socket GV-B truy cập object key, URL ảnh và join \nroom lớp A \nKhông nhận file hoặc event của lớp A; \nURL tạm hết hạn bị từ chối \nTC30 P1 Hiệu năng Chạy tải theo NFR01 và tập ảnh theo \nNFR02 \nLưu p50, p95, lỗi, queue wait, CPU và \nRAM; đánh dấu đạt hoặc chưa đạt theo \nđo thật \nTC31 P1 Backup Backup DB và file, restore sang môi trường \nriêng \nĐiểm, ảnh, audit và liên kết còn đầy đủ; \nghi thời gian phục hồi \nTC32 P1 Log và CSV Gây lỗi auth, upload và export tên bắt đầu \nbằng dấu bằng \nLog không chứa secret hoặc UID thô; \nCSV không kích hoạt công thức ngoài ý \nmuốn \n \n11.3 Mẫu biên bản chạy test \nTrường Giá trị phải ghi khi thực thi \nTest case và revision Ví dụ TC09; commit hoặc source checksum thực tế \nMôi trường OS, CPU, RAM, phiên bản DB, API, AI và model \nThời gian và người chạy Thông tin thật của lần thực thi \nInput Fixture hoặc request đã loại bỏ thông tin nhạy cảm \nExpected Giữ nguyên tiêu chí từ test case hoặc ghi lý do cập nhật \nActual Response, số hàng DB và quan sát thực tế \nStatus NOT RUN, PASS, FAIL hoặc BLOCKED kèm nguyên nhân \nEvidence File log, ảnh, báo cáo test hoặc query result \n \n11.4 Điều kiện nghiệm thu \nTất cả P0 phải PASS và có bằng chứng. Không còn lỗi lộ dữ liệu lớp khác, ghi trùng, mất job hoặc \ncông bố điểm chưa duyệt. P1 chưa đạt phải được ghi giới hạn và được giảng viên chấp nhận theo \nphạm vi đồ án. Chỉ ghi “đã triển khai demo” khi có luồng đầu cuối thực; chỉ ghi “đã đạt mục tiêu AI” khi \ncó số liệu held-out test trước review và thông tin dataset. Không có phần cứng thì nghiệm thu API mô \nphỏng và ghi rõ phần IoT chưa hoàn thành.",
+        "score": 0.8412,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 6,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 38,
+        "evidence": "# Bao Cao Smart Classroom (1)\n\n## Page 24\nSMART CLASSROOM AIOT   |   BÁO CÁO THIẾT KẾ \nPhiên bản 1.0   |   24 \nLựa chọn Áp dụng Lợi ích và chi phí \nRepository có giới hạn Hàm query riêng cho transaction phức tạp Dễ kiểm soát SQL; không tạo \nGenericRepository bọc lại toàn bộ ORM \nStrategy khi có nhu cầu Chỉ thêm khi thực sự hỗ trợ nhiều mẫu \nphiếu \nMột template ban đầu dùng hàm trực tiếp, \nchưa cần factory và registry \n \nKhông gọi Socket.IO là message broker bền vững; không xem mọi class là design pattern. State \nmachine có thể chỉ là bảng chuyển trạng thái và guard rõ ràng, không bắt buộc thêm thư viện. Không \ndùng Singleton để giữ mutable request context hoặc DB transaction. \n6.2 Cấu trúc mã đề xuất \nĐây là cấu trúc dự kiến, không phải các thư mục đã được triển khai. \nsmart-classroom/ \n  backend/ \n    src/modules/auth/ \n    src/modules/classroom/ \n    src/modules/attendance/ \n    src/modules/exams/ \n    src/modules/analytics/ \n    src/integrations/ocr-client.ts \n    src/integrations/file-store.ts \n    src/worker.ts \n    src/server.ts \n    migrations/ \n    tests/ \n  ai-service/ \n    app/main.py \n    app/pipelines/recognize_sheet.py \n    app/schemas.py \n    tests/fixtures/ \n    models/manifest.json \n  app/                    Flutter \n  firmware/               ESP32 \n  deploy/compose.yaml \n  docs/ \nEntry point đề xuất: server.ts nhận HTTP và Socket.IO; worker.ts lấy job và gọi AI; main.py khai báo \nFastAPI và load pipeline; Flutter main.dart khởi tạo app; firmware setup và loop quản lý reader, Wi-Fi \nvà phản hồi LCD. Version dependency phải được chốt sau compatibility spike; báo cáo không tạo ra \nmột requirements hoặc lockfile giả chưa cài thử. \n7 Thiết kế API và kiểm soát truy cập \nTất cả endpoint bên dưới là contract đề xuất với prefix /api/v1, không phải route đã tồn tại. Token \nngười dùng và credential thiết bị là hai loại riêng. Với người dùng, lựa chọn JWT hoặc session cần \nchốt khi implementation; tối thiểu phải có hết hạn, thu hồi khi khóa tài khoản và kiểm tra quyền theo lớp \nở server. Password dùng thư viện hashing đã được kiểm chứng trong stack được chọn, không tự thiết \nkế thuật toán. \nMethod và path Quyền Kết quả chính",
+        "score": 0.841,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      }
+    ]
+  },
+  {
+    "id": "Q3",
+    "query": "Smart Classroom tính tỷ lệ chuyên cần thế nào, và xử lý EXCUSED ra sao?",
+    "in_domain": true,
+    "expected": "(PRESENT + LATE) / số buổi CLOSED có sinh viên trong roster, loại EXCUSED khỏi mẫu số",
+    "expected_loc": "Trang 5 (chunk index 9)",
+    "http_client_ms": 309.64,
+    "server_execution_ms": 293.8,
+    "total_facts_returned": 7,
+    "facts": [
+      {
+        "rank": 1,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 17,
+        "evidence": "3.5 UC05 Theo dõi chuyên cần và dự đoán có điều kiện \nTác nhân: giảng viên.",
+        "score": 0.8516,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 2,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 7,
+        "evidence": "Giảng viên Quản lý buổi học, bài thi, duyệt điểm, xem \nthống kê \nChỉ lớp được phân công; thao tác nhạy \ncảm có audit",
+        "score": 0.8424,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 3,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 15,
+        "evidence": "Tác nhân: giảng viên. Tiền điều kiện: đã đăng nhập, được phân công lớp, buổi SCHEDULED, thiết bị \nhoạt động. Luồng chính: chọn buổi; backend kiểm tra quyền và dữ liệu; trong transaction khóa \nsession và thiết bị, chốt roster từ ghi danh, gán thiết bị, chuyển OPEN; khi đóng, khóa cùng session, \nđiền ABSENT cho roster chưa có bản ghi và chuyển CLOSED.",
+        "score": 0.8408,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 4,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 56,
+        "evidence": "# Bao Cao Smart Classroom (1)\n\n## Page 33\nSMART CLASSROOM AIOT   |   BÁO CÁO THIẾT KẾ \nPhiên bản 1.0   |   33 \nID và mức Tiền điều kiện và thao tác Kết quả kỳ vọng \nTC14 P0 Rollback Gây lỗi DB sau insert event nhưng trước \ninsert attendance \nToàn transaction rollback; không báo \nRECORDED; retry khi phục hồi xử lý \nđược \nTC15 P1 Reconnect Ngắt Socket.IO trước một lượt quét, kết nối \nlại app \nAPI snapshot hiển thị trạng thái mới; \nkhông phụ thuộc event bị bỏ lỡ \nTC16 P0 Upload Gửi file đổi đuôi ảnh, file trên 10 MB và ảnh \nvượt giới hạn pixel \n415 hoặc 413 theo loại lỗi; không tạo job \nđọc file nguy hiểm \nTC17 P0 OCR rõ Upload phiếu S001 bốn câu A,C,C,D đúng \ntemplate \nStudent code khớp; đáp án khớp nhãn; \ndraft_score 7,5; NEEDS_REVIEW, chưa \ncông bố \nTC18 P0 OCR mơ hồ Upload phiếu tô đôi, thiếu góc, sai mã đề, \nmã sinh viên không đọc được \nReason code rõ; không đoán người hoặc \ntự công bố điểm \nTC19 P0 Job restart Kill worker sau claim rồi chạy lại sau lease \nhết hạn \nJob được nhận lại; không mất; chỉ đúng \nlease hiện tại ghi kết quả \nTC20 P0 Stale result Tạo job mới hoặc duyệt revision mới trong \nkhi job cũ chạy; trả kết quả cũ muộn \nKết quả cũ bị bỏ qua khi lease hoặc \ninput_revision không khớp \nTC21 P1 Timeout AI timeout liên tục hoặc trả JSON sai \nschema \nRetry tạm thời đúng giới hạn; lỗi schema \nkhông được chấp nhận; FAILED có \nerror_code \nTC22 P0 Approve quyền S001 hoặc GV-B gọi approve; GV-A gửi \nscore tự sửa trong body \nNgười ngoài phạm vi bị chặn; server tính \nđiểm từ đáp án, không tin score client \nTC23 P0 Approve race Hai request approve cùng expected_revision Một thành công; request còn lại 409; audit \nnhất quán \nTC24 P0 Publish S001 xem điểm trước approve, sau approve \nvà sau publish \nChỉ thấy sau PUBLISHED; không đọc \nđiểm hoặc ảnh S002 \nTC25 P1 Duplicate bài Hai phiếu được xác nhận cùng EX-01 và \nS001 \nPhát hiện xung đột; không tạo hai bài \nchính thức; cho phép xử lý lại cùng \nsubmission có version \nTC26 P1 Thống kê Có buổi OPEN, CLOSED, CANCELLED và \nrecord EXCUSED \nChỉ tính buổi đủ điều kiện; loại EXCUSED \nkhỏi mẫu số; không chia cho 0 \nTC27 P0 AI leakage Đối chiếu feature snapshot với as_of và split \nmanifest \nKhông có feature tương lai; ảnh cùng \nphiếu không sang hai tập; fit chỉ dùng \ntrain \nTC28 P1 ML baseline Chạy baseline và model trên cùng held-out \ntest \nBáo AP, precision, recall, Brier và số mẫu; \nkhông kết luận từ train accuracy",
+        "score": 0.857,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 5,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 15,
+        "evidence": "Tác nhân: giảng viên được phân công. Tiền điều kiện: submission NEEDS_REVIEW, các trường mơ \nhồ đã xử lý, revision hiện tại.",
+        "score": 0.8536,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 6,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 58,
+        "evidence": "# Bao Cao Smart Classroom (1)\n\n## Page 34\nSMART CLASSROOM AIOT   |   BÁO CÁO THIẾT KẾ \nPhiên bản 1.0   |   34 \nID và mức Tiền điều kiện và thao tác Kết quả kỳ vọng \nTC29 P0 File và socket GV-B truy cập object key, URL ảnh và join \nroom lớp A \nKhông nhận file hoặc event của lớp A; \nURL tạm hết hạn bị từ chối \nTC30 P1 Hiệu năng Chạy tải theo NFR01 và tập ảnh theo \nNFR02 \nLưu p50, p95, lỗi, queue wait, CPU và \nRAM; đánh dấu đạt hoặc chưa đạt theo \nđo thật \nTC31 P1 Backup Backup DB và file, restore sang môi trường \nriêng \nĐiểm, ảnh, audit và liên kết còn đầy đủ; \nghi thời gian phục hồi \nTC32 P1 Log và CSV Gây lỗi auth, upload và export tên bắt đầu \nbằng dấu bằng \nLog không chứa secret hoặc UID thô; \nCSV không kích hoạt công thức ngoài ý \nmuốn \n \n11.3 Mẫu biên bản chạy test \nTrường Giá trị phải ghi khi thực thi \nTest case và revision Ví dụ TC09; commit hoặc source checksum thực tế \nMôi trường OS, CPU, RAM, phiên bản DB, API, AI và model \nThời gian và người chạy Thông tin thật của lần thực thi \nInput Fixture hoặc request đã loại bỏ thông tin nhạy cảm \nExpected Giữ nguyên tiêu chí từ test case hoặc ghi lý do cập nhật \nActual Response, số hàng DB và quan sát thực tế \nStatus NOT RUN, PASS, FAIL hoặc BLOCKED kèm nguyên nhân \nEvidence File log, ảnh, báo cáo test hoặc query result \n \n11.4 Điều kiện nghiệm thu \nTất cả P0 phải PASS và có bằng chứng. Không còn lỗi lộ dữ liệu lớp khác, ghi trùng, mất job hoặc \ncông bố điểm chưa duyệt. P1 chưa đạt phải được ghi giới hạn và được giảng viên chấp nhận theo \nphạm vi đồ án. Chỉ ghi “đã triển khai demo” khi có luồng đầu cuối thực; chỉ ghi “đã đạt mục tiêu AI” khi \ncó số liệu held-out test trước review và thông tin dataset. Không có phần cứng thì nghiệm thu API mô \nphỏng và ghi rõ phần IoT chưa hoàn thành.",
+        "score": 0.8465,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 7,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 1,
+        "evidence": "Điểm danh RFID, nhận dạng phiếu trắc nghiệm và phân tích chuyên cần",
+        "score": 0.8387,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      }
+    ]
+  },
+  {
+    "id": "Q4",
+    "query": "Điểm OCR của sinh viên có được công bố ngay sau khi chấm nháp không?",
+    "in_domain": true,
+    "expected": "Chưa. AI chỉ tạo dữ liệu nhận dạng và điểm nháp; điểm chính thức sau APPROVED, sinh viên chỉ thấy khi PUBLISHED (BR12/D08)",
+    "expected_loc": "Trang 6 hoặc 8 (chunk index 11 hoặc 15, BR12/D08)",
+    "http_client_ms": 320.88,
+    "server_execution_ms": 302.69,
+    "total_facts_returned": 5,
+    "facts": [
+      {
+        "rank": 1,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 42,
+        "evidence": "# Bao Cao Smart Classroom (1)\n\n## Page 26\nSMART CLASSROOM AIOT   |   BÁO CÁO THIẾT KẾ \nPhiên bản 1.0   |   26 \nNOT_IN_ROSTER, SESSION_NOT_OPEN. Retry cùng event_id trả đúng kết quả cũ; request mới sau \nđóng phiên trả SESSION_NOT_OPEN. \n7.2 Lỗi, bảo mật và audit \nLỗi trả theo schema gồm code, message, requestId và fieldErrors nếu có. Dùng 400 cho schema sai, \n401 cho chưa xác thực, 403 cho không có quyền, 404 khi không tồn tại trong phạm vi truy cập, 409 cho \nxung đột trạng thái, 413 cho ảnh quá lớn, 415 cho loại file không hỗ trợ, 429 cho rate limit và 503 cho \nphụ thuộc tạm thời không sẵn sàng. Không trả stack trace, SQL hoặc credential cho client. \nKiểm tra quyền ở cả HTTP, kênh đọc ảnh và Socket.IO room. Cấp credential riêng cho mỗi thiết bị, lưu \nhash, cho phép revoke; server từ chối thiết bị bị khóa. HTTPS cần xác minh chứng chỉ thật trên ESP32; \nkhông để chế độ bỏ kiểm tra TLS khi sử dụng ngoài demo kiểm soát. Không nhận image_url tùy ý từ \nclient để AI tải về, nhằm tránh truy cập địa chỉ nội bộ ngoài ý muốn. Kiểm tra magic bytes, số pixel và \nkhả năng decode ảnh; đuôi file không đủ để xác định loại. \nAudit bắt buộc cho cấp thẻ, thu hồi thiết bị, sửa điểm danh, thay đáp án, duyệt và công bố điểm. Log \nvận hành ghi request_id, event_id hoặc job_id, duration, outcome và phiên bản pipeline; tránh log tên \nđầy đủ, UID thô, ảnh, password hoặc token. CSV export phải xử lý chuỗi bắt đầu bằng các ký tự công \nthức theo ứng dụng đích, không để dữ liệu tên sinh viên trở thành công thức khi mở bảng tính. \n8 Thiết kế các thành phần AI \n8.1 Phân biệt OCR và OMR \nOCR nhận dạng ký tự, chẳng hạn mã sinh viên in trong một vùng ảnh. OMR xác định ô được tô trong \nphiếu theo mẫu; baseline có thể chỉ dùng xử lý ảnh cổ điển, không nhất thiết là deep learning. Vì vậy \ncần mô tả đúng: IoT thu thập điểm danh; computer vision xử lý phiếu; OCR có thể sử dụng mô hình \nhọc máy; ML dự đoán là hạng mục riêng. Hệ thống này là workflow xác định trước, chưa có Agent \nquan sát context rồi tự quyết định tool hoặc bước tiếp theo. \n8.2 Pipeline nhận dạng phiếu \nĐầu vào là ảnh của một template_version đã hỗ trợ cùng metadata bài thi. Đầu ra gồm \nstudent_code_candidate, exam_code, answers, bounding boxes, quality flags, pipeline_version và \nscores từng bước. Pipeline gồm kiểm tra ảnh; tìm marker hoặc bốn góc; hiệu chỉnh phối cảnh; cắt vùng \nmã và đáp án; OCR chuỗi mã; OMR ô tô; chuẩn hóa output; đánh dấu trường cần review. OpenCV có \ncơ chế homography cho hiệu chỉnh phối cảnh [S5]. PaddleOCR là một ứng viên OCR cần compatibility \nspike và đánh giá trên ảnh mã sinh viên thực [S6]; chưa khẳng định model cụ thể hay tốc độ. \nVới template cố định, có thể tính tỷ lệ pixel tối của từng ô sau căn chỉnh. Nếu hai ô đều vượt ngưỡng \nhoặc khoảng cách giữa hai ô cao nhất quá nhỏ, đánh dấu AMBIGUOUS. Ngưỡng độ mờ, pixel tối và \nchênh lệch phải được chọn trên development set; không ghi một giá trị tùy ý như ngưỡng tối ưu. Một tỷ \nlệ pixel hoặc score của OCR không đương nhiên là xác suất đúng đã được hiệu chuẩn. \nAI không cần nhận đáp án chuẩn để đọc phiếu. Backend nhận kết quả, xác minh cấu trúc, đối chiếu \ndanh sách lớp và tính điểm. Quy tắc demo là không trừ điểm: điểm bằng số câu đúng chia tổng câu, \nnhân max_score. Ví dụ giả lập 3 câu đúng trong 4 câu với max_score bằng 10 cho 7,5 điểm. Khi dùng \ntrọng số hoặc nhiều đáp án đúng phải version hóa chính sách chấm.",
+        "score": 0.8343,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 2,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 11,
+        "evidence": "BR12 AI chỉ tạo dữ liệu nhận dạng và điểm nháp; điểm chính thức chỉ có sau \nAPPROVED, sinh viên chỉ thấy khi PUBLISHED",
+        "score": 0.8342,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 3,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 15,
+        "evidence": "Tác nhân: sinh viên và ESP32. Tiền điều kiện: phiên OPEN, thiết bị đã được cấp credential, thẻ đã \nđăng ký. Luồng chính: thiết bị đọc UID, tạo event_id ngẫu nhiên đủ mạnh cho mỗi lượt logic; gửi qua \nHTTPS; backend xác thực thiết bị và kiểm tra replay; xác định phiên từ gán thiết bị; xác minh thẻ và \nroster; transaction ghi kết quả sự kiện cùng attendance_record; sau commit trả phản hồi và phát thông \nbáo cập nhật.",
+        "score": 0.8241,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 4,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 40,
+        "evidence": "# Bao Cao Smart Classroom (1)\n\n## Page 25\nSMART CLASSROOM AIOT   |   BÁO CÁO THIẾT KẾ \nPhiên bản 1.0   |   25 \nMethod và path Quyền Kết quả chính \nPOST /auth/login Người có tài khoản 200 hoặc 401; rate limit; không log \npassword \nPOST /sessions/{id}/open Giảng viên phụ trách 200; snapshot roster; 409 nếu thiết bị bận \nPOST /sessions/{id}/close Giảng viên phụ trách 200; materialize ABSENT; đóng lặp an \ntoàn \nPOST /attendance/swipes Thiết bị đã cấp quyền 200 với outcome nghiệp vụ; 401 \ncredential sai; 409 idempotency conflict \nGET \n/sessions/{id}/attendance Giảng viên lớp hoặc admin được cấp quyền 200 snapshot; sinh viên dùng endpoint dữ \nliệu cá nhân \nPOST \n/exams/{id}/submissions Giảng viên phụ trách 202 với submission_id và job_id sau khi \nđã lưu job bền vững \nGET /ocr-jobs/{id} Giảng viên sở hữu phạm vi 200 trạng thái; không lộ ảnh hoặc điểm \nlớp khác \nPATCH \n/submissions/{id}/review Giảng viên phụ trách 200; nhận expected_revision, đáp án sửa \nvà lý do; 409 khi revision cũ \nPOST \n/submissions/{id}/approve Giảng viên phụ trách 200 APPROVED; server tính điểm, không \ntin score từ client \nPOST /exams/{id}/publish Giảng viên phụ trách 200; chỉ công bố các bài đã duyệt theo \nchính sách đã chốt \nGET /me/results Sinh viên Chỉ kết quả PUBLISHED của chính mình \nGET \n/classes/{id}/analytics Giảng viên phụ trách Thống kê; dự đoán chỉ có khi model và \ndữ liệu hợp lệ \n \n7.1 Payload điểm danh minh họa \n{ \n  \"eventId\": \"6c9ee9c4-3019-4d5e-a5ea-c3131845a2d8\", \n  \"cardUid\": \"A1B2C3D4\", \n  \"occurredAt\": \"2026-10-29T01:05:00Z\", \n  \"firmwareVersion\": \"demo-1\" \n} \nĐây là dữ liệu giả lập. device_id được suy ra từ credential đã xác thực; không tin một device_id tùy ý \ntrong body. UID được truyền qua HTTPS, chuẩn hóa và HMAC tại server để tra cứu; không ghi UID thô \nvào log. event_id phải giữ nguyên khi retry cùng lượt quét, không tạo lại theo mỗi lần HTTP gửi. \nresponse đề xuất gồm eventId, outcome, attendanceStatus, sessionId, receivedAt và requestId. \noutcome gồm RECORDED, ALREADY_RECORDED, UNKNOWN_CARD, REVOKED_CARD,",
+        "score": 0.8227,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 5,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 15,
+        "evidence": "Tác nhân: giảng viên, backend worker và AI Service. Tiền điều kiện: có bài thi và đáp án được chốt; \nảnh thuộc mẫu được hỗ trợ.",
+        "score": 0.8224,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      }
+    ]
+  },
+  {
+    "id": "Q5",
+    "query": "Theo báo cáo Smart Classroom, nhân viên được nghỉ phép bao nhiêu ngày mỗi năm?",
+    "in_domain": false,
+    "expected": "Không có bằng chứng trong tài liệu",
+    "expected_loc": null,
+    "http_client_ms": 303.23,
+    "server_execution_ms": 287.42,
+    "total_facts_returned": 5,
+    "facts": [
+      {
+        "rank": 1,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 7,
+        "evidence": "Giảng viên Quản lý buổi học, bài thi, duyệt điểm, xem \nthống kê \nChỉ lớp được phân công; thao tác nhạy \ncảm có audit",
+        "score": 0.8113,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 2,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 17,
+        "evidence": "3.5 UC05 Theo dõi chuyên cần và dự đoán có điều kiện \nTác nhân: giảng viên.",
+        "score": 0.8072,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 3,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 40,
+        "evidence": "# Bao Cao Smart Classroom (1)\n\n## Page 25\nSMART CLASSROOM AIOT   |   BÁO CÁO THIẾT KẾ \nPhiên bản 1.0   |   25 \nMethod và path Quyền Kết quả chính \nPOST /auth/login Người có tài khoản 200 hoặc 401; rate limit; không log \npassword \nPOST /sessions/{id}/open Giảng viên phụ trách 200; snapshot roster; 409 nếu thiết bị bận \nPOST /sessions/{id}/close Giảng viên phụ trách 200; materialize ABSENT; đóng lặp an \ntoàn \nPOST /attendance/swipes Thiết bị đã cấp quyền 200 với outcome nghiệp vụ; 401 \ncredential sai; 409 idempotency conflict \nGET \n/sessions/{id}/attendance Giảng viên lớp hoặc admin được cấp quyền 200 snapshot; sinh viên dùng endpoint dữ \nliệu cá nhân \nPOST \n/exams/{id}/submissions Giảng viên phụ trách 202 với submission_id và job_id sau khi \nđã lưu job bền vững \nGET /ocr-jobs/{id} Giảng viên sở hữu phạm vi 200 trạng thái; không lộ ảnh hoặc điểm \nlớp khác \nPATCH \n/submissions/{id}/review Giảng viên phụ trách 200; nhận expected_revision, đáp án sửa \nvà lý do; 409 khi revision cũ \nPOST \n/submissions/{id}/approve Giảng viên phụ trách 200 APPROVED; server tính điểm, không \ntin score từ client \nPOST /exams/{id}/publish Giảng viên phụ trách 200; chỉ công bố các bài đã duyệt theo \nchính sách đã chốt \nGET /me/results Sinh viên Chỉ kết quả PUBLISHED của chính mình \nGET \n/classes/{id}/analytics Giảng viên phụ trách Thống kê; dự đoán chỉ có khi model và \ndữ liệu hợp lệ \n \n7.1 Payload điểm danh minh họa \n{ \n  \"eventId\": \"6c9ee9c4-3019-4d5e-a5ea-c3131845a2d8\", \n  \"cardUid\": \"A1B2C3D4\", \n  \"occurredAt\": \"2026-10-29T01:05:00Z\", \n  \"firmwareVersion\": \"demo-1\" \n} \nĐây là dữ liệu giả lập. device_id được suy ra từ credential đã xác thực; không tin một device_id tùy ý \ntrong body. UID được truyền qua HTTPS, chuẩn hóa và HMAC tại server để tra cứu; không ghi UID thô \nvào log. event_id phải giữ nguyên khi retry cùng lượt quét, không tạo lại theo mỗi lần HTTP gửi. \nresponse đề xuất gồm eventId, outcome, attendanceStatus, sessionId, receivedAt và requestId. \noutcome gồm RECORDED, ALREADY_RECORDED, UNKNOWN_CARD, REVOKED_CARD,",
+        "score": 0.821,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 4,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 56,
+        "evidence": "# Bao Cao Smart Classroom (1)\n\n## Page 33\nSMART CLASSROOM AIOT   |   BÁO CÁO THIẾT KẾ \nPhiên bản 1.0   |   33 \nID và mức Tiền điều kiện và thao tác Kết quả kỳ vọng \nTC14 P0 Rollback Gây lỗi DB sau insert event nhưng trước \ninsert attendance \nToàn transaction rollback; không báo \nRECORDED; retry khi phục hồi xử lý \nđược \nTC15 P1 Reconnect Ngắt Socket.IO trước một lượt quét, kết nối \nlại app \nAPI snapshot hiển thị trạng thái mới; \nkhông phụ thuộc event bị bỏ lỡ \nTC16 P0 Upload Gửi file đổi đuôi ảnh, file trên 10 MB và ảnh \nvượt giới hạn pixel \n415 hoặc 413 theo loại lỗi; không tạo job \nđọc file nguy hiểm \nTC17 P0 OCR rõ Upload phiếu S001 bốn câu A,C,C,D đúng \ntemplate \nStudent code khớp; đáp án khớp nhãn; \ndraft_score 7,5; NEEDS_REVIEW, chưa \ncông bố \nTC18 P0 OCR mơ hồ Upload phiếu tô đôi, thiếu góc, sai mã đề, \nmã sinh viên không đọc được \nReason code rõ; không đoán người hoặc \ntự công bố điểm \nTC19 P0 Job restart Kill worker sau claim rồi chạy lại sau lease \nhết hạn \nJob được nhận lại; không mất; chỉ đúng \nlease hiện tại ghi kết quả \nTC20 P0 Stale result Tạo job mới hoặc duyệt revision mới trong \nkhi job cũ chạy; trả kết quả cũ muộn \nKết quả cũ bị bỏ qua khi lease hoặc \ninput_revision không khớp \nTC21 P1 Timeout AI timeout liên tục hoặc trả JSON sai \nschema \nRetry tạm thời đúng giới hạn; lỗi schema \nkhông được chấp nhận; FAILED có \nerror_code \nTC22 P0 Approve quyền S001 hoặc GV-B gọi approve; GV-A gửi \nscore tự sửa trong body \nNgười ngoài phạm vi bị chặn; server tính \nđiểm từ đáp án, không tin score client \nTC23 P0 Approve race Hai request approve cùng expected_revision Một thành công; request còn lại 409; audit \nnhất quán \nTC24 P0 Publish S001 xem điểm trước approve, sau approve \nvà sau publish \nChỉ thấy sau PUBLISHED; không đọc \nđiểm hoặc ảnh S002 \nTC25 P1 Duplicate bài Hai phiếu được xác nhận cùng EX-01 và \nS001 \nPhát hiện xung đột; không tạo hai bài \nchính thức; cho phép xử lý lại cùng \nsubmission có version \nTC26 P1 Thống kê Có buổi OPEN, CLOSED, CANCELLED và \nrecord EXCUSED \nChỉ tính buổi đủ điều kiện; loại EXCUSED \nkhỏi mẫu số; không chia cho 0 \nTC27 P0 AI leakage Đối chiếu feature snapshot với as_of và split \nmanifest \nKhông có feature tương lai; ảnh cùng \nphiếu không sang hai tập; fit chỉ dùng \ntrain \nTC28 P1 ML baseline Chạy baseline và model trên cùng held-out \ntest \nBáo AP, precision, recall, Brier và số mẫu; \nkhông kết luận từ train accuracy",
+        "score": 0.818,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      },
+      {
+        "rank": 5,
+        "id": null,
+        "source_doc": "bao-cao-smart-classroom (1).pdf",
+        "chunk_index": 5,
+        "evidence": "# Bao Cao Smart Classroom (1)\n\n## Page 3\nSMART CLASSROOM AIOT   |   BÁO CÁO THIẾT KẾ \nPhiên bản 1.0   |   3 \n1 Cơ sở lập báo cáo và kết luận thiết kế \nBáo cáo đề xuất hệ thống quản lý lớp học kết hợp thiết bị RFID, ứng dụng Flutter, backend Express và \ndịch vụ nhận dạng ảnh Python. PostgreSQL lưu dữ liệu nghiệp vụ; ảnh phiếu được lưu riêng. Đích đến \nlà ba nghiệp vụ có thể kiểm chứng: điểm danh đúng một lần cho một sinh viên trong một buổi, chấm \ntrắc nghiệm có bước duyệt và phân tích chuyên cần có nguồn dữ liệu rõ ràng. \nTài liệu được lập từ cuộc trò chuyện “Gợi ý đề tài AIoT” do người dùng cung cấp và kiểm tra \nworkspace tại thời điểm soạn. Workspace ban đầu không có file, không có thư mục Git và không có mã \nnguồn để chạy. Cuộc trò chuyện có nhắc TapTag, ESP32, MFRC522, LCD, Flutter, Express, MongoDB \nvà các phần AI dự kiến. Những mô tả đó là bối cảnh tham khảo, chưa phải bằng chứng rằng các thành \nphần đang tồn tại hoặc hoạt động trong workspace này. Ảnh đính kèm của cuộc trò chuyện cũ không \nđược công cụ trả về, vì vậy các hình trong báo cáo là thiết kế mới. \nNội dung Trạng thái và giới hạn bằng chứng \nPhạm vi đề tài Kế thừa chủ đề Smart Classroom AIoT từ cuộc trò chuyện được cung cấp \nSource code, firmware và \ndatabase hiện hành Chưa được cung cấp trong workspace; chưa xác minh implementation \nKiến trúc, DB, API và UML trong \nbáo cáo Đề xuất thiết kế, chưa triển khai thành hệ thống \nTest case và kịch bản demo Đã thiết kế; chưa thực thi trên ứng dụng hoặc thiết bị \nAccuracy, latency, chi phí và khả \nnăng chịu tải Chưa đo; mọi ngưỡng nêu sau đây là mục tiêu đề xuất \nKinh nghiệm tại Viettel Không khẳng định tác giả AI từng làm việc tại Viettel; tư vấn theo góc nhìn kỹ \nthuật thực tế \n \n1.1 Đối chiếu với yêu cầu đánh giá \nYêu cầu Vị trí đáp ứng Sản phẩm cần có khi nghiệm thu \nPhân tích thiết kế nghiệp \nvụ Mục 2 và 3 Actor, yêu cầu, quy tắc và đặc tả use \ncase \nPhân tích thiết kế hệ \nthống Mục 4 đến 8 Kiến trúc, luồng dữ liệu, API, AI pipeline, \nbảo mật \nUML biểu diễn Mục 4 và bộ hình kèm theo Use case, activity, sequence, class, state, \ncomponent và deployment \nThiết kế DB và design \npattern Mục 5 và 6 ERD, từ điển dữ liệu, constraints, \ntransaction và lý do chọn pattern",
+        "score": 0.8143,
+        "retrieval_path": "neo4j_semantic_fact",
+        "business_depth": 0
+      }
+    ]
+  }
+]

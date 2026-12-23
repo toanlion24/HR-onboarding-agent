@@ -1,0 +1,22 @@
+{
+  "baseline": "answers-retry.json",
+  "repeat": "answers-repeat-smoke.json",
+  "matched_checks": {
+    "graph_sha256": true,
+    "runtime_sha256": true,
+    "configuration_sha256": true
+  },
+  "paired_ids": [
+    "holiday_entitlement_en",
+    "holiday_entitlement_vi",
+    "holiday_notice_en",
+    "holiday_notice_vi"
+  ],
+  "fixture_note": "Collector hashes selected cases; --limit 4 produces a different aggregate hash. Both runs used the same four source fixture files and the same selected case IDs for this comparison.",
+  "paired_expected_answer_correct": {
+    "baseline": 4,
+    "repeat": 4
+  },
+  "answer_provider_all_pairs": "gemini",
+  "answer_model_all_pairs": "gemini-3.5-flash-lite"
+}

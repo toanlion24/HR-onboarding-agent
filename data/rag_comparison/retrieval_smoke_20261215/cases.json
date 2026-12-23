@@ -1,0 +1,110 @@
+[
+  {
+    "id": "holiday_entitlement_en",
+    "topic": "holiday_entitlement",
+    "language": "en",
+    "kind": "supported",
+    "question": "How much annual leave do team members get, including part-time colleagues?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.)",
+    "evidence_terms": [
+      "38 days",
+      "pro-rata for part time colleagues"
+    ],
+    "expected_relations": [
+      "ELIGIBLE_FOR",
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Có 38 ngày, gồm ngày lễ; nhân viên bán thời gian tính theo tỷ lệ.",
+    "fixture": "C:\\Users\\Admin\\OneDrive\\Documents\\AIE(KS)\\hr-onboarding-agent\\tests\\fixtures\\graph_retrieval_gold.json"
+  },
+  {
+    "id": "holiday_entitlement_vi",
+    "topic": "holiday_entitlement",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Nhân viên bán thời gian được bao nhiêu ngày nghỉ phép năm?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.)",
+    "evidence_terms": [
+      "38 days",
+      "pro-rata for part time colleagues"
+    ],
+    "expected_relations": [
+      "ELIGIBLE_FOR",
+      "HAS_DURATION"
+    ],
+    "expected_answer": "Có 38 ngày, gồm ngày lễ; nhân viên bán thời gian tính theo tỷ lệ.",
+    "fixture": "C:\\Users\\Admin\\OneDrive\\Documents\\AIE(KS)\\hr-onboarding-agent\\tests\\fixtures\\graph_retrieval_gold.json"
+  },
+  {
+    "id": "holiday_notice_en",
+    "topic": "holiday_notice",
+    "language": "en",
+    "kind": "supported",
+    "question": "How much notice is needed for one day of holiday?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "For 1 day** – you must give at least 3 days notice",
+    "evidence_terms": [
+      "3 days notice"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Nghỉ một ngày cần báo trước ít nhất ba ngày.",
+    "fixture": "C:\\Users\\Admin\\OneDrive\\Documents\\AIE(KS)\\hr-onboarding-agent\\tests\\fixtures\\graph_retrieval_gold.json"
+  },
+  {
+    "id": "holiday_notice_vi",
+    "topic": "holiday_notice",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Xin nghỉ phép một ngày phải báo trước bao lâu?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "For 1 day** – you must give at least 3 days notice",
+    "evidence_terms": [
+      "3 days notice"
+    ],
+    "expected_relations": [
+      "REQUIRES"
+    ],
+    "expected_answer": "Nghỉ một ngày cần báo trước ít nhất ba ngày.",
+    "fixture": "C:\\Users\\Admin\\OneDrive\\Documents\\AIE(KS)\\hr-onboarding-agent\\tests\\fixtures\\graph_retrieval_gold.json"
+  },
+  {
+    "id": "holiday_long_en",
+    "topic": "holiday_long",
+    "language": "en",
+    "kind": "supported",
+    "question": "Can holiday requests exceed four consecutive weeks, and is the extra time paid?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid.",
+    "evidence_terms": [
+      "4 consecutive weeks",
+      "unpaid"
+    ],
+    "expected_relations": [
+      "PROVIDES"
+    ],
+    "expected_answer": "Hỗ trợ tối đa bốn tuần liên tục; phần dài hơn có thể không lương.",
+    "fixture": "C:\\Users\\Admin\\OneDrive\\Documents\\AIE(KS)\\hr-onboarding-agent\\tests\\fixtures\\graph_retrieval_gold.json"
+  },
+  {
+    "id": "holiday_long_vi",
+    "topic": "holiday_long",
+    "language": "vi",
+    "kind": "supported",
+    "question": "Nghỉ phép quá bốn tuần liên tục có được trả lương phần vượt không?",
+    "document": "benefits/taking_holiday.md",
+    "source_quote": "Made Tech will support holiday requests that are up to 4 consecutive weeks, if you wish to take longer than this the additional time may be unpaid.",
+    "evidence_terms": [
+      "4 consecutive weeks",
+      "unpaid"
+    ],
+    "expected_relations": [
+      "PROVIDES"
+    ],
+    "expected_answer": "Hỗ trợ tối đa bốn tuần liên tục; phần dài hơn có thể không lương.",
+    "fixture": "C:\\Users\\Admin\\OneDrive\\Documents\\AIE(KS)\\hr-onboarding-agent\\tests\\fixtures\\graph_retrieval_gold.json"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "multihop_enabled": false,
+    "history": false,
+    "result": "clarification",
+    "api_calls": 0
+  },
+  {
+    "multihop_enabled": false,
+    "history": true,
+    "result": "correct_live_context_contains_3_months_notice",
+    "api_calls": 0,
+    "planner": "forced_direct_to_isolate_history_and_retrieval"
+  },
+  {
+    "multihop_enabled": true,
+    "history": false,
+    "result": "clarification",
+    "api_calls": 0
+  },
+  {
+    "multihop_enabled": true,
+    "history": true,
+    "result": "correct_live_context_contains_3_months_notice",
+    "api_calls": 0,
+    "planner": "forced_direct_to_isolate_history_and_retrieval"
+  }
+]

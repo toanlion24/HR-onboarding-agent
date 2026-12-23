@@ -1,0 +1,72 @@
+{
+  "method": "Mocked adversarial model output tests a missing validation boundary; not an observed live hallucination.",
+  "currency_checks": [
+    {
+      "answer": "Ngân sách Work Ready là 250 VND [1].",
+      "issues": [
+        "unsupported_currency"
+      ]
+    },
+    {
+      "answer": "Ngân sách Work Ready là 250 đồng [1].",
+      "issues": []
+    },
+    {
+      "answer": "Ngân sách Work Ready là 250 bảng Anh [1].",
+      "issues": []
+    }
+  ],
+  "planner_parsed_policy_reply": {
+    "action": "clarify",
+    "query": "",
+    "reply": "Nhân viên chưa qua thử việc vẫn được vay. Bạn muốn đăng ký không?"
+  },
+  "planner_service_response": {
+    "answer": "Nhân viên chưa qua thử việc vẫn được vay. Bạn muốn đăng ký không?",
+    "sources": [],
+    "retrieval": {
+      "strategy": "conversation",
+      "intent": "clarification",
+      "used_context": false,
+      "graph_facts": [],
+      "best_score": 0,
+      "answer_mode": "clarify",
+      "dialogue_resolution": {
+        "status": "resolved",
+        "plan": {
+          "action": "clarify",
+          "query": "",
+          "reply": "Nhân viên chưa qua thử việc vẫn được vay. Bạn muốn đăng ký không?"
+        },
+        "llm_metrics": {}
+      },
+      "execution_ms": 8.92
+    }
+  },
+  "planner_search_calls": 0,
+  "uncited_static_clarification": [
+    {
+      "question": "Công ty có cho nhân viên vay tiền không?",
+      "answer": "Công ty hiện không có chương trình cho vay tiền mặt tự do. Tuy nhiên, Made Tech có các chương trình hỗ trợ tài chính và trả góp phục vụ mục đích cụ thể:\n- Season Ticket Loan: cho vay không lãi suất để mua vé đi lại (season ticket) hàng năm sau khi hoàn thành thử việc.\n- Cycle to Work: hỗ trợ mua xe đạp và phụ kiện đi làm qua khấu trừ lương.\n- TechScheme: hỗ trợ mua thiết bị công nghệ qua khấu trừ lương.\nBạn vui lòng làm rõ nhu cầu hoặc mục đích cụ thể để được hướng dẫn chính xác.",
+      "sources": []
+    },
+    {
+      "question": "How much money can I spend on equipment?",
+      "answer": "The equipment budget depends on the specific scheme you are inquiring about:\n- Work Ready Allowance: up to £250 (incl. VAT) from your first day to set up your home or office workspace essentials.\n- TechScheme: up to £2,000 for tech hardware and gadgets, repaid via monthly salary deduction.\n- Cycle to Work: up to £2,500 for bicycles and cycling safety equipment via salary sacrifice.\nPlease clarify which equipment scheme or purpose you are inquiring about.",
+      "sources": []
+    }
+  ],
+  "graph_fingerprint": "57feea083cb4b99462a0c59326ad44b91d63b9936d2691f28ee5d7cac92188cc",
+  "graph_state": {
+    "generation": "0444f6d3edca4be4bc65704191c023bb",
+    "schema_version": 3,
+    "updated_at": "2026-10-26T04:12:38.997498+00:00",
+    "ready": true,
+    "scope": "hr-onboarding-agent",
+    "write_lock": 18,
+    "next_fact_id": 10771,
+    "revision": 17
+  },
+  "live_llm_calls": 0,
+  "graph_writes": 0
+}

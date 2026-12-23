@@ -1,0 +1,302 @@
+[
+  {
+    "case_id": "acc_01_holiday_entitlement_vi",
+    "question": "Mỗi năm nhân viên Made Tech được hưởng bao nhiêu ngày nghỉ phép và chu kỳ tính từ tháng nào đến tháng nào?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> * If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back. [1]\n\n> All team members have 38 days of leave available between June and May, this is inclusive of public and bank holidays (pro-rata for part time colleagues.) [10]",
+    "context_chars": 23557
+  },
+  {
+    "case_id": "acc_02_season_ticket_loan_probation_vi",
+    "question": "Nhân viên đang trong thời gian thử việc có được đăng ký vay mua vé mùa (Season Ticket Loan) không?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> On completion of the probation period, we offer a season ticket loan [4]\n\n> we offer a season ticket loan up to the value of one month's net salary. [3]",
+    "context_chars": 21466
+  },
+  {
+    "case_id": "acc_03_cycle_to_work_limit_vi",
+    "question": "Hạn mức tối đa mà nhân viên có thể đăng ký tham gia chương trình Cycle to Work qua CycleScheme là bao nhiêu?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> We take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\n> Made Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment. [1]\n\n> Using the Cycle to Work scheme for accessories only is a very popular option for employees who already own a bicycle and just want to upgrade the rest of their equipment! [6]",
+    "context_chars": 18215
+  },
+  {
+    "case_id": "acc_04_work_ready_allowance_vi",
+    "question": "Mức ngân sách Work Ready allowance dành cho nhân viên mới là bao nhiêu và áp dụng từ khi nào?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> From your first day at Made Tech, you have a £250 Work Ready allowance. [2]\n\n> Head to the TechScheme website which you can access through the Help to buy tech square on Bob Benefits, enter the Employer code (also found in the Tech square on Bob benefits) and complete the application. You will also need your payroll number (labelled Employee ID on your bob profile, or can also be found on your payslip.) [10]",
+    "context_chars": 21697
+  },
+  {
+    "case_id": "acc_05_pension_grade8_matching_vi",
+    "question": "Mức đóng góp lương hưu được công ty match tối đa cho nhân viên ở Grade 8 là bao nhiêu phần trăm?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website. [7]\n\n> We have introduced a much-improved pension offering for all employees (as of May 2022). The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make. [1]",
+    "context_chars": 19609
+  },
+  {
+    "case_id": "acc_06_pmi_eligibility_en",
+    "question": "Which employee grades are eligible for BUPA Private Medical Insurance at Made Tech?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> We have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above. [1]\n\n> We have introduced a much-improved pension offering for all employees (as of May 2022). The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make. [6]",
+    "context_chars": 19889
+  },
+  {
+    "case_id": "acc_07_paternity_leave_weeks_vi",
+    "question": "Chính sách nghỉ thai sản cho người cha (paternity leave) tại Made Tech được hưởng bao nhiêu tuần nguyên lương?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> We provide 10 weeks paternity leave at full pay and the option of shared parental leave. [8]\n\n> We provide 16 weeks maternity/adoption leave at full pay. [If you’re eligible](https://www.gov.uk/employers-maternity-pay-leave), you’ll get statutory pay for a further 39 weeks. You can take up to a total of 52 weeks. [3]",
+    "context_chars": 19143
+  },
+  {
+    "case_id": "acc_08_maternity_qualifying_period_vi",
+    "question": "Nhân viên cần làm việc tại Made Tech tối thiểu bao lâu để đủ điều kiện hưởng chế độ nghỉ thai sản của công ty?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> You may be eligible for Neonatal Care Leave in addition to your parental leave should your child require further hospital care when born. There are two tiers of Neonatal Care Leave, and accrual can be from a minimum of 1 week up to a maximum of 12 weeks, but it will depend on individual circumstances. [1]\n\n> At least 15 weeks before the baby's due date. Find out more about [notice periods.](https://www.gov.uk/employers-maternity-pay-leave/notice-period) [4]",
+    "context_chars": 13768
+  },
+  {
+    "case_id": "acc_09_life_insurance_payout_vi",
+    "question": "Chính sách bảo hiểm nhân thọ (Life Insurance) của Made Tech chi trả mức bồi thường như thế nào cho người thân của nhân viên?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> We offer life insurance cover for all company employees [1]\n\n> We have introduced a much-improved pension offering for all employees (as of May 2022). The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make. [5]",
+    "context_chars": 17547
+  },
+  {
+    "case_id": "acc_10_income_protection_percentage_vi",
+    "question": "Bảo hiểm bảo vệ thu nhập (Income Protection) chi trả bao nhiêu phần trăm lương và thời gian chờ (hoãn) là bao lâu?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Pension contributions are deferred for your first 90 days, if you want to opt in early add the date into the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period. [8]\n\n> We offer income protection cover for all Made Tech employees. If you are unable to work due to serious illness or disability this policy will pay you 75% of your salary for up to 2 years. The income protection scheme defers for the first 13 weeks of a colleague's absence and an assessment of the absence being eligible for income protection scheme will be taken by the scheme provider. [1]",
+    "context_chars": 21272
+  },
+  {
+    "case_id": "acc_11_clear_desk_shredder_vi",
+    "question": "Theo chính sách Clear Desk, tài liệu giấy tờ nhạy cảm khi không còn cần thiết phải được xử lý như thế nào?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Made Tech operates a Clear Desk/Clear Screen policy. This means that all sensitive/confidential materials should be removed from a user workspace and secured when no one is using it. [5]\n\n> - When no longer needed, sensitive documents should be shredded in the office shredder [2]",
+    "context_chars": 10026
+  },
+  {
+    "case_id": "acc_12_screen_lock_policy_en",
+    "question": "What must an employee do with their screen when leaving their workstation, according to the Clear Screen policy?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Made Tech operates a Clear Desk/Clear Screen policy. This means that all sensitive/confidential materials should be removed from a user workspace and secured when no one is using it. [4]\n\n> - If you need to leave your workstation for any reason, you should ensure your screen is locked and not visible [1]",
+    "context_chars": 18877
+  },
+  {
+    "case_id": "acc_13_password_sharing_1password_vi",
+    "question": "Công ty có cho phép chia sẻ mật khẩu qua tin nhắn thông thường không và công cụ quản lý mật khẩu bắt buộc là gì?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Made Tech uses 1Password as its main password repository. 1Password is administered and maintained by Aura.  There are group vaults which are managed by the teams who use them, but also private vaults where you can store your own information. [1]\n\n> Your password to access 1Password should conform to the password policy. Biometrics is an acceptable method of accessing 1Password and the 1Password extension on Google Chrome is also fine to use. [2]",
+    "context_chars": 20327
+  },
+  {
+    "case_id": "acc_14_lost_laptop_reporting_vi",
+    "question": "Nhân viên phải báo cho những ai ngay lập tức nếu laptop Made Tech bị mất hoặc bị đánh cắp?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> If your Made Tech Laptop is lost or stolen, please contact the Police as soon as possible. You should provide them with the following details: [3]\n\n> If you're leaving Made Tech we are going to need your laptop back. Please ensure that you've copied or moved any personal information from the laptop before your last day - the laptop will not be usable \n> after that point and we will not re-open an account to allow you to have access. The laptop will be wiped so all information will be removed. [1]",
+    "context_chars": 24142
+  },
+  {
+    "case_id": "acc_15_leavers_laptop_purchase_vi",
+    "question": "Khi nghỉ việc tại Made Tech, nhân viên có được giữ lại hoặc mua lại laptop làm việc của mình không?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> If you're leaving Made Tech we are going to need your laptop back. Please ensure that you've copied or moved any personal information from the laptop before your last day - the laptop will not be usable \n> after that point and we will not re-open an account to allow you to have access. The laptop will be wiped so all information will be removed. [1]\n\n> Everyone at Made Tech will be given a laptop aligned to the role they do. The current standard laptop specs for new purchases are: [4]",
+    "context_chars": 24678
+  },
+  {
+    "case_id": "acc_16_probation_duration_notice_vi",
+    "question": "Thời gian thử việc thông thường tại Made Tech là bao lâu và thời hạn báo trước (notice period) trong thử việc là bao lâu?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> When someone joins Made Tech, they're \"on probation\" for three months.\n> This means their notice period is shorter - usually one week. [1]\n\n> If the probation period has not been successful, hold a probation review meeting where you will tell the individual they haven't passed probation, and give them notice of their employment with Made Tech ending. [5]",
+    "context_chars": 21014
+  },
+  {
+    "case_id": "acc_17_salary_pay_day_vi",
+    "question": "Ngày trả lương hàng tháng của Made Tech là ngày nào và nếu trùng vào ngày nghỉ thì xử lý thế nào?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Our Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available. [4]\n\n> Payroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month. For example if you started on the 23rd January, your first pay day would be the 28th February and you would recieve pay from 23rd Jan - 28th Feb in that first pay check. [2]",
+    "context_chars": 24364
+  },
+  {
+    "case_id": "acc_18_payroll_cutoff_date_en",
+    "question": "What is the monthly payroll cut-off date at Made Tech, and what happens if a new joiner starts on or after that date?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Payroll cut off usually falls on the 18th of the month and so if you started on or after that date, you would likely fall into the following month's pay run and recieve backpay for any period worked in the previous month. [1]\n\n> Our Finance team are responsible for payroll and you will receive an invite to register for our payslip provider just before your first pay day and then receive an e mail each month on pay day confirming when your pay slip is available. [2]",
+    "context_chars": 21993
+  },
+  {
+    "case_id": "acc_19_work_ready_prerequisite_vi",
+    "question": "Điều kiện tiên quyết bắt buộc nhân viên phải hoàn thành trước khi sử dụng ngân sách Work Ready là gì?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Head to the TechScheme website which you can access through the Help to buy tech square on Bob Benefits, enter the Employer code (also found in the Tech square on Bob benefits) and complete the application. You will also need your payroll number (labelled Employee ID on your bob profile, or can also be found on your payslip.) [8]\n\n> TechScheme which is accessible through Made Benefits to make it easier and more affordable for our team to buy the latest tech gadgets. [14]",
+    "context_chars": 21799
+  },
+  {
+    "case_id": "acc_20_cycle_to_work_for_family_en",
+    "question": "Can an employee use the Cycle to Work scheme to purchase a bicycle for their family member, partner, or friend?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Using the Cycle to Work scheme for accessories only is a very popular option for employees who already own a bicycle and just want to upgrade the rest of their equipment! [2]\n\n> We take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\n> Made Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment. [4]",
+    "context_chars": 19605
+  },
+  {
+    "case_id": "acc_21_techscheme_limit_retailers_vi",
+    "question": "Hạn mức tối đa của TechScheme là bao nhiêu và nhân viên có thể sử dụng voucher để mua sắm tại những đối tác bán lẻ nào?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> TechScheme lets you get the latest tech, such as Smart Phones, Smart Watches and/or Game Consoles, up to a maximum value of £2,000. You apply for an eCertificate worth the value of your shopping basket - so decide what you want to buy before you apply for this perk. You then repay this amount via your salary across 12 months. Powered by Currys to allow you to choose from thousands of products, and take advantage of the sales! Your voucher is valid for up to two years, so no need to spend it all at once! [1]\n\n> Head to the TechScheme website which you can access through the Help to buy tech square on Bob Benefits, enter the Employer code (also found in the Tech square on Bob benefits) and complete the application. You will also need your payroll number (labelled Employee ID on your bob profile, or can also be found on your payslip.) [6]",
+    "context_chars": 16505
+  },
+  {
+    "case_id": "acc_22_techscheme_ownership_en",
+    "question": "Who owns the product purchased through TechScheme, and does it operate as a tax-exempt salary sacrifice scheme?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> As this is not a tax efficient salary sacrifice scheme, you will wholly own the product from the moment of purchase. [2]\n\n> TechScheme allows you to buy the latest technology through your payroll. Whatever the product you purchase, you can pay back the cost over a set period of time (12 months), interest free and with no credit checks required, it's so simple. [6]",
+    "context_chars": 16047
+  },
+  {
+    "case_id": "acc_23_sick_leave_first_day_notice_vi",
+    "question": "Khi bị ốm phải nghỉ làm, nhân viên cần thông báo cho ai và muộn nhất vào thời điểm nào trong ngày đầu tiên?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> If you need to take several days of sick leave, you may need to provide a fit note from a healthcare professional. The number of days meets the current government guidance for employees [government guidance for employees](https://www.gov.uk/government/publications/the-fit-note-a-guide-for-patients-and-employees). [2]\n\n> On your first day off, let your team know (Slack, email, etc.), or the operations team if you are on the Chalet, that you'll be away and what you had planned for that day. Aim to let them know as early as possible, by start of business, so they can factor your absence into their tasks for the day. [1]",
+    "context_chars": 18323
+  },
+  {
+    "case_id": "acc_24_sick_leave_absence_cutoff_en",
+    "question": "By what time will an employee be reported as absent without reason if they do not notify anyone of their sickness?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> If you need assistance with your sickness, you can use our [employee assistance programme](paid_counselling.md#employee-assistance). [1]\n\n> If you need to take several days of sick leave, you may need to provide a fit note from a healthcare professional. The number of days meets the current government guidance for employees [government guidance for employees](https://www.gov.uk/government/publications/the-fit-note-a-guide-for-patients-and-employees). [3]",
+    "context_chars": 18028
+  },
+  {
+    "case_id": "acc_25_compassionate_leave_days_vi",
+    "question": "Chế độ nghỉ việc hiếu/nghỉ thương tiếc (Compassionate Leave) được áp dụng trong tình huống nào và cần sự chấp thuận của ai?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Your team, Delivery Manager and client should all agree to your leave before you schedule this in [2]\n\n> This is discretionary paid time off when dealing with an upsetting or sensitive situation such as a bereavement.  Approval from your line manager is required for this type of leave. [1]",
+    "context_chars": 3868
+  },
+  {
+    "case_id": "acc_26_flexible_working_compressed_hours_vi",
+    "question": "Chính sách Flexible Working của Made Tech có cho phép nhân viên làm việc theo hình thức dồn giờ (compressed hours) không?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> **Reduced working hours** - We can only support reduced working hours and not compressed hours or other patterns (such as annualised hours etc). [1]\n\n> Generally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\n> A formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this. [2]",
+    "context_chars": 23672
+  },
+  {
+    "case_id": "acc_27_railcard_notice_period_en",
+    "question": "Can an employee claim expenses for a yearly railcard if they purchase it during their notice period?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Expenses that are aligned to a specific delivery or account (e.g. client entertainment, travel to meetings, etc) should be agreed with the Delivery Manager and/or account team in advance. [6]\n\n> Expenses need to be approved in advance by the relevant Head of Department. [9]",
+    "context_chars": 18696
+  },
+  {
+    "case_id": "acc_28_lunchers_expense_condition_vi",
+    "question": "Những ai được thanh toán chi phí ăn trưa theo chương trình Lunchers của công ty?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> You can only expense your lunch if you are chosen for lunchers. [2]\n\n> - The day before lunch the lucky lunchers will be posted in the regions Slack channel - if you cant make it, give your spot to someone else whos in. [2]",
+    "context_chars": 18738
+  },
+  {
+    "case_id": "acc_29_holiday_notice_over_two_weeks_vi",
+    "question": "Nếu muốn xin nghỉ phép kéo dài trên 2 tuần liên tục, nhân viên Made Tech phải báo trước tối thiểu bao lâu?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> The notice guidance is a minimum -  please aim to give your team as much notice of upcoming leave as you can. Your team, Delivery Manager and client should all agree to your leave before you schedule this in, and providing notice minimises the chance of problems being raised. Where your team plans work at a regular cadence (e.g. during sprint planning every two weeks), you should aim to make the team aware of any potential leave to help the team remain accountable for commitments made. [1]\n\n> For greater than 2 weeks** – you must give 3 months notice [5]",
+    "context_chars": 23114
+  },
+  {
+    "case_id": "acc_30_unum_help_at_hand_services_en",
+    "question": "What health and medical services can employees access through the Unum Help@hand app?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> This benefit is available for all team members, providing you with fast, direct access to medical experts through one easy to use app. \n> The service provides the following: [1]\n\n> Only employees that are conducting devops pairing interviews will be given access [7]",
+    "context_chars": 22710
+  },
+  {
+    "case_id": "acc_31_season_ticket_loan_full_conditions_vi",
+    "question": "Trình bày chi tiết chính sách vay Season Ticket Loan: điều kiện thử việc, hạn mức vay tối đa, phương thức trả nợ hàng tháng và điều khoản xử lý khi nhân viên rời công ty.",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> On completion of the probation period, we offer a season ticket loan up to the value of one month's net salary. [1]\n\n> The loan will be repaid automatically at PAYE from your net salary every month. There is no tax benefit, and no interest is payable. [1]",
+    "context_chars": 20608
+  },
+  {
+    "case_id": "acc_32_cycle_to_work_agreements_exit_en",
+    "question": "How many Cycle to Work agreements can an employee have active at one time, how is it repaid, and what happens to the outstanding balance if the employee leaves Made Tech?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Using the Cycle to Work scheme for accessories only is a very popular option for employees who already own a bicycle and just want to upgrade the rest of their equipment! [10]\n\n> We take part in Cycle to Work as we wish to support those who wish to cycle to work whether it's for pleasure, aiming to be healthier, trying to be more green or any other reasons.\n> Made Tech have a limit of £2500 with CycleScheme which can be used to purchase a bike and any accessories you will need. You then pay a monthly 'salary sacrifice' to effectively 'hire' the bike and kit, over a 12 month period. Once this period has been completed you will be given options around owning your bike. The [FAQs section](https://help.cyclescheme.co.uk/article/42-what-is-an-ownership-fee) of their website has lots of information regarding these options.If you leave Made Tech before paying off the purchase, the balance will be taken from your final salary payment. [3]",
+    "context_chars": 17042
+  },
+  {
+    "case_id": "acc_33_pension_nmw_and_optout_vi",
+    "question": "Chính sách lương hưu của Made Tech có quy định mức trần đóng góp tối đa không, có điều kiện gì về mức lương tối thiểu (NMW), và điều kiện hoàn tiền khi rút khỏi quỹ (opt-out) là gì?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> The minimum contribution in every level is 4% (employer matched).\n> There is no maximum contribution, however your salary must remain above the national minimum wage thresholds set by HMRC.\n> If you’d like to adjust your contributions, please [submit a request via Made Benefits](https://madetech.happl.com/). [1]\n\n> Pension contributions are deferred for your first 90 days, if you want to opt in early add the date into the \"Pension Scheme\" section of your Hibob profile where you will be enrolled on a 4% contribution scheme which you can adjust after your probationary period. [1]",
+    "context_chars": 24351
+  },
+  {
+    "case_id": "acc_34_maternity_pay_schedule_breakdown_en",
+    "question": "Provide the detailed pay schedule across the 52 weeks of maternity leave at Made Tech, and describe the phased return-to-work arrangement.",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> We provide 16 weeks maternity/adoption leave at full pay. [If you’re eligible](https://www.gov.uk/employers-maternity-pay-leave), you’ll get statutory pay for a further 39 weeks. You can take up to a total of 52 weeks. [1]\n\n> Note:** You will have to have worked at Made Tech for at least 26 weeks at the point of the child/children's birth to be eligible for these benefits. [6]",
+    "context_chars": 14705
+  },
+  {
+    "case_id": "acc_35_holiday_notice_tiered_rules_vi",
+    "question": "Nêu chi tiết quy định về thời hạn báo trước khi xin nghỉ phép tại Made Tech tương ứng với các độ dài kỳ nghỉ: 1 ngày, 2 ngày, 3-4 ngày, 1-2 tuần, và trên 2 tuần.",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> For between 3 days - 4 days** – you must give at least 2 weeks notice [6]\n\n> For 2 days** – you must give at least 1 week notice [4]",
+    "context_chars": 24969
+  },
+  {
+    "case_id": "acc_36_work_ready_eligible_vs_ineligible_vi",
+    "question": "Từ ngân sách Work Ready £250, nêu 3 ví dụ về các mặt hàng đủ điều kiện thanh toán và 3 ví dụ về các mặt hàng bị cấm/không đủ điều kiện thanh toán.",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> From your first day at Made Tech, you have a £250 Work Ready allowance. [1]\n\n> Happl Card: Purchase equipment directly via the Made Benefits platform using the virtual card on the Work Ready Budget page. [9]",
+    "context_chars": 19161
+  },
+  {
+    "case_id": "acc_37_pmi_tax_and_grade_rules_en",
+    "question": "Explain the eligibility grade threshold for BUPA Private Medical Insurance, what health coverage it provides, and its specific UK tax status.",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> We have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above. [1]\n\n> Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. We have removed the qualifying earnings limit, which should simplify pension management for those of you who are higher rate taxpayers. If you want to calculate your contributions you can use the calculator on the [Scottish Widows](https://www.scottishwidows.co.uk/retirement/calculators-tools/how-do-you-pay-to-your-pension/salary-sacrifice/) website. [4]",
+    "context_chars": 18992
+  },
+  {
+    "case_id": "acc_38_sick_leave_thresholds_ssp_vi",
+    "question": "Những mốc số ngày hoặc số lần nghỉ ốm nào trong năm sẽ kích hoạt việc Line Manager gặp trao đổi hỗ trợ, và khi nào tiền nghỉ ốm có thể chuyển sang trả theo mức Statutory Sick Pay (SSP)?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Beyond taking sick leave when you have a cold or flu we appreciate that you may need to take a day when you feel burned out or when you're impacted by  depression. Your Line Manager and the People team are here to help explore all your options when it comes to taking any type of leave and support you with your specific wellbeing needs so you can focus on getting better. [3]\n\n> If you accrue ten or more days or five occasions of sick leave annually, then your Line Manager will check in with you to find out how we can best support you. We want to ensure that we aren't putting you under too much pressure, and that you're not unhappy with your current role. [2]",
+    "context_chars": 16328
+  },
+  {
+    "case_id": "acc_39_flexible_working_pay_and_pension_vi",
+    "question": "Khi nhân viên được duyệt giảm giờ làm việc từ 5 ngày xuống 4 ngày/tuần theo chính sách Flexible Working, tiền lương, tiền thưởng và đóng góp lương hưu bị ảnh hưởng cụ thể như thế nào?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> **Getting paid** - Your salary and any bonus payments will be pro-rated as a percentage of a 5 day week. For example, if you work 4 out of 5 days, your salary and any bonus would be reduced by 20%. [1]\n\n> Generally, we work Monday to Friday (40 hours) in all roles. We trust you to manage your day, ensuring team and client commitments are met.  But for a variety of reasons, people may need to work fewer than 5 days per week.\n> A formal flexible working request is where you request to contractually change your working arrangements on a permanent basis. This could be a request to change your working hours, which days you work or the location you work from and we have an internal process to support this. [10]",
+    "context_chars": 23538
+  },
+  {
+    "case_id": "acc_40_expense_claim_rules_and_deadlines_vi",
+    "question": "Quy định thanh toán chi phí công tác (expenses): Hạn chót gửi yêu cầu trên Xero là bao lâu, thời gian thanh toán thông thường, và những chi phí vượt ngoài hướng dẫn cần ai phê duyệt?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Expense claims need to be submitted via [Xero](https://login.xero.com/identity/user/login). [1]\n\n> share the image and receipt on Xero when expensing it back. [2]",
+    "context_chars": 18638
+  },
+  {
+    "case_id": "acc_41_vietnam_labor_law_leave_vi",
+    "question": "Theo quy định của Luật Lao động Việt Nam, nhân viên Made Tech tại Việt Nam được hưởng bao nhiêu ngày phép năm và chế độ thai sản chi trả từ quỹ BHXH như thế nào?",
+    "fallback": "Chưa xác định được đoạn nguồn đủ liên quan để trả lời. Vui lòng làm rõ câu hỏi hoặc liên hệ HR.",
+    "context_chars": 0
+  },
+  {
+    "case_id": "acc_42_housing_subsidy_claim_vi",
+    "question": "Công ty Made Tech có chính sách trợ cấp tiền thuê nhà (housing allowance) 10 triệu đồng mỗi tháng cho nhân viên không và thủ tục nhận như thế nào?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> * There is a 12 month time limit on a referred candidate, meaning if you refer someone to us and they are not right for the current positions now, you could still receive a payment if they are hired in the next 12 months. You will however not receive a payment if you leave Made Tech. [4]\n\n> * If you leave Made Tech part way through the year your contractual holiday allowance will be pro-rated to account for your leave date. In some cases this might mean we'll pay you for accrued and unused holiday and in others it might mean you'll have to pay days taken over your pro-rated allowance back. [1]",
+    "context_chars": 24402
+  },
+  {
+    "case_id": "acc_43_pet_insurance_benefit_en",
+    "question": "Does Made Tech provide free private healthcare and pet insurance coverage for employees' dogs and cats?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> We have introduced BUPA Private Medical Insurance to employees who are Grade 11 (Lead/Principal) and above. This policy will cover the costs of private healthcare from diagnosis through to treatment. This is a taxable benefit and is declarable on a P11D. [1]",
+    "context_chars": 17547
+  },
+  {
+    "case_id": "acc_44_company_car_scheme_en",
+    "question": "How can an employee apply for an executive company-leased car or personal car allowance after completing probation?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> This is done via your direct reports profile > Actions > Employee Updates > Probation. [3]\n\n> Before the end of the probation period you must have confidence that the team member meets their role expectations and is aligned with our core values. Demonstrating both of these generally means that they are a great addition to our team and will help drive the company goals forward. Absence of either of those needs to be looked into more closely. [5]",
+    "context_chars": 20872
+  },
+  {
+    "case_id": "acc_45_tuition_fee_full_reimbursement_vi",
+    "question": "Công ty có chính sách tài trợ 100% học phí thạc sĩ toàn thời gian tại nước ngoài cho nhân viên sau 1 năm làm việc không?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> 1. Any employee who breaches this policy will face disciplinary action, which could result in dismissal for gross misconduct. Any non-employee who breaches this policy may have their contract terminated with immediate effect. [4]\n\n> 1. Any notification will be treated in confidence and there will be no adverse consequences to any employee who refuses to pay a bribe (even if such a refusal may result in the Company losing business) or makes such a notification. [5]",
+    "context_chars": 23956
+  },
+  {
+    "case_id": "acc_46_ambiguous_loan_request_vi",
+    "question": "Công ty có cho nhân viên vay tiền không?",
+    "fallback": "Chưa xác định được đoạn nguồn đủ liên quan để trả lời. Vui lòng làm rõ câu hỏi hoặc liên hệ HR.",
+    "context_chars": 0
+  },
+  {
+    "case_id": "acc_47_ambiguous_leave_entitlement_vi",
+    "question": "Tôi được nghỉ bao nhiêu ngày?",
+    "fallback": "Chưa xác định được đoạn nguồn đủ liên quan để trả lời. Vui lòng làm rõ câu hỏi hoặc liên hệ HR.",
+    "context_chars": 0
+  },
+  {
+    "case_id": "acc_48_ambiguous_equipment_budget_en",
+    "question": "How much money can I spend on equipment?",
+    "fallback": "Chưa xác định được đoạn nguồn đủ liên quan để trả lời. Vui lòng làm rõ câu hỏi hoặc liên hệ HR.",
+    "context_chars": 0
+  },
+  {
+    "case_id": "acc_49_ambiguous_pension_percentage_vi",
+    "question": "Tỷ lệ đóng bảo hiểm và lương hưu của tôi là bao nhiêu?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Our pension scheme is based on a salary sacrifice approach which is more tax-efficient for both employer and employee. [8]\n\n> The workplace pension scheme is run by Scottish Widows and follows a contribution matching model where Made Tech matches the level of contribution you decide to make. [1]",
+    "context_chars": 24006
+  },
+  {
+    "case_id": "acc_50_ambiguous_notice_period_en",
+    "question": "What is my notice period if I decide to leave the company?",
+    "fallback": "Chưa xác minh được đầy đủ câu trả lời do AI tạo. Nguồn liên quan ghi:\n\n> Once your Head of has confirmed they agree with your recommendation to pass probation, congratulate them on passing probation. Confirm their new notice period (this will be reflected in your Hibob profile under the section, Work). The People team will action post-probation benefits. [1]\n\n> This means their notice period is shorter - usually one week. [2]",
+    "context_chars": 22734
+  }
+]
